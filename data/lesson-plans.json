@@ -24,7 +24,7 @@
    "duration": 70,
    "teacher": "Ms. Lorraine",
    "title": "Buổi 31 · Lion & dragon weekend + Long Thanh airport: the tender we lost",
-   "vi": "Buổi hội thoại tự do, anh nói là chính: (1) chuyện cuối tuần xem Lân Sư Rồng + hỏi Lorraine về Giáng sinh ở Philippines; (2) sân bay Long Thành và câu chuyện liên danh trượt thầu; (3) giải thích cho cô: đấu thầu dự án nhà nước (theo dự toán, định mức, đơn giá) khác dự án tư nhân thế nào, ưu nhược điểm, và vì sao Long Thành phải lùi; (4) cô nhận xét lỗi của chính buổi hôm nay.",
+   "vi": "Buổi hội thoại tự do, anh nói là chính: (1) Lân Sư Rồng + Giáng sinh ở Philippines; (2) sân bay Long Thành: tổng mức đầu tư, mục tiêu hub, câu chuyện đấu thầu 2 vòng của liên danh anh; (3) so sánh sân bay và du lịch Việt Nam – Philippines, TP.HCM – Cebu; (4) đấu thầu nhà nước khác tư nhân, vì sao Long Thành lùi; (5) cô nhận xét lỗi của chính buổi hôm nay.",
    "skills": null,
    "basedOn": [
     "L28",
@@ -229,22 +229,23 @@
      "talk": 14
     },
     {
-     "min": 25,
-     "min50": 17,
-     "talk": 18,
+     "min": 18,
+     "min50": 12,
+     "talk": 13,
      "part": "New",
-     "t": "Main conversation: Long Thanh airport and the tender we (luckily) lost",
-     "aim": "Hero explains a real national project (Long Thanh International Airport), tells his own bidding story, and discusses the delay and the investigation using careful, neutral language (reportedly, allegedly, under investigation).",
-     "teacher": "Step 1 (3'): Hero gives an overview of the airport and its current status. Step 2 (4'): he tells his joint-venture bidding story. Step 3 (8'): ask the questions below one at a time and push for reasons and examples. Do not correct during the talk; note errors for the feedback.",
-     "student": "Step 1: what, where, how big, why it matters, current status. Step 2: your JV, price and programme, the result, the 'blessing in disguise' joke. Say the real figures live if you want. Step 3: answer with a reason and an example.",
+     "t": "Main conversation 1: Long Thanh airport and our two-round tender story",
+     "aim": "Hero introduces Long Thanh (investment, capacity, regional hub ambition, delay), then tells his real two-round tender story and the 'blessing in disguise' ending, using careful language for the investigation.",
+     "teacher": "Step 1 (3'): Hero gives an overview: investment, capacity, the hub idea, current status. Step 2 (4'): he tells the two-round tender story. Step 3 (5–10'): ask the questions below; push for reasons and examples. Do not correct during the talk; note errors for the feedback.",
+     "student": "Step 1: total investment, phase 1, final capacity, hub ambition, delay. Step 2: round 1 (only one bid: your JV; the tender was cancelled), round 2 (three consortia: Turkish-led, Chinese-led, Vietnamese), the Turkish-led consortium won, and now the investigation. Say real figures live if you want.",
      "lines": [],
      "facts": [
-      "Long Thanh International Airport: Dong Nai province, about 40 km east of Tan Son Nhat; about 5,000 ha.",
-      "Phase 1: two runways, one passenger terminal; 25 million passengers and 1.2 million tonnes of cargo a year.",
-      "Commercial opening was planned for 24 December 2026. On 25 November 2026 the investor (ACV) said the passenger terminal, cargo terminal, car park and airport management system cannot be completed in 2026; these packages are now expected around June 2027.",
-      "Reasons reported: materials and equipment changed without approval, some works built before drawings were approved or not matching the approved design, payment and acceptance stuck.",
-      "Investigation: 31 people are under investigation (bidding violations causing serious consequences, giving and receiving bribes, embezzlement). Several senior managers of the investor and of a contractor were arrested in March 2026. No trial has taken place yet.",
-      "Sources: VnExpress International (29/07/2026, 29/11/2026)."
+      "Total investment (approved 2015): about VND337 trillion, roughly US$16 billion at the time (about US$13 billion at today's rate). Phase 1: about VND109 trillion (≈US$4.7 billion), 25 million passengers and 1.2 million tonnes of cargo a year.",
+      "Final capacity (around 2050): 100 million passengers and 5 million tonnes of cargo a year. Government goal (12/2025): make it a competitive international transit hub for Southeast Asia.",
+      "About 80% of HCMC's international flights (routes over 1,000 km) are planned to move from Tan Son Nhat to Long Thanh. Vietnam Airlines' first planned international routes include Manila.",
+      "Commercial opening was planned for 24/12/2026. On 25/11/2026 ACV said the terminal, cargo terminal, car park and management systems cannot be finished in 2026 (now expected around 6/2027). On 19/11, more than 30 foreign airlines also asked to move later.",
+      "Terminal package 5.10 (≈VND35 trillion, ≈US$1.5 billion): round 1 (bids closed 11/2022) had only one bidder, a Vietnamese consortium; ACV cancelled the tender in 12/2022, saying the bid did not meet requirements. Round 2 (2023) had three consortia: Turkish-led, Chinese-led and Vietnamese. The Turkish-led consortium won in 8/2023 (39 months).",
+      "Investigation: 31 people have been charged (bidding violations, giving and receiving bribes, embezzlement). Senior ACV managers and contractor executives were arrested in 3/2026. No trial yet.",
+      "Sources: VnExpress International, The Investor, The Star (19/11/2026), Báo Chính phủ, Vietcetera."
      ],
      "dl": {
       "title": "Lorraine hỏi anh (gợi ý trả lời)",
@@ -261,20 +262,20 @@
        "vn": "Tan Son Nhat is inside the city and it's overloaded. Long Thanh is a new airport about 40 kilometres east of Ho Chi Minh City. Phase 1 is designed for 25 million passengers a year, and the government wants it to become an international hub."
       },
       {
-       "q": "What was your company's role in the joint venture?",
+       "q": "What happened in the first round?",
        "follow": [
-        "How many companies were in the JV?",
-        "How long did you spend on the bid?"
+        "Why do you think it was cancelled?",
+        "How did your team feel?"
        ],
-       "vn": "We were one of the partners in the joint venture. My team was responsible for [our part of the tender]. We worked on the bid for several months."
+       "vn": "We were the only bidder in the first round. The investor cancelled the tender and said our bid didn't meet the requirements, then organised a second round. We were very disappointed, because we had spent months on that bid."
       },
       {
-       "q": "How could your price be so much lower and your programme shorter?",
+       "q": "Who took part in the second round, and who won?",
        "follow": [
-        "Wasn't that risky?",
-        "Did the client ask you to explain the price?"
+        "Was the winner cheaper than you?",
+        "Did you bid again?"
        ],
-       "vn": "We proposed a different construction method and some value engineering, and we planned the sequence so that several areas could run in parallel. That's how we saved [AMOUNT] and six months."
+       "vn": "There were three consortia: one led by a Turkish contractor, one led by a Chinese company and one Vietnamese. The Turkish-led consortium won. Our price was [AMOUNT] lower and our programme was six months shorter, but the decision was based on the technical evaluation."
       },
       {
        "q": "How did you feel when you lost?",
@@ -303,11 +304,11 @@
      "models": [
       {
        "lv": "B2",
-       "txt": "Let me tell you about Long Thanh International Airport. It's the biggest airport project in Vietnam, about 40 kilometres east of Ho Chi Minh City. Phase 1 has two runways and one passenger terminal, and it's designed for 25 million passengers a year. The airport was supposed to open for commercial flights this December, but last week the investor said that some parts of the terminal can't be finished this year, so the opening will probably move to 2027. A few years ago, my company was part of a joint venture that bid for one of the big packages. Our price was [AMOUNT] lower than the winning bid, and our programme was six months shorter, but we didn't win. We were very disappointed at the time. Now 31 people are under investigation for bidding violations and bribery, and some senior managers have been arrested. So I always joke that losing that tender was a blessing in disguise."
+       "txt": "Long Thanh is Vietnam's biggest airport project, about 40 kilometres from Ho Chi Minh City. The total investment is around 337 trillion dong, about 13 to 16 billion US dollars. Phase 1 is for 25 million passengers a year, and in the end it will handle 100 million. The government wants it to become a transit hub for Southeast Asia, like Singapore or Bangkok. It was supposed to open this December, but now the terminal won't be ready until 2027. I have a personal story about it. In the first round of the terminal tender, our joint venture was the only bidder. But the tender was cancelled, and the investor organised a second round. This time there were three consortia: one led by a Turkish company, one Chinese and one Vietnamese. The Turkish-led consortium won. Now 31 people have been charged in a big investigation, so I always joke that losing was a blessing in disguise."
       },
       {
        "lv": "C1",
-       "txt": "Long Thanh is Vietnam's flagship airport project: a greenfield hub about 40 km east of Ho Chi Minh City, with phase 1 designed for 25 million passengers a year. Commercial operations were meant to start this month, but the investor has just admitted that the terminal works can't be completed in 2026, so the opening is likely to slip into 2027. I actually have a personal connection to it. A few years ago, my company bid for one of the main packages as part of a joint venture. We came in around [AMOUNT] below the winning price and proposed a programme six months shorter, yet we lost. It was a bitter pill to swallow at the time. Today, though, the project is at the centre of a major investigation: 31 people are reportedly under investigation for alleged bidding violations and bribery, and several senior executives have been detained. So, looking back, losing that tender was a real blessing in disguise."
+       "txt": "Long Thanh is Vietnam's flagship infrastructure project: a roughly 13-to-16-billion-dollar airport designed, in its final phase, for 100 million passengers a year, with the clear ambition of competing with Singapore and Bangkok as a regional transit hub. Phase 1 was due to open this month, but the terminal is now expected to slip into 2027. I have a rather personal connection to it. In the first round of the terminal tender, our joint venture was the sole bidder, yet the tender was cancelled and re-run. The second round drew three consortia, Turkish-led, Chinese-led and Vietnamese, and the Turkish-led group won. With 31 people now facing charges, losing that tender looks very much like a blessing in disguise."
       }
      ],
      "vocab": [
@@ -405,11 +406,6 @@
        "Phủ định quá khứ cần didn't."
       ],
       [
-       "30 people is detained.",
-       "31 people are under investigation, and several have been detained.",
-       "people là số nhiều → are; và nói đúng: 31 người bị điều tra, không phải tất cả bị giam."
-      ],
-      [
        "5.000 billion dong",
        "VND5 trillion (5,000 billion dong)",
        "1.000 tỷ = 1 trillion. Tiếng Anh dùng dấu phẩy ngăn hàng nghìn: 5,000."
@@ -418,13 +414,122 @@
        "In bad luck have good luck.",
        "It was a blessing in disguise.",
        "Dùng thành ngữ có sẵn, không dịch từng chữ."
+      ],
+      [
+       "31 people is prosecuted.",
+       "31 people have been charged.",
+       "people → have; 'khởi tố bị can' = be charged."
+      ],
+      [
+       "We are the only one bidder.",
+       "We were the only bidder.",
+       "Chuyện đã qua → were; không dùng 'one' sau only ở đây."
       ]
      ]
     },
     {
-     "min": 15,
-     "min50": 10,
-     "talk": 11,
+     "min": 10,
+     "min50": 7,
+     "talk": 6,
+     "part": "New",
+     "t": "Main conversation 2: airports and tourism, Vietnam vs the Philippines (HCMC vs Cebu)",
+     "aim": "Hero compares airports and tourist numbers in the two countries using comparatives and numbers, and asks Lorraine about airports in the Philippines.",
+     "teacher": "Hero asks you about airports in the Philippines (how many, how big, Cebu). Answer briefly, then let him compare with Vietnam using the figures. Push him to use comparatives (bigger than, about three times as many as).",
+     "student": "Ask 3 questions first, then compare: Tan Son Nhat vs NAIA, HCMC vs Cebu, tourist arrivals. Use: 'about three times as many as', 'slightly bigger than', 'whereas'.",
+     "lines": [
+      "Hero: How many airports are there in the Philippines? Which ones are the busiest?",
+      "Hero: How big is Manila airport compared with Cebu airport?",
+      "Hero: I heard there's a new airport being built near Manila. Do you know when it will open?",
+      "Hero: When you fly home from Cebu, which airport do you usually use?"
+     ],
+     "facts": [
+      "Philippines: about 88 government-run airports, 8 of them international (CAAP classification, via Wikipedia).",
+      "Manila NAIA: 52 million passengers in 2025 (record), built for about 35 million; a new terminal is planned.",
+      "Mactan-Cebu: 11.6 million passengers in 2025 (about 3 million international); capacity about 20 million.",
+      "New Manila International Airport (Bulacan, San Miguel, about PHP735 billion): first runway targeted for 2028; terminal may take longer.",
+      "Tan Son Nhat (HCMC): about 40 million passengers in 2024; capacity about 50 million since the new domestic Terminal 3 opened in 4/2025.",
+      "International arrivals 2025: Vietnam 21.2 million (record, +20%); the Philippines 6.5 million (still below pre-pandemic). Vietnam Jan–Oct 2026: 19.5 million.",
+      "HCMC (after the 7/2025 merger): over 14 million people, about 23% of Vietnam's GDP, about 8.6 million international visitors. Metro Cebu: about 3.2 million people; BPO, electronics and beach tourism.",
+      "Sources: Manila Bulletin, Philstar, Daily Tribune, VnExpress, Viet Nam News, Tuổi Trẻ, Wikipedia. Figures are the latest published; 2024 tourist totals are estimates."
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "Vietnam receives about three times as many international tourists as the Philippines: 21 million last year, compared with about 6.5 million. But Manila airport is busier than Tan Son Nhat: 52 million passengers versus about 40 million. Ho Chi Minh City is much bigger than Cebu. It has more than 14 million people, while Metro Cebu has about 3 million. Cebu airport handles about 11 or 12 million passengers a year, so it's more like Da Nang than Ho Chi Minh City. Both countries are building huge new airports, Long Thanh here and Bulacan near Manila, and both projects are facing delays."
+      },
+      {
+       "lv": "C1",
+       "txt": "The numbers tell an interesting story. Vietnam now attracts roughly three times as many international visitors as the Philippines, yet Manila's airport is actually busier than Tan Son Nhat, which shows how much Filipino traffic is domestic and overseas-worker travel. Ho Chi Minh City dwarfs Cebu in population, but Cebu punches above its weight as a beach and business gateway. And both countries are betting on mega-airports, Long Thanh and Bulacan, which are both running behind schedule."
+      }
+     ],
+     "vocab": [
+      [
+       "about three times as many … as",
+       "gấp khoảng ba lần"
+      ],
+      [
+       "compared with / versus",
+       "so với"
+      ],
+      [
+       "whereas / while",
+       "trong khi"
+      ],
+      [
+       "busier than / the busiest",
+       "đông hơn / đông nhất"
+      ],
+      [
+       "international arrivals",
+       "lượt khách quốc tế"
+      ],
+      [
+       "passenger throughput",
+       "sản lượng hành khách"
+      ],
+      [
+       "design capacity",
+       "công suất thiết kế"
+      ],
+      [
+       "transit hub",
+       "trung tâm trung chuyển"
+      ],
+      [
+       "mega-airport",
+       "siêu sân bay"
+      ],
+      [
+       "domestic flights",
+       "chuyến bay nội địa"
+      ],
+      [
+       "dwarf / punch above its weight",
+       "lấn át / mạnh hơn quy mô của mình"
+      ]
+     ],
+     "traps": [
+      [
+       "Vietnam has tourist more than Philippines three times.",
+       "Vietnam has about three times as many tourists as the Philippines.",
+       "Cấu trúc so sánh gấp: three times as many + N + as; the Philippines."
+      ],
+      [
+       "Manila airport is more busy than Tan Son Nhat.",
+       "Manila airport is busier than Tan Son Nhat.",
+       "Tính từ 1–2 âm tiết tận cùng -y → -ier."
+      ],
+      [
+       "52 millions passengers",
+       "52 million passengers",
+       "Sau con số, million không thêm -s."
+      ]
+     ]
+    },
+    {
+     "min": 12,
+     "min50": 8,
+     "talk": 9,
      "part": "New",
      "t": "Explain to Lorraine: public vs private bidding, and why big public projects get delayed",
      "aim": "Hero explains how bidding works on state-funded projects (cost estimates based on state norms and unit prices, strict procedures) versus private / FDI projects, gives pros and cons of each, then links this to the Long Thanh delay. Facts from the news are reported as facts; his analysis is clearly labelled as opinion.",
@@ -651,7 +756,7 @@
      "vi": "Điểm ngữ pháp Preply ≥ 23 (đang 22)"
     }
    ],
-   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to focus on conversation, so I can speak as much as possible.\n\n1. Warm-up (15'): I'd like to tell you about my weekend. My son and I have been watching the lion and dragon dance competition at the National Sports Games here in Ho Chi Minh City. Then I'd like to ask you about Christmas and New Year in the Philippines.\n2. Main topic (15–20'): Long Thanh International Airport, Vietnam's biggest airport project. It was supposed to open this December, but it has just been delayed to 2027, and there is a big investigation into the bidding. A few years ago my company was in a joint venture that bid for one of its packages, and we lost. Now I think it was a blessing in disguise! Please ask me lots of questions and push me for longer answers.\n2b. (10–15') I'd also like to explain how bidding for public projects in Vietnam is different from private projects (state cost estimates, strict procedures), the pros and cons of each, and why I think this is part of the reason for the delay. Please challenge my opinions!\n3. Feedback (8'): please note my mistakes during the conversation instead of stopping me, then type my top three errors and three better phrases in the chat at the end.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung"
+   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to focus on conversation, so I can speak as much as possible.\n\n1. Warm-up (15'): my weekend at the lion and dragon dance competition at the National Sports Games, then I'd like to ask you about Christmas and New Year in the Philippines.\n2. Long Thanh International Airport (12'): Vietnam's biggest airport project, which has just been delayed to 2027. I'll tell you how my company's joint venture took part in the terminal tender in two rounds, and why I now think losing was a blessing in disguise.\n3. Airports and tourism (7'): I'd like to ask you about airports in the Philippines, especially Manila and Cebu, and compare them with Vietnam and Ho Chi Minh City.\n4. Public vs private projects (8'): how bidding for state projects in Vietnam is different from private projects, and why I think this is part of the reason for the delay. Please challenge my opinions!\n5. Feedback (8'): please note my mistakes during the conversation instead of stopping me, then type my top three errors and three better phrases in the chat at the end.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung"
   }
  ]
 }
