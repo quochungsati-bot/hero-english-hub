@@ -23,8 +23,8 @@
    "time": "22:00",
    "duration": 70,
    "teacher": "Ms. Lorraine",
-   "title": "Buổi 31 · Lion & dragon weekend, Christmas, and the year-end rush",
-   "vi": "Buổi hội thoại tự do, anh nói là chính: (1) chuyện cuối tuần xem Lân Sư Rồng + hỏi Lorraine về Giáng sinh ở Philippines; (2) chủ đề chính: cao điểm cuối năm trong công việc đấu thầu và cách anh cân bằng với gia đình; (3) cô nhận xét lỗi của chính buổi hôm nay. Cấu trúc câu bài cũ anh tự ôn.",
+   "title": "Buổi 31 · Lion & dragon weekend + Long Thanh airport: the tender we lost",
+   "vi": "Buổi hội thoại tự do, anh nói là chính: (1) chuyện cuối tuần xem Lân Sư Rồng + hỏi Lorraine về Giáng sinh ở Philippines; (2) chủ đề chính: dự án sân bay Long Thành, câu chuyện liên danh của anh từng dự thầu và trượt, dự án lùi sang 2027 và vụ điều tra; (3) cô nhận xét lỗi của chính buổi hôm nay.",
    "skills": null,
    "basedOn": [
     "L28",
@@ -34,12 +34,12 @@
    "aims": [
     "Tell a real weekend story in the right tenses: past simple, present perfect (have just…) and going to.",
     "Lead a natural conversation: react, ask a follow-up, compare with Vietnam.",
-    "Talk for 3 minutes about the year-end rush at work, with reasons and examples.",
+    "Explain a real national project, tell a personal bidding story, and talk about an investigation with careful language (reportedly, allegedly, under investigation).",
     "Speak at least 65% of the lesson (last three lessons: 58%, 58%, 50%)."
    ],
    "prep": [
     "Tập kể chuyện cuối tuần 2 phút (đọc bản B2 to 2 lần, rồi kể lại không nhìn).",
-    "Đọc bài mẫu 'year-end rush', sửa lại cho đúng tình hình thật của anh (đã ẩn tên dự án, CĐT).",
+    "Đọc bài mẫu Long Thành, điền số thật của anh vào chỗ [AMOUNT] khi nói (không ghi vào app). Đọc 'Thông tin nền' để nói đúng: 31 người bị điều tra, dự kiến lùi sang khoảng 6/2027.",
     "Thuộc 3 câu phản hồi: That sounds…! / Really? / In Vietnam, it's quite different."
    ],
    "stages": [
@@ -232,15 +232,22 @@
      "min50": 27,
      "talk": 28,
      "part": "New",
-     "t": "Main conversation: the year-end rush at work and finding time for family",
-     "aim": "Free conversation on Hero's real life: why December and the weeks before Tet are the busiest time for a bidding team, how he manages the pressure, and how he still makes time for his son. Hero speaks most; Lorraine asks and pushes for longer answers.",
-     "teacher": "Step 1 (3'): let Hero talk about his year-end at work without interrupting. Step 2: ask the questions below, one at a time, and push for 3–5 sentences each ('Why?', 'Can you give me an example?'). Step 3: Hero asks you about your December. Do not correct during the talk; note errors for the feedback.",
-     "student": "Step 1: talk for 3 minutes using the model as a guide (change it to your real situation). Step 2: answer each question with a reason and an example. Step 3: ask Lorraine 2–3 questions about her December and compare.",
+     "t": "Main conversation: Long Thanh airport and the tender we (luckily) lost",
+     "aim": "Hero explains a real national project (Long Thanh International Airport), tells his own bidding story, and discusses the delay and the investigation using careful, neutral language (reportedly, allegedly, under investigation).",
+     "teacher": "Step 1 (4'): Hero gives an overview of the airport and its current status. Step 2 (5'): he tells his joint-venture bidding story. Step 3 (12'): ask the questions below one at a time and push for reasons and examples. Step 4 (5'): Hero asks you about big projects in the Philippines. Do not correct during the talk; note errors for the feedback.",
+     "student": "Step 1: what, where, how big, why it matters, current status. Step 2: your JV, price and programme, the result, the 'blessing in disguise' joke. Say the real figures live if you want; keep project details general. Step 3: answer with a reason and an example. Step 4: ask Lorraine 2–3 questions and compare.",
      "lines": [
-      "Hero: Is December a busy month for teachers too?",
-      "Hero: Do your students take a break over Christmas, or do they keep studying?",
-      "Hero: How do you balance teaching online and looking after your kids?",
-      "Hero: What are your goals for next year?"
+      "Hero: Are there any big airport or infrastructure projects in the Philippines right now?",
+      "Hero: Do big public projects there often run late? Why?",
+      "Hero: Have you ever had a 'blessing in disguise' moment?"
+     ],
+     "facts": [
+      "Long Thanh International Airport: Dong Nai province, about 40 km east of Tan Son Nhat; about 5,000 ha.",
+      "Phase 1: two runways, one passenger terminal; 25 million passengers and 1.2 million tonnes of cargo a year.",
+      "Commercial opening was planned for 24 December 2026. On 25 November 2026 the investor (ACV) said the passenger terminal, cargo terminal, car park and airport management system cannot be completed in 2026; these packages are now expected around June 2027.",
+      "Reasons reported: materials and equipment changed without approval, some works built before drawings were approved or not matching the approved design, payment and acceptance stuck.",
+      "Investigation: 31 people are under investigation (bidding violations causing serious consequences, giving and receiving bribes, embezzlement). Several senior managers of the investor and of a contractor were arrested in March 2026. No trial has taken place yet.",
+      "Sources: VnExpress International (29/07/2026, 29/11/2026)."
      ],
      "dl": {
       "title": "Lorraine hỏi anh (gợi ý trả lời)",
@@ -249,151 +256,179 @@
      },
      "dialogue": [
       {
-       "q": "Why is the end of the year so busy for you?",
+       "q": "What is Long Thanh airport, and why is it so important for Vietnam?",
        "follow": [
-        "Is it the same every year?",
-        "Which month is the worst?"
+        "What's wrong with the current airport?",
+        "How will people get there from the city?"
        ],
-       "vn": "Many clients want to award contracts before Tet, so there are a lot of tenders at the same time. Our team has to submit several bids in December, and each bid has a strict deadline."
+       "vn": "Tan Son Nhat is inside the city and it's overloaded. Long Thanh is a new airport about 40 kilometres east of Ho Chi Minh City. Phase 1 is designed for 25 million passengers a year, and the government wants it to become an international hub."
       },
       {
-       "q": "What's the most stressful part of your job at the moment?",
+       "q": "What was your company's role in the joint venture?",
        "follow": [
-        "What happens if you miss a deadline?",
-        "Can you give me an example?"
+        "How many companies were in the JV?",
+        "How long did you spend on the bid?"
        ],
-       "vn": "The most stressful part is the last few days before a submission. The client often sends new drawings or clarifications, so we have to update the price very quickly."
+       "vn": "We were one of the partners in the joint venture. My team was responsible for [our part of the tender]. We worked on the bid for several months."
       },
       {
-       "q": "How do you manage the pressure?",
+       "q": "How could your price be so much lower and your programme shorter?",
        "follow": [
-        "Do you find it easy to delegate?",
-        "Do you ever work at the weekend?"
+        "Wasn't that risky?",
+        "Did the client ask you to explain the price?"
        ],
-       "vn": "I make a clear plan for each tender, I prioritise the most important ones, and I delegate the details to my team. I also try not to check emails late at night."
+       "vn": "We proposed a different construction method and some value engineering, and we planned the sequence so that several areas could run in parallel. That's how we saved [AMOUNT] and six months."
       },
       {
-       "q": "How do you keep your team motivated when everyone is tired?",
+       "q": "How did you feel when you lost?",
        "follow": [
-        "Does your company have a year-end party?",
-        "Do people get a Tet bonus?"
+        "Did you ask the client for a debrief?",
+        "What did your team say?"
        ],
-       "vn": "I explain why each tender matters, I thank people for their extra effort, and when we win a project, we celebrate together. Our year-end party is also a good chance to relax."
+       "vn": "At the time, we were very disappointed, because the team had worked very hard. It was a bitter pill to swallow. But now I think it was a blessing in disguise."
       },
       {
-       "q": "How do you switch off after work?",
+       "q": "Why is the opening delayed now?",
        "follow": [
-        "Is it hard to find time for your family?",
-        "What does your son think about your job?"
+        "Who is responsible for the delay?",
+        "What happens to the airlines' plans?"
        ],
-       "vn": "Spending time with my son helps me switch off. Even when I'm tired, I take him out in the evening, like this week to the lion and dragon dance competition."
+       "vn": "According to the news, some materials were changed without approval, and some works were built before the drawings were approved. So the investor can't accept and pay for some packages yet, and the terminal probably won't be ready until 2027."
       },
       {
-       "q": "What are your goals for next year, at work and in English?",
+       "q": "What do you think about the investigation?",
        "follow": [
-        "Why is that important to you?",
-        "How will you measure it?"
+        "Is this common on big projects?",
+        "How does it affect the industry?"
        ],
-       "vn": "At work, I want to win more projects with foreign clients. In English, I want to reach B2 and lead a tender interview in English with confidence."
+       "vn": "It's still under investigation, so I don't want to jump to conclusions. But it shows why fair and transparent bidding is so important. If the process isn't clean, everyone loses: the client, the contractors and the public."
+      },
+      {
+       "q": "What lesson does this teach a bidding manager like you?",
+       "follow": [
+        "Would you bid for a project like this again?"
+       ],
+       "vn": "Winning at any price isn't a real win. A good bid must be competitive, but it must also be compliant and realistic. Our reputation is worth more than one contract."
       }
      ],
      "models": [
       {
        "lv": "B2",
-       "txt": "At the moment, I'm very busy at work. December is always the busiest month for my team, because many clients want to award their contracts before Tet. This month, we have several tenders at the same time, and each one has a strict deadline. The most stressful part is the last few days before a submission, because the client often sends new drawings, and we have to update our price very quickly. To manage the pressure, I make a clear plan, I prioritise the most important tenders, and I delegate the details to my team. It isn't easy, but I still try to keep a good work-life balance. In the evenings, I spend time with my son, and that helps me switch off."
+       "txt": "Let me tell you about Long Thanh International Airport. It's the biggest airport project in Vietnam, about 40 kilometres east of Ho Chi Minh City. Phase 1 has two runways and one passenger terminal, and it's designed for 25 million passengers a year. The airport was supposed to open for commercial flights this December, but last week the investor said that some parts of the terminal can't be finished this year, so the opening will probably move to 2027. A few years ago, my company was part of a joint venture that bid for one of the big packages. Our price was [AMOUNT] lower than the winning bid, and our programme was six months shorter, but we didn't win. We were very disappointed at the time. Now 31 people are under investigation for bidding violations and bribery, and some senior managers have been arrested. So I always joke that losing that tender was a blessing in disguise."
       },
       {
        "lv": "C1",
-       "txt": "It's been a hectic few weeks. The run-up to Tet is always our peak season, because many clients are keen to award contracts before the holiday. We're currently juggling several tenders with overlapping deadlines, and the final days before each submission are the most intense: late design changes and clarifications mean we have to re-price at very short notice. My approach is to set clear priorities, delegate the detailed work to the team and protect a bit of time for myself. Spending evenings with my son is what really helps me recharge."
+       "txt": "Long Thanh is Vietnam's flagship airport project: a greenfield hub about 40 km east of Ho Chi Minh City, with phase 1 designed for 25 million passengers a year. Commercial operations were meant to start this month, but the investor has just admitted that the terminal works can't be completed in 2026, so the opening is likely to slip into 2027. I actually have a personal connection to it. A few years ago, my company bid for one of the main packages as part of a joint venture. We came in around [AMOUNT] below the winning price and proposed a programme six months shorter, yet we lost. It was a bitter pill to swallow at the time. Today, though, the project is at the centre of a major investigation: 31 people are reportedly under investigation for alleged bidding violations and bribery, and several senior executives have been detained. So, looking back, losing that tender was a real blessing in disguise."
       }
      ],
      "vocab": [
       [
-       "the year-end rush",
-       "giai đoạn cao điểm cuối năm"
+       "greenfield airport",
+       "sân bay xây mới hoàn toàn"
       ],
       [
-       "the run-up to Tet",
-       "những tuần trước Tết"
+       "phase 1",
+       "giai đoạn 1"
       ],
       [
-       "award a contract",
-       "trao hợp đồng"
+       "runway / passenger terminal",
+       "đường cất hạ cánh / nhà ga hành khách"
       ],
       [
-       "submit a bid / a tender",
-       "nộp hồ sơ dự thầu"
+       "the investor / the employer",
+       "chủ đầu tư"
       ],
       [
-       "a strict deadline",
-       "hạn chót cứng"
+       "joint venture (JV)",
+       "liên danh"
       ],
       [
-       "overlapping deadlines",
-       "các hạn nộp chồng lên nhau"
+       "bid package",
+       "gói thầu"
       ],
       [
-       "clarification",
-       "làm rõ (hồ sơ)"
+       "the winning bid",
+       "giá trúng thầu"
       ],
       [
-       "re-price at short notice",
-       "tính lại giá gấp"
+       "a programme six months shorter",
+       "tiến độ nhanh hơn 6 tháng"
       ],
       [
-       "prioritise",
-       "ưu tiên"
+       "value engineering",
+       "tối ưu thiết kế, giảm chi phí"
       ],
       [
-       "delegate",
-       "giao việc"
+       "debrief",
+       "buổi giải trình kết quả thầu"
       ],
       [
-       "work overtime",
-       "làm thêm giờ"
+       "slip into 2027 / be delayed until 2027",
+       "lùi sang 2027"
       ],
       [
-       "switch off / recharge",
-       "nghỉ ngơi, nạp lại năng lượng"
+       "unapproved materials",
+       "vật tư chưa được phê duyệt"
       ],
       [
-       "work-life balance",
-       "cân bằng công việc và cuộc sống"
+       "bidding violations / bribery / embezzlement",
+       "vi phạm đấu thầu / hối lộ / tham ô"
       ],
       [
-       "year-end party",
-       "tiệc tất niên"
+       "be under investigation / be detained / face prosecution",
+       "bị điều tra / bị tạm giam / có thể bị truy tố"
       ],
       [
-       "Tet bonus",
-       "thưởng Tết"
+       "reportedly / allegedly",
+       "theo tin báo / bị cáo buộc"
+      ],
+      [
+       "jump to conclusions",
+       "vội kết luận"
+      ],
+      [
+       "a blessing in disguise",
+       "trong cái rủi có cái may"
+      ],
+      [
+       "a bitter pill to swallow",
+       "điều khó chấp nhận"
+      ],
+      [
+       "dodge a bullet",
+       "thoát nạn trong gang tấc"
       ]
      ],
      "traps": [
       [
-       "I very busy now.",
-       "I'm very busy at the moment. / I've been very busy.",
-       "Thiếu to be trước tính từ."
+       "The project delay to next year.",
+       "The project has been delayed until next year. / The opening is likely to slip into 2027.",
+       "Bị động / thì hiện tại hoàn thành; delay không đứng một mình như vậy."
       ],
       [
-       "The client want to award before Tet.",
-       "The client wants to award the contract before Tet.",
-       "the client (số ít) → wants."
+       "We don't win the tender.",
+       "We didn't win the tender.",
+       "Chuyện đã qua: quá khứ đơn."
       ],
       [
-       "We have many tender in December.",
-       "We have many tenders in December.",
-       "many + danh từ số nhiều."
+       "Luckily we not win.",
+       "Luckily, we didn't win.",
+       "Phủ định quá khứ cần didn't."
       ],
       [
-       "My team work very hard.",
-       "My team works very hard. / My team members work very hard.",
-       "my team (số ít) → works."
+       "30 people is detained.",
+       "31 people are under investigation, and several have been detained.",
+       "people là số nhiều → are; và nói đúng: 31 người bị điều tra, không phải tất cả bị giam."
       ],
       [
-       "I must to submit tomorrow.",
-       "I must submit it tomorrow. / I have to submit it tomorrow.",
-       "must + V nguyên mẫu, không có to."
+       "5.000 billion dong",
+       "VND5 trillion (5,000 billion dong)",
+       "1.000 tỷ = 1 trillion. Tiếng Anh dùng dấu phẩy ngăn hàng nghìn: 5,000."
+      ],
+      [
+       "In bad luck have good luck.",
+       "It was a blessing in disguise.",
+       "Dùng thành ngữ có sẵn, không dịch từng chữ."
       ]
      ]
     },
@@ -456,7 +491,7 @@
      "vi": "Điểm ngữ pháp Preply ≥ 23 (đang 22)"
     }
    ],
-   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to focus on conversation, so I can speak as much as possible.\n\n1. Warm-up (15'): I'd like to tell you about my weekend. My son and I have been watching the lion and dragon dance competition at the National Sports Games here in Ho Chi Minh City. Then I'd like to ask you about Christmas and New Year in the Philippines.\n2. Main topic (25–30'): the year-end rush at work. December and the weeks before Tet are the busiest time for my bidding team. Please ask me lots of questions and push me for longer answers: why, examples, how I manage the pressure, how I find time for my family.\n3. Feedback (8'): please note my mistakes during the conversation instead of stopping me, then type my top three errors and three better phrases in the chat at the end.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung"
+   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to focus on conversation, so I can speak as much as possible.\n\n1. Warm-up (15'): I'd like to tell you about my weekend. My son and I have been watching the lion and dragon dance competition at the National Sports Games here in Ho Chi Minh City. Then I'd like to ask you about Christmas and New Year in the Philippines.\n2. Main topic (25–30'): Long Thanh International Airport, Vietnam's biggest airport project. It was supposed to open this December, but it has just been delayed to 2027, and there is a big investigation into the bidding. A few years ago my company was in a joint venture that bid for one of its packages, and we lost. Now I think it was a blessing in disguise! Please ask me lots of questions and push me for longer answers.\n3. Feedback (8'): please note my mistakes during the conversation instead of stopping me, then type my top three errors and three better phrases in the chat at the end.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung"
   }
  ]
 }
