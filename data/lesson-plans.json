@@ -23,8 +23,8 @@
    "time": "22:00",
    "duration": 70,
    "teacher": "Ms. Lorraine",
-   "title": "Buổi 31 · Back to the core: kick-off meeting English",
-   "vi": "Ôn 3 nhóm lỗi lặp lại nhiều nhất ở Buổi 28–30, rồi học Bài 1 (Kick-off meeting) của lộ trình C1, gắn với họp khởi động dự án với CĐT FDI.",
+   "title": "Buổi 31 · Lion & dragon dance weekend + kick-off meeting English",
+   "vi": "Mở đầu bằng chuyện thật của anh: cuối tuần dắt con đi trung tâm thương mại và xem thi Lân Sư Rồng (Đại hội Thể thao toàn quốc). Sau đó ôn 3 nhóm lỗi lặp lại nhiều nhất ở Buổi 28–30, rồi học Bài 1 (Kick-off meeting) của lộ trình C1.",
    "skills": "B01",
    "basedOn": [
     "L28",
@@ -32,34 +32,138 @@
     "L30"
    ],
    "aims": [
+    "Tell a real weekend story in the right tenses: past simple, present perfect (have just…) and going to.",
     "Say every sentence with a verb: am / is / are before adjectives, has / -s with he, she, it, the company.",
     "Use plurals after some, many and numbers; say 'the Philippines' correctly.",
     "Introduce yourself, your team and your company at a kick-off meeting, and ask clear Do / Does questions.",
     "Speak at least 65% of the lesson (last three lessons: 58%, 58%, 50%)."
    ],
    "prep": [
+    "Tập kể chuyện cuối tuần 2 phút (đọc bản B2 to 2 lần, rồi kể lại không nhìn). Thuộc 6 từ: lion dance, glow-in-the-dark dragon, plum-blossom poles, drums and gongs, regional culture, live atmosphere.",
     "Đọc 5 câu mẫu của Bài 1 (4 Kỹ năng) to 2 lần.",
     "Soạn sẵn bài tự giới thiệu 60 giây; gạch chân mọi am / is / are.",
     "Xem lại 8 câu sai ở phần Grammar clinic 1, che đáp án và tự sửa."
    ],
    "stages": [
     {
-     "min": 5,
-     "min50": 5,
+     "min": 10,
+     "min50": 7,
      "part": "Review",
-     "t": "Warm-up: Hero asks first",
-     "aim": "Open the lesson with questions that need the right auxiliary (is / was / do / does).",
-     "teacher": "Let Hero ask you three questions first. Answer briefly, then ask him two follow-up questions. Correct only question forms.",
-     "student": "Ask Lorraine three questions about her weekend, the weather and her children before she asks you anything.",
+     "t": "Warm-up: my weekend at the lion and dragon dance competition",
+     "aim": "Real personal story in the right tenses: past simple (Sunday), present perfect (just come back tonight), going to (Thursday). Hero talks, Lorraine asks.",
+     "teacher": "Ask 'How was your weekend?' and let Hero speak for 2 minutes without interrupting. Then ask 3–4 follow-up questions from the list. Correct only verb tenses and missing 'be'. Finally Hero asks you two questions.",
+     "student": "Tell the story in 2 minutes: Sunday morning at the mall, Sunday evening traditional dragon, tonight glow-in-the-dark dragon, Thursday lion dance on plum-blossom poles, why watching live is better than YouTube. Then ask Lorraine two questions.",
      "lines": [
-      "How was your weekend?",
-      "What's the weather like in the Philippines this week?",
-      "Do your children still go skating at the weekend?"
+      "Lorraine: What's the difference between a lion dance and a dragon dance?",
+      "Lorraine: How do the judges score the teams?",
+      "Lorraine: Which team did your son like best, and why?",
+      "Lorraine: Why is watching it live better than watching it on YouTube?",
+      "Hero: Do people in the Philippines have lion dances at Chinese New Year?",
+      "Hero: How do you usually celebrate Christmas with your family?"
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "Yesterday was a busy but really fun day. On Sunday morning, I took my son to a shopping mall. We bought some books and looked at the Christmas decorations: a huge Christmas tree, Santa Claus and some reindeer. In the evening, I took him to the National Sports Games. There is a lion and dragon dance competition this week, and yesterday was the traditional dragon dance. Tonight, before this lesson, we went again to watch the glow-in-the-dark dragons. On Thursday, the last day, I'm going to take him to see the lion dance on plum-blossom poles. Teams from all over the country take part, and each team brings its regional culture into its costumes and into the rhythm of the drums and gongs. I think it is really educational, and it is different from normal festivals or Tet. My son loves it. I work all day, but in the evening I still make time to take him, because events like this don't happen very often. Watching it live, with the fans cheering and the teams waiting for their scores, is much more exciting than watching it on YouTube."
+      },
+      {
+       "lv": "C1",
+       "txt": "It's been a packed few days. On Sunday morning, I took my son to a shopping mall to pick up some books and see the Christmas displays: the tree, Santa and his reindeer. That evening we went to the lion and dragon dance competition at the National Sports Games, which the city is hosting this week. Sunday was the traditional dragon, and tonight we've just come back from the glow-in-the-dark dragons. On Thursday, I'm planning to take him to the final night: lion dancers performing on plum-blossom poles. What struck me most is how each province weaves its regional culture into the costumes and the drum-and-gong rhythms, so it feels far richer than a typical festival or Tet celebration. He absolutely loves it. Even after a full day at work, I make time to take him, because opportunities like this don't come around often. And nothing beats the live atmosphere: the crowd cheering, the teams waiting anxiously for the judges' scores. YouTube simply can't capture that."
+      }
+     ],
+     "vocab": [
+      [
+       "lion dance",
+       "múa lân"
+      ],
+      [
+       "dragon dance",
+       "múa rồng"
+      ],
+      [
+       "glow-in-the-dark dragon",
+       "rồng dạ quang"
+      ],
+      [
+       "plum-blossom poles",
+       "mai hoa thung (cọc nhảy lân)"
+      ],
+      [
+       "the National Sports Games",
+       "Đại hội Thể thao toàn quốc"
+      ],
+      [
+       "drums and gongs",
+       "trống và chiêng"
+      ],
+      [
+       "rhythm",
+       "nhịp điệu"
+      ],
+      [
+       "costume",
+       "trang phục biểu diễn"
+      ],
+      [
+       "regional culture",
+       "văn hoá vùng miền"
+      ],
+      [
+       "the judges / the scores",
+       "ban giám khảo / điểm chấm"
+      ],
+      [
+       "the crowd cheering",
+       "khán giả cổ vũ"
+      ],
+      [
+       "live atmosphere",
+       "không khí xem trực tiếp"
+      ],
+      [
+       "make time to (take him)",
+       "dành thời gian để (chở con đi)"
+      ],
+      [
+       "Christmas decorations",
+       "đồ trang trí Giáng sinh"
+      ],
+      [
+       "reindeer",
+       "tuần lộc (số nhiều vẫn là reindeer)"
+      ]
+     ],
+     "traps": [
+      [
+       "I bring him to the mall yesterday.",
+       "I took him to the mall yesterday.",
+       "Chuyện hôm qua: quá khứ đơn; 'dắt ai đi đâu' = take sb to."
+      ],
+      [
+       "He very like it.",
+       "He really loves it. / He likes it very much.",
+       "Lỗi hoá thạch very + động từ, và he → -s."
+      ],
+      [
+       "Tonight I just go to see the dragon.",
+       "Tonight we've just come back from the dragon dance.",
+       "Vừa mới xong: have just + V3."
+      ],
+      [
+       "Watch live more exciting than YouTube.",
+       "Watching it live is more exciting than watching it on YouTube.",
+       "Chủ ngữ V-ing + thiếu 'is'."
+      ],
+      [
+       "Every team bring their culture.",
+       "Each team brings its regional culture.",
+       "each / every + danh từ số ít + động từ -s."
+      ]
      ]
     },
     {
      "min": 10,
-     "min50": 10,
+     "min50": 9,
      "part": "Review",
      "t": "Grammar clinic 1: the sentence core (am / is / are · has · does)",
      "aim": "Missing 'be' or a main verb was Hero's biggest error group in Lessons 28–30 (about 24 cases). Third-person -s/has added 11 more.",
@@ -77,7 +181,7 @@
      ]
     },
     {
-     "min": 10,
+     "min": 8,
      "min50": 5,
      "part": "Review",
      "t": "Grammar clinic 2: plurals, articles and the 'very' habit",
@@ -97,24 +201,24 @@
      "cut50": "In the 50-minute version, do only the five cues and the country list."
     },
     {
-     "min": 5,
+     "min": 4,
      "min50": 0,
      "part": "Review",
-     "t": "Grammar clinic 3: There is / There are",
-     "aim": "Preply mastery for There is / There are is only 32%.",
-     "teacher": "Ask Hero to describe a construction site he knows in six sentences, all starting with There is / There are. Correct the verb only.",
-     "student": "Describe a site: cranes, workers, site office, gate, basement, problems.",
+     "t": "Grammar clinic 3: There was / There were (at the competition)",
+     "aim": "Preply mastery for There is / There are is only 32%. Reuse the weekend story to practise the past form.",
+     "teacher": "Hero describes the competition venue in six sentences, all starting with There was / There were (or There is / There are for tonight). Correct the verb only.",
+     "student": "Describe the venue: teams, fans, drums, judges, lights, your son's favourite team.",
      "lines": [
-      "There are three tower cranes on site.",
-      "There is a site office next to the main gate.",
-      "There are about 200 workers on the night shift.",
-      "There isn't enough space for the steel yard."
+      "There were teams from all over the country.",
+      "There was a huge crowd in the stadium.",
+      "There were drums and gongs on both sides of the stage.",
+      "There wasn't a single empty seat on Sunday night."
      ],
-     "cut50": "Skip in the 50-minute version; Hero does it as homework."
+     "cut50": "Skip in the 50-minute version; Hero writes the six sentences as homework."
     },
     {
      "min": 5,
-     "min50": 5,
+     "min50": 4,
      "part": "New",
      "t": "New lesson: kick-off meeting vocabulary (Skills Lesson 1)",
      "aim": "Key words for the first meeting with a new client. Hero explains, Lorraine checks.",
@@ -132,7 +236,7 @@
      ]
     },
     {
-     "min": 7,
+     "min": 6,
      "min50": 5,
      "part": "New",
      "t": "Listening: the client PM opens the kick-off meeting",
@@ -165,7 +269,7 @@
      "cut50": "In the 50-minute version, do the self-introduction only (two rounds)."
     },
     {
-     "min": 10,
+     "min": 9,
      "min50": 8,
      "part": "New",
      "t": "Role-play: kick-off meeting with a new FDI client",
@@ -237,7 +341,7 @@
      "vi": "Điểm ngữ pháp Preply ≥ 23 (đang 22)"
     }
    ],
-   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to try a more structured plan, built from the mistakes in our last three lessons. If we only have 50 minutes, please skip the parts marked (70 min only).\n\n1. Warm-up (5'): I ask you questions first.\n2. Grammar clinic (20–25'): you read my own wrong sentences from recent lessons, and I correct them and make a new sentence about my work. Focus: am / is / are, has / -s, plurals after some / many / numbers, and 'the Philippines'. Please stop me every time I say 'very' before a verb (for example 'I very like').\n3. New topic (30'): a kick-off meeting with a new FDI client. Key words, a short listening text I'll send you, a 60-second self-introduction and company profile, then a role-play where you are the client's project manager.\n4. Feedback (8'): my top three errors in the chat, and whether I spoke at least 65% of the time.\n\nI'd like to speak at least 70% of the lesson, so please keep your turns short and push me for longer answers.\n\nThank you!\nHung"
+   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to try a more structured plan, built from the mistakes in our last three lessons. If we only have 50 minutes, please skip the parts marked (70 min only).\n\n1. Warm-up (10'): I'd like to tell you about my weekend. My son and I have been watching the lion and dragon dance competition at the National Sports Games here in Ho Chi Minh City. Please let me talk for two minutes, then ask me follow-up questions and correct my verb tenses. Then I'll ask you a couple of questions.\n2. Grammar clinic (20'): you read my own wrong sentences from recent lessons, and I correct them and make a new sentence about my work. Focus: am / is / are, has / -s, plurals after some / many / numbers, and 'the Philippines'. Please stop me every time I say 'very' before a verb (for example 'I very like').\n3. New topic (30'): a kick-off meeting with a new FDI client. Key words, a short listening text I'll send you, a 60-second self-introduction and company profile, then a role-play where you are the client's project manager.\n4. Feedback (8'): my top three errors in the chat, and whether I spoke at least 65% of the time.\n\nI'd like to speak at least 70% of the lesson, so please keep your turns short and push me for longer answers.\n\nThank you!\nHung"
   }
  ]
 }
