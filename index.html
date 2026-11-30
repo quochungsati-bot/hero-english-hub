@@ -138,6 +138,7 @@ pre{white-space:pre-wrap;background:var(--soft);padding:16px;border-radius:12px;
 .nw .vw button.t{background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer}.nw .vw small{display:block;color:var(--mute);font-size:12px}
 .nw .tk{font-size:16px;font-style:italic;margin:4px 0 8px}.nw textarea{min-height:70px}.tag.pri{background:var(--amberbg);color:var(--amber)}
 .nwday{margin:18px 0 8px;font-weight:700}
+.nwr{display:flex;gap:6px;align-items:center;flex-wrap:nowrap;overflow-x:auto;margin-top:8px;padding-bottom:4px;scrollbar-width:thin}.nwr .chip{flex:0 0 auto;white-space:nowrap}
 .empty{padding:28px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:12px}
 .bottom{display:none}
 .profile{display:flex;gap:18px;align-items:center;flex-wrap:wrap;border-left:4px solid var(--teal)}
@@ -297,8 +298,8 @@ mark.err{background:var(--redbg);color:inherit;border-bottom:2px solid var(--red
 
 <!-- NEWS -->
 <section class="view" id="v-news">
- <div class="row sp"><div><h1>Bản tin AI & Xây dựng</h1><p class="mute">Mỗi sáng 3–7 tin AI trong xây dựng (Việt Nam, Singapore, Nhật, Hàn, Trung Quốc, vùng Vịnh, Âu–Mỹ). Đọc tin tiếng Anh → 3 từ khoá → 1 câu small talk → 1 câu hỏi luyện nói/viết.</p></div><b id="nwProg"></b></div>
- <div class="row" id="nwFil" style="margin:12px 0"></div>
+ <div class="row sp"><div><h1>Bản tin tổng hợp</h1><p class="mute">Tin nhiều nguồn, cập nhật 3 lần/ngày: AI trong xây dựng, quy định pháp lý mới, công nghệ xây dựng, vật liệu xanh, chiến lược đấu thầu & tư duy quản trị quốc tế, mô hình AI mới. Đọc tin tiếng Anh → 3 từ khoá → 1 câu small talk → 1 câu hỏi luyện nói/viết.</p></div><b id="nwProg"></b></div>
+ <div id="nwFil" style="margin:12px 0"></div>
  <div id="nwList"></div>
 </section>
 
@@ -636,7 +637,7 @@ function renderHome(){{const n=C.learner||'Hùng';$('#pfName').textContent=n;$('
  {const lr=libDue();if(lr)todo.push([`Ôn ${lr.title.split(' · ')[0]}: bài tập ngữ pháp (${libStat(lr).ok}/${libStat(lr).n} đúng)`,'#preply','lib'])}
  const nl=nextLesson();if(nl)todo.push([`Bài lộ trình: ${nl.t}`,'#roadmap']);
  {const pt=planToday();if(pt&&pt.all.length)todo.unshift([pt.left.length?`Hôm nay học gì: còn ${pt.left.length}/${pt.all.length} khối (${pt.left.reduce((a,b)=>a+b.min,0)} phút)`:'Kế hoạch 12 tháng: đã xong các khối hôm nay ✓','#today'])}
- {const nl=newsAll().filter(n=>!nwIsDone(n)).length;if(nl)todo.splice(1,0,[`Đọc tin AI & Xây dựng bằng tiếng Anh (${nl} tin chưa học)`,'#news'])}
+ {const nl=newsAll().filter(n=>!nwIsDone(n)).length;if(nl)todo.splice(1,0,[`Đọc bản tin tổng hợp bằng tiếng Anh (${nl} tin chưa học)`,'#news'])}
  todo.push(['Lật 5 thẻ thuật ngữ','#hub']);
  $('#todo').innerHTML=todo.map(t=>`<a href="${t[1]}"${t[2]?` data-prt="${t[2]}"`:''} class="lesson" style="text-decoration:none;color:inherit"><span>${esc(t[0])}</span><span class="mute">→</span></a>`).join('');
  const ag=[...D.wa].filter(w=>w.status!=='Done'||daysTo(w.target_date)>=0).sort((a,b)=>String(a.target_date).localeCompare(String(b.target_date)));
@@ -652,9 +653,12 @@ $('#bAI').onclick=async()=>{const vi=$('#bVi').value.trim();if(!vi)return toast(
 /* ================= NEWS: Bản tin AI & Xây dựng ================= */
 /* Nguồn: tab 07_AI_News (lịch tự động mỗi sáng chỉ thêm dòng, status New → Done) gộp với data/ai-news.json (dự phòng offline, đã công khai).
    Cùng id thì ưu tiên Sheet. Tin chỉ có trong file thì trạng thái "đã học" lưu trên máy (P.newsDone), không gửi update_status để tránh kẹt hàng đợi. */
-let NWB=[],NWF='all';const NWAns=store.get('be_news_ans',{});
+let NWB=[],NWF={s:'',t:'',r:'',q:''};const NWAns=store.get('be_news_ans',{});
 const NW_REG={Vietnam:'Việt Nam',Singapore:'Singapore',Japan:'Nhật Bản',Korea:'Hàn Quốc',China:'Trung Quốc',GCC:'Vùng Vịnh',Global:'Toàn cầu',US:'Mỹ',Europe:'Châu Âu'};
 const nwReg=r=>NW_REG[r]||r||'Khác';
+/* Chủ đề suy từ cột category (giữ nguyên 15 cột). Lịch tự động tổng hợp dùng đúng các nhãn: AI Models · Legal & Regulation · Green Materials & ESG · Bidding Strategy · Management Mindset · Construction Tech */
+const NW_TOP=[['ai','Mô hình AI mới',/\bAI models?\b|\bLLM|foundation model|model release/i],['law','Pháp lý & Chính sách',/legal|regulat|policy|law\b|decree|circular|standard|pháp|nghị định|thông tư|luật/i],['green','Vật liệu xanh & ESG',/green|sustainab|carbon|net.?zero|material|ESG|energy|xanh/i],['bid','Đấu thầu & Quản trị',/bid|tender|estimat|procure|contract|FIDIC|strateg|management|mindset|leadership|governance|trust|people|skill/i],['tech','Công nghệ xây dựng',/tech|BIM|robot|digital|innovation|productivity|prefab|modular|drone|automation/i],['aic','AI trong xây dựng',/./]];
+const nwTopic=n=>(NW_TOP.find(t=>t[2].test(String(n.category||'')))||NW_TOP[5])[0];
 function newsAll(){const m=new Map();for(const n of NWB)if(n&&n.id)m.set(n.id,{...n,_src:'file'});for(const n of D.an||[])if(n&&n.id)m.set(n.id,{...n,_src:'sheet'});
  return [...m.values()].filter(n=>n.headline_en).sort((a,b)=>String(normDate(b.date)).localeCompare(String(normDate(a.date)))||String(a.id).localeCompare(String(b.id)))}
 function nwIsDone(n){return n._src==='sheet'?String(n.status).trim()==='Done':!!(P.newsDone&&P.newsDone[n.id])}
@@ -667,7 +671,7 @@ const nwSentence=(n,term)=>{const t=term.toLowerCase();return [n.summary_en,n.qu
 const nwKB=term=>D.kb.some(k=>String(k.term_or_phrase||'').trim().toLowerCase()===term.toLowerCase());
 function nwCard(n){const done=nwIsDone(n),voc=nwVocab(n.vocab),url=nwUrl(n.source_url),id=esc(n.id),pin=P.newsPin===n.id;
  return `<article class="card nw${done?' done':''}" data-nw="${id}">
- <div class="row" style="gap:6px"><span class="tag t">${esc(nwReg(n.region))}</span>${n.category?`<span class="tag">${esc(n.category)}</span>`:''}${n.priority?`<span class="tag${/Hành động/i.test(n.priority)?' pri':''}">${esc(n.priority)}</span>`:''}${done?'<span class="tag done">Đã học ✓</span>':''}</div>
+ <div class="row" style="gap:6px"><span class="tag t">${esc(nwReg(n.region))}</span><span class="tag" style="font-weight:700">${esc((NW_TOP.find(t=>t[0]===nwTopic(n))||[])[1]||'')}</span>${n.category?`<span class="tag">${esc(n.category)}</span>`:''}${n.priority?`<span class="tag${/Hành động/i.test(n.priority)?' pri':''}">${esc(n.priority)}</span>`:''}${done?'<span class="tag done">Đã học ✓</span>':''}</div>
  <h3 lang="en">${esc(n.headline_en)}</h3><p class="sum" lang="en">${esc(n.summary_en)}</p>
  <div class="row"><button class="btn pri sm" data-a="say">Nghe tin</button><button class="btn sm" data-a="vi">Xem tiếng Việt</button>${url?`<a class="btn ghost sm" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Nguồn: ${esc(n.source_name||'link')} ↗</a>`:n.source_name?`<span class="mute">Nguồn: ${esc(n.source_name)}</span>`:''}</div>
  <div class="vi" hidden>${n.summary_vi?`<p>${esc(n.summary_vi)}</p>`:''}${n.implication_vi?`<p><b>Hàm ý cho Phòng Đấu thầu:</b> ${esc(n.implication_vi)}</p>`:''}</div>
@@ -679,13 +683,19 @@ function nwCard(n){const done=nwIsDone(n),voc=nwVocab(n.vocab),url=nwUrl(n.sourc
  <div class="sec row sp"><span class="mute">${esc(fmtD(normDate(n.date)))} · ${id}</span><button class="btn sm${done?'':' pri'}" data-a="done">${done?'Bỏ đánh dấu':'Đánh dấu đã học'}</button></div></article>`}
 function renderNews(){if(!$('#nwList'))return;const all=newsAll(),left=all.filter(n=>!nwIsDone(n));
  $('#nwProg').textContent=all.length?`${all.length-left.length}/${all.length} đã học`:'';
- const RO=Object.keys(NW_REG),regs=[...new Set(all.map(n=>n.region).filter(Boolean))].sort((x,y)=>(RO.indexOf(x)+1||99)-(RO.indexOf(y)+1||99));if(NWF.startsWith('r:')&&!regs.includes(NWF.slice(2)))NWF='all';
- $('#nwFil').innerHTML=[['all','Tất cả'],['new',`Chưa học (${left.length})`],...regs.map(r=>['r:'+r,nwReg(r)])].map(([k,l])=>`<button class="chip${NWF===k?' on':''}" data-f="${esc(k)}">${esc(l)}</button>`).join('');
- const list=all.filter(n=>NWF==='all'||(NWF==='new'?!nwIsDone(n):n.region===NWF.slice(2)));
- if(!list.length){$('#nwList').innerHTML=`<div class="card empty">${all.length?(NWF==='new'?'Đã học hết tin. Tin mới về lúc 06:47 sáng T2–T7.':'Không có tin cho khu vực này.'):'Chưa có tin. Vào Cài đặt → Kéo dữ liệu từ Sheet.'}</div>`;return}
+ const RO=Object.keys(NW_REG),regs=[...new Set(all.map(n=>n.region).filter(Boolean))].sort((x,y)=>(RO.indexOf(x)+1||99)-(RO.indexOf(y)+1||99));if(NWF.r&&!regs.includes(NWF.r))NWF.r='';
+ const tps=NW_TOP.filter(t=>all.some(n=>nwTopic(n)===t[0]));if(NWF.t&&!tps.some(t=>t[0]===NWF.t))NWF.t='';
+ const chip=(g,k,l,on)=>`<button class="chip${on?' on':''}" data-g="${g}" data-f="${esc(k)}">${esc(l)}</button>`;
+ $('#nwFil').innerHTML=`<div class="row" style="gap:6px">${chip('s','all','Tất cả',!NWF.s)}${chip('s','new',`Chưa học (${left.length})`,NWF.s==='new')}<input id="nwQ" type="search" placeholder="Tìm trong tin…" value="${esc(NWF.q)}" style="max-width:220px;min-height:32px"></div>
+  <div class="nwr"><span class="lbl" style="flex:0 0 64px">Chủ đề</span>${chip('t','','Tất cả',!NWF.t)}${tps.map(t=>chip('t',t[0],`${t[1]} (${all.filter(n=>nwTopic(n)===t[0]).length})`,NWF.t===t[0])).join('')}</div>
+  <div class="nwr"><span class="lbl" style="flex:0 0 64px">Khu vực</span>${chip('r','','Tất cả',!NWF.r)}${regs.map(r=>chip('r',r,nwReg(r),NWF.r===r)).join('')}</div>`;
+ const q=NWF.q.trim().toLowerCase();
+ const list=all.filter(n=>(!NWF.s||!nwIsDone(n))&&(!NWF.t||nwTopic(n)===NWF.t)&&(!NWF.r||n.region===NWF.r)&&(!q||[n.headline_en,n.summary_en,n.summary_vi,n.category,n.source_name].join(' ').toLowerCase().includes(q)));
+ if(!list.length){$('#nwList').innerHTML=`<div class="card empty">${all.length?(NWF.s==='new'&&!NWF.t&&!NWF.r&&!q?'Đã học hết tin. Tin mới về mỗi sáng 06:47 (T2–T7), trưa 12:17 và tối 18:47.':'Không có tin khớp bộ lọc.'):'Chưa có tin. Vào Cài đặt → Kéo dữ liệu từ Sheet.'}</div>`;return}
  const g=new Map();for(const n of list){const d=normDate(n.date)||'—';if(!g.has(d))g.set(d,[]);g.get(d).push(n)}
  $('#nwList').innerHTML=[...g].map(([d,ns])=>{const x=new Date(d);const lab=isNaN(x)?d:x.toLocaleDateString('vi-VN',{weekday:'long',day:'numeric',month:'numeric',year:'numeric'});return `<div class="nwday">${esc(d===todayISO()?'Hôm nay · '+lab:lab)} <span class="mute" style="font-weight:400">· ${ns.length} tin</span></div>${ns.map(nwCard).join('')}`}).join('')}
-$('#nwFil').onclick=e=>{const b=e.target.closest('[data-f]');if(b){NWF=b.dataset.f;renderNews()}};
+$('#nwFil').onclick=e=>{const b=e.target.closest('[data-f]');if(b){NWF[b.dataset.g]=b.dataset.f;renderNews()}};
+$('#nwFil').addEventListener('input',e=>{if(e.target.id!=='nwQ')return;NWF.q=e.target.value;clearTimeout(NWF.tm);NWF.tm=setTimeout(()=>{const pos=e.target.selectionStart;renderNews();const x=$('#nwQ');x.focus();try{x.setSelectionRange(pos,pos)}catch(z){}},250)});
 let nwRec=null;
 $('#nwList').addEventListener('input',e=>{const ta=e.target.closest('textarea[data-a="ans"]');if(!ta)return;const id=ta.closest('[data-nw]').dataset.nw;NWAns[id]=ta.value.slice(0,3000);if(!ta.value)delete NWAns[id];store.set('be_news_ans',NWAns)});
 $('#nwList').onclick=async e=>{const b=e.target.closest('[data-a]');if(!b||b.tagName==='TEXTAREA')return;const card=b.closest('[data-nw]');const n=newsAll().find(x=>x.id===card.dataset.nw);if(!n)return;const a=b.dataset.a,voc=nwVocab(n.vocab);
