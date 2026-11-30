@@ -28,56 +28,64 @@
     "n": 10,
     "repeat": true,
     "ex": "now now still raining / Shopee very popular then Lazada / I very busy for my job",
-    "fix": "It's still raining now / Shopee is more popular than Lazada / I've been very busy with work"
+    "fix": "It's still raining now / Shopee is more popular than Lazada / I've been very busy with work",
+    "cat": "core"
    },
    {
     "group": "Lỗi hoá thạch: very + động từ",
     "n": 2,
     "repeat": true,
     "ex": "he's very enjoyed it / he very much liked it",
-    "fix": "He enjoyed it very much / He liked it very much"
+    "fix": "He enjoyed it very much / He liked it very much",
+    "cat": "very"
    },
    {
     "group": "Số nhiều sau some / many / số đếm",
     "n": 6,
     "repeat": true,
     "ex": "some animal / three hour by day / many method learning",
-    "fix": "some animals / three hours a day / many learning methods"
+    "fix": "some animals / three hours a day / many learning methods",
+    "cat": "plural"
    },
    {
     "group": "Mạo từ the",
     "n": 6,
     "repeat": true,
     "ex": "in Philippine / do you know standard / connect to the nature / the black Friday",
-    "fix": "in the Philippines / the standard / connect with nature / Black Friday"
+    "fix": "in the Philippines / the standard / connect with nature / Black Friday",
+    "cat": "article"
    },
    {
     "group": "Câu hỏi",
     "n": 5,
     "repeat": true,
     "ex": "how the weather like / Lazada is still famous in Philippine? / what time for the kindergarten they study",
-    "fix": "What's the weather like? / Is Lazada still popular in the Philippines? / Do kindergarten children study all day?"
+    "fix": "What's the weather like? / Is Lazada still popular in the Philippines? / Do kindergarten children study all day?",
+    "cat": "question"
    },
    {
     "group": "Bị động",
     "n": 3,
     "repeat": false,
     "ex": "your country influence from us / You don't allow to come to the center",
-    "fix": "your country is influenced by the US / They won't be allowed into the city centre"
+    "fix": "your country is influenced by the US / They won't be allowed into the city centre",
+    "cat": "passive"
    },
    {
     "group": "Từ dễ nhầm",
     "n": 8,
     "repeat": false,
     "ex": "electrical car / cooperation / plan some tree / enhance the tax / book online / charities",
-    "fix": "electric car / corporation / plant trees / raise tariffs / order online / incentives"
+    "fix": "electric car / corporation / plant trees / raise tariffs / order online / incentives",
+    "cat": "word"
    },
    {
     "group": "invest / investment",
     "n": 3,
     "repeat": false,
     "ex": "they investment to factory / there is the invest many",
-    "fix": "they invest in factories / there's been a lot of investment in"
+    "fix": "they invest in factories / there's been a lot of investment in",
+    "cat": "wordform"
    }
   ],
   "grammar": [
@@ -1259,56 +1267,64 @@
     "n": 3,
     "repeat": true,
     "ex": "I very like, very like play football",
-    "fix": "I like playing football very much / I really like playing football"
+    "fix": "I like playing football very much / I really like playing football",
+    "cat": "very"
    },
    {
     "group": "Số nhiều sau some / many",
     "n": 6,
     "repeat": true,
     "ex": "some client fair / many many situation / many show",
-    "fix": "some clients are fair / many situations / many shows"
+    "fix": "some clients are fair / many situations / many shows",
+    "cat": "plural"
    },
    {
     "group": "Ngôi 3 số ít",
     "n": 4,
     "repeat": true,
     "ex": "The eight contractors come to the first room / the contractor often pair the risk",
-    "fix": "The first contractor goes into the first room / the contractor bears the risk"
+    "fix": "The first contractor goes into the first room / the contractor bears the risk",
+    "cat": "s3"
    },
    {
     "group": "Câu thiếu động từ",
     "n": 8,
     "repeat": true,
     "ex": "they very concerned… / tomorrow very crowded / you enough the condition",
-    "fix": "they are very concerned… / tomorrow will be very crowded / you qualify for"
+    "fix": "they are very concerned… / tomorrow will be very crowded / you qualify for",
+    "cat": "core"
    },
    {
     "group": "Thuật ngữ thầu nói chưa đúng",
     "n": 9,
     "repeat": true,
     "ex": "selling price / pay the risk / attention of time / Sotek labor / meta statement",
-    "fix": "ceiling price / bear the risk / extension of time / labour shortage / method statement"
+    "fix": "ceiling price / bear the risk / extension of time / labour shortage / method statement",
+    "cat": "term"
    },
    {
     "group": "affect / impact + to",
     "n": 3,
     "repeat": true,
     "ex": "can affect to the cost / impact to the cost",
-    "fix": "can affect the cost / affect costs"
+    "fix": "can affect the cost / affect costs",
+    "cat": "structure"
    },
    {
     "group": "Câu hỏi",
     "n": 4,
     "repeat": false,
     "ex": "how your weekend / and this item is the common words in daily conversation?",
-    "fix": "How was your weekend? / Is this term common in daily conversation?"
+    "fix": "How was your weekend? / Is this term common in daily conversation?",
+    "cat": "question"
    },
    {
     "group": "Từ phát âm gần giống",
     "n": 6,
     "repeat": false,
     "ex": "my song / big buy / the rich / custom / flew",
-    "fix": "my son / a big bike / the risk / costumes / went through"
+    "fix": "my son / a big bike / the risk / costumes / went through",
+    "cat": "word"
    }
   ],
   "grammar": [
@@ -2513,56 +2529,64 @@
     "n": 7,
     "repeat": true,
     "ex": "my wife have the time / the government have one more reason / everyone, have to upskill",
-    "fix": "my wife has time / the government has one more reason / everyone has to upskill"
+    "fix": "my wife has time / the government has one more reason / everyone has to upskill",
+    "cat": "s3"
    },
    {
     "group": "Thiếu mạo từ a / dùng the sai",
     "n": 6,
     "repeat": true,
     "ex": "I have the meeting with some guy from Europe / that is holiday off",
-    "fix": "I have a meeting with some people from Europe / It's a day off"
+    "fix": "I have a meeting with some people from Europe / It's a day off",
+    "cat": "article"
    },
    {
     "group": "Thiếu động từ to be",
     "n": 6,
     "repeat": true,
     "ex": "very convenient for us to stop… / so I just listening / when I productive",
-    "fix": "it was very convenient for us to… / so I'm just listening / when I'm productive"
+    "fix": "it was very convenient for us to… / so I'm just listening / when I'm productive",
+    "cat": "core"
    },
    {
     "group": "Hiện tại cho chuyện đã qua",
     "n": 5,
     "repeat": true,
     "ex": "we stop winning late around 30 months / he's born in Taiwan… they come to the US",
-    "fix": "We stopped breastfeeding at around 30 months / He was born in Taiwan… then he moved to the US"
+    "fix": "We stopped breastfeeding at around 30 months / He was born in Taiwan… then he moved to the US",
+    "cat": "past"
    },
    {
     "group": "Số nhiều, đếm được / không đếm được",
     "n": 5,
     "repeat": true,
     "ex": "many chemical / the more energies / my team member",
-    "fix": "a lot of chemicals / more energy / my team members"
+    "fix": "a lot of chemicals / more energy / my team members",
+    "cat": "plural"
    },
    {
     "group": "Câu hỏi thiếu trợ động từ",
     "n": 4,
     "repeat": true,
     "ex": "your country have the situation like that? / How many average lessons…",
-    "fix": "Does your country have a situation like that? / On average, how many lessons…"
+    "fix": "Does your country have a situation like that? / On average, how many lessons…",
+    "cat": "question"
    },
    {
     "group": "So sánh và cấu trúc",
     "n": 4,
     "repeat": false,
     "ex": "you teach so much than teacher at school / get some difficult to work",
-    "fix": "you teach much more than a school teacher / find it difficult to work"
+    "fix": "you teach much more than a school teacher / find it difficult to work",
+    "cat": "structure"
    },
    {
     "group": "Từ dễ nhầm",
     "n": 8,
     "repeat": false,
     "ex": "hell / hurry / royalty / stuff / the line / chong / development countries",
-    "fix": "health / hungry / loyalty / staff / life / strong / developed countries"
+    "fix": "health / hungry / loyalty / staff / life / strong / developed countries",
+    "cat": "word"
    }
   ],
   "grammar": [
@@ -3699,56 +3723,64 @@
     "n": 14,
     "repeat": true,
     "ex": "Any lesson after me? / when start study in the morning / have any the young people do that",
-    "fix": "Do you have any lessons after me? / When does he start school? / Do any young people do that?"
+    "fix": "Do you have any lessons after me? / When does he start school? / Do any young people do that?",
+    "cat": "question"
    },
    {
     "group": "Thiếu động từ chính / chủ ngữ",
     "n": 8,
     "repeat": true,
     "ex": "after I enough the score… / I understand is relate to the religion",
-    "fix": "after I got enough points… / I understand it is related to religion"
+    "fix": "after I got enough points… / I understand it is related to religion",
+    "cat": "core"
    },
    {
     "group": "Dùng hiện tại cho chuyện đã qua",
     "n": 7,
     "repeat": true,
     "ex": "So they cancel, the children have to test them again / happen in this year",
-    "fix": "So they cancelled the results, and the students had to retake the exam / It happened this year"
+    "fix": "So they cancelled the results, and the students had to retake the exam / It happened this year",
+    "cat": "past"
    },
    {
     "group": "many / all / those + số nhiều",
     "n": 6,
     "repeat": true,
     "ex": "many many a restaurant / those hand-painted sign / many aspects like math",
-    "fix": "many restaurants / those hand-painted signs / There are many aspects, like maths"
+    "fix": "many restaurants / those hand-painted signs / There are many aspects, like maths",
+    "cat": "plural"
    },
    {
     "group": "Ngôi 3 số ít",
     "n": 3,
     "repeat": true,
     "ex": "he have the time break / the reason come from",
-    "fix": "he has a lunch break / the reason comes from"
+    "fix": "he has a lunch break / the reason comes from",
+    "cat": "s3"
    },
    {
     "group": "Mạo từ the với tên nước",
     "n": 3,
     "repeat": true,
     "ex": "in Philippines",
-    "fix": "in the Philippines (nhưng: in Vietnam)"
+    "fix": "in the Philippines (nhưng: in Vietnam)",
+    "cat": "article"
    },
    {
     "group": "Tính từ -ed / -ing",
     "n": 1,
     "repeat": false,
     "ex": "the people are very boring with the AI picture",
-    "fix": "people are bored with AI pictures"
+    "fix": "people are bored with AI pictures",
+    "cat": "wordform"
    },
    {
     "group": "Từ dùng sai nghĩa",
     "n": 5,
     "repeat": false,
     "ex": "50% fell / I still reserve / the program is very strong / give the children to kindergarten",
-    "fix": "50% failed / I haven't decided yet / the curriculum is very heavy / send the children to kindergarten"
+    "fix": "50% failed / I haven't decided yet / the curriculum is very heavy / send the children to kindergarten",
+    "cat": "word"
    }
   ],
   "grammar": [
@@ -4960,63 +4992,72 @@
     "n": 9,
     "repeat": true,
     "ex": "He very famous. / they a poor endurance / the behavior just temporary",
-    "fix": "He is very famous. / they have poor endurance / the behaviour is only temporary"
+    "fix": "He is very famous. / they have poor endurance / the behaviour is only temporary",
+    "cat": "core"
    },
    {
     "group": "Số nhiều & lượng từ",
     "n": 8,
     "repeat": true,
     "ex": "many object / every families have / every children / many platform",
-    "fix": "many objects / every family has / every child / many platforms"
+    "fix": "many objects / every family has / every child / many platforms",
+    "cat": "plural"
    },
    {
     "group": "Chia động từ ngôi 3",
     "n": 6,
     "repeat": true,
     "ex": "the government have / their school don't have / the teacher have ever beat",
-    "fix": "the government has / the school doesn't have / has the teacher ever beaten"
+    "fix": "the government has / the school doesn't have / has the teacher ever beaten",
+    "cat": "s3"
    },
    {
     "group": "Quá khứ đơn",
     "n": 7,
     "repeat": true,
     "ex": "I take my wife… come back / Some friend give you / My childhood spend",
-    "fix": "I brought my wife back / Did a friend give it to you? / My childhood was spent"
+    "fix": "I brought my wife back / Did a friend give it to you? / My childhood was spent",
+    "cat": "past"
    },
    {
     "group": "Đặt câu hỏi",
     "n": 5,
     "repeat": false,
     "ex": "How you see that picture? / When you saw it? / do him want?",
-    "fix": "How did you find it? / When did you first see it? / does he want?"
+    "fix": "How did you find it? / When did you first see it? / does he want?",
+    "cat": "question"
    },
    {
     "group": "Từ loại",
     "n": 7,
     "repeat": true,
     "ex": "very scare / easy affect / easy to give up / keep everything balance",
-    "fix": "very scary / easily affected / give up easily / keep everything balanced"
+    "fix": "very scary / easily affected / give up easily / keep everything balanced",
+    "cat": "wordform"
    },
    {
     "group": "Mạo từ & giới từ",
     "n": 5,
     "repeat": false,
     "ex": "In Philippines / In north of Europe / I thinking in two sides",
-    "fix": "in the Philippines / in northern Europe / I see it from two sides"
+    "fix": "in the Philippines / in northern Europe / I see it from two sides",
+    "cat": "article"
    },
    {
     "group": "Cấu trúc mệnh đề",
     "n": 4,
     "repeat": true,
     "ex": "for the children can swim / some place have a pool / can free",
-    "fix": "so that the children can swim / a place that has a pool / can be free"
+    "fix": "so that the children can swim / a place that has a pool / can be free",
+    "cat": "structure"
    },
    {
     "group": "Phát âm",
     "n": 3,
     "repeat": true,
     "ex": "mythology → my-tro-lo-gy / think / disciplinarian",
-    "fix": "/mɪˈθɒl.ə.dʒi/ / /θɪŋk/ / dis-i-pli-NAIR-ee-an"
+    "fix": "/mɪˈθɒl.ə.dʒi/ / /θɪŋk/ / dis-i-pli-NAIR-ee-an",
+    "cat": "pron"
    }
   ],
   "grammar": [
