@@ -20,12 +20,14 @@
  *   GET  ?token=...  (giữ để tương thích bản cũ; app mới dùng POST)
  * Ngày được trả về dạng chữ yyyy-MM-dd theo giờ của Sheet, không còn bị lệch UTC.
  */
-var TABS = ['01_Preply_Log', '02_Mistake_Bank', '03_Work_Agenda', '04_Knowledge_Base', '05_Daily_Briefing', '06_Lesson_Library', '07_AI_News'];
+var TABS = ['01_Preply_Log', '02_Mistake_Bank', '03_Work_Agenda', '04_Knowledge_Base', '05_Daily_Briefing', '06_Lesson_Library', '07_AI_News', '08_News_Coach'];
 // 06_Lesson_Library: id | lesson_id | date | part | time | topic | transcript | hero_lines | corrections | b2_fixes | line_times
 // (toàn văn từng phân đoạn buổi học; tab chưa có thì bỏ qua, app vẫn chạy)
 // 07_AI_News: id | date | region | category | headline_en | summary_en | summary_vi | implication_vi | source_name | source_url | priority | vocab | quick_talk_en | question_en | status
 // (Bản tin AI & Xây dựng; lịch tự động mỗi sáng chỉ THÊM dòng mới, status New → Done do app cập nhật qua update_status)
-var OPTIONAL_TABS = ['06_Lesson_Library', '07_AI_News'];
+// 08_News_Coach: id | date | phrases | dept_idea_en | dept_idea_vi | bid_line_en | bid_line_vi | bid_use | status
+// (cụm từ cấp Giám đốc đấu thầu + câu ý tưởng Phòng Đấu thầu + câu Phỏng vấn thầu/RFI cho từng tin; id trùng id tin bên 07_AI_News)
+var OPTIONAL_TABS = ['06_Lesson_Library', '07_AI_News', '08_News_Coach'];
 
 function out_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
 function auth_(t) {

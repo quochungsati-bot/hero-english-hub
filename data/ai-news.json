@@ -1,5 +1,5 @@
 {
- "note": "Bản dự phòng offline cho mục Bản tin. Nguồn chính: tab 07_AI_News trong Sheet (15 cột, đúng thứ tự). Chỉ tin công khai, không có dữ liệu dự án.",
+ "note": "Bản dự phòng offline cho mục Bản tin. Nguồn chính: tab 07_AI_News trong Sheet (15 cột, đúng thứ tự). Chỉ tin công khai, không có dữ liệu dự án. coach = tab 08_News_Coach (cụm từ cấp Giám đốc đấu thầu, câu ý tưởng Phòng Đấu thầu, câu Phỏng vấn thầu/RFI; id trùng tin).",
  "columns": [
   "id",
   "date",
@@ -135,6 +135,96 @@
    "vocab": "guidance|/ˈɡaɪ.dəns/|định hướng, gợi ý; human oversight|/ˈhjuː.mən ˈəʊ.və.saɪt/|giám sát của con người; accountable|/əˈkaʊn.tə.bəl/|chịu trách nhiệm",
    "quick_talk_en": "Most contractors I know use AI for ideas, not for final decisions. The person who signs is still accountable.",
    "question_en": "Where would you draw the line between AI support and human decisions in bidding?",
+   "status": "New"
+  }
+ ],
+ "coach_columns": [
+  "id",
+  "date",
+  "phrases",
+  "dept_idea_en",
+  "dept_idea_vi",
+  "bid_line_en",
+  "bid_line_vi",
+  "bid_use",
+  "status"
+ ],
+ "coach": [
+  {
+   "id": "AN261130-01",
+   "date": "2026-11-30",
+   "phrases": "get ahead of the curve|đi trước xu hướng|dùng khi đề xuất chuẩn bị sớm; model-based quantity take-off|bóc khối lượng từ mô hình|thuật ngữ BIM chuẩn; from day one|ngay từ đầu|nhấn mạnh cam kết",
+   "dept_idea_en": "To get ahead of the curve, we should pilot model-based quantity take-off on two live tenders before BIM becomes mandatory in our core markets.",
+   "dept_idea_vi": "Để đi trước xu hướng, phòng nên thí điểm bóc khối lượng từ mô hình BIM trên hai gói thầu đang làm, trước khi BIM bắt buộc trên diện rộng.",
+   "bid_line_en": "Our team works BIM-first from day one, so our quantities and programme are fully traceable to the model you will approve.",
+   "bid_line_vi": "Đội của chúng tôi làm việc trên BIM ngay từ đầu, nên khối lượng và tiến độ đều truy được về mô hình mà Quý vị phê duyệt.",
+   "bid_use": "Interview",
+   "status": "New"
+  },
+  {
+   "id": "AN261130-02",
+   "date": "2026-11-30",
+   "phrases": "a single source of truth|một nguồn dữ liệu chuẩn duy nhất|cụm quản trị dữ liệu rất hay dùng; streamline approvals|tinh gọn phê duyệt|động từ cấp quản lý; align with international practice|phù hợp thông lệ quốc tế|dùng khi thuyết phục CĐT FDI",
+   "dept_idea_en": "We should set up a single source of truth for tender data, using openBIM formats so that it aligns with international practice from the start.",
+   "dept_idea_vi": "Phòng nên xây một nguồn dữ liệu đấu thầu chuẩn duy nhất, dùng định dạng openBIM để phù hợp thông lệ quốc tế ngay từ đầu.",
+   "bid_line_en": "Could you please confirm whether the Employer requires model submissions in IFC format, so that we can align our deliverables with international practice?",
+   "bid_line_vi": "Đề nghị Quý vị xác nhận Chủ đầu tư có yêu cầu nộp mô hình theo định dạng IFC hay không, để chúng tôi chuẩn bị hồ sơ phù hợp thông lệ quốc tế.",
+   "bid_use": "RFI",
+   "status": "New"
+  },
+  {
+   "id": "AN261130-03",
+   "date": "2026-11-30",
+   "phrases": "redesign roles rather than replace people|thiết kế lại vai trò thay vì thay người|câu quan điểm lãnh đạo; close the skills gap|lấp khoảng trống kỹ năng|cụm động từ cố định; free up capacity for|giải phóng nguồn lực cho|nói về lợi ích của tự động hoá",
+   "dept_idea_en": "Let us map each role in the department, automate the repetitive checks and free up capacity for pricing strategy and client engagement.",
+   "dept_idea_vi": "Lập bản đồ từng vai trò trong phòng, tự động hoá việc kiểm tra lặp lại để dành nguồn lực cho chiến lược giá và làm việc với khách hàng.",
+   "bid_line_en": "We use AI to redesign roles rather than replace people, which frees up our senior engineers to focus on your project's critical risks.",
+   "bid_line_vi": "Chúng tôi dùng AI để thiết kế lại vai trò chứ không thay người, giúp kỹ sư giàu kinh nghiệm tập trung vào rủi ro trọng yếu của dự án Quý vị.",
+   "bid_use": "Interview",
+   "status": "New"
+  },
+  {
+   "id": "AN261130-04",
+   "date": "2026-11-30",
+   "phrases": "do more with fewer people|làm được nhiều hơn với ít người hơn|câu nói về năng suất; move from pilots to full-scale adoption|chuyển từ thí điểm sang áp dụng đại trà|cụm chiến lược; labour-saving methods|biện pháp tiết kiệm nhân công|thuật ngữ biện pháp thi công",
+   "dept_idea_en": "With labour shortages ahead, the department should price labour-saving methods as standard options in every tender, not as alternatives.",
+   "dept_idea_vi": "Khi thiếu nhân công ngày càng rõ, phòng nên chào giá các biện pháp tiết kiệm nhân công như phương án chuẩn trong mọi gói thầu, không chỉ là phương án thay thế.",
+   "bid_line_en": "Our labour-saving methods, such as prefabricated MEP modules, allow us to do more with fewer people on site while protecting quality and safety.",
+   "bid_line_vi": "Các biện pháp tiết kiệm nhân công như module cơ điện đúc sẵn giúp chúng tôi làm được nhiều hơn với ít người hơn trên công trường mà vẫn bảo đảm chất lượng và an toàn.",
+   "bid_use": "Interview",
+   "status": "New"
+  },
+  {
+   "id": "AN261130-05",
+   "date": "2026-11-30",
+   "phrases": "raise the bar on site safety|nâng chuẩn an toàn công trường|cụm hay dùng với CĐT Hàn, Nhật; incentivise innovation|khuyến khích đổi mới|động từ cấp giám đốc; a proven track record|thành tích đã được chứng minh|dùng khi chứng minh năng lực",
+   "dept_idea_en": "We could incentivise innovation by giving site teams a small budget to trial one safety technology per project and report the results.",
+   "dept_idea_vi": "Có thể khuyến khích đổi mới bằng cách cấp cho mỗi ban chỉ huy một khoản ngân sách nhỏ để thử một công nghệ an toàn mỗi dự án và báo cáo kết quả.",
+   "bid_line_en": "We intend to raise the bar on site safety by deploying AI camera monitoring, a solution with a proven track record on our recent factory projects.",
+   "bid_line_vi": "Chúng tôi sẽ nâng chuẩn an toàn công trường bằng camera giám sát AI, giải pháp đã có thành tích được chứng minh tại các dự án nhà xưởng gần đây.",
+   "bid_use": "Interview",
+   "status": "New"
+  },
+  {
+   "id": "AN261130-06",
+   "date": "2026-11-30",
+   "phrases": "compete on data, not just on price|cạnh tranh bằng dữ liệu, không chỉ bằng giá|câu định vị chiến lược; fragmented data|dữ liệu phân mảnh|chẩn đoán vấn đề; a structured cost database|cơ sở dữ liệu chi phí có cấu trúc|tên tài sản nội bộ",
+   "dept_idea_en": "To compete on data, not just on price, we need a structured cost database that links every past tender to its final account.",
+   "dept_idea_vi": "Để cạnh tranh bằng dữ liệu chứ không chỉ bằng giá, phòng cần cơ sở dữ liệu chi phí có cấu trúc, nối mỗi gói thầu cũ với số liệu quyết toán.",
+   "bid_line_en": "Our price is built on a structured cost database from comparable completed projects, so every rate in our BOQ can be justified.",
+   "bid_line_vi": "Giá của chúng tôi được xây trên cơ sở dữ liệu chi phí có cấu trúc từ các dự án tương tự đã hoàn thành, nên mỗi đơn giá trong BOQ đều có căn cứ.",
+   "bid_use": "Interview",
+   "status": "New"
+  },
+  {
+   "id": "AN261130-07",
+   "date": "2026-11-30",
+   "phrases": "AI recommends, people decide|AI đề xuất, con người quyết định|nguyên tắc quản trị, nói ngắn gọn; keep a human in the loop|giữ con người trong vòng kiểm soát|cụm quản trị AI; ultimately accountable for|chịu trách nhiệm cuối cùng về|cấu trúc trang trọng",
+   "dept_idea_en": "We should write a one-page AI policy for the department: AI recommends, people decide, and the Bid Manager is ultimately accountable for every price.",
+   "dept_idea_vi": "Phòng nên có chính sách AI một trang: AI đề xuất, con người quyết định, và Trưởng nhóm thầu chịu trách nhiệm cuối cùng về mọi con số giá.",
+   "bid_line_en": "While we use AI to check quantities, we keep a human in the loop, and our estimating lead is ultimately accountable for the final tender price.",
+   "bid_line_vi": "Chúng tôi dùng AI để kiểm tra khối lượng nhưng luôn có người kiểm soát, và trưởng dự toán chịu trách nhiệm cuối cùng về giá chào thầu.",
+   "bid_use": "Interview",
    "status": "New"
   }
  ]
