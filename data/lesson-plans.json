@@ -45,8 +45,8 @@
    ],
    "stages": [
     {
-     "min": 20,
-     "min50": 15,
+     "min": 18,
+     "min50": 14,
      "part": "Review",
      "t": "Warm-up: my lion and dragon dance weekend + Christmas in the Philippines",
      "aim": "Real conversation in three steps: Hero tells his story (past simple, have just, going to), answers follow-ups, then leads a conversation about Christmas and New Year in the Philippines and compares it with Vietnam.",
@@ -226,24 +226,25 @@
       "Compare: In Vietnam, it's quite different. We… / It's similar here. We also…",
       "Link back: Speaking of holidays, …"
      ],
-     "talk": 14
+     "talk": 13
     },
     {
-     "min": 18,
-     "min50": 12,
-     "talk": 13,
+     "min": 20,
+     "min50": 13,
+     "talk": 15,
      "part": "New",
      "t": "Main conversation 1: Long Thanh airport and our two-round tender story",
      "aim": "Hero introduces Long Thanh (investment, capacity, regional hub ambition, delay), then tells his real two-round tender story and the 'blessing in disguise' ending, using careful language for the investigation.",
      "teacher": "Step 1 (3'): Hero gives an overview: investment, capacity, the hub idea, current status. Step 2 (4'): he tells the two-round tender story. Step 3 (5–10'): ask the questions below; push for reasons and examples. Do not correct during the talk; note errors for the feedback.",
-     "student": "Step 1: total investment, phase 1, final capacity, hub ambition, delay. Step 2: round 1 (only one bid: your JV; the tender was cancelled), round 2 (three consortia: Turkish-led, Chinese-led, Vietnamese), the Turkish-led consortium won, and now the investigation. Say real figures live if you want.",
+     "student": "Step 1: total investment, phase 1, final capacity, hub ambition, delay. Step 2: round 1 (a truckload of documents, about [AMOUNT] just for printing; the only bidder, so the tender was cancelled), how public tenders are evaluated (technical envelope first, then financial, lowest price wins), round 2 (three consortia; you failed on one technical point: the baggage conveyor spec), and the 'blessing in disguise' ending. Say real figures live if you want.",
      "lines": [],
      "facts": [
       "Total investment (approved 2015): about VND337 trillion, roughly US$16 billion at the time (about US$13 billion at today's rate). Phase 1: about VND109 trillion (≈US$4.7 billion), 25 million passengers and 1.2 million tonnes of cargo a year.",
       "Final capacity (around 2050): 100 million passengers and 5 million tonnes of cargo a year. Government goal (12/2025): make it a competitive international transit hub for Southeast Asia.",
       "About 80% of HCMC's international flights (routes over 1,000 km) are planned to move from Tan Son Nhat to Long Thanh. Vietnam Airlines' first planned international routes include Manila.",
       "Commercial opening was planned for 24/12/2026. On 25/11/2026 ACV said the terminal, cargo terminal, car park and management systems cannot be finished in 2026 (now expected around 6/2027). On 19/11, more than 30 foreign airlines also asked to move later.",
-      "Terminal package 5.10 (≈VND35 trillion, ≈US$1.5 billion): round 1 (bids closed 11/2022) had only one bidder, a Vietnamese consortium; ACV cancelled the tender in 12/2022, saying the bid did not meet requirements. Round 2 (2023) had three consortia: Turkish-led, Chinese-led and Vietnamese. The Turkish-led consortium won in 8/2023 (39 months).",
+      "Terminal package 5.10 (≈VND35 trillion, ≈US$1.5 billion): round 1 (bids closed 11/2022) had only one bidder, a Vietnamese consortium; ACV cancelled it in 12/2022 (the press quoted ACV: the bid 'did not meet requirements'; Hùng's account: a key project normally needs at least three bids to compare). Round 2 (2023): three consortia, Turkish-led, Chinese-led and Vietnamese; the Turkish-led consortium won in 8/2023 as the only bidder that met all technical requirements (The Investor).",
+      "How public tenders like this are evaluated (two-envelope procedure): the technical envelope is opened first and scored pass/fail (price within the approved budget, programme, capacity and experience, list of materials and equipment). Only bidders who pass have their financial envelope opened, and the lowest price wins.",
       "Investigation: 31 people have been charged (bidding violations, giving and receiving bribes, embezzlement). Senior ACV managers and contractor executives were arrested in 3/2026. No trial yet.",
       "Sources: VnExpress International, The Investor, The Star (19/11/2026), Báo Chính phủ, Vietcetera."
      ],
@@ -264,18 +265,26 @@
       {
        "q": "What happened in the first round?",
        "follow": [
-        "Why do you think it was cancelled?",
-        "How did your team feel?"
+        "Why did you need a truck?",
+        "Why do they want three bidders?"
        ],
-       "vn": "We were the only bidder in the first round. The investor cancelled the tender and said our bid didn't meet the requirements, then organised a second round. We were very disappointed, because we had spent months on that bid."
+       "vn": "It was a huge bid. We spent about [AMOUNT] just on printing, and we had to deliver the documents by truck! But we were the only bidder, so the investor cancelled the tender. For a key national project, they normally want at least three bids so that they can compare."
       },
       {
-       "q": "Who took part in the second round, and who won?",
+       "q": "How are public tenders evaluated in Vietnam?",
        "follow": [
-        "Was the winner cheaper than you?",
-        "Did you bid again?"
+        "What happens if you fail one technical point?",
+        "Is the lowest price always the winner?"
        ],
-       "vn": "There were three consortia: one led by a Turkish contractor, one led by a Chinese company and one Vietnamese. The Turkish-led consortium won. Our price was [AMOUNT] lower and our programme was six months shorter, but the decision was based on the technical evaluation."
+       "vn": "It's a two-envelope process. First, they open the technical envelope and check everything on a pass/fail basis: the price must be within the budget, the programme must meet the deadline, and we must show our capacity and the list of materials and equipment. Only the bidders who pass go to the financial round. Then they open the prices, and the lowest one wins."
+      },
+      {
+       "q": "Who took part in the second round, and why didn't you win?",
+       "follow": [
+        "Couldn't you change the supplier?",
+        "Do you think the specification was fair?"
+       ],
+       "vn": "There were three consortia: one led by a Turkish contractor, one Chinese and one Vietnamese. We failed on just one technical point: the baggage conveyor system. The specification was written for a British manufacturer, and we offered Siemens from Germany. It wasn't accepted as equivalent, so our financial envelope was never opened."
       },
       {
        "q": "How did you feel when you lost?",
@@ -304,11 +313,11 @@
      "models": [
       {
        "lv": "B2",
-       "txt": "Long Thanh is Vietnam's biggest airport project, about 40 kilometres from Ho Chi Minh City. The total investment is around 337 trillion dong, about 13 to 16 billion US dollars. Phase 1 is for 25 million passengers a year, and in the end it will handle 100 million. The government wants it to become a transit hub for Southeast Asia, like Singapore or Bangkok. It was supposed to open this December, but now the terminal won't be ready until 2027. I have a personal story about it. In the first round of the terminal tender, our joint venture was the only bidder. But the tender was cancelled, and the investor organised a second round. This time there were three consortia: one led by a Turkish company, one Chinese and one Vietnamese. The Turkish-led consortium won. Now 31 people have been charged in a big investigation, so I always joke that losing was a blessing in disguise."
+       "txt": "Long Thanh is Vietnam's biggest airport project, about 40 kilometres from Ho Chi Minh City. The total investment is around 337 trillion dong, about 13 to 16 billion US dollars. Phase 1 is for 25 million passengers a year, and in the end it will handle 100 million. The government wants it to become a transit hub for Southeast Asia. I have a funny story about it. In the first round of the terminal tender, our printing cost was about [AMOUNT], and we needed a truck to deliver all the documents! But we were the only bidder, so the tender was cancelled. For a key project, they want at least three bidders to compare. On public projects, they open the technical envelope first. You must pass everything: the budget, the programme, your capacity and the list of materials. Then they open the financial envelopes, and the lowest price wins. In the second round, there were three consortia. We failed on just one technical point: the baggage conveyor. The specification was written for a British manufacturer, and we offered Siemens from Germany. The Turkish-led consortium won. Now 31 people have been charged, so losing was a blessing in disguise."
       },
       {
        "lv": "C1",
-       "txt": "Long Thanh is Vietnam's flagship infrastructure project: a roughly 13-to-16-billion-dollar airport designed, in its final phase, for 100 million passengers a year, with the clear ambition of competing with Singapore and Bangkok as a regional transit hub. Phase 1 was due to open this month, but the terminal is now expected to slip into 2027. I have a rather personal connection to it. In the first round of the terminal tender, our joint venture was the sole bidder, yet the tender was cancelled and re-run. The second round drew three consortia, Turkish-led, Chinese-led and Vietnamese, and the Turkish-led group won. With 31 people now facing charges, losing that tender looks very much like a blessing in disguise."
+       "txt": "Long Thanh is Vietnam's flagship infrastructure project: a roughly 13-to-16-billion-dollar airport designed, in its final phase, for 100 million passengers a year, with the ambition of becoming a regional transit hub. I have a rather personal connection to it. In the first round of the terminal tender, we spent about [AMOUNT] just on printing, and it took a truck to deliver our bid. But we were the sole bidder, and since a key project like this needs genuine competition, the tender was cancelled and re-run. The evaluation is a two-envelope process: the technical proposals are assessed on a pass/fail basis first, and only then are the financial envelopes opened, with the lowest compliant price winning. In the second round, we were knocked out on a single technical criterion: the baggage handling conveyor. The specification was effectively written around a British manufacturer, and our Siemens solution, although German and arguably just as good, wasn't accepted as equivalent. With 31 people now facing charges, losing that tender looks very much like a blessing in disguise."
       }
      ],
      "vocab": [
@@ -387,6 +396,46 @@
       [
        "dodge a bullet",
        "thoát nạn trong gang tấc"
+      ],
+      [
+       "two-envelope procedure",
+       "đấu thầu hai túi hồ sơ (kỹ thuật, tài chính)"
+      ],
+      [
+       "technical envelope / financial envelope",
+       "hồ sơ đề xuất kỹ thuật / tài chính"
+      ],
+      [
+       "on a pass/fail basis",
+       "chấm đạt / không đạt"
+      ],
+      [
+       "the lowest compliant price",
+       "giá thấp nhất trong các hồ sơ đạt"
+      ],
+      [
+       "sole bidder",
+       "nhà thầu duy nhất nộp hồ sơ"
+      ],
+      [
+       "a truckload of documents",
+       "cả một xe tải hồ sơ"
+      ],
+      [
+       "baggage handling system / conveyor",
+       "hệ thống băng chuyền hành lý"
+      ],
+      [
+       "a specification written around (a brand)",
+       "thông số viết theo một hãng"
+      ],
+      [
+       "'or equivalent'",
+       "'hoặc tương đương'"
+      ],
+      [
+       "be knocked out on a single criterion",
+       "bị loại vì đúng một tiêu chí"
       ]
      ],
      "traps": [
@@ -424,6 +473,16 @@
        "We are the only one bidder.",
        "We were the only bidder.",
        "Chuyện đã qua → were; không dùng 'one' sau only ở đây."
+      ],
+      [
+       "We fail only one point technical.",
+       "We failed on just one technical point.",
+       "Quá khứ + fail on; tính từ đứng trước danh từ."
+      ],
+      [
+       "The spec is write for British brand.",
+       "The specification was written for a British manufacturer.",
+       "Bị động quá khứ: was written; mạo từ a."
       ]
      ]
     },
@@ -756,7 +815,7 @@
      "vi": "Điểm ngữ pháp Preply ≥ 23 (đang 22)"
     }
    ],
-   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to focus on conversation, so I can speak as much as possible.\n\n1. Warm-up (15'): my weekend at the lion and dragon dance competition at the National Sports Games, then I'd like to ask you about Christmas and New Year in the Philippines.\n2. Long Thanh International Airport (12'): Vietnam's biggest airport project, which has just been delayed to 2027. I'll tell you how my company's joint venture took part in the terminal tender in two rounds, and why I now think losing was a blessing in disguise.\n3. Airports and tourism (7'): I'd like to ask you about airports in the Philippines, especially Manila and Cebu, and compare them with Vietnam and Ho Chi Minh City.\n4. Public vs private projects (8'): how bidding for state projects in Vietnam is different from private projects, and why I think this is part of the reason for the delay. Please challenge my opinions!\n5. Feedback (8'): please note my mistakes during the conversation instead of stopping me, then type my top three errors and three better phrases in the chat at the end.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung"
+   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to focus on conversation, so I can speak as much as possible.\n\n1. Warm-up (14'): my weekend at the lion and dragon dance competition at the National Sports Games, then I'd like to ask you about Christmas and New Year in the Philippines.\n2. Long Thanh International Airport (13'): Vietnam's biggest airport project, which has just been delayed to 2027. I'll tell you how my company's joint venture took part in the terminal tender in two rounds (we needed a truck to deliver our bid!), how public tenders are evaluated in Vietnam, why we lost on just one technical point, and why I now think losing was a blessing in disguise.\n3. Airports and tourism (7'): I'd like to ask you about airports in the Philippines, especially Manila and Cebu, and compare them with Vietnam and Ho Chi Minh City.\n4. Public vs private projects (8'): how bidding for state projects in Vietnam is different from private projects, and why I think this is part of the reason for the delay. Please challenge my opinions!\n5. Feedback (8'): please note my mistakes during the conversation instead of stopping me, then type my top three errors and three better phrases in the chat at the end.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung"
   }
  ]
 }
