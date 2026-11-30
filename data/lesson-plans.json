@@ -24,7 +24,7 @@
    "duration": 70,
    "teacher": "Ms. Lorraine",
    "title": "Buổi 31 · Lion & dragon weekend + Long Thanh airport: the tender we lost",
-   "vi": "Buổi hội thoại tự do, anh nói là chính: (1) chuyện cuối tuần xem Lân Sư Rồng + hỏi Lorraine về Giáng sinh ở Philippines; (2) chủ đề chính: dự án sân bay Long Thành, câu chuyện liên danh của anh từng dự thầu và trượt, dự án lùi sang 2027 và vụ điều tra; (3) cô nhận xét lỗi của chính buổi hôm nay.",
+   "vi": "Buổi hội thoại tự do, anh nói là chính: (1) chuyện cuối tuần xem Lân Sư Rồng + hỏi Lorraine về Giáng sinh ở Philippines; (2) sân bay Long Thành và câu chuyện liên danh trượt thầu; (3) giải thích cho cô: đấu thầu dự án nhà nước (theo dự toán, định mức, đơn giá) khác dự án tư nhân thế nào, ưu nhược điểm, và vì sao Long Thành phải lùi; (4) cô nhận xét lỗi của chính buổi hôm nay.",
    "skills": null,
    "basedOn": [
     "L28",
@@ -35,6 +35,7 @@
     "Tell a real weekend story in the right tenses: past simple, present perfect (have just…) and going to.",
     "Lead a natural conversation: react, ask a follow-up, compare with Vietnam.",
     "Explain a real national project, tell a personal bidding story, and talk about an investigation with careful language (reportedly, allegedly, under investigation).",
+    "Compare public and private bidding (whereas, by contrast, the upside / the downside) and separate reported facts from your own opinion.",
     "Speak at least 65% of the lesson (last three lessons: 58%, 58%, 50%)."
    ],
    "prep": [
@@ -228,19 +229,15 @@
      "talk": 14
     },
     {
-     "min": 40,
-     "min50": 27,
-     "talk": 28,
+     "min": 25,
+     "min50": 17,
+     "talk": 18,
      "part": "New",
      "t": "Main conversation: Long Thanh airport and the tender we (luckily) lost",
      "aim": "Hero explains a real national project (Long Thanh International Airport), tells his own bidding story, and discusses the delay and the investigation using careful, neutral language (reportedly, allegedly, under investigation).",
-     "teacher": "Step 1 (4'): Hero gives an overview of the airport and its current status. Step 2 (5'): he tells his joint-venture bidding story. Step 3 (12'): ask the questions below one at a time and push for reasons and examples. Step 4 (5'): Hero asks you about big projects in the Philippines. Do not correct during the talk; note errors for the feedback.",
-     "student": "Step 1: what, where, how big, why it matters, current status. Step 2: your JV, price and programme, the result, the 'blessing in disguise' joke. Say the real figures live if you want; keep project details general. Step 3: answer with a reason and an example. Step 4: ask Lorraine 2–3 questions and compare.",
-     "lines": [
-      "Hero: Are there any big airport or infrastructure projects in the Philippines right now?",
-      "Hero: Do big public projects there often run late? Why?",
-      "Hero: Have you ever had a 'blessing in disguise' moment?"
-     ],
+     "teacher": "Step 1 (3'): Hero gives an overview of the airport and its current status. Step 2 (4'): he tells his joint-venture bidding story. Step 3 (8'): ask the questions below one at a time and push for reasons and examples. Do not correct during the talk; note errors for the feedback.",
+     "student": "Step 1: what, where, how big, why it matters, current status. Step 2: your JV, price and programme, the result, the 'blessing in disguise' joke. Say the real figures live if you want. Step 3: answer with a reason and an example.",
+     "lines": [],
      "facts": [
       "Long Thanh International Airport: Dong Nai province, about 40 km east of Tan Son Nhat; about 5,000 ha.",
       "Phase 1: two runways, one passenger terminal; 25 million passengers and 1.2 million tonnes of cargo a year.",
@@ -286,14 +283,6 @@
         "What did your team say?"
        ],
        "vn": "At the time, we were very disappointed, because the team had worked very hard. It was a bitter pill to swallow. But now I think it was a blessing in disguise."
-      },
-      {
-       "q": "Why is the opening delayed now?",
-       "follow": [
-        "Who is responsible for the delay?",
-        "What happens to the airlines' plans?"
-       ],
-       "vn": "According to the news, some materials were changed without approval, and some works were built before the drawings were approved. So the investor can't accept and pay for some packages yet, and the terminal probably won't be ready until 2027."
       },
       {
        "q": "What do you think about the investigation?",
@@ -433,6 +422,177 @@
      ]
     },
     {
+     "min": 15,
+     "min50": 10,
+     "talk": 11,
+     "part": "New",
+     "t": "Explain to Lorraine: public vs private bidding, and why big public projects get delayed",
+     "aim": "Hero explains how bidding works on state-funded projects (cost estimates based on state norms and unit prices, strict procedures) versus private / FDI projects, gives pros and cons of each, then links this to the Long Thanh delay. Facts from the news are reported as facts; his analysis is clearly labelled as opinion.",
+     "teacher": "Step 1 (4'): Hero explains the difference between public and private bidding. Step 2 (3'): ask him for the pros and cons of each. Step 3 (5'): ask why he thinks Long Thanh is delayed and push him to separate facts from opinions. Step 4 (3'): Hero asks you how public projects work in the Philippines.",
+     "student": "Use: 'On public projects, … whereas on private projects, …'. For the delay: first the reported facts ('According to the news, …'), then your opinion ('In my view, one reason could be …'). Finish by asking Lorraine about the Philippines.",
+     "lines": [
+      "Hero: How do public projects work in the Philippines? Do they always choose the lowest price?",
+      "Hero: Do you think the government should be stricter or more flexible with big projects?"
+     ],
+     "facts": [
+      "Public projects (state budget or state-owned enterprise capital, e.g. ACV) follow the Law on Bidding. The package price is based on a cost estimate (dự toán) built from state norms and unit prices (định mức, đơn giá).",
+      "A bid above the approved package price is normally not accepted, so contractors compete on price within that limit.",
+      "Every change to design, materials or brand must be approved; payment needs full acceptance documents; projects are audited and inspected.",
+      "Private / FDI projects use the client's own budget and procedures: shortlists, negotiation, 'best value' (price, programme, quality, track record), faster decisions, but often tough contract terms (FIDIC-based, liquidated damages).",
+      "Long Thanh, reported reasons for the delay (VnExpress, 29/11/2026): materials and equipment changed without the investor's approval; some works built before drawings were approved or not matching the approved design; so acceptance and payment are stuck.",
+      "Anything beyond those reported reasons (time pressure, low prices, cautious officials) is opinion: say 'In my view…' / 'One possible reason…'."
+     ],
+     "dl": {
+      "title": "Lorraine hỏi anh (gợi ý trả lời)",
+      "follow": "Cô có thể hỏi thêm",
+      "cmp": "Gợi ý trả lời"
+     },
+     "dialogue": [
+      {
+       "q": "What's the difference between bidding for a public project and a private one?",
+       "follow": [
+        "Which one do you prefer?",
+        "Which one is more common for your company?"
+       ],
+       "vn": "On public projects, the budget comes from the state, so the client must follow the Law on Bidding. The package price is based on a cost estimate using state norms and unit prices, and we can't go above it. On private projects, especially FDI projects, the client sets its own rules, and we can negotiate on price, programme and technical solutions."
+      },
+      {
+       "q": "What are the advantages and disadvantages of public projects?",
+       "follow": [
+        "Is it easy to get paid?",
+        "How long does the process take?"
+       ],
+       "vn": "The advantage is that the process is transparent and the rules are the same for everyone. The disadvantage is that it's very rigid. The state unit prices are sometimes lower than market prices, every change needs approval, and payment can be slow because of the paperwork."
+      },
+      {
+       "q": "And private projects?",
+       "follow": [
+        "Are FDI clients harder to work with?",
+        "What about payment risk?"
+       ],
+       "vn": "Private clients decide much faster, and they look at best value, not only the lowest price. But the contracts are tougher, with high liquidated damages, and if the client has financial problems, payment is a big risk."
+      },
+      {
+       "q": "So why do you think Long Thanh is delayed?",
+       "follow": [
+        "Is that a fact or your opinion?",
+        "Who should take responsibility?"
+       ],
+       "vn": "According to the news, some materials were changed without approval, and some works were built before the drawings were approved. On a public project, that breaks the procedures, so the investor can't accept or pay for those packages. In my view, the very tight deadline put everyone under pressure, so people tried to save time and skipped some approvals. And now, with the investigation, I think officials are more careful, so decisions take longer."
+      },
+      {
+       "q": "How could the system be improved?",
+       "follow": [
+        "Would that reduce corruption?"
+       ],
+       "vn": "I think the approval process should be faster and fully digital, unit prices should follow market prices more closely, and the client should choose the best value, not just the lowest price. That would reduce the pressure to cut corners."
+      }
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "Working in construction in Vietnam is not easy, especially on public projects. When the money comes from the state, the client has to follow the Law on Bidding. The package price is based on a cost estimate using state norms and unit prices, and we can't bid above it. Every change to the design or materials needs approval, and payment depends on a lot of paperwork. On private projects, especially with FDI clients, it's different: the client makes its own rules, decisions are faster, and we can negotiate. But the contracts are usually tougher. For Long Thanh, the news says that some materials were changed without approval and some works were built before the drawings were approved, so now the investor can't accept or pay for them. In my opinion, the deadline was too tight, so people tried to save time, and now everyone has to go back and fix the procedures."
+      },
+      {
+       "lv": "C1",
+       "txt": "Public projects in Vietnam are a different game from private ones. Because they're funded by the state, everything is governed by the Law on Bidding: the package price is capped by a cost estimate derived from state norms and unit prices, any change to design or materials needs formal approval, and payment hinges on complete acceptance records. The upside is transparency and a level playing field; the downside is rigidity, slow approvals and unit prices that often lag behind the market. Private and FDI clients, by contrast, can negotiate and buy on best value, but they push far more risk onto the contractor. Long Thanh shows what happens when the two worlds collide: according to the reports, materials were substituted without approval and some works went ahead before drawings were signed off, so acceptance and payment have stalled. My own reading is that an extremely tight deadline encouraged people to cut procedural corners, and the investigation has now made everyone understandably cautious, which slows decisions even further."
+      }
+     ],
+     "vocab": [
+      [
+       "state budget / state-owned enterprise (SOE)",
+       "ngân sách nhà nước / doanh nghiệp nhà nước"
+      ],
+      [
+       "the Law on Bidding",
+       "Luật Đấu thầu"
+      ],
+      [
+       "cost estimate",
+       "dự toán"
+      ],
+      [
+       "state norms and unit prices",
+       "định mức và đơn giá nhà nước"
+      ],
+      [
+       "package price / ceiling price",
+       "giá gói thầu / giá trần"
+      ],
+      [
+       "lowest evaluated price",
+       "giá đánh giá thấp nhất"
+      ],
+      [
+       "best value",
+       "giá trị tốt nhất (không chỉ giá rẻ)"
+      ],
+      [
+       "negotiate",
+       "thương thảo"
+      ],
+      [
+       "approval process / red tape",
+       "quy trình phê duyệt / thủ tục rườm rà"
+      ],
+      [
+       "variation / change order",
+       "phát sinh, thay đổi"
+      ],
+      [
+       "acceptance records",
+       "hồ sơ nghiệm thu"
+      ],
+      [
+       "lag behind market prices",
+       "thấp hơn giá thị trường"
+      ],
+      [
+       "a level playing field",
+       "sân chơi công bằng"
+      ],
+      [
+       "cut corners",
+       "làm tắt, bỏ bước"
+      ],
+      [
+       "by contrast / whereas",
+       "ngược lại / trong khi"
+      ],
+      [
+       "In my view / One possible reason is…",
+       "theo tôi / một lý do có thể là…"
+      ]
+     ],
+     "traps": [
+      [
+       "Public project must follow the estimate.",
+       "Public projects must follow the cost estimate.",
+       "Nói chung → danh từ số nhiều; cost estimate = dự toán."
+      ],
+      [
+       "Private project is more flexible than public.",
+       "Private projects are more flexible than public ones.",
+       "Số nhiều + 'ones' thay cho danh từ lặp lại."
+      ],
+      [
+       "The reason is because the deadline too tight.",
+       "The reason is that the deadline was too tight.",
+       "The reason is that…; thiếu was."
+      ],
+      [
+       "It depend on the client.",
+       "It depends on the client.",
+       "it → depends."
+      ],
+      [
+       "Private client decide more faster.",
+       "Private clients decide much faster.",
+       "Không dùng more + faster; nhấn mạnh bằng much."
+      ]
+     ]
+    },
+    {
      "min": 10,
      "min50": 8,
      "part": "Wrap-up",
@@ -491,7 +651,7 @@
      "vi": "Điểm ngữ pháp Preply ≥ 23 (đang 22)"
     }
    ],
-   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to focus on conversation, so I can speak as much as possible.\n\n1. Warm-up (15'): I'd like to tell you about my weekend. My son and I have been watching the lion and dragon dance competition at the National Sports Games here in Ho Chi Minh City. Then I'd like to ask you about Christmas and New Year in the Philippines.\n2. Main topic (25–30'): Long Thanh International Airport, Vietnam's biggest airport project. It was supposed to open this December, but it has just been delayed to 2027, and there is a big investigation into the bidding. A few years ago my company was in a joint venture that bid for one of its packages, and we lost. Now I think it was a blessing in disguise! Please ask me lots of questions and push me for longer answers.\n3. Feedback (8'): please note my mistakes during the conversation instead of stopping me, then type my top three errors and three better phrases in the chat at the end.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung"
+   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to focus on conversation, so I can speak as much as possible.\n\n1. Warm-up (15'): I'd like to tell you about my weekend. My son and I have been watching the lion and dragon dance competition at the National Sports Games here in Ho Chi Minh City. Then I'd like to ask you about Christmas and New Year in the Philippines.\n2. Main topic (15–20'): Long Thanh International Airport, Vietnam's biggest airport project. It was supposed to open this December, but it has just been delayed to 2027, and there is a big investigation into the bidding. A few years ago my company was in a joint venture that bid for one of its packages, and we lost. Now I think it was a blessing in disguise! Please ask me lots of questions and push me for longer answers.\n2b. (10–15') I'd also like to explain how bidding for public projects in Vietnam is different from private projects (state cost estimates, strict procedures), the pros and cons of each, and why I think this is part of the reason for the delay. Please challenge my opinions!\n3. Feedback (8'): please note my mistakes during the conversation instead of stopping me, then type my top three errors and three better phrases in the chat at the end.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung"
   }
  ]
 }
