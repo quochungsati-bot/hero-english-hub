@@ -46,20 +46,18 @@
    ],
    "stages": [
     {
-     "min": 10,
-     "min50": 7,
+     "min": 15,
+     "min50": 10,
      "part": "Review",
-     "t": "Warm-up: my weekend at the lion and dragon dance competition",
-     "aim": "Real personal story in the right tenses: past simple (Sunday), present perfect (just come back tonight), going to (Thursday). Hero talks, Lorraine asks.",
-     "teacher": "Ask 'How was your weekend?' and let Hero speak for 2 minutes without interrupting. Then ask 3–4 follow-up questions from the list. Correct only verb tenses and missing 'be'. Finally Hero asks you two questions.",
-     "student": "Tell the story in 2 minutes: Sunday morning at the mall, Sunday evening traditional dragon, tonight glow-in-the-dark dragon, Thursday lion dance on plum-blossom poles, why watching live is better than YouTube. Then ask Lorraine two questions.",
+     "t": "Warm-up: my lion and dragon dance weekend + Christmas in the Philippines",
+     "aim": "Real conversation in three steps: Hero tells his story (past simple, have just, going to), answers follow-ups, then leads a conversation about Christmas and New Year in the Philippines and compares it with Vietnam.",
+     "teacher": "Step 1 (3'): ask 'How was your weekend?' and let Hero talk without interrupting. Step 2 (4'): ask follow-up questions from the list. Step 3 (8'): Hero leads with questions about Christmas; keep your answers short (30–40 seconds) so he has to react, ask a follow-up and compare with Vietnam. Correct only tenses and missing 'be'.",
+     "student": "Step 1: tell the story in 2–3 minutes. Step 2: answer each question with 3+ sentences. Step 3: ask Lorraine about Christmas; after each answer, react (1 phrase) + ask one follow-up + say how it is in Vietnam.",
      "lines": [
       "Lorraine: What's the difference between a lion dance and a dragon dance?",
       "Lorraine: How do the judges score the teams?",
       "Lorraine: Which team did your son like best, and why?",
-      "Lorraine: Why is watching it live better than watching it on YouTube?",
-      "Hero: Do people in the Philippines have lion dances at Chinese New Year?",
-      "Hero: How do you usually celebrate Christmas with your family?"
+      "Lorraine: Why is watching it live better than watching it on YouTube?"
      ],
      "models": [
       {
@@ -159,11 +157,81 @@
        "Each team brings its regional culture.",
        "each / every + danh từ số ít + động từ -s."
       ]
-     ]
+     ],
+     "dialogue": [
+      {
+       "q": "What's the Christmas atmosphere like in the Philippines at the moment?",
+       "follow": [
+        "When do people start decorating? I've heard it starts in September.",
+        "Are there any special lanterns or decorations that are typical of the Philippines?"
+       ],
+       "react": [
+        "That sounds really festive!",
+        "Wow, I didn't know it started so early."
+       ],
+       "vn": "In Vietnam, Christmas isn't a public holiday, but the big shopping malls are already decorated. Yesterday there was a huge Christmas tree, Santa and some reindeer in the mall."
+      },
+      {
+       "q": "How many days off do people usually get for Christmas and New Year?",
+       "follow": [
+        "Do most companies close between Christmas and New Year?",
+        "Do you take a break from teaching, or do you still have students?"
+       ],
+       "react": [
+        "That's a nice long break!",
+        "Lucky you!"
+       ],
+       "vn": "Here we only get one day off for New Year, on the first of January. Our big holiday is Tet, the Lunar New Year, which is usually about a week. For contractors, the weeks before Tet are the busiest time of the year."
+      },
+      {
+       "q": "What do families usually do on Christmas Eve?",
+       "follow": [
+        "What do you usually eat?",
+        "Do you go to church at midnight?"
+       ],
+       "react": [
+        "That sounds lovely.",
+        "It's similar to our New Year's Eve dinner before Tet."
+       ],
+       "vn": "On the last night of the lunar year, Vietnamese families have a big dinner together, and at midnight we watch fireworks."
+      },
+      {
+       "q": "Is your family going to travel this Christmas, or are you staying at home?",
+       "follow": [
+        "Where are you going to go?",
+        "Is it easy to travel at Christmas, or is everything fully booked?",
+        "What are your kids looking forward to most?"
+       ],
+       "react": [
+        "That sounds like a great plan.",
+        "I hope the weather is good for you."
+       ],
+       "vn": "We usually travel after Tet, not at Christmas. This year I'm thinking of taking my family to the beach for a few days, but it depends on my tender schedule."
+      },
+      {
+       "q": "Do you have any plans for New Year's Eve?",
+       "follow": [
+        "Are there fireworks in your city?",
+        "Do you make New Year's resolutions?"
+       ],
+       "react": [
+        "Sounds fun!",
+        "Me too!"
+       ],
+       "vn": "My New Year's resolution is to reach B2 in English by the middle of next year."
+      }
+     ],
+     "flow": [
+      "React: That sounds… / Really? / Wow, I didn't know that.",
+      "Follow up: What about…? / How long…? / Do you usually…?",
+      "Compare: In Vietnam, it's quite different. We… / It's similar here. We also…",
+      "Link back: Speaking of holidays, …"
+     ],
+     "talk": 10
     },
     {
      "min": 10,
-     "min50": 9,
+     "min50": 8,
      "part": "Review",
      "t": "Grammar clinic 1: the sentence core (am / is / are · has · does)",
      "aim": "Missing 'be' or a main verb was Hero's biggest error group in Lessons 28–30 (about 24 cases). Third-person -s/has added 11 more.",
@@ -178,10 +246,11 @@
       "The government have one more reason.  →  The government has one more reason.",
       "The contractor come to the first room.  →  The contractor comes into the first room.",
       "Your country have the situation like that?  →  Does your country have a situation like that?"
-     ]
+     ],
+     "talk": 6
     },
     {
-     "min": 8,
+     "min": 6,
      "min50": 5,
      "part": "Review",
      "t": "Grammar clinic 2: plurals, articles and the 'very' habit",
@@ -198,7 +267,8 @@
       "I have a meeting this afternoon. The meeting is with a European contractor.",
       "I very like football.  →  I really like football. / I like football very much."
      ],
-     "cut50": "In the 50-minute version, do only the five cues and the country list."
+     "cut50": "In the 50-minute version, do only the five cues and the country list.",
+     "talk": 4
     },
     {
      "min": 4,
@@ -214,11 +284,12 @@
       "There were drums and gongs on both sides of the stage.",
       "There wasn't a single empty seat on Sunday night."
      ],
-     "cut50": "Skip in the 50-minute version; Hero writes the six sentences as homework."
+     "cut50": "Skip in the 50-minute version; Hero writes the six sentences as homework.",
+     "talk": 3
     },
     {
-     "min": 5,
-     "min50": 4,
+     "min": 4,
+     "min50": 3,
      "part": "New",
      "t": "New lesson: kick-off meeting vocabulary (Skills Lesson 1)",
      "aim": "Key words for the first meeting with a new client. Hero explains, Lorraine checks.",
@@ -233,15 +304,16 @@
       "mobilisation",
       "deliverable",
       "agenda"
-     ]
+     ],
+     "talk": 3
     },
     {
-     "min": 6,
-     "min50": 5,
+     "min": 4,
+     "min50": 3,
      "part": "New",
      "t": "Listening: the client PM opens the kick-off meeting",
      "aim": "Catch roles and dates at natural speed, then retell.",
-     "teacher": "Read the script once at natural speed. Hero answers the three questions, then retells the opening in 45 seconds using is / are responsible for.",
+     "teacher": "Read the script once at natural speed. Hero answers the three questions in full sentences, then retells the opening in 45 seconds.",
      "student": "Listen once. Answer, then retell in 45 seconds.",
      "script": "Good morning, everyone, and welcome to the kick-off meeting. My name is Kenji Sato and I am the project manager on the client side. The project sponsor is our regional director. She is not here today, but she is available by video call this afternoon. Next to me is Ms Lim. She is responsible for design coordination, so she is your main contact for any drawing issues. Our cost consultant is also here today. On the contractor side, I understand that your project director is new to this region. That is not a problem. We are happy to help. The agenda is short. First, introductions. Second, the programme. Third, site mobilisation. We expect mobilisation to start in two weeks. Is everyone ready? Good, let us begin.",
      "lines": [
@@ -249,7 +321,8 @@
       "Who is the main contact for drawing issues?",
       "When is mobilisation expected?"
      ],
-     "cut50": "In the 50-minute version, skip the retell."
+     "cut50": "In the 50-minute version, skip the retell.",
+     "talk": 2
     },
     {
      "min": 10,
@@ -266,10 +339,11 @@
       "It provides design-and-build services for FDI clients.",
       "We are ready to start mobilisation next week."
      ],
-     "cut50": "In the 50-minute version, do the self-introduction only (two rounds)."
+     "cut50": "In the 50-minute version, do the self-introduction only (two rounds).",
+     "talk": 8
     },
     {
-     "min": 9,
+     "min": 10,
      "min50": 8,
      "part": "New",
      "t": "Role-play: kick-off meeting with a new FDI client",
@@ -281,11 +355,12 @@
       "Do you have a preferred testing and commissioning schedule?",
       "Does the sponsor approve all budget changes?",
       "Tough question: Why should we trust a contractor we have never worked with?"
-     ]
+     ],
+     "talk": 7
     },
     {
-     "min": 8,
-     "min50": 5,
+     "min": 7,
+     "min50": 6,
      "part": "Wrap-up",
      "t": "Feedback and targets",
      "aim": "Close the loop: Hero repeats his top three errors correctly and hears the result against tonight's targets.",
@@ -294,7 +369,8 @@
      "lines": [
       "Homework: record a 90-second company profile (Skills Lesson 2 preview).",
       "Homework: six There is / There are sentences about your current site."
-     ]
+     ],
+     "talk": 4
     }
    ],
    "targets": [
@@ -341,7 +417,7 @@
      "vi": "Điểm ngữ pháp Preply ≥ 23 (đang 22)"
     }
    ],
-   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to try a more structured plan, built from the mistakes in our last three lessons. If we only have 50 minutes, please skip the parts marked (70 min only).\n\n1. Warm-up (10'): I'd like to tell you about my weekend. My son and I have been watching the lion and dragon dance competition at the National Sports Games here in Ho Chi Minh City. Please let me talk for two minutes, then ask me follow-up questions and correct my verb tenses. Then I'll ask you a couple of questions.\n2. Grammar clinic (20'): you read my own wrong sentences from recent lessons, and I correct them and make a new sentence about my work. Focus: am / is / are, has / -s, plurals after some / many / numbers, and 'the Philippines'. Please stop me every time I say 'very' before a verb (for example 'I very like').\n3. New topic (30'): a kick-off meeting with a new FDI client. Key words, a short listening text I'll send you, a 60-second self-introduction and company profile, then a role-play where you are the client's project manager.\n4. Feedback (8'): my top three errors in the chat, and whether I spoke at least 65% of the time.\n\nI'd like to speak at least 70% of the lesson, so please keep your turns short and push me for longer answers.\n\nThank you!\nHung"
+   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to try a more structured plan, built from the mistakes in our last three lessons. If we only have 50 minutes, we can shorten each part a little.\n\n1. Warm-up (15'): I'd like to tell you about my weekend. My son and I have been watching the lion and dragon dance competition at the National Sports Games here in Ho Chi Minh City. Please let me talk for two minutes, then ask me follow-up questions and correct my verb tenses. Then I'd like to ask you about Christmas and New Year in the Philippines. Please keep your answers short so that I have to react, ask follow-up questions and compare with Vietnam.\n2. Grammar clinic (20'): you read my own wrong sentences from recent lessons, and I correct them and make a new sentence about my work. Focus: am / is / are, has / -s, plurals after some / many / numbers, and 'the Philippines'. Please stop me every time I say 'very' before a verb (for example 'I very like').\n3. New topic (28'): a kick-off meeting with a new FDI client. Key words, a short listening text I'll send you, a 60-second self-introduction and company profile, then a role-play where you are the client's project manager.\n4. Feedback (7'): my top three errors in the chat, and whether I spoke at least 65% of the time.\n\nI'd like to speak at least 70% of the lesson, so please keep your turns short and push me for longer answers.\n\nThank you!\nHung"
   }
  ]
 }
