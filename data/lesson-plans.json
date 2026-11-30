@@ -23,9 +23,9 @@
    "time": "22:00",
    "duration": 70,
    "teacher": "Ms. Lorraine",
-   "title": "Buổi 31 · Lion & dragon dance weekend + kick-off meeting English",
-   "vi": "Mở đầu bằng chuyện thật của anh: cuối tuần dắt con đi trung tâm thương mại và xem thi Lân Sư Rồng (Đại hội Thể thao toàn quốc). Sau đó ôn 3 nhóm lỗi lặp lại nhiều nhất ở Buổi 28–30, rồi học Bài 1 (Kick-off meeting) của lộ trình C1.",
-   "skills": "B01",
+   "title": "Buổi 31 · Lion & dragon weekend, Christmas, and the year-end rush",
+   "vi": "Buổi hội thoại tự do, anh nói là chính: (1) chuyện cuối tuần xem Lân Sư Rồng + hỏi Lorraine về Giáng sinh ở Philippines; (2) chủ đề chính: cao điểm cuối năm trong công việc đấu thầu và cách anh cân bằng với gia đình; (3) cô nhận xét lỗi của chính buổi hôm nay. Cấu trúc câu bài cũ anh tự ôn.",
+   "skills": null,
    "basedOn": [
     "L28",
     "L29",
@@ -33,21 +33,19 @@
    ],
    "aims": [
     "Tell a real weekend story in the right tenses: past simple, present perfect (have just…) and going to.",
-    "Say every sentence with a verb: am / is / are before adjectives, has / -s with he, she, it, the company.",
-    "Use plurals after some, many and numbers; say 'the Philippines' correctly.",
-    "Introduce yourself, your team and your company at a kick-off meeting, and ask clear Do / Does questions.",
+    "Lead a natural conversation: react, ask a follow-up, compare with Vietnam.",
+    "Talk for 3 minutes about the year-end rush at work, with reasons and examples.",
     "Speak at least 65% of the lesson (last three lessons: 58%, 58%, 50%)."
    ],
    "prep": [
-    "Tập kể chuyện cuối tuần 2 phút (đọc bản B2 to 2 lần, rồi kể lại không nhìn). Thuộc 6 từ: lion dance, glow-in-the-dark dragon, plum-blossom poles, drums and gongs, regional culture, live atmosphere.",
-    "Đọc 5 câu mẫu của Bài 1 (4 Kỹ năng) to 2 lần.",
-    "Soạn sẵn bài tự giới thiệu 60 giây; gạch chân mọi am / is / are.",
-    "Xem lại 8 câu sai ở phần Grammar clinic 1, che đáp án và tự sửa."
+    "Tập kể chuyện cuối tuần 2 phút (đọc bản B2 to 2 lần, rồi kể lại không nhìn).",
+    "Đọc bài mẫu 'year-end rush', sửa lại cho đúng tình hình thật của anh (đã ẩn tên dự án, CĐT).",
+    "Thuộc 3 câu phản hồi: That sounds…! / Really? / In Vietnam, it's quite different."
    ],
    "stages": [
     {
-     "min": 15,
-     "min50": 10,
+     "min": 20,
+     "min50": 15,
      "part": "Review",
      "t": "Warm-up: my lion and dragon dance weekend + Christmas in the Philippines",
      "aim": "Real conversation in three steps: Hero tells his story (past simple, have just, going to), answers follow-ups, then leads a conversation about Christmas and New Year in the Philippines and compares it with Vietnam.",
@@ -227,150 +225,191 @@
       "Compare: In Vietnam, it's quite different. We… / It's similar here. We also…",
       "Link back: Speaking of holidays, …"
      ],
-     "talk": 10
+     "talk": 14
+    },
+    {
+     "min": 40,
+     "min50": 27,
+     "talk": 28,
+     "part": "New",
+     "t": "Main conversation: the year-end rush at work and finding time for family",
+     "aim": "Free conversation on Hero's real life: why December and the weeks before Tet are the busiest time for a bidding team, how he manages the pressure, and how he still makes time for his son. Hero speaks most; Lorraine asks and pushes for longer answers.",
+     "teacher": "Step 1 (3'): let Hero talk about his year-end at work without interrupting. Step 2: ask the questions below, one at a time, and push for 3–5 sentences each ('Why?', 'Can you give me an example?'). Step 3: Hero asks you about your December. Do not correct during the talk; note errors for the feedback.",
+     "student": "Step 1: talk for 3 minutes using the model as a guide (change it to your real situation). Step 2: answer each question with a reason and an example. Step 3: ask Lorraine 2–3 questions about her December and compare.",
+     "lines": [
+      "Hero: Is December a busy month for teachers too?",
+      "Hero: Do your students take a break over Christmas, or do they keep studying?",
+      "Hero: How do you balance teaching online and looking after your kids?",
+      "Hero: What are your goals for next year?"
+     ],
+     "dl": {
+      "title": "Lorraine hỏi anh (gợi ý trả lời)",
+      "follow": "Cô có thể hỏi thêm",
+      "cmp": "Gợi ý trả lời"
+     },
+     "dialogue": [
+      {
+       "q": "Why is the end of the year so busy for you?",
+       "follow": [
+        "Is it the same every year?",
+        "Which month is the worst?"
+       ],
+       "vn": "Many clients want to award contracts before Tet, so there are a lot of tenders at the same time. Our team has to submit several bids in December, and each bid has a strict deadline."
+      },
+      {
+       "q": "What's the most stressful part of your job at the moment?",
+       "follow": [
+        "What happens if you miss a deadline?",
+        "Can you give me an example?"
+       ],
+       "vn": "The most stressful part is the last few days before a submission. The client often sends new drawings or clarifications, so we have to update the price very quickly."
+      },
+      {
+       "q": "How do you manage the pressure?",
+       "follow": [
+        "Do you find it easy to delegate?",
+        "Do you ever work at the weekend?"
+       ],
+       "vn": "I make a clear plan for each tender, I prioritise the most important ones, and I delegate the details to my team. I also try not to check emails late at night."
+      },
+      {
+       "q": "How do you keep your team motivated when everyone is tired?",
+       "follow": [
+        "Does your company have a year-end party?",
+        "Do people get a Tet bonus?"
+       ],
+       "vn": "I explain why each tender matters, I thank people for their extra effort, and when we win a project, we celebrate together. Our year-end party is also a good chance to relax."
+      },
+      {
+       "q": "How do you switch off after work?",
+       "follow": [
+        "Is it hard to find time for your family?",
+        "What does your son think about your job?"
+       ],
+       "vn": "Spending time with my son helps me switch off. Even when I'm tired, I take him out in the evening, like this week to the lion and dragon dance competition."
+      },
+      {
+       "q": "What are your goals for next year, at work and in English?",
+       "follow": [
+        "Why is that important to you?",
+        "How will you measure it?"
+       ],
+       "vn": "At work, I want to win more projects with foreign clients. In English, I want to reach B2 and lead a tender interview in English with confidence."
+      }
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "At the moment, I'm very busy at work. December is always the busiest month for my team, because many clients want to award their contracts before Tet. This month, we have several tenders at the same time, and each one has a strict deadline. The most stressful part is the last few days before a submission, because the client often sends new drawings, and we have to update our price very quickly. To manage the pressure, I make a clear plan, I prioritise the most important tenders, and I delegate the details to my team. It isn't easy, but I still try to keep a good work-life balance. In the evenings, I spend time with my son, and that helps me switch off."
+      },
+      {
+       "lv": "C1",
+       "txt": "It's been a hectic few weeks. The run-up to Tet is always our peak season, because many clients are keen to award contracts before the holiday. We're currently juggling several tenders with overlapping deadlines, and the final days before each submission are the most intense: late design changes and clarifications mean we have to re-price at very short notice. My approach is to set clear priorities, delegate the detailed work to the team and protect a bit of time for myself. Spending evenings with my son is what really helps me recharge."
+      }
+     ],
+     "vocab": [
+      [
+       "the year-end rush",
+       "giai đoạn cao điểm cuối năm"
+      ],
+      [
+       "the run-up to Tet",
+       "những tuần trước Tết"
+      ],
+      [
+       "award a contract",
+       "trao hợp đồng"
+      ],
+      [
+       "submit a bid / a tender",
+       "nộp hồ sơ dự thầu"
+      ],
+      [
+       "a strict deadline",
+       "hạn chót cứng"
+      ],
+      [
+       "overlapping deadlines",
+       "các hạn nộp chồng lên nhau"
+      ],
+      [
+       "clarification",
+       "làm rõ (hồ sơ)"
+      ],
+      [
+       "re-price at short notice",
+       "tính lại giá gấp"
+      ],
+      [
+       "prioritise",
+       "ưu tiên"
+      ],
+      [
+       "delegate",
+       "giao việc"
+      ],
+      [
+       "work overtime",
+       "làm thêm giờ"
+      ],
+      [
+       "switch off / recharge",
+       "nghỉ ngơi, nạp lại năng lượng"
+      ],
+      [
+       "work-life balance",
+       "cân bằng công việc và cuộc sống"
+      ],
+      [
+       "year-end party",
+       "tiệc tất niên"
+      ],
+      [
+       "Tet bonus",
+       "thưởng Tết"
+      ]
+     ],
+     "traps": [
+      [
+       "I very busy now.",
+       "I'm very busy at the moment. / I've been very busy.",
+       "Thiếu to be trước tính từ."
+      ],
+      [
+       "The client want to award before Tet.",
+       "The client wants to award the contract before Tet.",
+       "the client (số ít) → wants."
+      ],
+      [
+       "We have many tender in December.",
+       "We have many tenders in December.",
+       "many + danh từ số nhiều."
+      ],
+      [
+       "My team work very hard.",
+       "My team works very hard. / My team members work very hard.",
+       "my team (số ít) → works."
+      ],
+      [
+       "I must to submit tomorrow.",
+       "I must submit it tomorrow. / I have to submit it tomorrow.",
+       "must + V nguyên mẫu, không có to."
+      ]
+     ]
     },
     {
      "min": 10,
      "min50": 8,
-     "part": "Review",
-     "t": "Grammar clinic 1: the sentence core (am / is / are · has · does)",
-     "aim": "Missing 'be' or a main verb was Hero's biggest error group in Lessons 28–30 (about 24 cases). Third-person -s/has added 11 more.",
-     "teacher": "Read each sentence aloud exactly as written. Hero says the correct version, then makes one new sentence about his own work with the same pattern. No hints for the first 10 seconds.",
-     "student": "Fix the sentence aloud, then make your own work sentence with the same structure.",
-     "lines": [
-      "It very convenient for us.  →  It is very convenient for us.",
-      "I very busy for my job.  →  I am very busy with work. / I've been very busy with work.",
-      "Shopee very popular than Lazada.  →  Shopee is more popular than Lazada.",
-      "When I productive, I work late.  →  When I'm productive, I work late.",
-      "My wife have the time.  →  My wife has time.",
-      "The government have one more reason.  →  The government has one more reason.",
-      "The contractor come to the first room.  →  The contractor comes into the first room.",
-      "Your country have the situation like that?  →  Does your country have a situation like that?"
-     ],
-     "talk": 6
-    },
-    {
-     "min": 6,
-     "min50": 5,
-     "part": "Review",
-     "t": "Grammar clinic 2: plurals, articles and the 'very' habit",
-     "aim": "Plurals after some / many / numbers (17 cases in Lessons 28–30), 'the Philippines' (6 lessons in a row) and 'I very like' (fossilised).",
-     "teacher": "Rapid fire: say a cue, Hero makes a full sentence. Then the country list. For the rest of the lesson, tap the table (or say 'very?') whenever Hero puts 'very' before a verb, and let him self-correct.",
-     "student": "Answer each cue with a complete sentence. Watch the -s.",
-     "lines": [
-      "some / client  →  Some clients are very fair.",
-      "many / situation  →  I get many situations like that.",
-      "three / contractor  →  Three contractors submit their final offers.",
-      "three / hour  →  I study English three hours a day.",
-      "many / project  →  We are working on many projects in the north.",
-      "the Philippines · the Netherlands · the UK · the US  vs  Vietnam · Japan · Korea · Singapore",
-      "I have a meeting this afternoon. The meeting is with a European contractor.",
-      "I very like football.  →  I really like football. / I like football very much."
-     ],
-     "cut50": "In the 50-minute version, do only the five cues and the country list.",
-     "talk": 4
-    },
-    {
-     "min": 4,
-     "min50": 0,
-     "part": "Review",
-     "t": "Grammar clinic 3: There was / There were (at the competition)",
-     "aim": "Preply mastery for There is / There are is only 32%. Reuse the weekend story to practise the past form.",
-     "teacher": "Hero describes the competition venue in six sentences, all starting with There was / There were (or There is / There are for tonight). Correct the verb only.",
-     "student": "Describe the venue: teams, fans, drums, judges, lights, your son's favourite team.",
-     "lines": [
-      "There were teams from all over the country.",
-      "There was a huge crowd in the stadium.",
-      "There were drums and gongs on both sides of the stage.",
-      "There wasn't a single empty seat on Sunday night."
-     ],
-     "cut50": "Skip in the 50-minute version; Hero writes the six sentences as homework.",
-     "talk": 3
-    },
-    {
-     "min": 4,
-     "min50": 3,
-     "part": "New",
-     "t": "New lesson: kick-off meeting vocabulary (Skills Lesson 1)",
-     "aim": "Key words for the first meeting with a new client. Hero explains, Lorraine checks.",
-     "teacher": "Show the words in the chat. Hero explains each one in his own words and gives one example. Lorraine only corrects.",
-     "student": "Explain each word in one sentence, then use it.",
-     "lines": [
-      "kick-off meeting",
-      "project sponsor",
-      "point of contact",
-      "be responsible for",
-      "be based on site",
-      "mobilisation",
-      "deliverable",
-      "agenda"
-     ],
-     "talk": 3
-    },
-    {
-     "min": 4,
-     "min50": 3,
-     "part": "New",
-     "t": "Listening: the client PM opens the kick-off meeting",
-     "aim": "Catch roles and dates at natural speed, then retell.",
-     "teacher": "Read the script once at natural speed. Hero answers the three questions in full sentences, then retells the opening in 45 seconds.",
-     "student": "Listen once. Answer, then retell in 45 seconds.",
-     "script": "Good morning, everyone, and welcome to the kick-off meeting. My name is Kenji Sato and I am the project manager on the client side. The project sponsor is our regional director. She is not here today, but she is available by video call this afternoon. Next to me is Ms Lim. She is responsible for design coordination, so she is your main contact for any drawing issues. Our cost consultant is also here today. On the contractor side, I understand that your project director is new to this region. That is not a problem. We are happy to help. The agenda is short. First, introductions. Second, the programme. Third, site mobilisation. We expect mobilisation to start in two weeks. Is everyone ready? Good, let us begin.",
-     "lines": [
-      "Who is the project sponsor?",
-      "Who is the main contact for drawing issues?",
-      "When is mobilisation expected?"
-     ],
-     "cut50": "In the 50-minute version, skip the retell.",
-     "talk": 2
-    },
-    {
-     "min": 10,
-     "min50": 7,
-     "part": "New",
-     "t": "Speaking: introduce yourself, then your company",
-     "aim": "60-second self-introduction (am / is / are), then a 60–90 second company profile (has / provides / delivers).",
-     "teacher": "Round 1: Hero speaks for 60 seconds without interruption. Give two corrections only. Round 2: he repeats it better. Then the company profile, one round.",
-     "student": "Name, role, what you are responsible for, your team, one thing your team is ready to do this month. Then: what the company does, experience, core markets, why it is a reliable partner.",
-     "lines": [
-      "I am the tender manager, and I am responsible for the tender and the contract.",
-      "Our project director is based on site full-time.",
-      "Our company has more than twenty years of experience in industrial projects.",
-      "It provides design-and-build services for FDI clients.",
-      "We are ready to start mobilisation next week."
-     ],
-     "cut50": "In the 50-minute version, do the self-introduction only (two rounds).",
-     "talk": 8
-    },
-    {
-     "min": 10,
-     "min50": 8,
-     "part": "New",
-     "t": "Role-play: kick-off meeting with a new FDI client",
-     "aim": "Use the whole lesson in one real situation from Hero's work.",
-     "teacher": "You are the client's project manager for a new factory (Japanese investor). Hero is the contractor's tender manager. Note his errors silently; do not stop him. Ask one tough question at the end.",
-     "student": "1) Introduce your team of three (X is responsible for…). 2) Ask three Do / Does questions about the client's requirements. 3) Answer the tough question in three sentences.",
-     "lines": [
-      "Does the client require a local design consultant?",
-      "Do you have a preferred testing and commissioning schedule?",
-      "Does the sponsor approve all budget changes?",
-      "Tough question: Why should we trust a contractor we have never worked with?"
-     ],
-     "talk": 7
-    },
-    {
-     "min": 7,
-     "min50": 6,
      "part": "Wrap-up",
-     "t": "Feedback and targets",
-     "aim": "Close the loop: Hero repeats his top three errors correctly and hears the result against tonight's targets.",
-     "teacher": "Type Hero's top three errors in the chat. He says each correct version twice. Then tell him: how many times he missed 'be' or -s, and whether he spoke at least 65% of the time.",
-     "student": "Repeat each correction twice. Write them into the Mistake Bank after the lesson.",
+     "t": "Feedback on tonight's conversation",
+     "aim": "Close the loop on what Hero actually said tonight: his top errors and better phrases from the two conversations.",
+     "teacher": "Type Hero's top three errors from tonight in the chat, plus three better or more natural phrases he could have used. He says each correct version twice. Then tell him roughly how much of the lesson he spoke.",
+     "student": "Repeat each correction twice. Copy the chat after the lesson and send it to Claude for the review and comparison.",
      "lines": [
-      "Homework: record a 90-second company profile (Skills Lesson 2 preview).",
-      "Homework: six There is / There are sentences about your current site."
+      "Homework: retell the year-end story in 2 minutes and record it.",
+      "Homework: write 5 sentences about your Christmas or Tet plans."
      ],
-     "talk": 4
+     "talk": 5
     }
    ],
    "targets": [
@@ -417,7 +456,7 @@
      "vi": "Điểm ngữ pháp Preply ≥ 23 (đang 22)"
     }
    ],
-   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to try a more structured plan, built from the mistakes in our last three lessons. If we only have 50 minutes, we can shorten each part a little.\n\n1. Warm-up (15'): I'd like to tell you about my weekend. My son and I have been watching the lion and dragon dance competition at the National Sports Games here in Ho Chi Minh City. Please let me talk for two minutes, then ask me follow-up questions and correct my verb tenses. Then I'd like to ask you about Christmas and New Year in the Philippines. Please keep your answers short so that I have to react, ask follow-up questions and compare with Vietnam.\n2. Grammar clinic (20'): you read my own wrong sentences from recent lessons, and I correct them and make a new sentence about my work. Focus: am / is / are, has / -s, plurals after some / many / numbers, and 'the Philippines'. Please stop me every time I say 'very' before a verb (for example 'I very like').\n3. New topic (28'): a kick-off meeting with a new FDI client. Key words, a short listening text I'll send you, a 60-second self-introduction and company profile, then a role-play where you are the client's project manager.\n4. Feedback (7'): my top three errors in the chat, and whether I spoke at least 65% of the time.\n\nI'd like to speak at least 70% of the lesson, so please keep your turns short and push me for longer answers.\n\nThank you!\nHung"
+   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to focus on conversation, so I can speak as much as possible.\n\n1. Warm-up (15'): I'd like to tell you about my weekend. My son and I have been watching the lion and dragon dance competition at the National Sports Games here in Ho Chi Minh City. Then I'd like to ask you about Christmas and New Year in the Philippines.\n2. Main topic (25–30'): the year-end rush at work. December and the weeks before Tet are the busiest time for my bidding team. Please ask me lots of questions and push me for longer answers: why, examples, how I manage the pressure, how I find time for my family.\n3. Feedback (8'): please note my mistakes during the conversation instead of stopping me, then type my top three errors and three better phrases in the chat at the end.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung"
   }
  ]
 }
