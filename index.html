@@ -69,6 +69,9 @@ main{padding:clamp(20px,3.5vw,44px) max(4vw,16px) 110px;max-width:1140px;width:1
 .sp{justify-content:space-between}
 .chip{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);font-size:14px}
 button.chip:hover{border-color:var(--teal)}.chip.on{background:var(--tealbg);border-color:var(--teal);color:var(--teal);font-weight:600}
+.lpbar{display:flex;height:10px;border-radius:6px;overflow:hidden;margin:10px 0 6px;gap:2px}.lpbar i{display:block;height:100%}.lpseg.doing,.lpdot.doing{background:var(--amber)}.lpseg.t,.lpdot.t{background:var(--teal)}.lpseg.done,.lpdot.done{background:var(--green)}.lpdot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.cmpb{position:relative;height:8px;margin-top:6px;max-width:220px}.cmpb i{position:absolute;left:0;height:4px;border-radius:3px;background:var(--amber);top:4px}.cmpb i.pv{top:0;background:var(--line)}
+.mlab{display:none;color:var(--mute)}
 .tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--soft);color:var(--mute);white-space:nowrap}
 .tag.done{background:var(--greenbg);color:var(--green)}.tag.doing{background:var(--amberbg);color:var(--amber)}.tag.new{background:var(--redbg);color:var(--red)}.tag.t{background:var(--tealbg);color:var(--teal)}
 .days{display:flex;gap:6px}.days i{width:26px;height:26px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font:600 11px Inter;font-style:normal;color:var(--mute)}.days i.on{background:var(--teal);color:#fff}
@@ -151,7 +154,7 @@ pre{white-space:pre-wrap;background:var(--soft);padding:16px;border-radius:12px;
  .bottom a{font-size:10px}.wdone{margin-top:0}
  #cards .face .foot{gap:6px}#cards .face .foot .btn{flex:1 1 0;min-height:34px;padding:0 6px;font-size:12px;white-space:nowrap}#cards .face .foot>.mute{display:none}
  .lesson{flex-wrap:wrap}.lesson>div[style*='text-align:right']{text-align:left!important;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}.score{grid-template-columns:repeat(2,minmax(0,1fr))}.msg{max-width:94%}
- table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:3px 0;text-align:start}.stack td:empty{display:none}}
+ table{font-size:14px}.stack thead{display:none}.stack .mlab{display:inline}.stack .dsk{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:3px 0;text-align:start}.stack td:empty{display:none}}
 .qz{padding:12px 0;border-bottom:1px solid var(--line)}.qz:last-child{border:0}.qz .opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.qz .opt.ok{background:var(--greenbg);border-color:var(--green);color:var(--green);font-weight:600}.qz .opt.bad{background:var(--redbg);border-color:var(--red);color:var(--red)}.qz .fb{margin-top:6px;font-size:14px}.qz .fb.ok{color:var(--green)}.qz .fb.bad{color:var(--red)}.qz input.ok{border-color:var(--green)}.qz input.bad{border-color:var(--red)}
 .gf{font:600 14px/1.5 ui-monospace,Menlo,monospace;background:var(--soft);padding:6px 10px;border-radius:8px;margin:6px 0}.ok-t{color:var(--green)}.bad-t{color:var(--red);text-decoration:line-through;text-decoration-thickness:1px}
 .tr{white-space:pre-wrap;font-size:15px;line-height:1.6}.tr b{color:var(--teal)}details.part{border-bottom:1px solid var(--line);padding:10px 0}details.part>summary{cursor:pointer;font-weight:600;list-style:none}details.part>summary::-webkit-details-marker{display:none}
@@ -342,11 +345,12 @@ mark.err{background:var(--redbg);color:inherit;border-bottom:2px solid var(--red
 <!-- PREPLY -->
 <section class="view" id="v-preply">
  <h1>Preply Bridge</h1>
- <div class="tabs" id="prTabs"><button data-t="sched" class="on">Lịch học</button><button data-t="lib">Thư viện bài học</button><button data-t="plan">Giáo án 50 phút</button><button data-t="course">Khoá học Preply</button><button data-t="mist">Mistake Bank</button><button data-t="log">Nhật ký buổi học</button></div>
+ <div class="tabs" id="prTabs"><button data-t="sched" class="on">Lịch học</button><button data-t="lib">Thư viện bài học</button><button data-t="plan">Giáo án buổi tới</button><button data-t="cmp">So sánh buổi học</button><button data-t="course">Khoá học Preply</button><button data-t="mist">Mistake Bank</button><button data-t="log">Nhật ký buổi học</button></div>
  <div id="pr-sched"></div>
  <div id="pr-lib" hidden></div>
  <div id="pr-course" hidden><div id="courseList"></div></div>
- <div id="pr-plan" hidden><div class="row sp" style="margin-bottom:12px"><p class="mute" style="margin:0">Tự gom tình huống sắp tới (03_Work_Agenda) + 3 lỗi chưa thuộc (02_Mistake_Bank) + bài trong khoá. Học viên nói ≥ 70% thời lượng.</p>
+ <div id="pr-cmp" hidden></div>
+ <div id="pr-plan" hidden><div id="lpBox"></div><h3 style="margin-top:20px">Giáo án tự sinh (dự phòng)</h3><div class="row sp" style="margin-bottom:12px"><p class="mute" style="margin:0">Tự gom tình huống sắp tới (03_Work_Agenda) + 3 lỗi chưa thuộc (02_Mistake_Bank) + bài trong khoá. Học viên nói ≥ 70% thời lượng.</p>
   <div class="row"><select id="planWa" style="width:auto"></select><select id="planCl" style="width:auto"></select><button class="btn sm" id="planAI">AI chuốt giáo án</button><button class="btn pri sm" id="planCopy">Copy gửi giáo viên</button><a class="btn sm" id="planGo" target="_blank" rel="noopener">Vào lớp Preply</a></div></div><pre id="planTxt"></pre></div>
  <div id="pr-mist" hidden>
   <div class="row" style="margin-bottom:12px" id="mbFilter"></div>
@@ -991,7 +995,7 @@ $('#fKB').onsubmit=e=>{e.preventDefault();addRow('kb',{id:uid('KB'),term_or_phra
 $('#kAI').onclick=async()=>{const t=$('#kT').value.trim();if(!t)return toast('Nhập thuật ngữ trước');try{const r=parseJSON(await ai(COACH,[{role:'user',content:`Term used by international general contractors: "${t}" (category ${$('#kC').value}). Return JSON only: {"b2_explanation":"one plain-English B2 sentence","sample_sentence":"one realistic sentence a bidding manager would say to an FDI client"}`}],300)||'');if(!r)return needAI();$('#kE').value=r.b2_explanation||'';$('#kS').value=r.sample_sentence||''}catch(e){toast(e.message)}};
 
 /* ================= PREPLY ================= */
-$('#prTabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#prTabs button').forEach(x=>x.classList.toggle('on',x===b));['sched','lib','plan','course','mist','log'].forEach(k=>$('#pr-'+k).hidden=k!==b.dataset.t)};
+$('#prTabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#prTabs button').forEach(x=>x.classList.toggle('on',x===b));['sched','lib','plan','cmp','course','mist','log'].forEach(k=>$('#pr-'+k).hidden=k!==b.dataset.t)};
 /* Preply course (8 bài với giáo viên) */
 const courseDone=l=>P.course?.[l.id]??/completed/i.test(l.status||'');
 function renderCourse(){const el=$('#courseList');if(!COURSE.length){el.innerHTML='<div class="empty">Chưa tải được data/preply-lessons.json</div>';return}
@@ -1017,8 +1021,75 @@ $('#courseList').addEventListener('click',async e=>{const t=e.target.closest('[d
  if(t.dataset.cplan){$('#planCl').value=l.id;$('#planTxt').textContent=buildPlan();$('#prTabs button[data-t="plan"]').click();return}
  if(t.dataset.cai){const out=$(`[data-caiout="${l.id}"]`);if(!C.ai)return needAI();out.innerHTML='<p class="mute">AI đang soạn…</p>';try{const o=await ai(COACH,[{role:'user',content:`Prepare me for this Preply lesson with my teacher ${C.teacher}: "${l.title}" (topic: ${l.topic}). Give: 1) a 60-second opening pitch I can say (English), 2) 8 key terms with IPA and Vietnamese meaning, 3) 2 grammar patterns with examples, 4) 5 questions the teacher-as-client may ask, with short hints, 5) one roleplay scenario. Plain text, no markdown symbols.`}],2000);out.innerHTML=`<pre>${esc(o)}</pre>`}catch(x){out.textContent=x.message}}});
 fetch('data/preply-lessons.json').then(r=>r.json()).then(j=>{COURSE=Array.isArray(j)?j:[];renderCourse();renderPreply()}).catch(()=>renderCourse());
+/* Giáo án buổi tới (data/lesson-plans.json, Claude soạn) + So sánh sau mỗi buổi (errors[].cat trong lesson-reviews.json) */
+let GA={cats:{},plans:[]},LPN=0,LP50=store.get('be_lp50',false),CMPO='';
+const LPPART={Review:['Ôn lỗi cũ','doing'],New:['Bài mới','t'],'Wrap-up':['Tổng kết','done']};
+const lpMin=(s,m50)=>m50?(+s.min50||0):(+s.min||0);
+const mmss=m=>`${String(Math.floor(m/60)).padStart(2,'0')}:${String(m%60).padStart(2,'0')}`;
+function lpNext(){const t=todayISO(),ps=[...GA.plans].sort((a,b)=>String(a.date).localeCompare(String(b.date)));return ps.find(p=>p.date>=t&&!LIB.some(l=>l.no===p.no))||ps[ps.length-1]||null}
+function lpText(p,m50){let c=0;const st=p.stages.filter(s=>lpMin(s,m50)>0),tot=st.reduce((a,s)=>a+lpMin(s,m50),0);
+ return `LESSON PLAN · Lesson ${p.no} · ${p.date} ${p.time||''} · ${tot} minutes\nTeacher: ${p.teacher||C.teacher||''} · Student talking time: at least 70%\n\nAIMS\n${p.aims.map((a,i)=>`${i+1}. ${a}`).join('\n')}\n\n`+st.map((s,i)=>{const a=c;c+=lpMin(s,m50);return `${i+1}. [${mmss(a)}–${mmss(c)}] ${s.t} (${lpMin(s,m50)} min)\nAim: ${s.aim}\nTeacher: ${s.teacher}\nStudent: ${s.student}\n${(s.lines||[]).map(x=>'  - '+x).join('\n')}${s.script?`\n  Script: ${s.script}`:''}${m50&&s.cut50?`\n  (50-min version) ${s.cut50}`:''}`}).join('\n\n')+`\n\nSUCCESS CHECK\n${p.targets.map(t=>'- '+t.k.replace('cat:','errors: ').replace('score:','Preply score: ')+' '+t.op+' '+t.v).join('\n')}`}
+function renderLP(){const el=$('#lpBox');if(!el)return;const p=GA.plans.find(x=>x.no===LPN)||lpNext();if(!p){el.innerHTML='<p class="mute">Chưa có giáo án soạn sẵn. Nhắn Claude trong project để soạn buổi tới.</p>';return}
+ const m50=LP50,st=p.stages.filter(s=>lpMin(s,m50)>0),tot=st.reduce((a,s)=>a+lpMin(s,m50),0),done=LIB.some(l=>l.no===p.no);let c=0;
+ const segs=st.map(s=>{const [,cl]=LPPART[s.part]||['','t'];return `<i class="lpseg ${cl}" style="flex:${lpMin(s,m50)}" title="${esc(s.t)}"></i>`}).join('');
+ el.innerHTML=`<div class="card"><div class="row sp"><div><h2 style="margin:0">${esc(p.title)}</h2><div class="mute">${esc(fmtD(p.date))}/${esc(String(p.date).slice(0,4))} · ${esc(p.time||'')} · ${esc(p.teacher||C.teacher||'')} · ${tot} phút${done?' · <span class="tag done">Đã học, xem tab So sánh</span>':''}</div></div>
+  <div class="row">${GA.plans.length>1?`<select id="lpSel" style="width:auto">${GA.plans.map(x=>`<option value="${x.no}" ${x===p?'selected':''}>Buổi ${x.no}</option>`).join('')}</select>`:''}<button class="btn sm ${m50?'':'pri'}" data-lp50="0">${esc(p.duration||70)} phút</button><button class="btn sm ${m50?'pri':''}" data-lp50="1">Bản 50 phút</button></div></div>
+  <p style="margin-top:10px">${esc(p.vi)}</p><div class="lpbar">${segs}</div><div class="row mute" style="font-size:13px;gap:14px">${Object.entries(LPPART).map(([k,[t,cl]])=>`<span><i class="lpdot ${cl}"></i>${t} ${st.filter(s=>s.part===k).reduce((a,s)=>a+lpMin(s,m50),0)}'</span>`).join('')}</div>
+  <h3 style="margin-top:14px">Lesson aims</h3><ol>${p.aims.map(a=>`<li>${esc(a)}</li>`).join('')}</ol>
+  <h3>Anh chuẩn bị trước buổi (15 phút)</h3><ul>${p.prep.map(a=>`<li>${esc(a)}</li>`).join('')}</ul>${p.skills?`<p><a href="#studio" data-skl="${esc(+String(p.skills).replace(/\D/g,''))}" class="chip">Mở Bài ${esc(+String(p.skills).replace(/\D/g,''))} (4 Kỹ năng)</a></p>`:''}
+  <div class="row"><button class="btn pri sm" data-lpcopy="note">Copy tin nhắn gửi ${esc(p.teacher||'giáo viên')}</button><button class="btn sm" data-lpcopy="full">Copy giáo án đầy đủ (EN)</button></div></div>`+
+ st.map((s,i)=>{const a=c;c+=lpMin(s,m50);const [pt,cl]=LPPART[s.part]||[s.part,'t'];return `<div class="card" style="margin-top:12px"><div class="row sp"><b style="font-weight:600">${i+1}. ${esc(s.t)}</b><span class="row" style="gap:6px"><span class="tag ${cl}">${pt}</span><span class="tag">${mmss(a)}–${mmss(c)} · ${lpMin(s,m50)}'</span></span></div>
+  <p class="mute" style="margin:6px 0">${esc(s.aim)}</p><div class="ver"><b style="font-size:12px">Teacher</b><div>${esc(s.teacher)}</div></div><div class="ver c1"><b style="font-size:12px">Hero</b><div>${esc(s.student)}</div></div>
+  ${(s.lines||[]).map(x=>`<div class="row" style="flex-wrap:nowrap;margin-top:4px"><span style="flex:1">• ${esc(x)}</span><button class="btn sm ghost" data-say="${esc(x.split('→').pop().split('/')[0].trim())}">Nghe</button></div>`).join('')}
+  ${s.script?`<details style="margin-top:8px"><summary style="cursor:pointer">Bài nghe (Lorraine đọc)</summary><p>${esc(s.script)}</p><button class="btn sm ghost" data-say="${esc(s.script)}">Nghe thử</button></details>`:''}
+  ${s.cut50?`<p class="mute" style="margin:8px 0 0;font-size:13px">${m50?'Bản 50 phút: ':'Nếu chỉ có 50 phút: '}${esc(s.cut50)}</p>`:''}</div>`}).join('')+
+ `<div class="card" style="margin-top:12px"><h3>Mục tiêu chấm sau buổi</h3><p class="mute">Sau buổi học, gửi báo cáo/audio cho Claude. Tab “So sánh buổi học” sẽ tự chấm từng mục và so với buổi trước.</p>${p.targets.map(t=>`<div class="ver">${esc(t.vi)}</div>`).join('')}</div>`}
+$('#pr-plan').addEventListener('click',e=>{const t=e.target.closest('[data-lp50],[data-lpcopy],[data-say]');if(!t||!t.closest('#lpBox'))return;
+ if(t.dataset.say!=null){say(t.dataset.say,.9);return}
+ if(t.dataset.lp50!=null){LP50=t.dataset.lp50==='1';store.set('be_lp50',LP50);renderLP();return}
+ const p=GA.plans.find(x=>x.no===LPN)||lpNext();if(!p)return;copy(t.dataset.lpcopy==='note'?p.note:lpText(p,LP50))});
+$('#pr-plan').addEventListener('change',e=>{if(e.target.id==='lpSel'){LPN=+e.target.value;renderLP()}});
+/* So sánh: mỗi buổi với buổi liền trước có dữ liệu. Số lần lỗi quy về /10 phút vì độ dài buổi khác nhau. */
+const lpCat=k=>GA.cats[k]||k;
+const lesSorted=()=>[...LIB].sort((a,b)=>(+a.no||0)-(+b.no||0));
+function cmpCounts(l){const c={};(l.errors||[]).forEach(e=>{const k=e.cat||'other';c[k]=(c[k]||0)+(+e.n||0)});return c}
+function scoreOf(l,n){const s=(l.insights?.scores||[]).find(x=>x[0]===n),v=s?parseFloat(s[1]):NaN;return isNaN(v)?null:v}
+function talkOf(l){const v=parseFloat(l.insights?.talk?.youPct);return isNaN(v)?null:v}
+const CMPV={first:['Buổi đầu có dữ liệu','t'],fixed:['✓ Không còn','done'],down:['↓ Giảm','done'],same:['Lặp lại','doing'],up:['↑ Tăng','new'],new:['Mới','new'],back:['Quay lại','new']};
+function cmpData(l){const L=lesSorted(),i=L.indexOf(l),p=i>0?L[i-1]:null,cur=cmpCounts(l),prev=p?cmpCounts(p):{},du=x=>+x.duration||50;
+ const keys=[...new Set([...Object.keys(cur),...Object.keys(prev)])];
+ const rows=keys.map(k=>{const a=prev[k]||0,b=cur[k]||0,ra=p?a/du(p)*10:0,rb=b/du(l)*10;let streak=0;for(let j=i;j>=0&&(cmpCounts(L[j])[k]||0)>0;j--)streak++;
+  const ever=L.slice(0,Math.max(0,i-1)).some(x=>(cmpCounts(x)[k]||0)>0);
+  const v=!p?'first':a>0&&b===0?'fixed':a===0?(ever?'back':'new'):rb<=ra*.75?'down':rb>=ra*1.25?'up':'same';return{k,a,b,ra,rb,streak,v}}).sort((x,y)=>y.b-x.b||y.a-x.a);
+ const plan=GA.plans.find(x=>x.no===l.no),tg=plan?plan.targets.map(t=>{const val=t.k==='talk'?talkOf(l):t.k.startsWith('cat:')?(cur[t.k.slice(4)]||0):t.k.startsWith('score:')?scoreOf(l,t.k.slice(6)):null;const ok=val==null?null:t.op==='>='?val>=t.v:val<=t.v;return{...t,val,ok}}):[];
+ const tot=x=>Object.values(cmpCounts(x)).reduce((a,b)=>a+b,0);
+ return{p,rows,plan,tg,tot:tot(l),ptot:p?tot(p):null,L,i}}
+function cmpSummary(l,d){const g=v=>d.rows.filter(r=>r.v===v).map(r=>lpCat(r.k));const nx=d.rows.filter(r=>r.b>0).sort((a,b)=>b.rb-a.rb||b.streak-a.streak).slice(0,2).map(r=>lpCat(r.k));
+ const out=[];if(!d.p)out.push('Đây là buổi đầu tiên có dữ liệu, chưa có buổi trước để so.');else{out.push(`So với ${d.p.title.split('·')[0].trim()} (${fmtD(d.p.date)}).`);
+  if(g('fixed').length)out.push('Không còn lỗi: '+g('fixed').join('; ')+'.');if(g('down').length)out.push('Giảm: '+g('down').join('; ')+'.');
+  if(g('same').length||g('up').length)out.push('Vẫn lặp lại: '+[...g('same'),...g('up')].join('; ')+'.');if(g('new').length||g('back').length)out.push('Mới hoặc quay lại: '+[...g('new'),...g('back')].join('; ')+'.')}
+ const tg=d.tg.filter(t=>t.ok!=null);if(tg.length)out.push(`Đạt ${tg.filter(t=>t.ok).length}/${tg.length} mục tiêu của giáo án.`);
+ if(nx.length)out.push('Ưu tiên buổi tới: '+nx.join('; ')+'.');return out}
+function cmpView(l){if(!l)return '';const d=cmpData(l),p=d.p,f=(v,u='')=>v==null?'—':v+u;
+ const dl=(a,b,u='',inv)=>a==null||b==null?'':(b-a===0?'<span class="mute">±0</span>':`<span style="font-size:13px;font-weight:600;color:var(--${(b>a)!==!!inv?'green':'red'})">${b>a?'+':''}${Math.round((b-a)*10)/10}${u}</span>`);
+ const met=[['Anh nói',talkOf(l),p?talkOf(p):null,'%'],...['Ngữ pháp','Từ vựng','Nói'].map(n=>[n,scoreOf(l,n),p?scoreOf(p,n):null,'']),['Tổng lỗi /10 phút',Math.round(d.tot/(+l.duration||50)*100)/10,p?Math.round(d.ptot/(+p.duration||50)*100)/10:null,'']];
+ const mx=Math.max(1,...d.rows.map(r=>Math.max(r.ra,r.rb)));
+ return `<div class="card"><h3 style="margin-top:0">${esc(l.title)} ${p?`<span class="mute" style="font-weight:400">so với ${esc(p.title.split('·')[0].trim())} (${esc(fmtD(p.date))})</span>`:''}</h3>
+  <div class="grid g3">${met.map(([n,v,pv,u])=>`<div class="ver"><div class="mute">${esc(n)}</div><b style="font-size:22px;font-weight:600">${esc(f(v,u))}</b> ${dl(pv,v,u,n==='Tổng lỗi /10 phút')}<div class="mute" style="font-size:12px">buổi trước: ${esc(f(pv,u))}</div></div>`).join('')}</div>
+  ${(l.review?.vi?[l.review.vi]:[]).concat(cmpSummary(l,d)).map(x=>`<p style="margin:8px 0 0">${esc(x)}</p>`).join('')}
+  <div class="row" style="margin-top:10px"><button class="btn sm" data-cmpcopy="${esc(l.id)}">Copy báo cáo so sánh</button></div></div>
+ ${d.tg.length?`<div class="card" style="margin-top:12px"><h3 style="margin-top:0">Mục tiêu giáo án Buổi ${esc(l.no)}</h3>${d.tg.map(t=>`<div class="row sp ver"><span>${esc(t.vi)}</span><span class="tag ${t.ok==null?'':t.ok?'done':'new'}">${t.ok==null?'Chưa có số liệu':(t.ok?'Đạt':'Chưa đạt')+' · '+esc(t.val)}</span></div>`).join('')}</div>`:''}
+ <div class="card" style="margin-top:12px"><h3 style="margin-top:0">Nhóm lỗi: buổi trước → buổi này</h3><p class="mute" style="margin-top:0">Số lần ước đếm từ báo cáo buổi học; thanh màu là số lần trên 10 phút (nhạt = buổi trước, đậm = buổi này).</p>
+  <table class="stack"><thead><tr><th>Nhóm lỗi</th><th>Buổi trước</th><th>Buổi này</th><th>Kết luận</th></tr></thead><tbody>${d.rows.map(r=>{const [vt,vc]=CMPV[r.v];return `<tr><td><b style="font-weight:600">${esc(lpCat(r.k))}</b>${r.streak>=3?`<div class="mute" style="font-size:12px">có ở ${r.streak} buổi gần nhất</div>`:''}<div class="cmpb"><i class="pv" style="width:${r.ra/mx*100}%"></i><i style="width:${r.rb/mx*100}%"></i></div></td><td><span class="mlab">Buổi trước: </span>${p?r.a:'—'}<span class="mlab"> → buổi này: ${r.b}</span></td><td class="dsk">${r.b}</td><td><span class="tag ${vc}">${vt}</span></td></tr>`}).join('')}</tbody></table></div>
+ <div class="card" style="margin-top:12px"><h3 style="margin-top:0">Xu hướng các buổi</h3><table class="stack"><thead><tr><th>Buổi</th><th>Anh nói</th><th>Ngữ pháp</th><th>Lỗi /10'</th><th>Nhóm lỗi nhiều nhất</th></tr></thead><tbody>${d.L.map(x=>{const c=cmpCounts(x),t=Object.values(c).reduce((a,b)=>a+b,0),top=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,2).map(([k])=>lpCat(k)).join('; ');return `<tr${x===l?' style="font-weight:600"':''}><td>${esc(x.title.split('·')[0].trim())} · ${esc(fmtD(x.date))}</td><td><span class="mlab">Anh nói: </span>${esc(f(talkOf(x),'%'))}<span class="mlab"> · Ngữ pháp ${esc(f(scoreOf(x,'Ngữ pháp')))} · Lỗi/10' ${esc(Math.round(t/(+x.duration||50)*100)/10)}</span></td><td class="dsk">${esc(f(scoreOf(x,'Ngữ pháp')))}</td><td class="dsk">${esc(Math.round(t/(+x.duration||50)*100)/10)}</td><td><span class="mlab">Lỗi nhiều nhất: </span>${esc(top)}</td></tr>`}).join('')}</tbody></table></div>`}
+function cmpReport(l){const d=cmpData(l);return `ĐÁNH GIÁ ${l.title}\n`+(l.review?.vi?l.review.vi+'\n':'')+cmpSummary(l,d).join('\n')+'\n\n'+d.rows.map(r=>`- ${lpCat(r.k)}: ${d.p?r.a:'—'} → ${r.b} (${CMPV[r.v][0]})`).join('\n')+(d.tg.length?'\n\nMục tiêu:\n'+d.tg.map(t=>`- ${t.vi}: ${t.ok==null?'chưa có số liệu':(t.ok?'Đạt':'Chưa đạt')+' ('+t.val+')'}`).join('\n'):'')}
+function renderCmp(){const el=$('#pr-cmp');if(!el)return;if(!LIB.length){el.innerHTML='<div class="empty">Chưa tải được dữ liệu buổi học</div>';return}
+ const L=lesSorted(),l=L.find(x=>x.id===CMPO)||L[L.length-1];
+ el.innerHTML=`<p class="mute">Sau mỗi buổi, Claude thêm buổi mới vào Thư viện bài học; trang này tự so với buổi trước: lỗi nào hết, giảm, vẫn lặp lại hay mới xuất hiện, điểm Preply, thời lượng anh nói và mục tiêu của giáo án.</p><div class="row" style="margin-bottom:12px">${[...L].reverse().map(x=>`<button class="chip ${x===l?'on':''}" data-cmpl="${esc(x.id)}">${esc(x.title.split('·')[0].trim())}</button>`).join('')}</div>`+cmpView(l)}
+$('#pr-cmp').addEventListener('click',e=>{const t=e.target.closest('[data-cmpl]');if(t){CMPO=t.dataset.cmpl;renderCmp()}});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-cmpcopy]');if(!t)return;const l=LIB.find(x=>x.id===t.dataset.cmpcopy);if(l)copy(cmpReport(l))});
 /* Thư viện bài học: nội dung ôn tập (đã ẩn danh) ở data/lesson-reviews.json, toàn văn buổi học ở tab 06_Lesson_Library của Sheet */
-const LTABS=[['sum','Tổng quan'],['pi','Nhận xét Preply'],['gram','Ngữ pháp cần ôn'],['ex','Bài tập'],['rw','Câu của anh B2/C1'],['voc','Từ vựng & phát âm'],['tr','Toàn văn buổi học']];
+const LTABS=[['sum','Tổng quan'],['pi','Nhận xét Preply'],['gram','Ngữ pháp cần ôn'],['ex','Bài tập'],['rw','Câu của anh B2/C1'],['voc','Từ vựng & phát âm'],['tr','Toàn văn buổi học'],['cmp','So với buổi trước']];
 const normA=v=>String(v??'').toLowerCase().replace(/[’‘]/g,"'").replace(/[“”]/g,'"').replace(/\s+/g,' ').replace(/[\s.!?]+$/,'').trim();
 function libRev(id){P.rev=P.rev||{};return P.rev[id]=P.rev[id]||{a:{}}}
 function libStat(l){const r=libRev(l.id);let n=0,ok=0,done=0;for(const ex of l.exercises)ex.items.forEach((_,i)=>{n++;const a=r.a[ex.id+'-'+i];if(a){done++;if(a.ok)ok++}});return{n,ok,done}}
@@ -1048,6 +1119,7 @@ function renderLib(){const el=$('#pr-lib');if(!el)return;
  if(LIBT==='voc')h+=`<div class="card" style="margin-bottom:12px"><h3>Từ vựng của buổi</h3>${l.prep.vocab.map(v=>`<div class="lesson"><div><b style="font-weight:600">${esc(v.term)}</b> <span class="mute">${esc(v.ipa)}</span><div class="mute">${esc(v.vi)}</div><i>${esc(v.example)}</i></div><button class="btn sm ghost" data-say="${esc(v.term+'. '+v.example)}">Nghe</button></div>`).join('')}</div><div class="card"><h3>Phát âm cần luyện</h3>${l.pron.map(v=>`<div class="lesson"><div><b style="font-weight:600">${esc(v.word)}</b> <span class="mute">${esc(v.ipa)}</span><div class="mute">${esc(v.tip)}</div><i>${esc(v.example)}</i></div><div class="row" style="flex:none"><button class="btn sm" data-say="${esc(v.word)}" data-rate=".7">Từ</button><button class="btn sm ghost" data-say="${esc(v.example)}">Câu</button></div></div>`).join('')}</div>`;
  if(LIBT==='tr')h+=trView(l);
  if(LIBT==='pi'&&l.insights)h+=piView(l);
+ if(LIBT==='cmp')h+=cmpView(l);
  el.innerHTML=h;if(LIBT==='tr')trViObserve()}
 /* Nhận xét Preply: bản chép từ trang Lesson Insights (AI của Preply) + kế hoạch ôn */
 function piView(l){const p=l.insights,t=p.talk||{};
@@ -1213,7 +1285,8 @@ $('#pr-lib').addEventListener('input',e=>{if(e.target.id==='auSeek'){AUD.current
 
 function libAns(k,v){const l=LIB.find(x=>x.id===LIBO);if(!l)return;const [eid,i]=k.split('-');const q=l.exercises.find(x=>x.id===eid)?.items[+i];if(!q)return;
  const ok=q.answer.some(a=>normA(a)===normA(v));const r=libRev(l.id);r.a[k]={v,ok};r.last=todayISO();saveP();active();const y=window.scrollY;renderLib();window.scrollTo(0,y);renderHome()}
-fetch('data/lesson-reviews.json').then(r=>r.json()).then(j=>{LIB=Array.isArray(j)?j:[];renderLib();renderPreply();renderHome()}).catch(()=>renderLib());
+fetch('data/lesson-reviews.json').then(r=>r.json()).then(j=>{LIB=Array.isArray(j)?j:[];renderLib();renderPreply();renderHome();renderLP();renderCmp()}).catch(()=>renderLib());
+fetch('data/lesson-plans.json').then(r=>r.json()).then(j=>{GA={cats:j.cats||{},plans:Array.isArray(j.plans)?j.plans:[]};renderLP();renderCmp();if(LIBO&&LIBT==='cmp')renderLib()}).catch(()=>{});
 
 function upcoming(){return [...D.wa].filter(w=>w.status!=='Done').sort((a,b)=>String(a.target_date).localeCompare(String(b.target_date)))}
 const VI_RX=/[ăâđêôơưạảãáàặẳẵắằậẩẫấầẹẻẽéèệểễếềịỉĩíìọỏõóòộổỗốồợởỡớờụủũúùựửữứừỵỷỹýỳ]/i;

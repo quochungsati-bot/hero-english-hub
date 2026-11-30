@@ -1,0 +1,243 @@
+{
+ "_note": "Giáo án do Claude soạn. cats = nhóm lỗi chuẩn để so sánh giữa các buổi (errors[].cat trong lesson-reviews.json). targets: k = talk | cat:<nhóm> | score:<tên điểm>.",
+ "version": 1,
+ "cats": {
+  "core": "Câu thiếu to be / động từ chính",
+  "s3": "Ngôi 3 số ít (-s / has / does)",
+  "plural": "Số nhiều & lượng từ (some / many / số đếm)",
+  "article": "Mạo từ a / the (the Philippines)",
+  "question": "Câu hỏi thiếu trợ động từ",
+  "very": "Lỗi hoá thạch: very + động từ",
+  "past": "Quá khứ đơn khi kể chuyện",
+  "passive": "Bị động",
+  "structure": "Cấu trúc câu / giới từ",
+  "wordform": "Từ loại (invest / investment, -ed / -ing)",
+  "word": "Từ dễ nhầm, phát âm gần giống",
+  "term": "Thuật ngữ thầu nói chưa đúng",
+  "pron": "Phát âm"
+ },
+ "plans": [
+  {
+   "no": 31,
+   "date": "2026-11-30",
+   "time": "22:00",
+   "duration": 70,
+   "teacher": "Ms. Lorraine",
+   "title": "Buổi 31 · Back to the core: kick-off meeting English",
+   "vi": "Ôn 3 nhóm lỗi lặp lại nhiều nhất ở Buổi 28–30, rồi học Bài 1 (Kick-off meeting) của lộ trình C1, gắn với họp khởi động dự án với CĐT FDI.",
+   "skills": "B01",
+   "basedOn": [
+    "L28",
+    "L29",
+    "L30"
+   ],
+   "aims": [
+    "Say every sentence with a verb: am / is / are before adjectives, has / -s with he, she, it, the company.",
+    "Use plurals after some, many and numbers; say 'the Philippines' correctly.",
+    "Introduce yourself, your team and your company at a kick-off meeting, and ask clear Do / Does questions.",
+    "Speak at least 65% of the lesson (last three lessons: 58%, 58%, 50%)."
+   ],
+   "prep": [
+    "Đọc 5 câu mẫu của Bài 1 (4 Kỹ năng) to 2 lần.",
+    "Soạn sẵn bài tự giới thiệu 60 giây; gạch chân mọi am / is / are.",
+    "Xem lại 8 câu sai ở phần Grammar clinic 1, che đáp án và tự sửa."
+   ],
+   "stages": [
+    {
+     "min": 5,
+     "min50": 5,
+     "part": "Review",
+     "t": "Warm-up: Hero asks first",
+     "aim": "Open the lesson with questions that need the right auxiliary (is / was / do / does).",
+     "teacher": "Let Hero ask you three questions first. Answer briefly, then ask him two follow-up questions. Correct only question forms.",
+     "student": "Ask Lorraine three questions about her weekend, the weather and her children before she asks you anything.",
+     "lines": [
+      "How was your weekend?",
+      "What's the weather like in the Philippines this week?",
+      "Do your children still go skating at the weekend?"
+     ]
+    },
+    {
+     "min": 10,
+     "min50": 10,
+     "part": "Review",
+     "t": "Grammar clinic 1: the sentence core (am / is / are · has · does)",
+     "aim": "Missing 'be' or a main verb was Hero's biggest error group in Lessons 28–30 (about 24 cases). Third-person -s/has added 11 more.",
+     "teacher": "Read each sentence aloud exactly as written. Hero says the correct version, then makes one new sentence about his own work with the same pattern. No hints for the first 10 seconds.",
+     "student": "Fix the sentence aloud, then make your own work sentence with the same structure.",
+     "lines": [
+      "It very convenient for us.  →  It is very convenient for us.",
+      "I very busy for my job.  →  I am very busy with work. / I've been very busy with work.",
+      "Shopee very popular than Lazada.  →  Shopee is more popular than Lazada.",
+      "When I productive, I work late.  →  When I'm productive, I work late.",
+      "My wife have the time.  →  My wife has time.",
+      "The government have one more reason.  →  The government has one more reason.",
+      "The contractor come to the first room.  →  The contractor comes into the first room.",
+      "Your country have the situation like that?  →  Does your country have a situation like that?"
+     ]
+    },
+    {
+     "min": 10,
+     "min50": 5,
+     "part": "Review",
+     "t": "Grammar clinic 2: plurals, articles and the 'very' habit",
+     "aim": "Plurals after some / many / numbers (17 cases in Lessons 28–30), 'the Philippines' (6 lessons in a row) and 'I very like' (fossilised).",
+     "teacher": "Rapid fire: say a cue, Hero makes a full sentence. Then the country list. For the rest of the lesson, tap the table (or say 'very?') whenever Hero puts 'very' before a verb, and let him self-correct.",
+     "student": "Answer each cue with a complete sentence. Watch the -s.",
+     "lines": [
+      "some / client  →  Some clients are very fair.",
+      "many / situation  →  I get many situations like that.",
+      "three / contractor  →  Three contractors submit their final offers.",
+      "three / hour  →  I study English three hours a day.",
+      "many / project  →  We are working on many projects in the north.",
+      "the Philippines · the Netherlands · the UK · the US  vs  Vietnam · Japan · Korea · Singapore",
+      "I have a meeting this afternoon. The meeting is with a European contractor.",
+      "I very like football.  →  I really like football. / I like football very much."
+     ],
+     "cut50": "In the 50-minute version, do only the five cues and the country list."
+    },
+    {
+     "min": 5,
+     "min50": 0,
+     "part": "Review",
+     "t": "Grammar clinic 3: There is / There are",
+     "aim": "Preply mastery for There is / There are is only 32%.",
+     "teacher": "Ask Hero to describe a construction site he knows in six sentences, all starting with There is / There are. Correct the verb only.",
+     "student": "Describe a site: cranes, workers, site office, gate, basement, problems.",
+     "lines": [
+      "There are three tower cranes on site.",
+      "There is a site office next to the main gate.",
+      "There are about 200 workers on the night shift.",
+      "There isn't enough space for the steel yard."
+     ],
+     "cut50": "Skip in the 50-minute version; Hero does it as homework."
+    },
+    {
+     "min": 5,
+     "min50": 5,
+     "part": "New",
+     "t": "New lesson: kick-off meeting vocabulary (Skills Lesson 1)",
+     "aim": "Key words for the first meeting with a new client. Hero explains, Lorraine checks.",
+     "teacher": "Show the words in the chat. Hero explains each one in his own words and gives one example. Lorraine only corrects.",
+     "student": "Explain each word in one sentence, then use it.",
+     "lines": [
+      "kick-off meeting",
+      "project sponsor",
+      "point of contact",
+      "be responsible for",
+      "be based on site",
+      "mobilisation",
+      "deliverable",
+      "agenda"
+     ]
+    },
+    {
+     "min": 7,
+     "min50": 5,
+     "part": "New",
+     "t": "Listening: the client PM opens the kick-off meeting",
+     "aim": "Catch roles and dates at natural speed, then retell.",
+     "teacher": "Read the script once at natural speed. Hero answers the three questions, then retells the opening in 45 seconds using is / are responsible for.",
+     "student": "Listen once. Answer, then retell in 45 seconds.",
+     "script": "Good morning, everyone, and welcome to the kick-off meeting. My name is Kenji Sato and I am the project manager on the client side. The project sponsor is our regional director. She is not here today, but she is available by video call this afternoon. Next to me is Ms Lim. She is responsible for design coordination, so she is your main contact for any drawing issues. Our cost consultant is also here today. On the contractor side, I understand that your project director is new to this region. That is not a problem. We are happy to help. The agenda is short. First, introductions. Second, the programme. Third, site mobilisation. We expect mobilisation to start in two weeks. Is everyone ready? Good, let us begin.",
+     "lines": [
+      "Who is the project sponsor?",
+      "Who is the main contact for drawing issues?",
+      "When is mobilisation expected?"
+     ],
+     "cut50": "In the 50-minute version, skip the retell."
+    },
+    {
+     "min": 10,
+     "min50": 7,
+     "part": "New",
+     "t": "Speaking: introduce yourself, then your company",
+     "aim": "60-second self-introduction (am / is / are), then a 60–90 second company profile (has / provides / delivers).",
+     "teacher": "Round 1: Hero speaks for 60 seconds without interruption. Give two corrections only. Round 2: he repeats it better. Then the company profile, one round.",
+     "student": "Name, role, what you are responsible for, your team, one thing your team is ready to do this month. Then: what the company does, experience, core markets, why it is a reliable partner.",
+     "lines": [
+      "I am the tender manager, and I am responsible for the tender and the contract.",
+      "Our project director is based on site full-time.",
+      "Our company has more than twenty years of experience in industrial projects.",
+      "It provides design-and-build services for FDI clients.",
+      "We are ready to start mobilisation next week."
+     ],
+     "cut50": "In the 50-minute version, do the self-introduction only (two rounds)."
+    },
+    {
+     "min": 10,
+     "min50": 8,
+     "part": "New",
+     "t": "Role-play: kick-off meeting with a new FDI client",
+     "aim": "Use the whole lesson in one real situation from Hero's work.",
+     "teacher": "You are the client's project manager for a new factory (Japanese investor). Hero is the contractor's tender manager. Note his errors silently; do not stop him. Ask one tough question at the end.",
+     "student": "1) Introduce your team of three (X is responsible for…). 2) Ask three Do / Does questions about the client's requirements. 3) Answer the tough question in three sentences.",
+     "lines": [
+      "Does the client require a local design consultant?",
+      "Do you have a preferred testing and commissioning schedule?",
+      "Does the sponsor approve all budget changes?",
+      "Tough question: Why should we trust a contractor we have never worked with?"
+     ]
+    },
+    {
+     "min": 8,
+     "min50": 5,
+     "part": "Wrap-up",
+     "t": "Feedback and targets",
+     "aim": "Close the loop: Hero repeats his top three errors correctly and hears the result against tonight's targets.",
+     "teacher": "Type Hero's top three errors in the chat. He says each correct version twice. Then tell him: how many times he missed 'be' or -s, and whether he spoke at least 65% of the time.",
+     "student": "Repeat each correction twice. Write them into the Mistake Bank after the lesson.",
+     "lines": [
+      "Homework: record a 90-second company profile (Skills Lesson 2 preview).",
+      "Homework: six There is / There are sentences about your current site."
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "k": "talk",
+     "op": ">=",
+     "v": 65,
+     "vi": "Anh nói ≥ 65% thời lượng"
+    },
+    {
+     "k": "cat:core",
+     "op": "<=",
+     "v": 4,
+     "vi": "Thiếu to be / động từ ≤ 4 lần (Buổi 30: 10)"
+    },
+    {
+     "k": "cat:s3",
+     "op": "<=",
+     "v": 2,
+     "vi": "Sai ngôi 3 số ít ≤ 2 lần"
+    },
+    {
+     "k": "cat:plural",
+     "op": "<=",
+     "v": 3,
+     "vi": "Sai số nhiều sau some / many ≤ 3 lần (Buổi 30: 6)"
+    },
+    {
+     "k": "cat:very",
+     "op": "<=",
+     "v": 0,
+     "vi": "Không còn 'very + động từ'"
+    },
+    {
+     "k": "cat:article",
+     "op": "<=",
+     "v": 3,
+     "vi": "Mạo từ sai ≤ 3 lần, nói đúng the Philippines"
+    },
+    {
+     "k": "score:Ngữ pháp",
+     "op": ">=",
+     "v": 23,
+     "vi": "Điểm ngữ pháp Preply ≥ 23 (đang 22)"
+    }
+   ],
+   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to try a more structured plan, built from the mistakes in our last three lessons. If we only have 50 minutes, please skip the parts marked (70 min only).\n\n1. Warm-up (5'): I ask you questions first.\n2. Grammar clinic (20–25'): you read my own wrong sentences from recent lessons, and I correct them and make a new sentence about my work. Focus: am / is / are, has / -s, plurals after some / many / numbers, and 'the Philippines'. Please stop me every time I say 'very' before a verb (for example 'I very like').\n3. New topic (30'): a kick-off meeting with a new FDI client. Key words, a short listening text I'll send you, a 60-second self-introduction and company profile, then a role-play where you are the client's project manager.\n4. Feedback (8'): my top three errors in the chat, and whether I spoke at least 65% of the time.\n\nI'd like to speak at least 70% of the lesson, so please keep your turns short and push me for longer answers.\n\nThank you!\nHung"
+  }
+ ]
+}
