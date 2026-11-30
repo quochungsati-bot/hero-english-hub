@@ -50,9 +50,13 @@
      "part": "Review",
      "t": "Warm-up: my lion and dragon dance weekend + Christmas in the Philippines",
      "aim": "Real conversation in three steps: Hero tells his story (past simple, have just, going to), answers follow-ups, then leads a conversation about Christmas and New Year in the Philippines and compares it with Vietnam.",
-     "teacher": "Step 1 (3'): ask 'How was your weekend?' and let Hero talk without interrupting. Step 2 (4'): ask follow-up questions from the list. Step 3 (8'): Hero leads with questions about Christmas; keep your answers short (30–40 seconds) so he has to react, ask a follow-up and compare with Vietnam. Correct only tenses and missing 'be'.",
-     "student": "Step 1: tell the story in 2–3 minutes. Step 2: answer each question with 3+ sentences. Step 3: ask Lorraine about Christmas; after each answer, react (1 phrase) + ask one follow-up + say how it is in Vietnam.",
+     "teacher": "Hero opens and links the weekend story to Christmas himself (see the transition lines). Step 1 (3'): ask 'How was your weekend?' and let Hero talk without interrupting. Step 2 (4'): ask follow-up questions from the list. Step 3 (8'): Hero leads with questions about Christmas; keep your answers short (30–40 seconds) so he has to react, ask a follow-up and compare with Vietnam. Correct only tenses and missing 'be'.",
+     "student": "Use the opening and weekend → Christmas lines. Step 1: tell the story in 2–3 minutes. Step 2: answer each question with 3+ sentences. Step 3: ask Lorraine about Christmas; after each answer, react (1 phrase) + ask one follow-up + say how it is in Vietnam.",
      "lines": [
+      "Opening (B2): I had a really busy weekend, so I'd love to tell you about it first.",
+      "Opening (C1): I had quite an eventful weekend, actually. Do you mind if I start with that?",
+      "Weekend → Christmas (B2): Speaking of holidays, Christmas is coming soon. What's Christmas like in the Philippines?",
+      "Weekend → Christmas (C1): All this festive atmosphere made me curious. I've heard Filipinos start celebrating Christmas in September. Is that true?",
       "Lorraine: What's the difference between a lion dance and a dragon dance?",
       "Lorraine: How do the judges score the teams?",
       "Lorraine: Which team did your son like best, and why?",
@@ -128,6 +132,22 @@
       [
        "reindeer",
        "tuần lộc (số nhiều vẫn là reindeer)"
+      ],
+      [
+       "Speaking of… / By the way…",
+       "Nhân nói về… / Nhân tiện…"
+      ],
+      [
+       "Which raises an interesting question:…",
+       "Điều đó đặt ra một câu hỏi thú vị:…"
+      ],
+      [
+       "Enough about me. What about…?",
+       "Nói về tôi đủ rồi. Còn… thì sao?"
+      ],
+      [
+       "That's the big picture.",
+       "Đó là bức tranh tổng thể."
       ]
      ],
      "traps": [
@@ -240,7 +260,11 @@
      "lines": [
       "Transition (B2): Speaking of big events, let me change the topic to my work. Right now in Vietnam, there's a huge construction project that is seriously delayed, and it's actually connected to me. Can you guess what it is? It's Long Thanh International Airport.",
       "Transition (C1): That brings me to something closer to my work. At the moment, one of Vietnam's biggest construction projects is running seriously behind schedule, and I have a personal connection to it. Any guesses? It's Long Thanh International Airport, and there's quite a story behind it.",
-      "Short version: Now, let me tell you about a big project in Vietnam that is seriously delayed, and I'm part of the story."
+      "Short version: Now, let me tell you about a big project in Vietnam that is seriously delayed, and I'm part of the story.",
+      "Why → tender story (B2): So that's why we need Long Thanh. And this is where my story begins.",
+      "Why → tender story (C1): That's the big picture. Now let me tell you how I got personally involved.",
+      "Tender → delay (B2): So we lost. But what happened next is even more interesting.",
+      "Delay → investigation (B2): And the delay is not the only problem. There's also a big investigation."
      ],
      "facts": [
       "Why Vietnam needs Long Thanh: Tan Son Nhat, HCMC's only airport, sits inside the city (Tan Binh area, roughly 6–7 km from the centre) with no room to expand. It handled about 40 million passengers in 2024 against a design capacity of about 30 million before Terminal 3; T3 (20 million/yr, ≈US$470 million) opened in 4/2025, lifting capacity to about 50 million. Its two runways are only 365 m apart, so they cannot operate independently (max ≈44–48 movements an hour). Record peaks: over 1,000 flights and 170,000 passengers a day at Tet 2026; check-in queues of over an hour; the airport asked passengers to arrive 2 hours early. Roads around the airport are chronically jammed (Wikipedia; Dân trí 2/2026 & 6/2026).",
@@ -589,9 +613,13 @@
      "part": "New",
      "t": "Main conversation 2: airports and tourism, Vietnam vs the Philippines (HCMC vs Cebu) + new airports for APEC 2027",
      "aim": "Hero compares airports and tourist numbers in the two countries using comparatives and numbers, and asks Lorraine about airports in the Philippines. Then he gives a short update on the two airports being rushed for APEC 2027 (Phu Quoc and Gia Binh).",
-     "teacher": "Hero asks you about airports in the Philippines (how many, how big, Cebu). Answer briefly, then let him compare with Vietnam using the figures. Push him to use comparatives (bigger than, about three times as many as). Finally (3'), ask him about the airports Vietnam is building for APEC 2027.",
-     "student": "Ask 3 questions first, then compare: Tan Son Nhat vs NAIA, HCMC vs Cebu, tourist arrivals. Use: 'about three times as many as', 'slightly bigger than', 'whereas'. Last 3': APEC 2027 airports: Phu Quoc (new terminal, about US$840–870 million, 18 million passengers, due April 2027) and Gia Binh near Hanoi (about US$7.5 billion, private investor, VIP terminal early 2027). Use 'is due to', 'is racing to', 'on track / behind schedule'.",
+     "teacher": "Hero links from Long Thanh to your country with a transition line; let him lead. Hero asks you about airports in the Philippines (how many, how big, Cebu). Answer briefly, then let him compare with Vietnam using the figures. Push him to use comparatives (bigger than, about three times as many as). Finally (3'), ask him about the airports Vietnam is building for APEC 2027.",
+     "student": "Start with the Long Thanh → airports line. Ask 3 questions first, then compare: Tan Son Nhat vs NAIA, HCMC vs Cebu, tourist arrivals. Use: 'about three times as many as', 'slightly bigger than', 'whereas'. Last 3': APEC 2027 airports: Phu Quoc (new terminal, about US$840–870 million, 18 million passengers, due April 2027) and Gia Binh near Hanoi (about US$7.5 billion, private investor, VIP terminal early 2027). Use 'is due to', 'is racing to', 'on track / behind schedule'.",
      "lines": [
+      "Long Thanh → airports (B2): OK, enough about my story. I'm curious about your country. How many airports are there in the Philippines?",
+      "Long Thanh → airports (C1): But I've been talking about Vietnam for a while. I'd love to hear how things work on your side. How do airports in the Philippines compare?",
+      "Comparison → APEC (B2): By the way, Vietnam is building two more airports right now, for APEC next year.",
+      "Comparison → APEC (C1): And there's a deadline driving a lot of this: Vietnam hosts the APEC summit next November.",
       "Hero: How many airports are there in the Philippines? Which ones are the busiest?",
       "Hero: How big is Manila airport compared with Cebu airport?",
       "Hero: I heard there's a new airport being built near Manila. Do you know when it will open?",
@@ -739,9 +767,12 @@
      "part": "New",
      "t": "Explain to Lorraine: public vs private bidding, and why big public projects get delayed",
      "aim": "Hero explains how bidding works on state-funded projects (cost estimates based on state norms and unit prices, strict procedures) versus private / FDI projects, gives pros and cons of each, then links this to the Long Thanh delay. Facts from the news are reported as facts; his analysis is clearly labelled as opinion.",
-     "teacher": "Step 1 (4'): Hero explains the difference between public and private bidding. Step 2 (3'): ask him for the pros and cons of each. Step 3 (5'): ask why he thinks Long Thanh is delayed and push him to separate facts from opinions. Step 4 (3'): Hero asks you how public projects work in the Philippines.",
-     "student": "Use: 'On public projects, … whereas on private projects, …'. For the delay: first the reported facts ('According to the news, …'), then your opinion ('In my view, one reason could be …'). Finish by asking Lorraine about the Philippines.",
+     "teacher": "Hero links from the APEC airports to public vs private bidding himself. Step 1 (4'): Hero explains the difference between public and private bidding. Step 2 (3'): ask him for the pros and cons of each. Step 3 (5'): ask why he thinks Long Thanh is delayed and push him to separate facts from opinions. Step 4 (3'): Hero asks you how public projects work in the Philippines.",
+     "student": "Start with the APEC → public vs private line. Use: 'On public projects, … whereas on private projects, …'. For the delay: first the reported facts ('According to the news, …'), then your opinion ('In my view, one reason could be …'). Finish by asking Lorraine about the Philippines.",
      "lines": [
+      "APEC → public vs private (B2): Interestingly, these APEC projects are moving much faster than Long Thanh. I think it's because of how public projects work. Can I explain?",
+      "APEC → public vs private (C1): Which raises an interesting question: why do some public projects move so fast while others get stuck for years? I think it comes down to how they're procured.",
+      "Facts → opinion (B2): That's what the news says. Now, in my view, …",
       "Hero: How do public projects work in the Philippines? Do they always choose the lowest price?",
       "Hero: Do you think the government should be stricter or more flexible with big projects?"
      ],
@@ -909,9 +940,12 @@
      "part": "Wrap-up",
      "t": "Feedback on tonight's conversation",
      "aim": "Close the loop on what Hero actually said tonight: his top errors and better phrases from the two conversations.",
-     "teacher": "Type Hero's top three errors from tonight in the chat, plus three better or more natural phrases he could have used. He says each correct version twice. Then tell him roughly how much of the lesson he spoke.",
-     "student": "Repeat each correction twice. Copy the chat after the lesson and send it to Claude for the review and comparison.",
+     "teacher": "Hero asks for feedback himself to close the conversation. Type Hero's top three errors from tonight in the chat, plus three better or more natural phrases he could have used. He says each correct version twice. Then tell him roughly how much of the lesson he spoke.",
+     "student": "Ask for feedback with the wrap-up line. Repeat each correction twice. Copy the chat after the lesson and send it to Claude for the review and comparison.",
      "lines": [
+      "Wrap-up → feedback (B2): I think we're almost out of time. Could you tell me my top three mistakes tonight?",
+      "Wrap-up → feedback (C1): I've done most of the talking tonight, which was the plan. Before we finish, could you give me your top three corrections and a few better phrases?",
+      "Closing (B2): Thank you, that was really useful. See you on Friday!",
       "Homework: retell the year-end story in 2 minutes and record it.",
       "Homework: write 5 sentences about your Christmas or Tet plans."
      ],
@@ -962,7 +996,7 @@
      "vi": "Điểm ngữ pháp Preply ≥ 23 (đang 22)"
     }
    ],
-   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to focus on conversation, so I can speak as much as possible.\n\n1. Warm-up (12'): my weekend at the lion and dragon dance competition at the National Sports Games, then I'd like to ask you about Christmas and New Year in the Philippines.\n2. Long Thanh International Airport (14'): after the warm-up I'll tell you about a big construction project in Vietnam that is seriously delayed and is connected to me personally (you can try to guess!). Then: why Ho Chi Minh City needs a new airport (Tan Son Nhat is inside the city and overloaded), and Vietnam's biggest airport project, which has just been delayed to 2027. I'll tell you how my company's joint venture took part in the terminal tender in two rounds (we needed a truck to deliver our bid!), how long the contract was and how late it is now, why the roads and rail links are still not ready, how public tenders are evaluated in Vietnam, why we lost on just one technical point, and why I now think losing was a blessing in disguise.\n3. Airports and tourism (8'): I'd like to ask you about airports in the Philippines, especially Manila and Cebu, and compare them with Vietnam and Ho Chi Minh City. Then a quick update on the new airports Vietnam is racing to finish for APEC 2027 (Phu Quoc and Gia Binh near Hanoi).\n4. Public vs private projects (8'): how bidding for state projects in Vietnam is different from private projects, and why I think this is part of the reason for the delay. Please challenge my opinions!\n5. Feedback (8'): please note my mistakes during the conversation instead of stopping me, then type my top three errors and three better phrases in the chat at the end.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung"
+   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to focus on conversation, so I can speak as much as possible. I'd like it to flow like one natural conversation, so I'll try to link each topic to the next myself.\n\n1. Warm-up (12'): my weekend at the lion and dragon dance competition at the National Sports Games, then I'd like to ask you about Christmas and New Year in the Philippines.\n2. Long Thanh International Airport (14'): from there I'll move on to a big construction project in Vietnam that is seriously delayed and is connected to me personally (you can try to guess!). Then: why Ho Chi Minh City needs a new airport (Tan Son Nhat is inside the city and overloaded), and Vietnam's biggest airport project, which has just been delayed to 2027. I'll tell you how my company's joint venture took part in the terminal tender in two rounds (we needed a truck to deliver our bid!), how long the contract was and how late it is now, why the roads and rail links are still not ready, how public tenders are evaluated in Vietnam, why we lost on just one technical point, and why I now think losing was a blessing in disguise.\n3. Airports and tourism (8'): I'd like to ask you about airports in the Philippines, especially Manila and Cebu, and compare them with Vietnam and Ho Chi Minh City. Then a quick update on the new airports Vietnam is racing to finish for APEC 2027 (Phu Quoc and Gia Binh near Hanoi).\n4. Public vs private projects (8'): the APEC airports are moving much faster than Long Thanh, which leads to how bidding for state projects in Vietnam is different from private projects, and why I think this is part of the reason for the delay. Please challenge my opinions!\n5. Feedback (8'): please note my mistakes during the conversation instead of stopping me, then type my top three errors and three better phrases in the chat at the end.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung"
   }
  ]
 }
