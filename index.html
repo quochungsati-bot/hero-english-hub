@@ -691,7 +691,7 @@ function renderNews(){if(!$('#nwList'))return;const all=newsAll(),left=all.filte
   <div class="nwr"><span class="lbl" style="flex:0 0 64px">Khu vực</span>${chip('r','','Tất cả',!NWF.r)}${regs.map(r=>chip('r',r,nwReg(r),NWF.r===r)).join('')}</div>`;
  const q=NWF.q.trim().toLowerCase();
  const list=all.filter(n=>(!NWF.s||!nwIsDone(n))&&(!NWF.t||nwTopic(n)===NWF.t)&&(!NWF.r||n.region===NWF.r)&&(!q||[n.headline_en,n.summary_en,n.summary_vi,n.category,n.source_name].join(' ').toLowerCase().includes(q)));
- if(!list.length){$('#nwList').innerHTML=`<div class="card empty">${all.length?(NWF.s==='new'&&!NWF.t&&!NWF.r&&!q?'Đã học hết tin. Tin mới về mỗi sáng 06:47 (T2–T7), trưa 12:17 và tối 18:47.':'Không có tin khớp bộ lọc.'):'Chưa có tin. Vào Cài đặt → Kéo dữ liệu từ Sheet.'}</div>`;return}
+ if(!list.length){$('#nwList').innerHTML=`<div class="card empty">${all.length?(NWF.s==='new'&&!NWF.t&&!NWF.r&&!q?'Đã học hết tin. Tin mới về mỗi sáng 06:47 (T2–T7), trưa 12:47 và tối 18:47.':'Không có tin khớp bộ lọc.'):'Chưa có tin. Vào Cài đặt → Kéo dữ liệu từ Sheet.'}</div>`;return}
  const g=new Map();for(const n of list){const d=normDate(n.date)||'—';if(!g.has(d))g.set(d,[]);g.get(d).push(n)}
  $('#nwList').innerHTML=[...g].map(([d,ns])=>{const x=new Date(d);const lab=isNaN(x)?d:x.toLocaleDateString('vi-VN',{weekday:'long',day:'numeric',month:'numeric',year:'numeric'});return `<div class="nwday">${esc(d===todayISO()?'Hôm nay · '+lab:lab)} <span class="mute" style="font-weight:400">· ${ns.length} tin</span></div>${ns.map(nwCard).join('')}`}).join('')}
 $('#nwFil').onclick=e=>{const b=e.target.closest('[data-f]');if(b){NWF[b.dataset.g]=b.dataset.f;renderNews()}};
