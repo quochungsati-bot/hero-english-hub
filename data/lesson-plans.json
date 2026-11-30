@@ -239,7 +239,10 @@
      "student": "Step 1: total investment, phase 1, final capacity, hub ambition, delay. Step 2: round 1 (a truckload of documents, about [AMOUNT] just for printing; the only bidder, so the tender was cancelled), how public tenders are evaluated (technical envelope first, then financial, lowest price wins), round 2 (three consortia; you failed on one technical point: the baggage conveyor spec), and the 'blessing in disguise' ending. Say real figures live if you want.",
      "lines": [],
      "facts": [
-      "Total investment (approved 2015): about VND337 trillion, roughly US$16 billion at the time (about US$13 billion at today's rate). Phase 1: about VND109 trillion (≈US$4.7 billion), 25 million passengers and 1.2 million tonnes of cargo a year.",
+      "Total investment (approved 2015): VND337 trillion ≈ US$13 billion at today's rate (about US$16 billion at the 2015 rate). Phase 1: VND109 trillion ≈ US$4.2 billion today (≈US$4.7 billion when approved in 2020); 25 million passengers and 1.2 million tonnes of cargo a year.",
+      "Quick conversion for Lorraine (≈26,000 dong per US dollar): 1 billion dong ≈ US$38,000 · 100 billion ≈ US$3.8 million · 1 trillion ≈ US$38 million · 35 trillion (terminal package) ≈ US$1.35 billion.",
+      "Terminal package 5.10 timeline: 39-month contract, awarded in August 2023, so the original target was around the end of 2026. Now expected around June 2027: roughly 46 months in total, about 7 months behind schedule (estimate from the award date).",
+      "Transport links are still not ready: rail links to HCMC (Thu Thiem–Long Thanh light rail) are still at the study stage and are not expected for several years; Metro Line 1 extension and other bridges target 2029; widening of the HCMC–Long Thanh–Dau Giay expressway (≈US$570 million) is due around end-2026 / early 2027; parts of Ring Road 3, Ben Luc–Long Thanh and Bien Hoa–Vung Tau expressways have missed earlier targets. National Highway 51 carries about four times its design traffic (SGGP 3/2026, Tuoi Tre 7/2026, The Star 10/2026).",
       "Final capacity (around 2050): 100 million passengers and 5 million tonnes of cargo a year. Government goal (12/2025): make it a competitive international transit hub for Southeast Asia.",
       "About 80% of HCMC's international flights (routes over 1,000 km) are planned to move from Tan Son Nhat to Long Thanh. Vietnam Airlines' first planned international routes include Manila.",
       "Commercial opening was planned for 24/12/2026. On 25/11/2026 ACV said the terminal, cargo terminal, car park and management systems cannot be finished in 2026 (now expected around 6/2027). On 19/11, more than 30 foreign airlines also asked to move later.",
@@ -268,7 +271,7 @@
         "Why did you need a truck?",
         "Why do they want three bidders?"
        ],
-       "vn": "It was a huge bid. We spent about [AMOUNT] just on printing, and we had to deliver the documents by truck! But we were the only bidder, so the investor cancelled the tender. For a key national project, they normally want at least three bids so that they can compare."
+       "vn": "It was a huge bid. We spent about [AMOUNT in US dollars] just on printing, and we had to deliver the documents by truck! But we were the only bidder, so the investor cancelled the tender. For a key national project, they normally want at least three bids so that they can compare."
       },
       {
        "q": "How are public tenders evaluated in Vietnam?",
@@ -285,6 +288,14 @@
         "Do you think the specification was fair?"
        ],
        "vn": "There were three consortia: one led by a Turkish contractor, one Chinese and one Vietnamese. We failed on just one technical point: the baggage conveyor system. The specification was written for a British manufacturer, and we offered Siemens from Germany. It wasn't accepted as equivalent, so our financial envelope was never opened."
+      },
+      {
+       "q": "When will it be finished, and how will passengers get there?",
+       "follow": [
+        "How long does it take from the city centre?",
+        "Is there a train?"
+       ],
+       "vn": "The terminal contract was 39 months, so it should have finished at the end of this year. Now they expect around June 2027, so it's about seven months late. The bigger problem is access: the expressway is still being widened, some ring roads are behind schedule, and the rail link to the city hasn't even started. For now, the only way is by road."
       },
       {
        "q": "How did you feel when you lost?",
@@ -313,11 +324,11 @@
      "models": [
       {
        "lv": "B2",
-       "txt": "Long Thanh is Vietnam's biggest airport project, about 40 kilometres from Ho Chi Minh City. The total investment is around 337 trillion dong, about 13 to 16 billion US dollars. Phase 1 is for 25 million passengers a year, and in the end it will handle 100 million. The government wants it to become a transit hub for Southeast Asia. I have a funny story about it. In the first round of the terminal tender, our printing cost was about [AMOUNT], and we needed a truck to deliver all the documents! But we were the only bidder, so the tender was cancelled. For a key project, they want at least three bidders to compare. On public projects, they open the technical envelope first. You must pass everything: the budget, the programme, your capacity and the list of materials. Then they open the financial envelopes, and the lowest price wins. In the second round, there were three consortia. We failed on just one technical point: the baggage conveyor. The specification was written for a British manufacturer, and we offered Siemens from Germany. The Turkish-led consortium won. Now 31 people have been charged, so losing was a blessing in disguise."
+       "txt": "Long Thanh is Vietnam's biggest airport project, about 40 kilometres from Ho Chi Minh City. The total investment is around 13 billion US dollars, that's 337 trillion dong. Phase 1 is for 25 million passengers a year, and in the end it will handle 100 million. The government wants it to become a transit hub for Southeast Asia. I have a funny story about it. In the first round of the terminal tender, we spent about [AMOUNT in US dollars] just on printing, and we needed a truck to deliver all the documents! But we were the only bidder, so the tender was cancelled. For a key project, they want at least three bidders to compare. On public projects, they open the technical envelope first. You must pass everything: the budget, the programme, your capacity and the list of materials. Then they open the financial envelopes, and the lowest price wins. In the second round, there were three consortia. We failed on just one technical point: the baggage conveyor. The specification was written for a British manufacturer, and we offered Siemens from Germany. The Turkish-led consortium won. The contract was 39 months, so it should finish at the end of this year, but now they expect June 2027, about seven months late. And there's another problem: the roads and the railway to the airport aren't ready yet. Now 31 people have been charged, so losing was a blessing in disguise."
       },
       {
        "lv": "C1",
-       "txt": "Long Thanh is Vietnam's flagship infrastructure project: a roughly 13-to-16-billion-dollar airport designed, in its final phase, for 100 million passengers a year, with the ambition of becoming a regional transit hub. I have a rather personal connection to it. In the first round of the terminal tender, we spent about [AMOUNT] just on printing, and it took a truck to deliver our bid. But we were the sole bidder, and since a key project like this needs genuine competition, the tender was cancelled and re-run. The evaluation is a two-envelope process: the technical proposals are assessed on a pass/fail basis first, and only then are the financial envelopes opened, with the lowest compliant price winning. In the second round, we were knocked out on a single technical criterion: the baggage handling conveyor. The specification was effectively written around a British manufacturer, and our Siemens solution, although German and arguably just as good, wasn't accepted as equivalent. With 31 people now facing charges, losing that tender looks very much like a blessing in disguise."
+       "txt": "Long Thanh is Vietnam's flagship infrastructure project: a roughly 13-to-16-billion-dollar airport designed, in its final phase, for 100 million passengers a year, with the ambition of becoming a regional transit hub. I have a rather personal connection to it. In the first round of the terminal tender, we spent about [AMOUNT in US dollars] just on printing, and it took a truck to deliver our bid. But we were the sole bidder, and since a key project like this needs genuine competition, the tender was cancelled and re-run. The evaluation is a two-envelope process: the technical proposals are assessed on a pass/fail basis first, and only then are the financial envelopes opened, with the lowest compliant price winning. In the second round, we were knocked out on a single technical criterion: the baggage handling conveyor. The specification was effectively written around a British manufacturer, and our Siemens solution, although German and arguably just as good, wasn't accepted as equivalent. The winning contract allowed 39 months, yet the terminal is now running roughly seven months behind, and the access roads and rail links are nowhere near ready, so even a finished terminal would struggle to move passengers. With 31 people now facing charges, losing that tender looks very much like a blessing in disguise."
       }
      ],
      "vocab": [
@@ -436,6 +447,30 @@
       [
        "be knocked out on a single criterion",
        "bị loại vì đúng một tiêu chí"
+      ],
+      [
+       "access roads / transport links",
+       "đường kết nối"
+      ],
+      [
+       "light rail / metro line",
+       "đường sắt nhẹ / tuyến metro"
+      ],
+      [
+       "widen an expressway",
+       "mở rộng cao tốc"
+      ],
+      [
+       "seven months behind schedule",
+       "chậm 7 tháng so với tiến độ"
+      ],
+      [
+       "a 39-month contract",
+       "hợp đồng 39 tháng"
+      ],
+      [
+       "around US$38,000",
+       "khoảng 38.000 USD (≈1 tỷ đồng)"
       ]
      ],
      "traps": [
@@ -483,6 +518,16 @@
        "The spec is write for British brand.",
        "The specification was written for a British manufacturer.",
        "Bị động quá khứ: was written; mạo từ a."
+      ],
+      [
+       "The road connect to airport still not have.",
+       "The roads to the airport still aren't finished. / There are still no proper transport links to the airport.",
+       "Thiếu be + bị động; dùng there are no… cho 'chưa có'."
+      ],
+      [
+       "1 billion dong is 38 thousands dollars.",
+       "1 billion dong is about 38,000 US dollars.",
+       "thousand không thêm -s sau con số."
       ]
      ]
     },
@@ -815,7 +860,7 @@
      "vi": "Điểm ngữ pháp Preply ≥ 23 (đang 22)"
     }
    ],
-   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to focus on conversation, so I can speak as much as possible.\n\n1. Warm-up (14'): my weekend at the lion and dragon dance competition at the National Sports Games, then I'd like to ask you about Christmas and New Year in the Philippines.\n2. Long Thanh International Airport (13'): Vietnam's biggest airport project, which has just been delayed to 2027. I'll tell you how my company's joint venture took part in the terminal tender in two rounds (we needed a truck to deliver our bid!), how public tenders are evaluated in Vietnam, why we lost on just one technical point, and why I now think losing was a blessing in disguise.\n3. Airports and tourism (7'): I'd like to ask you about airports in the Philippines, especially Manila and Cebu, and compare them with Vietnam and Ho Chi Minh City.\n4. Public vs private projects (8'): how bidding for state projects in Vietnam is different from private projects, and why I think this is part of the reason for the delay. Please challenge my opinions!\n5. Feedback (8'): please note my mistakes during the conversation instead of stopping me, then type my top three errors and three better phrases in the chat at the end.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung"
+   "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to focus on conversation, so I can speak as much as possible.\n\n1. Warm-up (14'): my weekend at the lion and dragon dance competition at the National Sports Games, then I'd like to ask you about Christmas and New Year in the Philippines.\n2. Long Thanh International Airport (13'): Vietnam's biggest airport project, which has just been delayed to 2027. I'll tell you how my company's joint venture took part in the terminal tender in two rounds (we needed a truck to deliver our bid!), how long the contract was and how late it is now, why the roads and rail links are still not ready,, how public tenders are evaluated in Vietnam, why we lost on just one technical point, and why I now think losing was a blessing in disguise.\n3. Airports and tourism (7'): I'd like to ask you about airports in the Philippines, especially Manila and Cebu, and compare them with Vietnam and Ho Chi Minh City.\n4. Public vs private projects (8'): how bidding for state projects in Vietnam is different from private projects, and why I think this is part of the reason for the delay. Please challenge my opinions!\n5. Feedback (8'): please note my mistakes during the conversation instead of stopping me, then type my top three errors and three better phrases in the chat at the end.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung"
   }
  ]
 }
