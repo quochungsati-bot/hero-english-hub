@@ -131,6 +131,13 @@ pre{white-space:pre-wrap;background:var(--soft);padding:16px;border-radius:12px;
 .score span{font-size:12px;color:var(--mute)}
 .ver{border-left:3px solid var(--teal);padding:6px 12px;margin:8px 0;background:var(--soft);border-radius:0 8px 8px 0}
 .ver.c1{border-color:var(--amber)}
+.nw{margin-bottom:14px}.nw.done{opacity:.72}.nw h3{margin:10px 0 6px;font-size:18px;line-height:1.35}.nw .sum{margin:0 0 10px}
+.nw .vi{background:var(--soft);border-radius:8px;padding:10px 12px;margin:8px 0}.nw .vi p{margin:0 0 6px}.nw .vi p:last-child{margin:0}
+.nw .sec{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}.nw .vc{display:flex;flex-wrap:wrap;gap:8px}
+.nw .vw{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:10px;padding:6px 8px;background:var(--panel)}
+.nw .vw button.t{background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer}.nw .vw small{display:block;color:var(--mute);font-size:12px}
+.nw .tk{font-size:16px;font-style:italic;margin:4px 0 8px}.nw textarea{min-height:70px}.tag.pri{background:var(--amberbg);color:var(--amber)}
+.nwday{margin:18px 0 8px;font-weight:700}
 .empty{padding:28px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:12px}
 .bottom{display:none}
 .profile{display:flex;gap:18px;align-items:center;flex-wrap:wrap;border-left:4px solid var(--teal)}
@@ -288,6 +295,13 @@ mark.err{background:var(--redbg);color:inherit;border-bottom:2px solid var(--red
  </div>
 </section>
 
+<!-- NEWS -->
+<section class="view" id="v-news">
+ <div class="row sp"><div><h1>Bản tin AI & Xây dựng</h1><p class="mute">Mỗi sáng 3–7 tin AI trong xây dựng (Việt Nam, Singapore, Nhật, Hàn, Trung Quốc, vùng Vịnh, Âu–Mỹ). Đọc tin tiếng Anh → 3 từ khoá → 1 câu small talk → 1 câu hỏi luyện nói/viết.</p></div><b id="nwProg"></b></div>
+ <div class="row" id="nwFil" style="margin:12px 0"></div>
+ <div id="nwList"></div>
+</section>
+
 <!-- TODAY -->
 <section class="view" id="v-today">
  <h1>Hôm nay học gì</h1><p class="mute" id="tdIntro">Lịch học chi tiết theo kế hoạch 12 tháng: tiếng Anh và PMI, có giờ cụ thể từng buổi.</p>
@@ -420,7 +434,7 @@ const fmtD=d=>{if(!d)return'';const m=String(d).match(/^(\d{4})-(\d{2})-(\d{2})/
 const daysTo=d=>Math.round((new Date(d)-new Date(todayISO()))/864e5);
 
 /* ================= data ================= */
-const T={pl:'01_Preply_Log',mb:'02_Mistake_Bank',wa:'03_Work_Agenda',kb:'04_Knowledge_Base',db:'05_Daily_Briefing',ll:'06_Lesson_Library'};
+const T={pl:'01_Preply_Log',mb:'02_Mistake_Bank',wa:'03_Work_Agenda',kb:'04_Knowledge_Base',db:'05_Daily_Briefing',ll:'06_Lesson_Library',an:'07_AI_News'};
 const SEED={
 pl:[],
 mb:[{id:'MB001',date:'2026-11-17',wrong_sentence:'We will discuss about the scope tomorrow.',correct_b2:'We will discuss the scope tomorrow.',error_type:'Grammar',context:'Pre-tender meeting',status:'Learning'},{id:'MB002',date:'2026-11-20',wrong_sentence:'Our company has many experience in data center.',correct_b2:'Our company has extensive experience in data centre projects.',error_type:'Vocabulary',context:'Tender interview',status:'Learning'},{id:'MB003',date:'2026-11-20',wrong_sentence:'The price is depend on the soil condition.',correct_b2:'The price depends on the ground conditions.',error_type:'Grammar',context:'Contract negotiation',status:'Learning'},{id:'MB004',date:'2026-11-24',wrong_sentence:'I agree with you but we cannot accept.',correct_b2:"I see your point; however, we're unable to accept that clause as drafted.",error_type:'Tone',context:'LD clause negotiation',status:'Learning'},{id:'MB005',date:'2026-11-24',wrong_sentence:'Please send us the drawing soonest.',correct_b2:'Could you please share the latest drawings by Friday?',error_type:'Tone',context:'RFI email',status:'Mastered'}],
@@ -431,7 +445,7 @@ let D=store.get('be_data',null)||JSON.parse(JSON.stringify(SEED));
 let C=Object.assign({url:'',token:'',theme:'',lockMin:10,pinHash:'',pinSalt:'',pinSkipped:false,ai:false,learner:'Hùng',teacher:'Lorraine',preply:'https://preply.com/edu/english/classroom-v2/10523965'},store.get('be_cfg',{}));
 if(C.sched&&JSON.stringify(C.sched.days)==='[3,5]'&&!C.schedFix){C.sched.days=[1,5];C.schedFix=1;store.set('be_cfg',C)}
 {const old=store.get('exec_bid_cfg_v1',null);if(old&&!store.get('be_cfg',null)){C.url=old.url||'';C.token=old.token||'';if(old.pinHash){C.pinHash=old.pinHash;C.pinSalt=''}if(old.dark)C.theme='dark';store.set('be_cfg',C)}}
-let COURSE=[],LIB=[],LIBO='',LIBT='sum',LIBQ='';if(!Array.isArray(D.ll))D.ll=[];
+let COURSE=[],LIB=[],LIBO='',LIBT='sum',LIBQ='';if(!Array.isArray(D.ll))D.ll=[];if(!Array.isArray(D.an))D.an=[];
 let Q=store.get('be_queue',[]);
 let P=store.get('be_prog',{days:[],lessons:{}});
 {const od=store.get('exec_bid_days_v1',[]);if(Array.isArray(od)&&od.length){P.days=[...new Set([...P.days,...od])].sort().slice(-200);store.set('be_prog',P)}}
@@ -583,19 +597,19 @@ function active(){const d=todayISO();if(!P.days.includes(d)){P.days.push(d);P.da
 function streak(){let n=0,d=new Date(todayISO());if(!P.days.includes(todayISO()))d.setDate(d.getDate()-1);while(P.days.includes(d.toISOString().slice(0,10))){n++;d.setDate(d.getDate()-1)}return n}
 
 /* ================= nav ================= */
-const ICON={today:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M8 14h3v3H8z"/>',home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',roadmap:'<path d="M4 20V5l5 2 6-3 5 2v15l-5-2-6 3z"/><path d="M9 7v13M15 4v13"/>',lab:'<path d="M4 5h16v10H8l-4 4z"/>',studio:'<path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',hub:'<rect x="3" y="5" width="12" height="15" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v13"/>',preply:'<path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/>',config:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>'};
-const NAV=[['home','Trang chủ'],['today','Lịch học'],['roadmap','Lộ trình'],['lab','Mô phỏng'],['studio','4 Kỹ năng'],['hub','Tri thức'],['preply','Preply'],['config','Cài đặt']];
+const ICON={news:'<path d="M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v10a2 2 0 0 1-2 2"/><path d="M7 9h7M7 13h7M7 17h4"/>',today:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M8 14h3v3H8z"/>',home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',roadmap:'<path d="M4 20V5l5 2 6-3 5 2v15l-5-2-6 3z"/><path d="M9 7v13M15 4v13"/>',lab:'<path d="M4 5h16v10H8l-4 4z"/>',studio:'<path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',hub:'<rect x="3" y="5" width="12" height="15" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v13"/>',preply:'<path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/>',config:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>'};
+const NAV=[['home','Trang chủ'],['news','Bản tin'],['today','Lịch học'],['roadmap','Lộ trình'],['lab','Mô phỏng'],['studio','4 Kỹ năng'],['hub','Tri thức'],['preply','Preply'],['config','Cài đặt']];
 const navA=([k,l])=>`<a href="#${k}" data-v="${k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg><span>${l}</span></a>`;
 $('#side').innerHTML=`<div class="brand">Hero English Hub<small id="brandSub">Executive · GC · FDI</small></div>${NAV.map(navA).join('')}<div class="sync" id="syncS"><i class="dot"></i><span>Dữ liệu trên máy</span></div>`;
 $('#bottom').innerHTML=NAV.map(navA).join('');
-function route(){const v=(location.hash||'#home').slice(1);const k=NAV.some(n=>n[0]===v)?v:'home';$$('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+k));$$('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===k));window.scrollTo(0,0);if(k==='today'&&typeof renderToday==='function'){SELD='';CALM='';renderToday()}if('speechSynthesis' in window)speechSynthesis.cancel();if(typeof TP!=='undefined'){TP.run++;TP.on=false}if(typeof AUD!=='undefined')AUD.pause()}
+function route(){const v=(location.hash||'#home').slice(1);const k=NAV.some(n=>n[0]===v)?v:'home';$$('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+k));$$('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===k));window.scrollTo(0,0);if(k==='today'&&typeof renderToday==='function'){SELD='';CALM='';renderToday()}if(k==='news'&&typeof renderNews==='function')renderNews();if('speechSynthesis' in window)speechSynthesis.cancel();if(typeof TP!=='undefined'){TP.run++;TP.on=false}if(typeof AUD!=='undefined')AUD.pause()}
 window.addEventListener('hashchange',route);
 function applyTheme(){if(C.theme)document.documentElement.dataset.theme=C.theme;else delete document.documentElement.dataset.theme}
 
 /* ================= HOME ================= */
 function renderStreak(){$('#streakN').textContent=streak();const out=[];for(let i=6;i>=0;i--){const d=new Date(todayISO());d.setDate(d.getDate()-i);const iso=d.toISOString().slice(0,10);out.push(`<i class="${P.days.includes(iso)?'on':''}" title="${iso}">${'CN T2 T3 T4 T5 T6 T7'.split(' ')[d.getDay()]}</i>`)}$('#days').innerHTML=out.join('')}
 let talkIdx=0;
-function briefings(){return [...D.db].sort((a,b)=>String(b.date).localeCompare(String(a.date)))}
+function briefings(){const l=[...D.db].sort((a,b)=>String(b.date).localeCompare(String(a.date)));const pn=P.newsPin&&newsAll().find(n=>n.id===P.newsPin&&n.quick_talk_en);if(pn)l.unshift({id:pn.id,_news:1,category:'AI & Xây dựng · '+nwReg(pn.region),date:normDate(pn.date),en_quick_talk:pn.quick_talk_en,vi_summary:pn.summary_vi||'',status:nwIsDone(pn)?'Done':'Pending'});return l}
 function renderHome(){{const n=C.learner||'Hùng';$('#pfName').textContent=n;$('#pfAv').textContent=n.trim().charAt(0).toUpperCase();$('#pfTeacher').textContent=C.teacher||'—';const lv=curLevel();$('#brandSub').textContent=n+' · '+(lv?lv.cefr:'B1')+' → B2';$('#pfLv').textContent=lv?lv.cefr:'B1';$('#pfLv').title=lv?`Preply ước tính ${fmtD(lv.date)}`:'';const nx=nextLessons(1)[0];$('#pfNext').textContent=nx?`${whenTxt(nx.date)} · ${nx.time}`:'Chưa có lịch';updJoin()}
  const h=new Date().getHours();$('#hello').textContent=(h<11?'Chào buổi sáng':h<18?'Chào buổi chiều':'Chào buổi tối')+(C.learner?', '+C.learner:'');
  $('#today').textContent=new Date().toLocaleDateString('vi-VN',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+' · 10–15 phút small talk hôm nay';
@@ -608,7 +622,7 @@ function renderHome(){{const n=C.learner||'Hùng';$('#pfName').textContent=n;$('
  if(b){
   $('#tPlay').onclick=()=>{say(b.en_quick_talk,.9);active()};
   $('#tNext').onclick=()=>{talkIdx++;renderHome()};
-  $('#tDone').onclick=()=>{updRow('db',b.id,{status:'Done'});active();renderHome()};
+  $('#tDone').onclick=()=>{if(b._news)nwSet(b.id,b.status!=='Done');else updRow('db',b.id,{status:'Done'});active();renderHome()};
   $('#tShadow').onclick=()=>shadow(b.en_quick_talk);
   let rec=null;$('#tRec').onclick=async e=>{if(!rec){rec=await recorder();if(rec){e.target.textContent='Dừng ghi';say(b.en_quick_talk,.9)}}else{const url=await rec.stop();rec=null;e.target.textContent='Ghi âm & so sánh';$('#tOut').innerHTML=`<div class="row"><span class="lbl">Giọng anh:</span><audio controls src="${url}"></audio><button class="btn sm" id="tAgain">Nghe lại mẫu</button></div>`;$('#tAgain').onclick=()=>say(b.en_quick_talk,.9);active()}};
  }
@@ -622,6 +636,7 @@ function renderHome(){{const n=C.learner||'Hùng';$('#pfName').textContent=n;$('
  {const lr=libDue();if(lr)todo.push([`Ôn ${lr.title.split(' · ')[0]}: bài tập ngữ pháp (${libStat(lr).ok}/${libStat(lr).n} đúng)`,'#preply','lib'])}
  const nl=nextLesson();if(nl)todo.push([`Bài lộ trình: ${nl.t}`,'#roadmap']);
  {const pt=planToday();if(pt&&pt.all.length)todo.unshift([pt.left.length?`Hôm nay học gì: còn ${pt.left.length}/${pt.all.length} khối (${pt.left.reduce((a,b)=>a+b.min,0)} phút)`:'Kế hoạch 12 tháng: đã xong các khối hôm nay ✓','#today'])}
+ {const nl=newsAll().filter(n=>!nwIsDone(n)).length;if(nl)todo.splice(1,0,[`Đọc tin AI & Xây dựng bằng tiếng Anh (${nl} tin chưa học)`,'#news'])}
  todo.push(['Lật 5 thẻ thuật ngữ','#hub']);
  $('#todo').innerHTML=todo.map(t=>`<a href="${t[1]}"${t[2]?` data-prt="${t[2]}"`:''} class="lesson" style="text-decoration:none;color:inherit"><span>${esc(t[0])}</span><span class="mute">→</span></a>`).join('');
  const ag=[...D.wa].filter(w=>w.status!=='Done'||daysTo(w.target_date)>=0).sort((a,b)=>String(a.target_date).localeCompare(String(b.target_date)));
@@ -633,6 +648,63 @@ $('#agendaMini').onclick=e=>{const b=e.target.closest('[data-wdone]');if(!b)retu
 $('#fWA').onsubmit=e=>{e.preventDefault();addRow('wa',{id:uid('W'),target_date:$('#wD').value,scenario:$('#wN').value.trim(),stage:$('#wS').value,key_goal:$('#wG').value.trim(),status:'Pending'});e.target.reset();renderHome();renderPreply();toast('Đã thêm tình huống')};
 $('#fBrief').onsubmit=e=>{e.preventDefault();addRow('db',{id:uid('DB'),date:todayISO(),category:$('#bCat').value,vi_summary:$('#bVi').value.trim(),en_quick_talk:$('#bEn').value.trim(),status:'Pending'});e.target.reset();talkIdx=0;renderHome();toast('Đã lưu bản tin')};
 $('#bAI').onclick=async()=>{const vi=$('#bVi').value.trim();if(!vi)return toast('Nhập tóm tắt tiếng Việt trước');const t=await ai(COACH,[{role:'user',content:`Turn this Vietnamese news summary into a natural 2-sentence small-talk opener (B2, friendly, for the start of a meeting with an FDI client). Return only the English text.\n\n${vi}`}],300).catch(e=>toast(e.message));if(t==null)return needAI();$('#bEn').value=t.trim()};
+
+/* ================= NEWS: Bản tin AI & Xây dựng ================= */
+/* Nguồn: tab 07_AI_News (lịch tự động mỗi sáng chỉ thêm dòng, status New → Done) gộp với data/ai-news.json (dự phòng offline, đã công khai).
+   Cùng id thì ưu tiên Sheet. Tin chỉ có trong file thì trạng thái "đã học" lưu trên máy (P.newsDone), không gửi update_status để tránh kẹt hàng đợi. */
+let NWB=[],NWF='all';const NWAns=store.get('be_news_ans',{});
+const NW_REG={Vietnam:'Việt Nam',Singapore:'Singapore',Japan:'Nhật Bản',Korea:'Hàn Quốc',China:'Trung Quốc',GCC:'Vùng Vịnh',Global:'Toàn cầu',US:'Mỹ',Europe:'Châu Âu'};
+const nwReg=r=>NW_REG[r]||r||'Khác';
+function newsAll(){const m=new Map();for(const n of NWB)if(n&&n.id)m.set(n.id,{...n,_src:'file'});for(const n of D.an||[])if(n&&n.id)m.set(n.id,{...n,_src:'sheet'});
+ return [...m.values()].filter(n=>n.headline_en).sort((a,b)=>String(normDate(b.date)).localeCompare(String(normDate(a.date)))||String(a.id).localeCompare(String(b.id)))}
+function nwIsDone(n){return n._src==='sheet'?String(n.status).trim()==='Done':!!(P.newsDone&&P.newsDone[n.id])}
+function nwSet(id,done){const n=newsAll().find(x=>x.id===id);if(!n)return;
+ if(n._src==='sheet')updRow('an',id,{status:done?'Done':'New'});else{P.newsDone=P.newsDone||{};if(done)P.newsDone[id]=1;else delete P.newsDone[id];saveP()}
+ if(done)active();renderNews();renderHome()}
+function nwVocab(v){return String(v||'').split(';').map(x=>x.split('|').map(y=>y.trim())).filter(x=>x[0]).slice(0,5).map(([term,ipa,vi])=>({term,ipa:ipa||'',vi:vi||''}))}
+const nwUrl=u=>/^https?:\/\/[^\s"'<>]+$/i.test(String(u||'').trim())?String(u).trim():'';
+const nwSentence=(n,term)=>{const t=term.toLowerCase();return [n.summary_en,n.quick_talk_en,n.headline_en].flatMap(x=>String(x||'').match(/[^.!?]+[.!?]*/g)||[]).find(s=>s.toLowerCase().includes(t))?.trim()||n.quick_talk_en||''};
+const nwKB=term=>D.kb.some(k=>String(k.term_or_phrase||'').trim().toLowerCase()===term.toLowerCase());
+function nwCard(n){const done=nwIsDone(n),voc=nwVocab(n.vocab),url=nwUrl(n.source_url),id=esc(n.id),pin=P.newsPin===n.id;
+ return `<article class="card nw${done?' done':''}" data-nw="${id}">
+ <div class="row" style="gap:6px"><span class="tag t">${esc(nwReg(n.region))}</span>${n.category?`<span class="tag">${esc(n.category)}</span>`:''}${n.priority?`<span class="tag${/Hành động/i.test(n.priority)?' pri':''}">${esc(n.priority)}</span>`:''}${done?'<span class="tag done">Đã học ✓</span>':''}</div>
+ <h3 lang="en">${esc(n.headline_en)}</h3><p class="sum" lang="en">${esc(n.summary_en)}</p>
+ <div class="row"><button class="btn pri sm" data-a="say">Nghe tin</button><button class="btn sm" data-a="vi">Xem tiếng Việt</button>${url?`<a class="btn ghost sm" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Nguồn: ${esc(n.source_name||'link')} ↗</a>`:n.source_name?`<span class="mute">Nguồn: ${esc(n.source_name)}</span>`:''}</div>
+ <div class="vi" hidden>${n.summary_vi?`<p>${esc(n.summary_vi)}</p>`:''}${n.implication_vi?`<p><b>Hàm ý cho Phòng Đấu thầu:</b> ${esc(n.implication_vi)}</p>`:''}</div>
+ ${voc.length?`<div class="sec"><div class="lbl" style="margin-bottom:6px">3 từ khoá · chạm để nghe</div><div class="vc">${voc.map((v,i)=>`<div class="vw"><button class="t" data-a="w" data-i="${i}" lang="en"><b>${esc(v.term)}</b> <small>${esc(v.ipa)}${v.ipa&&v.vi?' · ':''}${esc(v.vi)}</small></button><button class="btn ghost sm" data-a="kb" data-i="${i}" style="min-height:28px;padding:0 8px" ${nwKB(v.term)?'disabled>Đã có thẻ ✓':'title="Thêm vào thẻ Tri thức">+ Thẻ'}</button></div>`).join('')}</div></div>`:''}
+ ${n.quick_talk_en?`<div class="sec"><div class="lbl">Small talk</div><div class="tk" lang="en">“${esc(n.quick_talk_en)}”</div><div class="row"><button class="btn sm" data-a="talk">Nghe</button><button class="btn sm" data-a="pin">${pin?'Đang ở Trang chủ ✓':'Đưa lên Trang chủ'}</button></div></div>`:''}
+ ${n.question_en?`<div class="sec"><div class="lbl">Câu hỏi luyện nói / viết</div><p style="margin:4px 0 8px;font-weight:600" lang="en">${esc(n.question_en)}</p>
+  <textarea data-a="ans" placeholder="Trả lời bằng tiếng Anh, 2–4 câu (gõ hoặc bấm Nói)…" lang="en">${esc(NWAns[n.id]||'')}</textarea>
+  <div class="row" style="margin-top:8px"><button class="btn sm" data-a="q">Nghe câu hỏi</button><button class="btn sm" data-a="mic">Nói</button><button class="btn sm" data-a="fb">AI nhận xét B2/C1</button></div><div class="nwfb" style="margin-top:8px"></div></div>`:''}
+ <div class="sec row sp"><span class="mute">${esc(fmtD(normDate(n.date)))} · ${id}</span><button class="btn sm${done?'':' pri'}" data-a="done">${done?'Bỏ đánh dấu':'Đánh dấu đã học'}</button></div></article>`}
+function renderNews(){if(!$('#nwList'))return;const all=newsAll(),left=all.filter(n=>!nwIsDone(n));
+ $('#nwProg').textContent=all.length?`${all.length-left.length}/${all.length} đã học`:'';
+ const RO=Object.keys(NW_REG),regs=[...new Set(all.map(n=>n.region).filter(Boolean))].sort((x,y)=>(RO.indexOf(x)+1||99)-(RO.indexOf(y)+1||99));if(NWF.startsWith('r:')&&!regs.includes(NWF.slice(2)))NWF='all';
+ $('#nwFil').innerHTML=[['all','Tất cả'],['new',`Chưa học (${left.length})`],...regs.map(r=>['r:'+r,nwReg(r)])].map(([k,l])=>`<button class="chip${NWF===k?' on':''}" data-f="${esc(k)}">${esc(l)}</button>`).join('');
+ const list=all.filter(n=>NWF==='all'||(NWF==='new'?!nwIsDone(n):n.region===NWF.slice(2)));
+ if(!list.length){$('#nwList').innerHTML=`<div class="card empty">${all.length?(NWF==='new'?'Đã học hết tin. Tin mới về lúc 06:47 sáng T2–T7.':'Không có tin cho khu vực này.'):'Chưa có tin. Vào Cài đặt → Kéo dữ liệu từ Sheet.'}</div>`;return}
+ const g=new Map();for(const n of list){const d=normDate(n.date)||'—';if(!g.has(d))g.set(d,[]);g.get(d).push(n)}
+ $('#nwList').innerHTML=[...g].map(([d,ns])=>{const x=new Date(d);const lab=isNaN(x)?d:x.toLocaleDateString('vi-VN',{weekday:'long',day:'numeric',month:'numeric',year:'numeric'});return `<div class="nwday">${esc(d===todayISO()?'Hôm nay · '+lab:lab)} <span class="mute" style="font-weight:400">· ${ns.length} tin</span></div>${ns.map(nwCard).join('')}`}).join('')}
+$('#nwFil').onclick=e=>{const b=e.target.closest('[data-f]');if(b){NWF=b.dataset.f;renderNews()}};
+let nwRec=null;
+$('#nwList').addEventListener('input',e=>{const ta=e.target.closest('textarea[data-a="ans"]');if(!ta)return;const id=ta.closest('[data-nw]').dataset.nw;NWAns[id]=ta.value.slice(0,3000);if(!ta.value)delete NWAns[id];store.set('be_news_ans',NWAns)});
+$('#nwList').onclick=async e=>{const b=e.target.closest('[data-a]');if(!b||b.tagName==='TEXTAREA')return;const card=b.closest('[data-nw]');const n=newsAll().find(x=>x.id===card.dataset.nw);if(!n)return;const a=b.dataset.a,voc=nwVocab(n.vocab);
+ if(a==='say'){say(n.headline_en+'. '+n.summary_en,.9);active()}
+ else if(a==='vi'){const v=card.querySelector('.vi');v.hidden=!v.hidden;b.textContent=v.hidden?'Xem tiếng Việt':'Ẩn tiếng Việt'}
+ else if(a==='w'){const v=voc[+b.dataset.i];if(v)say(v.term,.8)}
+ else if(a==='kb'){const v=voc[+b.dataset.i];if(!v||nwKB(v.term))return;addRow('kb',{id:uid('KB'),term_or_phrase:v.term,category:'AI News',b2_explanation:[v.vi,v.ipa].filter(Boolean).join(' · '),sample_sentence:nwSentence(n,v.term),status:'Learning'});b.disabled=true;b.textContent='Đã có thẻ ✓';renderHub();toast('Đã thêm vào thẻ Tri thức')}
+ else if(a==='talk'){say(n.quick_talk_en,.9);active()}
+ else if(a==='pin'){P.newsPin=P.newsPin===n.id?'':n.id;saveP();talkIdx=0;renderNews();renderHome();if(P.newsPin)toast('Đã đưa câu small talk lên Trang chủ')}
+ else if(a==='q')say(n.question_en,.9);
+ else if(a==='mic'){const ta=card.querySelector('textarea');if(nwRec){nwRec.stop();nwRec=null;b.textContent='Nói';return}const base=ta.value;nwRec=listen(t=>{ta.value=(base+' '+t).trim();ta.dispatchEvent(new Event('input',{bubbles:true}))},()=>{b.textContent='Nói';nwRec=null});if(nwRec)b.textContent='Dừng'}
+ else if(a==='fb'){const box=card.querySelector('.nwfb');let t=card.querySelector('textarea').value.trim();if(!t)return toast('Viết hoặc nói câu trả lời trước');if(!C.ai)return needAI();t=await nda(t);if(t==null)return;box.className='nwfb mute';box.textContent='AI đang nhận xét…';b.disabled=true;
+  try{const r=parseJSON(await ai(COACH,[{role:'user',content:`News headline: ${n.headline_en}\nSummary: ${n.summary_en}\nQuestion: ${n.question_en}\n\nMy answer: ${t}\n\nCheck my answer first for my usual errors (plurals and quantifiers, past simple, articles with time words, word forms, can + bare infinitive, Despite/Even though with "but", missing "to be"). Return JSON only: {"errors":[{"wrong":"exact phrase from my answer","fix":"corrected phrase","why_vi":"one line in Vietnamese"}],"b2":"my answer rewritten clearly at B2","c1":"sharp C1 executive version","tip_vi":"one short next-step tip in Vietnamese"}`}],900));
+   if(!r)throw new Error('AI trả về sai định dạng');const er=Array.isArray(r.errors)?r.errors.filter(x=>x&&x.wrong):[];box.className='nwfb';
+   box.innerHTML=`<div class="ver"><b>B2 · Rõ ràng</b><br><span lang="en">${esc(r.b2)}</span></div><div class="ver c1"><b>C1 · Sắc bén</b><br><span lang="en">${esc(r.c1)}</span></div>${er.length?er.map((x,i)=>`<div class="mute">✗ ${esc(x.wrong)} → <b>${esc(x.fix)}</b> · ${esc(x.why_vi)} <button class="btn ghost sm" data-sv="${i}" style="min-height:28px;padding:0 8px">Lưu Mistake Bank</button></div>`).join(''):'<div class="mute">Không thấy lỗi ngữ pháp rõ ràng.</div>'}<div class="mute">${esc(r.tip_vi||'')}</div>`;
+   box.querySelectorAll('[data-sv]').forEach(s=>s.onclick=ev=>{ev.stopPropagation();const x=er[+s.dataset.sv];addRow('mb',{id:uid('MB'),date:todayISO(),wrong_sentence:x.wrong,correct_b2:x.fix,error_type:'Grammar',context:'AI News: '+String(n.headline_en).slice(0,80),status:'Learning'});s.disabled=true;s.textContent='Đã lưu ✓'});active()}
+  catch(err){box.textContent=err.message}b.disabled=false}
+ else if(a==='done')nwSet(n.id,!nwIsDone(n))};
+fetch('data/ai-news.json').then(r=>r.json()).then(j=>{NWB=Array.isArray(j)?j:Array.isArray(j.items)?j.items:[];renderNews();renderHome()}).catch(()=>{});
 
 /* ================= ROADMAP ================= */
 const STAGES=[
@@ -1392,7 +1464,7 @@ $('#cPin').onclick=()=>lockUI(C.pinHash?'verify':'set',true);$('#cLock').onclick
 let hiddenAt=0;document.addEventListener('visibilitychange',()=>{if(document.hidden)hiddenAt=Date.now();else if(C.pinHash&&hiddenAt&&Date.now()-hiddenAt>(C.lockMin||10)*6e4)lockUI('unlock',false)});
 
 /* ================= boot ================= */
-function renderAll(){renderHome();renderRoadmap();renderHub();renderPreply();renderLib();renderConfig()}
+function renderAll(){renderNews();renderHome();renderRoadmap();renderHub();renderPreply();renderLib();renderConfig()}
 applyTheme();renderAll();renderStudio();route();
 let unl=false;try{unl=sessionStorage.getItem('be_unlocked')==='1'}catch(e){}
 if(C.pinHash&&!unl)lockUI('unlock',false);else if(!C.pinHash&&!C.pinSkipped)lockUI('set',false);
