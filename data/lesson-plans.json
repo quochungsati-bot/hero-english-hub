@@ -1005,7 +1005,7 @@
    "duration": 70,
    "teacher": "Ms. Lorraine",
    "title": "Buổi 32 · Lion dance final, education reforms, school systems and AI at school",
-   "vi": "Theo dàn ý anh chốt 03/12 (đã đổi thứ tự): (1) hỏi thăm Lorraine, kể đêm chung kết múa lân, hỏi lễ hội trẻ em ở Philippines; (2) đổi mới giáo dục Việt Nam (tiếng Anh từ lớp 1, đề kiểm tra chung lớp 5, 9, 12), ưu và nhược, hỏi K-12 / MATATAG của Philippines; (3) AI trong trường học: dạy hay cấm, liên hệ con, từ của năm 2026 'slopaganda'; (4) Singapore và Phần Lan: kết quả PISA, mô hình, triết lý, so sánh với Việt Nam và Philippines, hỏi cô về giáo viên, trường công và tư, PISA ở Philippines; (5) dự phòng: El Niño và ô nhiễm Hà Nội; (6) nhận xét và 3 điều rút ra. Trung Quốc chỉ còn 1 ý trong phần AI. Mỗi phần đều có câu hỏi về Philippines hiện nay. Trọng tâm ngữ pháp: quá khứ đơn, bị động, số nhiều.",
+   "vi": "Theo dàn ý anh chốt 03/12 (đã đổi thứ tự): (1) hỏi thăm Lorraine, kể đêm chung kết múa lân, hỏi lễ hội trẻ em ở Philippines; (2) đổi mới giáo dục Việt Nam (tiếng Anh từ lớp 1, đề kiểm tra chung lớp 5, 9, 12), ưu và nhược, hỏi K-12 / MATATAG của Philippines; (3) AI trong trường học: dạy hay cấm, liên hệ con, từ của năm 2026 'slopaganda'; (4) Singapore và Phần Lan: kết quả PISA; môi trường Singapore (lấy giáo viên làm trọng tâm, nhà nước gánh gần hết chi phí, áp lực thi và học thêm); Phần Lan làm đối chiếu; so sánh với Việt Nam và Philippines, hỏi cô về giáo viên, học phí và học thêm, PISA ở Philippines; (5) dự phòng: El Niño và ô nhiễm Hà Nội; (6) nhận xét và 3 điều rút ra. Trung Quốc chỉ còn 1 ý trong phần AI. Mỗi phần đều có câu hỏi về Philippines hiện nay. Trọng tâm ngữ pháp: quá khứ đơn, bị động, số nhiều.",
    "skills": null,
    "basedOn": [
     "L29",
@@ -1068,7 +1068,7 @@
      "vi": "Điểm ngữ pháp Preply ≥ 23 (đang 22)"
     }
    ],
-   "note": "Hi Lorraine,\n\nI hope you're feeling better! For Friday's lesson I'd like to keep it conversational and talk as much as possible. My focus is the past simple, the passive and plurals. In every part I'd also love to hear how things are in the Philippines today.\n\n1. Warm-up (about 9'): I'll ask how you are and tell you about the final night of the lion dance competition. I'd also like to ask you about festivals for children in the Philippines.\n2. Education in Vietnam (about 16'): there are big changes in Vietnamese schools, for example English from Grade 1 and new common tests. I'll explain the pros and cons, and then I'd love to hear about the latest changes in the Philippines, like K-12 and MATATAG.\n3. AI at school (about 16'): what Vietnam is doing, and whether schools should ban AI or teach it. Then I'd like to explain 'slopaganda', Oxford's Word of the Year 2026, and ask what you think about it. Please challenge my opinion!\n4. Singapore and Finland (about 15'): why they are so successful, how their systems work and the ideas behind them. I'll compare them with Vietnam, and I'd like to ask you about teachers, schools and the PISA results in the Philippines.\n5. Only if we have time: the warm winter and air pollution in Hanoi.\n6. Feedback (about 6'): please note my mistakes instead of stopping me, then type my top three errors and three better phrases in the chat. I'll tell you my three take-aways.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung",
+   "note": "Hi Lorraine,\n\nI hope you're feeling better! For Friday's lesson I'd like to keep it conversational and talk as much as possible. My focus is the past simple, the passive and plurals. In every part I'd also love to hear how things are in the Philippines today.\n\n1. Warm-up (about 9'): I'll ask how you are and tell you about the final night of the lion dance competition. I'd also like to ask you about festivals for children in the Philippines.\n2. Education in Vietnam (about 16'): there are big changes in Vietnamese schools, for example English from Grade 1 and new common tests. I'll explain the pros and cons, and then I'd love to hear about the latest changes in the Philippines, like K-12 and MATATAG.\n3. AI at school (about 16'): what Vietnam is doing, and whether schools should ban AI or teach it. Then I'd like to explain 'slopaganda', Oxford's Word of the Year 2026, and ask what you think about it. Please challenge my opinion!\n4. Singapore and Finland (about 15'): why they are so successful. I'll focus on Singapore's school environment: teachers at the centre, how the government pays for schooling, and the exam pressure and private tuition. Finland will be the contrast. I'll compare them with Vietnam, and I'd like to ask you about teachers, school costs, tutoring and the PISA results in the Philippines.\n5. Only if we have time: the warm winter and air pollution in Hanoi.\n6. Feedback (about 6'): please note my mistakes instead of stopping me, then type my top three errors and three better phrases in the chat. I'll tell you my three take-aways.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung",
    "stages": [
     {
      "min": 9,
@@ -1467,14 +1467,22 @@
      "min50": 12,
      "part": "New",
      "talk": 11,
-     "t": "Main conversation 3: what makes Singapore and Finland successful? Results, model and philosophy, compared with Vietnam and the Philippines",
-     "aim": "Hero explains why Singapore and Finland are seen as successful (results, model, philosophy), compares them with Vietnam and the Philippines using whereas / by contrast / compared with, and asks Lorraine for her view from the Philippines.",
-     "teacher": "Hero links from AI himself. Step 1 (4'): he presents Singapore: results, model, philosophy; ask one follow-up. Step 2 (4'): he presents Finland the same way; ask one follow-up. Step 3 (4'): he compares both with Vietnam, then asks you about the Philippines (teachers, public vs private schools, PISA). Answer briefly so he can react. Step 4 (3'): ask 'If you could borrow one thing for Vietnam, what would it be?' and 'Would it work in the Philippines too?'. Push for reasons. Correct plurals and comparatives.",
-     "student": "Use the same three points for each country: 1) results, 2) how the system works, 3) the idea behind it. Then compare: 'Compared with Singapore, Vietnam…', 'Whereas Finland…, the Philippines…'. Finish with: 'If I could borrow one thing for Vietnam, it would be…, because…'.",
+     "t": "Main conversation 3: what makes Singapore and Finland successful? Teachers, costs, exam pressure and philosophy, compared with Vietnam and the Philippines",
+     "aim": "Hero explains Singapore's school environment in three parts (teachers at the centre, the state pays most of the cost, exam pressure and tuition), contrasts it briefly with Finland, compares both with Vietnam and the Philippines, and asks Lorraine for her view from the Philippines.",
+     "teacher": "Hero links from AI himself. Step 1 (6'): he presents Singapore in three parts: teachers, costs, exam pressure; ask one follow-up after each part. Step 2 (3'): he presents Finland briefly as the contrast. Step 3 (4'): he compares both with Vietnam, then asks you about the Philippines (teachers, fees and tutoring, PISA); answer briefly so he can react. Step 4 (2'): ask 'If you could borrow one thing for Vietnam, what would it be?'. Push for reasons. Correct plurals and comparatives.",
+     "student": "Singapore in three parts: 1) teachers are at the centre, 2) the state pays most of the cost, 3) but the exam pressure is still high. Then Finland in 3–4 sentences as the contrast. Compare: 'Compared with Singapore, Vietnam…', 'Whereas Finland…, the Philippines…'. Finish with: 'If I could borrow one thing for Vietnam, it would be…, because…'.",
      "lines": [
       "Link (B2): I've been reading about two very successful but very different systems: Singapore and Finland.",
       "Results (B2): In PISA 2022, Singapore came first in maths, reading and science. Finland was still above the OECD average, but its scores have fallen since the 2000s.",
       "Singapore (B2): Singapore's idea is 'Teach Less, Learn More': fewer facts, more thinking. Teachers are carefully selected and trained by one national institute.",
+      "Teachers (B2): In Singapore, teachers are at the centre. They are carefully selected, trained at one national institute, and they can choose between three career tracks: teaching, leadership or specialist.",
+      "Teachers (C1): Singapore treats teaching as a career, not just a job: rigorous selection, one national training institute and clear progression on three tracks.",
+      "Costs (B2): For Singaporean children, primary school is free, and secondary school costs only about five Singapore dollars a month, plus small fees.",
+      "Costs (B2): Every child also gets money from the government each year, called Edusave, and poorer families get free fees, meals and transport support.",
+      "Pressure (B2): But the pressure is still very high. Families spent about 1.8 billion Singapore dollars on private tuition in 2023.",
+      "Pressure (C1): The state has dialled down the exams, but parents haven't: the tuition industry is still booming, and richer families spend over four times as much as poorer ones.",
+      "Hero → Lorraine: Is public school really free in the Philippines, or do families still pay a lot?",
+      "Hero → Lorraine: Do many Filipino families pay for private tutoring, like in Singapore and Vietnam?",
       "Finland (B2): Finland's idea is equity: every child goes to the same kind of school until 16, and teachers are trusted, not inspected.",
       "Compare (B2): Singapore is centrally planned and still has big exams, whereas Finland has almost no exams before 18.",
       "Compare (C1): Singapore pursues excellence through tight central planning; Finland pursues equity through trust. Both, however, invest heavily in their teachers.",
@@ -1490,6 +1498,9 @@
       "PISA 2022 mean scores, maths / reading / science (Singapore MOE, Annex A to its PISA 2022 press release, quoting OECD): Singapore 575 / 543 / 561 (first in all three); Finland 484 / 490 / 511; OECD average 472 / 476 / 485; Vietnam 469 / 462 / 472; Philippines 355 / 347 / 356. OECD notes that Vietnam's 2022 results cannot be compared with its earlier rounds.",
       "Singapore, the model: one national system run by the Ministry of Education; all teachers trained at the National Institute of Education (NIE); bilingual policy (English plus a mother tongue); 'Singapore maths' (concrete → pictorial → abstract). Streaming into Express / Normal was replaced by Full Subject-Based Banding in secondary schools from 2024 (as far as I know). Recent reforms cut competition: no class or level position in report books (2019), PSLE Achievement Levels instead of T-scores (2021), mid-year exams removed at all levels by 2023.",
       "Singapore, the philosophy: 'Thinking Schools, Learning Nation' (1997) and 'Teach Less, Learn More' (2005): less content, more understanding; 'Every school a good school'; education as the engine of a small country with no natural resources. Criticism: high stress and heavy private tuition.",
+      "Singapore, teachers at the centre: MOE recruits through a 'rigorous' process (interview, and a lesson presentation for untrained applicants), then trains everyone at NIE. Three career tracks: Teaching, School Leadership and Senior Specialist, with moves between tracks allowed. About 29,600 teachers (2024); MOE plans to raise hiring from about 700 to over 1,000 a year, and about half of applicants are mid-career switchers (Straits Times via NIE, 13/12/2025). Often reported but not checked here: trainee teachers are paid during NIE training, each teacher is entitled to about 100 hours of training a year, and teacher pay is competitive with other graduate jobs. Say 'as far as I know'.",
+      "Singapore, the state pays most of the cost (citizens, government schools, 2025; from a MoneySmart guide, not checked against MOE): primary school fee S$0 plus S$13 miscellaneous fees a month; secondary S$5 plus S$20 a month. Edusave: S$230 a year for primary and S$290 for secondary pupils, for enrichment and school costs. MOE Financial Assistance Scheme (household income up to S$4,000 a month, or S$1,000 per person): free school and miscellaneous fees, textbooks, uniforms, transport up to S$21 a month and up to 10 meals a week.",
+      "Singapore, exam pressure: PSLE at the end of primary school still decides which secondary school a child goes to, even with Achievement Levels. Families spent about S$1.8 billion on private tuition in 2023 (Household Expenditure Survey, cited in Parliament on 05/02/2025); the richest 20% of households spend over four times as much as the poorest 20%. MOE says tuition is a personal decision, warns that too much reduces the joy of learning, and offers free or subsidised support (Learning Support Programme, Collaborative Tuition Programme). It also says lower-income students in Singapore scored above the OECD average in PISA 2022.",
       "Finland, the model: one comprehensive school (peruskoulu) for ages 7–16, with no streaming; no national standardised exams until the matriculation exam at about 18; free school meals for all pupils (since 1948, as widely reported); short school days, little homework, a break after each lesson; no school inspections. Teachers need a master's degree; entry to teacher training is very selective (often reported as about 10% of applicants accepted, an estimate).",
       "Finland, the philosophy: equity first ('every child is equally valuable'), trust and autonomy for teachers, learning through play, and well-being before competition. Finland topped PISA in the early 2000s; its scores have fallen in every round since about 2006, and there is a debate in Finland about why.",
       "Vietnam: in earlier PISA rounds (2012, 2015) Vietnam scored above the OECD average, which was widely reported as remarkable for its income level (exact earlier scores not checked here). Strengths: discipline, family investment. Weaknesses: exam pressure, rote learning, heavy extra classes (Circular 29/2024 restricts paid extra classes, as far as I know), and a gap between cities and rural areas.",
@@ -1499,11 +1510,11 @@
      "models": [
       {
        "lv": "B2",
-       "txt": "Singapore and Finland are both very successful, but in different ways. In PISA 2022, Singapore came first in maths, reading and science. Its idea is 'Teach Less, Learn More', and all its teachers are trained by one national institute. Finland's scores have fallen, but they are still above the OECD average. Its idea is equity: every child goes to the same kind of school until 16, there are almost no exams before 18, and teachers are trusted because they all have a master's degree. Compared with them, Vietnam is a bit like Singapore: parents push children very hard and there are a lot of extra classes. Our scores are a little below the OECD average, but they are still high for a middle-income country. If I could borrow one thing for Vietnam, it would be Finland's trust in teachers, because no reform works without good teachers."
+       "txt": "Singapore and Finland are both very successful, but in different ways. In PISA 2022, Singapore came first in maths, reading and science. I think there are three reasons. First, teachers are at the centre: they are carefully selected, all trained at one national institute, and they have clear career tracks. Second, the state pays most of the cost: primary school is free, secondary school costs about five dollars a month, and every child gets Edusave money each year. Third, there is a lot of pressure: families spent about 1.8 billion Singapore dollars on private tuition in 2023. Finland is the opposite: there are almost no exams before 18, and teachers are trusted because they all have a master's degree. Compared with them, Vietnam is a bit like Singapore: parents push children very hard and there are a lot of extra classes, but our teachers are not paid as well. If I could borrow one thing for Vietnam, it would be the way Singapore selects and develops its teachers, because no reform works without good teachers."
       },
       {
        "lv": "C1",
-       "txt": "Singapore and Finland are often held up as models, yet they sit at opposite ends of the spectrum. Singapore pursues excellence through tight central planning, carefully selected teachers and, until recently, a great deal of competition, which it is now deliberately dialling down. Finland pursues equity through trust: one comprehensive school for everyone, hardly any high-stakes testing and highly qualified, well-respected teachers. What they share is a serious investment in teachers. Vietnam punches above its weight for its income level, largely thanks to family pressure and extra classes, but that comes at a cost. If I could import one idea, it would be Finland's trust in teachers, because reforms on paper mean little without the people who deliver them."
+       "txt": "Singapore and Finland are often held up as models, yet they sit at opposite ends of the spectrum. Singapore pursues excellence through tight central planning: teachers are rigorously selected, trained in one national institute and given clear career paths, while the state covers almost the entire cost of schooling. The catch is that the pressure has simply moved outside the classroom: the government has scrapped rankings and mid-year exams, but parents still spend around 1.8 billion Singapore dollars a year on tuition. Finland pursues equity through trust instead, with hardly any high-stakes testing. What they share is a serious investment in teachers. If I could import one idea into Vietnam, it would be that investment, because reforms on paper mean little without the people who deliver them."
       }
      ],
      "vocab": [
@@ -1554,6 +1565,34 @@
       [
        "If I could borrow one thing…",
        "Nếu được học một điều…"
+      ],
+      [
+       "teacher-centred / teachers are at the centre",
+       "lấy giáo viên làm trọng tâm"
+      ],
+      [
+       "rigorous selection",
+       "tuyển chọn khắt khe"
+      ],
+      [
+       "career track / career progression",
+       "lộ trình nghề nghiệp / thăng tiến"
+      ],
+      [
+       "heavily subsidised / free of charge",
+       "được trợ cấp nhiều / miễn phí"
+      ],
+      [
+       "financial assistance scheme",
+       "chương trình hỗ trợ tài chính"
+      ],
+      [
+       "the tuition industry is booming",
+       "ngành dạy thêm phát triển mạnh"
+      ],
+      [
+       "the pressure has moved outside the classroom",
+       "áp lực chuyển ra ngoài lớp học"
       ]
      ],
      "traps": [
@@ -1586,6 +1625,21 @@
        "If I can borrow, I will borrow…",
        "If I could borrow one thing, it would be…",
        "Câu điều kiện loại 2."
+      ],
+      [
+       "Singapore government support many money for student.",
+       "The Singapore government gives students a lot of financial support.",
+       "money không đếm được; give sb support; students số nhiều."
+      ],
+      [
+       "Parents spend 1.8 billion dollar for tuition.",
+       "Parents spent 1.8 billion dollars on tuition in 2023.",
+       "Quá khứ spent (2023); dollars số nhiều; spend on."
+      ],
+      [
+       "Teacher in Singapore is choose very careful.",
+       "Teachers in Singapore are chosen very carefully.",
+       "Bị động are chosen; trạng từ carefully; số nhiều."
       ]
      ],
      "dl": {
@@ -1600,7 +1654,14 @@
         "Is it only because of tuition?",
         "Would you send your son to school there?"
        ],
-       "vn": "I think it's mainly the teachers: they are carefully selected and trained by one national institute. The system is also very clear and well planned. But students are under a lot of pressure, and many families pay for extra tuition."
+       "vn": "I think it's mainly the teachers: they are carefully selected, trained by one national institute and given clear career paths. The state also pays for almost everything. But the pressure is still there: parents spent about 1.8 billion Singapore dollars on tuition in 2023."
+      },
+      {
+       "q": "Is Singapore's system too stressful for children?",
+       "follow": [
+        "Is Vietnam better or worse?"
+       ],
+       "vn": "In some ways, yes. The government has removed rankings and mid-year exams, but parents are still worried about the PSLE, so they pay for tuition. In Vietnam it's similar: extra classes are everywhere."
       },
       {
        "q": "Would Finland's model work in Vietnam?",
@@ -1618,7 +1679,7 @@
        "vn": "For a developing country, I'd say equity first, because talented children in rural areas need the same chance as children in Hanoi."
       }
      ],
-     "cut50": "Mỗi nước 3 câu (kết quả, mô hình, triết lý); so sánh Việt Nam 2 câu; hỏi Lorraine 2 câu Philippines."
+     "cut50": "Singapore 3 ý (giáo viên, chi phí, áp lực thi), Phần Lan 2 câu, so sánh Việt Nam 2 câu; hỏi Lorraine 2 câu Philippines."
     },
     {
      "min": 8,
