@@ -1005,7 +1005,7 @@
    "duration": 70,
    "teacher": "Ms. Lorraine",
    "title": "Buổi 32 · Lion dance final, education reforms, school systems and AI at school",
-   "vi": "Theo dàn ý anh chốt 03/12: (1) hỏi thăm Lorraine, kể đêm chung kết múa lân, hỏi lễ hội trẻ em ở Philippines; (2) đổi mới giáo dục Việt Nam (tiếng Anh từ lớp 1, đề kiểm tra chung lớp 5, 9, 12, sáp nhập đại học), ưu và nhược, hỏi K-12 / MATATAG của Philippines; (3) so sánh Singapore, Phần Lan, Trung Quốc; (4) AI trong trường học: dạy hay cấm, liên hệ con; (5) dự phòng: El Niño và ô nhiễm Hà Nội; (6) nhận xét và 3 điều rút ra. Trọng tâm ngữ pháp: quá khứ đơn, bị động, số nhiều.",
+   "vi": "Theo dàn ý anh chốt 03/12: (1) hỏi thăm Lorraine, kể đêm chung kết múa lân, hỏi lễ hội trẻ em ở Philippines; (2) đổi mới giáo dục Việt Nam (tiếng Anh từ lớp 1, đề kiểm tra chung lớp 5, 9, 12, sáp nhập đại học), ưu và nhược, hỏi K-12 / MATATAG của Philippines; (3) so sánh Singapore, Phần Lan, Trung Quốc; (4) AI trong trường học: dạy hay cấm, liên hệ con, và từ của năm 2026 'slopaganda' (Oxford); (5) dự phòng: El Niño và ô nhiễm Hà Nội; (6) nhận xét và 3 điều rút ra. Trọng tâm ngữ pháp: quá khứ đơn, bị động, số nhiều.",
    "skills": null,
    "basedOn": [
     "L29",
@@ -1016,7 +1016,7 @@
     "Tell the lion-dance story in the past simple without slipping into the present (Lesson 31: about 5 past-tense errors).",
     "Explain education reforms with the passive: English will be taught…, tests are set by…, students won't be ranked…",
     "Compare three school systems with whereas / by contrast, and give an opinion with 'If I could borrow one thing…'.",
-    "Debate 'ban or teach AI' with reasons and a personal example; separate reported facts from opinions.",
+    "Debate 'ban or teach AI' with reasons and a personal example, explain 'slopaganda' (Oxford Word of the Year 2026), and separate reported facts from opinions.",
     "Speak at least 70% of the lesson (Lessons 29–31: 58%, 50%, 58%)."
    ],
    "prep": [
@@ -1068,7 +1068,7 @@
      "vi": "Điểm ngữ pháp Preply ≥ 23 (đang 22)"
     }
    ],
-   "note": "Hi Lorraine,\n\nI hope you're feeling better! For Friday's lesson I'd like to keep it conversational and talk as much as possible. My focus is the past simple, the passive and plurals.\n\n1. Warm-up (about 9'): I'll ask how you are and tell you about the final night of the lion dance competition. I'd also like to ask you about festivals for children in the Philippines.\n2. Education in Vietnam (about 17'): there are big changes in Vietnamese schools, for example English from Grade 1 and new common tests. I'll explain the pros and cons, and then I'd love to hear about the latest changes in the Philippines, like K-12 and MATATAG.\n3. Three school systems (about 15'): Singapore, Finland and China. Please ask me which one I would choose and why.\n4. AI at school (about 15'): what Vietnam and China are doing, and whether schools should ban AI or teach it. Please challenge my opinion!\n5. Only if we have time: the warm winter and air pollution in Hanoi.\n6. Feedback (about 5'): please note my mistakes instead of stopping me, then type my top three errors and three better phrases in the chat. I'll tell you my three take-aways.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung",
+   "note": "Hi Lorraine,\n\nI hope you're feeling better! For Friday's lesson I'd like to keep it conversational and talk as much as possible. My focus is the past simple, the passive and plurals.\n\n1. Warm-up (about 9'): I'll ask how you are and tell you about the final night of the lion dance competition. I'd also like to ask you about festivals for children in the Philippines.\n2. Education in Vietnam (about 17'): there are big changes in Vietnamese schools, for example English from Grade 1 and new common tests. I'll explain the pros and cons, and then I'd love to hear about the latest changes in the Philippines, like K-12 and MATATAG.\n3. Three school systems (about 13'): Singapore, Finland and China. Please ask me which one I would choose and why.\n4. AI at school (about 17'): what Vietnam and China are doing, and whether schools should ban AI or teach it. Then I'd like to explain 'slopaganda', Oxford's Word of the Year 2026, and ask what you think about it. Please challenge my opinion!\n5. Only if we have time: the warm winter and air pollution in Hanoi.\n6. Feedback (about 5'): please note my mistakes instead of stopping me, then type my top three errors and three better phrases in the chat. I'll tell you my three take-aways.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung",
    "stages": [
     {
      "min": 9,
@@ -1276,10 +1276,10 @@
      "cut50": "Bỏ ý sáp nhập đại học; hỏi Lorraine 2 câu."
     },
     {
-     "min": 15,
-     "min50": 11,
+     "min": 13,
+     "min50": 10,
      "part": "New",
-     "talk": 10,
+     "talk": 9,
      "t": "Main conversation 2: three school systems: Singapore, Finland and China",
      "aim": "Hero compares three well-known education models with whereas / while / by contrast and ends with his own opinion: 'If I could borrow one thing for Vietnam…'.",
      "teacher": "Hero links from the Philippines himself. Step 1 (7'): he describes each model in about 2 minutes; ask one follow-up after each. Step 2 (5'): ask 'Which one would you choose for your son?' and 'If you could borrow one thing for Vietnam, what would it be?'. Push for reasons.",
@@ -1370,26 +1370,34 @@
      "cut50": "Nói 2 mô hình (Singapore và Phần Lan), Trung Quốc chuyển sang phần AI."
     },
     {
-     "min": 15,
-     "min50": 11,
+     "min": 17,
+     "min50": 12,
      "part": "New",
-     "talk": 10,
-     "t": "Main conversation 3: AI at school: teach it or ban it?",
-     "aim": "Hero explains Vietnam's new AI education, compares it with China's rules, links it to his own son, and debates 'ban or teach?'. Practise the passive (AI is taught…, students are not allowed to…) and giving opinions.",
-     "teacher": "Hero links from China himself. Step 1 (4'): he explains what Vietnam is doing. Step 2 (3'): ask about the rules on cheating with AI. Step 3 (5'): ask 'Should schools ban AI or teach it?' and 'How do you manage AI with your son?'. Step 4 (2'): Hero asks how Filipino schools deal with AI.",
-     "student": "Use: 'From this school year, every student…', 'Students are (not) allowed to…', 'In my view, schools should…, because…'. Give one personal example about your son.",
+     "talk": 11,
+     "t": "Main conversation 3: AI at school: teach it or ban it? + 'slopaganda', Oxford's Word of the Year 2026",
+     "aim": "Hero explains Vietnam's new AI education, compares it with China's rules, links it to his own son, and debates 'ban or teach?'. Practise the passive (AI is taught…, students are not allowed to…) and giving opinions. Then explain 'slopaganda', Oxford's Word of the Year 2026, and discuss why children need to learn to spot AI-made propaganda.",
+     "teacher": "Hero links from China himself. Step 1 (4'): he explains what Vietnam is doing. Step 2 (3'): ask about the rules on cheating with AI. Step 3 (5'): ask 'Should schools ban AI or teach it?' and 'How do you manage AI with your son?'. Step 4 (3'): Hero explains 'slopaganda' (Oxford's Word of the Year 2026) and asks you the discussion questions; push him to give an example and an opinion. Step 5 (1'): Hero asks how Filipino schools deal with AI.",
+     "student": "Use: 'From this school year, every student…', 'Students are (not) allowed to…', 'In my view, schools should…, because…'. Give one personal example about your son. For slopaganda: say what it means, where the word comes from (slop + propaganda), one number (usage up 1,300%), then ask Lorraine 2 questions and link it back to AI lessons at school.",
      "lines": [
       "Link (B2): Speaking of China, both China and Vietnam have just put AI into the school curriculum.",
       "Link (C1): China's approach to AI in schools is a good bridge to what Vietnam is doing.",
       "Fact (B2): From this school year, every student in Vietnam has twelve AI lessons a year, and in Hanoi it starts in Grade 1.",
       "Opinion (B2): In my view, schools should teach AI rather than ban it, because…",
-      "Hero → Lorraine: Are students in the Philippines allowed to use ChatGPT for homework?"
+      "Hero → Lorraine: Are students in the Philippines allowed to use ChatGPT for homework?",
+      "AI → slopaganda (B2): By the way, have you heard Oxford's Word of the Year for 2026? It's 'slopaganda'.",
+      "AI → slopaganda (C1): Speaking of AI, Oxford has just picked 'slopaganda' as its Word of the Year, which says a lot about where we are.",
+      "Meaning (B2): It means low-quality propaganda that is made by AI and spread on social media.",
+      "Origin (B2): It's a blend of 'slop', which means cheap AI content, and 'propaganda'.",
+      "Hero → Lorraine: Have you seen any slopaganda on your Facebook or TikTok?",
+      "Hero → Lorraine: Is it a big problem in the Philippines, for example around elections?",
+      "Link back (B2): That's exactly why I think schools should teach children how to spot AI content, not just ban it."
      ],
      "facts": [
       "Vietnam: MOET's AI education framework applies nationwide from the 2026–2027 school year: 12 core periods per grade per year, through AI modules, integration into subjects, or clubs. Schools must review AI tools for age-appropriateness and protect students' data (VietNamNet 21/08/2026).",
       "Hanoi: 100% of students in Grades 1–12 from 2026–2027, 12 periods a year, no extra test or cost. Half of the core hours are human-centred thinking and AI ethics. Every AI tool must pass 8 criteria; facial recognition and uploading students' data to unreviewed platforms are banned; secondary students must declare honestly how they used AI in their work (CafeF 11/09/2026).",
       "Reported in the press (headlines only, not checked in full): MOET is developing an 'AI tutor'; students who use AI to do a research project for them may be banned from the competition for two years (Dân trí). Say 'reportedly'.",
-      "China: AI education framework for primary and secondary schools (2025); Beijing teaches at least 8 hours a year from autumn 2025; primary pupils may not use generative AI on their own for open-ended content; teachers must not let AI replace their teaching or grading (Dân trí 02/12 reports new anti-misuse rules)."
+      "China: AI education framework for primary and secondary schools (2025); Beijing teaches at least 8 hours a year from autumn 2025; primary pupils may not use generative AI on their own for open-ended content; teachers must not let AI replace their teaching or grading (Dân trí 02/12 reports new anti-misuse rules).",
+      "Slopaganda: Oxford University Press (Oxford Languages) named it Word of the Year 2026 (Tuổi Trẻ, 01/12/2026). Meaning: low-quality propaganda made by generative AI and spread widely online, especially on social media. A blend of 'slop' (low-quality AI-generated content) and 'propaganda'. The word first appeared in the 1920s; researchers revived it in late 2025 to describe AI-made political messaging. Usage rose about 1,300% in a year. Oxford's Casper Grathwohl: AI is used to make emotionally persuasive content at unprecedented speed and scale. Unlike a deepfake, slopaganda is often obviously fake or absurd, but it still stirs emotions and shapes opinions. Related earlier Words of the Year: 'post-truth' (2016), 'rage bait' (2025)."
      ],
      "models": [
       {
@@ -1399,6 +1407,14 @@
       {
        "lv": "C1",
        "txt": "Vietnam has gone all in: AI is now on the curriculum for every school student, starting in Grade 1 in Hanoi, with half the hours devoted to ethics and critical thinking. The guardrails are telling: students must disclose how they used AI, and misuse in research competitions can reportedly lead to a two-year ban. China is taking a similar line. Banning AI outright would be futile; the real skill is knowing when not to use it."
+      },
+      {
+       "lv": "B2",
+       "txt": "Speaking of AI, Oxford's Word of the Year for 2026 is 'slopaganda'. It's a mix of 'slop', which means cheap, low-quality AI content, and 'propaganda'. It describes fake or silly images and videos that are made by AI and spread on social media to change what people think. They are often obviously fake, but they still make people angry or emotional. According to Oxford, people used the word about 1,300% more than last year. That's why I think schools shouldn't just ban AI: they should teach children how to recognise this kind of content."
+      },
+      {
+       "lv": "C1",
+       "txt": "Oxford's choice of 'slopaganda' as Word of the Year is telling. It captures how generative AI has turned propaganda into a cheap, mass-produced commodity: content that is often blatantly fake, yet still engineered to provoke an emotional reaction. If 2016 gave us 'post-truth', 2026 seems to be the year we stopped expecting fakes to be convincing. For me, that's the strongest argument for AI literacy in schools: children need to learn to question what they see before they share it."
       }
      ],
      "vocab": [
@@ -1441,6 +1457,38 @@
       [
        "ban or teach",
        "cấm hay dạy"
+      ],
+      [
+       "slopaganda",
+       "tuyên truyền rác do AI tạo ra (từ của năm 2026, Oxford)"
+      ],
+      [
+       "slop",
+       "nội dung rác, kém chất lượng do AI tạo"
+      ],
+      [
+       "propaganda",
+       "tuyên truyền"
+      ],
+      [
+       "a blend of … and …",
+       "từ ghép từ … và …"
+      ],
+      [
+       "Word of the Year",
+       "từ của năm"
+      ],
+      [
+       "spot / recognise fake content",
+       "nhận ra nội dung giả"
+      ],
+      [
+       "emotionally persuasive",
+       "đánh vào cảm xúc để thuyết phục"
+      ],
+      [
+       "go viral",
+       "lan truyền mạnh"
       ]
      ],
      "traps": [
@@ -1463,6 +1511,16 @@
        "Every students have twelve lessons.",
        "Every student has twelve lessons.",
        "every + số ít + has."
+      ],
+      [
+       "Slopaganda is choose by Oxford.",
+       "Slopaganda was chosen by Oxford.",
+       "Bị động: was chosen."
+      ],
+      [
+       "Many fake image is made by AI.",
+       "Many fake images are made by AI.",
+       "Số nhiều + are made."
       ]
      ],
      "dl": {
@@ -1485,9 +1543,17 @@
         "Do you set screen-time limits?"
        ],
        "vn": "He's still young, so [your real example]. I don't want him to depend on it for his homework later."
+      },
+      {
+       "q": "Why do you think 'slopaganda' was chosen as the Word of the Year?",
+       "follow": [
+        "Have you ever shared something fake by mistake?",
+        "Who should stop it: the platforms, the government or the users?"
+       ],
+       "vn": "Because AI makes fake content so cheap and fast that it's everywhere now. Even when people know it's fake, it still affects their emotions. In my view, the platforms should label AI content, but schools must also teach children to check before they share."
       }
      ],
-     "cut50": "Bỏ bước 4 (hỏi về Philippines)."
+     "cut50": "Bỏ bước 5 (hỏi Philippines); slopaganda nói 2 phút."
     },
     {
      "min": 8,
