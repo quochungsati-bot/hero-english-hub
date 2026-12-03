@@ -63,6 +63,7 @@ main{padding:clamp(20px,3.5vw,44px) max(4vw,16px) 110px;max-width:1140px;width:1
 .hero .talk{font-family:Lora,serif;font-size:clamp(20px,2.6vw,27px);line-height:1.35;margin:10px 0 14px}
 .hero .btn{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);color:inherit}
 .hero .btn.pri{background:#fff;color:#0b5d63;border-color:#fff}
+.hero .trap{margin:0 0 16px;font-size:14px;line-height:1.5;background:rgba(255,255,255,.1);border-radius:8px;padding:6px 10px}.hero .trap span{opacity:.8}.hero .trap s{opacity:.75}
 .hero .toc{border-top:1px solid rgba(255,255,255,.28);margin-top:18px;padding-top:14px}
 .hero .tocl{max-height:360px;overflow-y:auto;margin-top:6px;padding-right:4px;scrollbar-width:thin}
 .hero .tocg{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;opacity:.75;margin:10px 0 2px}
@@ -621,20 +622,24 @@ function applyTheme(){if(C.theme)document.documentElement.dataset.theme=C.theme;
 /* ================= HOME ================= */
 function renderStreak(){$('#streakN').textContent=streak();const out=[];for(let i=6;i>=0;i--){const d=new Date(todayISO());d.setDate(d.getDate()-i);const iso=d.toISOString().slice(0,10);out.push(`<i class="${P.days.includes(iso)?'on':''}" title="${iso}">${'CN T2 T3 T4 T5 T6 T7'.split(' ')[d.getDay()]}</i>`)}$('#days').innerHTML=out.join('')}
 let talkIdx=0;
-function briefings(){const l=[...D.db].sort((a,b)=>String(b.date).localeCompare(String(a.date)));const pn=P.newsPin&&newsAll().find(n=>n.id===P.newsPin&&n.quick_talk_en);if(pn)l.unshift({id:pn.id,_news:1,category:'AI & Xây dựng · '+nwReg(pn.region),date:normDate(pn.date),en_quick_talk:pn.quick_talk_en,vi_summary:pn.summary_vi||'',status:nwIsDone(pn)?'Done':'Pending'});return l}
+/* Work Drill mỗi ngày (data/daily-talk.json): xoay vòng theo ngày, tình huống đấu thầu/thuyết trình/phỏng vấn/đàm phán, mỗi câu lồng 1 nhóm lỗi Mistake Bank. Trạng thái "đã luyện" lưu trên máy (P.talkDone[ngày]). Nếu tab 05 có dòng đúng ngày hôm nay thì dòng Sheet đứng trước. */
+let WDB=[];fetch('data/daily-talk.json').then(r=>r.json()).then(j=>{WDB=Array.isArray(j.items)?j.items:[];renderHome()}).catch(()=>{});
+function drillToday(){if(!WDB.length)return null;const t=todayISO(),n=Math.round((Date.parse(t+'T00:00:00Z')-Date.parse('2026-12-01T00:00:00Z'))/864e5),w=WDB[((n%WDB.length)+WDB.length)%WDB.length];
+ return {id:w.id,_drill:1,category:'Hôm nay · '+w.stage+' · Lỗi: '+w.focus,date:t,en_quick_talk:w.talk_en,vi_summary:w.vi||'',_trap:Array.isArray(w.trap)?w.trap:null,status:P.talkDone&&P.talkDone[t]===w.id?'Done':'Pending'}}
+function briefings(){const l=[...D.db].sort((a,b)=>String(b.date).localeCompare(String(a.date)));{const d=drillToday();if(d){const k=l.findIndex(x=>normDate(x.date)===d.date);l.splice(k<0?0:k+1,0,d)}}const pn=P.newsPin&&newsAll().find(n=>n.id===P.newsPin&&n.quick_talk_en);if(pn)l.unshift({id:pn.id,_news:1,category:'AI & Xây dựng · '+nwReg(pn.region),date:normDate(pn.date),en_quick_talk:pn.quick_talk_en,vi_summary:pn.summary_vi||'',status:nwIsDone(pn)?'Done':'Pending'});return l}
 function renderHome(){{const n=C.learner||'Hùng';$('#pfName').textContent=n;$('#pfAv').textContent=n.trim().charAt(0).toUpperCase();$('#pfTeacher').textContent=C.teacher||'—';const lv=curLevel();$('#brandSub').textContent=n+' · '+(lv?lv.cefr:'B1')+' → B2';$('#pfLv').textContent=lv?lv.cefr:'B1';$('#pfLv').title=lv?`Preply ước tính ${fmtD(lv.date)}`:'';const nx=nextLessons(1)[0];$('#pfNext').textContent=nx?`${whenTxt(nx.date)} · ${nx.time}`:'Chưa có lịch';updJoin()}
  const h=new Date().getHours();$('#hello').textContent=(h<11?'Chào buổi sáng':h<18?'Chào buổi chiều':'Chào buổi tối')+(C.learner?', '+C.learner:'');
  $('#today').textContent=new Date().toLocaleDateString('vi-VN',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+' · 10–15 phút small talk hôm nay';
  renderStreak();
  const list=briefings();const b=list[talkIdx%Math.max(list.length,1)];
  $('#talkCard').innerHTML=b?`<div class="row sp"><span class="lbl">5-Min Small Talk · ${esc(b.category)} · ${esc(fmtD(b.date))}</span><span class="lbl">${talkIdx%list.length+1}/${list.length}</span></div>
-  <div class="talk" id="talkText">${esc(b.en_quick_talk)}</div><p style="opacity:.85;margin:0 0 16px">${esc(b.vi_summary)}</p>
+  <div class="talk" id="talkText">${esc(b.en_quick_talk)}</div><p style="opacity:.85;margin:0 0 ${b._trap?8:16}px">${esc(b.vi_summary)}</p>${b._trap?`<p class="trap"><span>Tránh:</span> <s>${esc(b._trap[0])}</s> → <b>${esc(b._trap[1])}</b></p>`:''}
   <div class="row"><button class="btn pri sm" id="tPlay">Nghe mẫu</button><button class="btn sm" id="tShadow">Đọc đuổi</button><button class="btn sm" id="tRec">Ghi âm & so sánh</button><button class="btn sm" id="tDone">${b.status==='Done'?'Đã luyện ✓':'Đánh dấu đã luyện'}</button><button class="btn ghost sm" id="tNext">Tin khác →</button></div><div id="tOut" style="margin-top:12px"></div>`
   :'<p>Chưa có bản tin. Thêm ở khung bên dưới.</p>';
  if(b){
   $('#tPlay').onclick=()=>{say(b.en_quick_talk,.9);active()};
   $('#tNext').onclick=()=>{talkIdx++;renderHome()};
-  $('#tDone').onclick=()=>{if(b._news)nwSet(b.id,b.status!=='Done');else updRow('db',b.id,{status:'Done'});active();renderHome()};
+  $('#tDone').onclick=()=>{if(b._drill){P.talkDone=P.talkDone||{};if(b.status==='Done')delete P.talkDone[b.date];else P.talkDone[b.date]=b.id;saveP()}else if(b._news)nwSet(b.id,b.status!=='Done');else updRow('db',b.id,{status:'Done'});active();renderHome()};
   $('#tShadow').onclick=()=>shadow(b.en_quick_talk);
   let rec=null;$('#tRec').onclick=async e=>{if(!rec){rec=await recorder();if(rec){e.target.textContent='Dừng ghi';say(b.en_quick_talk,.9)}}else{const url=await rec.stop();rec=null;e.target.textContent='Ghi âm & so sánh';$('#tOut').innerHTML=`<div class="row"><span class="lbl">Giọng anh:</span><audio controls src="${url}"></audio><button class="btn sm" id="tAgain">Nghe lại mẫu</button></div>`;$('#tAgain').onclick=()=>say(b.en_quick_talk,.9);active()}};
  }
