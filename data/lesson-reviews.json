@@ -1,5 +1,1343 @@
 [
  {
+  "id": "L31",
+  "no": 31,
+  "date": "2026-11-30",
+  "duration": 53,
+  "title": "Buổi 31 · Lion & Dragon Dance, Christmas and the Airport Tender We Lost",
+  "topic": "Múa lân sư rồng ở Đại hội Thể thao toàn quốc, Giáng sinh và ngày nghỉ ở Philippines, Tết, sân bay Long Thành và câu chuyện liên danh trượt thầu, đấu thầu công và tư",
+  "summary": "Buổi học thứ Hai 30/11 (Preply: \"Christmas and project discussions\"). Anh kể chuyện cuối tuần đưa con đi nhà sách xem đồ trang trí Giáng sinh và đi xem thi múa rồng ở Đại hội Thể thao toàn quốc (rồng truyền thống, rồng dạ quang, chung kết lân thứ Năm). Lorraine kể chuyện Giáng sinh, Mùa Vọng và số ngày nghỉ ở Philippines; anh so sánh với Tết và kỳ nghỉ dài của công nhân xây dựng. Phần chính: sân bay Long Thành bị chậm và nhiều người bị khởi tố; anh kể vòng 1 chỉ một liên danh nộp nên bị huỷ, chi phí in hồ sơ [AMOUNT] và chở hồ sơ bằng xe tải; vòng 2 có ba liên danh, liên danh của anh trượt vì một tiêu chí kỹ thuật (hệ thống băng chuyền hành lý, thiết bị châu Âu không được chấp nhận là tương đương), khiếu nại, và kết luận \"a blessing in disguise\". Cuối buổi so sánh dự án công và tư, lý do chậm tiến độ, rồi Lorraine nhận xét lỗi. Phần sân bay và du lịch Việt Nam – Philippines và sân bay APEC 2027 trong giáo án chưa kịp nói.",
+  "review": {
+   "vi": "Giáo án Buổi 31 làm được 3/5 phần: khởi động (dài hơn dự kiến, khoảng 20 phút), Long Thành (khoảng 22 phút, kể trọn câu chuyện đấu thầu) và công – tư (khoảng 8 phút). Phần sân bay và du lịch, APEC 2027 bị bỏ, cùng ý Tân Sơn Nhất quá tải và hợp đồng 39 tháng. Anh nói 58% (Buổi 30: 50%), tăng 8 điểm nhưng chưa đạt 65%. Lỗi thiếu động từ giảm rõ (10 → 5), nhưng quá khứ đơn (khoảng 5 lần) và bị động nổi lên khi kể chuyện thầu: đó là trọng tâm Buổi 32."
+  },
+  "strengths": [
+   "Tự dẫn chuyển chủ đề như giáo án: \"Relate to my work, I'd tell you a story\", rồi để Lorraine đoán dự án.",
+   "Kể được câu chuyện đấu thầu dài nhiều bước (vòng 1 huỷ, vòng 2 ba liên danh, trượt kỹ thuật, khiếu nại) và dùng đúng \"a blessing in disguise\".",
+   "Bị động đúng ở vài chỗ: \"it wasn't accepted as equivalent\", \"some material was changed without approval\", \"13 people have been charged\".",
+   "Lorraine khen phát âm national, huge (giống human), mechanisms, policies và câu \"we bought some books\"; Preply khen \"Thursday is the last day of the competition\"."
+  ],
+  "focus": [
+   "Quá khứ đơn khi kể chuyện: came, saw, decided, didn't pass, asked (Buổi 31 sai khoảng 5 lần)",
+   "Bị động: is led by / was led by, has been delayed",
+   "Số nhiều và ngày nghỉ: ten days off, one day off, many Christmas trees",
+   "Ngôi 3 số ít: it follows, the worker works, does he live",
+   "very + động từ còn sót: they strongly believe in their products",
+   "Thuật ngữ thầu: baggage conveyor system, technical round, equivalent, specific manufacturer",
+   "Số: thirteen /θɜːˈtiːn/ khác thirty-one; âm /θ/ trong think"
+  ],
+  "errors": [
+   {
+    "group": "Quá khứ đơn khi kể chuyện",
+    "n": 5,
+    "repeat": true,
+    "cat": "past",
+    "ex": "we just come home / when I see on the news, I decide I have to take him / we don't pass the technical round / they tell the Vietnamese government to organise a meeting",
+    "fix": "we just came home / when I saw it on the news, I decided to take him / we didn't pass the technical round / they asked the Vietnamese government to organise a meeting"
+   },
+   {
+    "group": "Số nhiều & lượng từ",
+    "n": 6,
+    "repeat": true,
+    "cat": "plural",
+    "ex": "many Christmas tree / some Christmas decoration / I have the ten day off / we just get one days / the capacity of worker",
+    "fix": "many Christmas trees / some Christmas decorations / I have ten days off / we only get one day off / the number of workers"
+   },
+   {
+    "group": "Câu thiếu to be / động từ chính",
+    "n": 5,
+    "repeat": true,
+    "cat": "core",
+    "ex": "Sunday, very busy with many activities / Normally is we just stay at home / you don't enough the data / it actually connect me",
+    "fix": "Sunday was very busy / Normally we just stay at home / you don't have enough data / it's actually connected to me"
+   },
+   {
+    "group": "Bị động",
+    "n": 4,
+    "repeat": true,
+    "cat": "passive",
+    "ex": "one consortium lead by the contractor, Chinese / one consortium lead to the Turkish contractor / it delays",
+    "fix": "one consortium was led by a Chinese contractor / one was led by a Turkish contractor / it has been delayed"
+   },
+   {
+    "group": "Mạo từ",
+    "n": 4,
+    "repeat": true,
+    "cat": "article",
+    "ex": "the last day of competition / for dragon dance / I have the ten day off / the national sport game",
+    "fix": "the last day of the competition / for the dragon dance / I have ten days off / the National Sports Games"
+   },
+   {
+    "group": "Ngôi 3 số ít",
+    "n": 3,
+    "repeat": true,
+    "cat": "s3",
+    "ex": "the worker they work a whole year / when the drum start / it's follows",
+    "fix": "the workers work all year / when the drums start / it follows"
+   },
+   {
+    "group": "Câu hỏi",
+    "n": 3,
+    "repeat": true,
+    "cat": "question",
+    "ex": "Christmas and New Year is how many days off people usually get? / do your family come to church? / which state he live in?",
+    "fix": "How many days off do people usually get at Christmas? / Does your family go to church? / Which state does he live in?"
+   },
+   {
+    "group": "Lỗi hoá thạch: very + động từ",
+    "n": 1,
+    "repeat": true,
+    "cat": "very",
+    "ex": "they very believe in their products",
+    "fix": "they strongly believe in their products / they really believe in their products"
+   },
+   {
+    "group": "Cấu trúc câu / giới từ",
+    "n": 4,
+    "repeat": false,
+    "cat": "structure",
+    "ex": "joined to this project / take back in this game / immerse the child to the real world / a dozen of books",
+    "fix": "joined this project / take part in the Games / immerse the child in the real world / about a dozen boxes of documents"
+   },
+   {
+    "group": "Thuật ngữ thầu",
+    "n": 3,
+    "repeat": false,
+    "cat": "term",
+    "ex": "one consortium offered a tender submit / the specification was written for recent manufacture / it wasn't accepted as every violin",
+    "fix": "only one consortium submitted a bid / the specification was written for a specific manufacturer / it wasn't accepted as equivalent"
+   },
+   {
+    "group": "Phát âm từ khoá",
+    "n": 4,
+    "repeat": false,
+    "cat": "pron",
+    "ex": "technical bond / package conserving system / Concedium / thirteen (ý nói thirty-one?)",
+    "fix": "technical round /raʊnd/ / baggage conveyor system / consortium /kənˈsɔː.ti.əm/ / thirty-one vs thirteen"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Quá khứ đơn khi kể chuyện thầu",
+    "formula": "S + V2 (came, felt, sent, lost, failed) · S + didn't + V (didn't pass)",
+    "rule": "Câu chuyện đã xong thì mọi động từ chính ở quá khứ, kể cả khi nói nhanh. Phủ định: didn't + V nguyên mẫu (không 'don't pass').",
+    "right": [
+     "Tonight, before this lesson, we just came home.",
+     "When I saw it on the news, I decided to take him.",
+     "We sent a letter to explain why we had failed.",
+     "We didn't pass the technical round."
+    ],
+    "wrong": [
+     "we just come home",
+     "when I see on the news, I decide I have to take him",
+     "we don't pass the technical round"
+    ]
+   },
+   {
+    "title": "Bị động: led by, has been delayed",
+    "formula": "S + is/was + V3 + by … · S + has been + V3",
+    "rule": "Liên danh do nhà thầu nào đứng đầu: be led by. Tính từ quốc tịch đứng trước danh từ: a Chinese contractor (không 'the contractor, Chinese'). Dự án bị chậm: has been delayed (không 'it delays').",
+    "right": [
+     "One consortium was led by a Chinese contractor.",
+     "Another was led by a Turkish contractor.",
+     "The airport has been delayed until mid-2027.",
+     "Our equipment wasn't accepted as equivalent."
+    ],
+    "wrong": [
+     "one consortium lead by the contractor, Chinese",
+     "lead to the Turkish contractor",
+     "it delays"
+    ]
+   },
+   {
+    "title": "Ngày nghỉ: day off / days off",
+    "formula": "one day off · ten days off · a week off · have / get + X days off",
+    "rule": "Lorraine sửa ở cuối buổi: only one → day (số ít); ten / three → days (số nhiều). Không dùng the trước số ngày.",
+    "right": [
+     "We only get one day off for New Year.",
+     "I have ten days off for Tet.",
+     "The government gives five days off by law."
+    ],
+    "wrong": [
+     "we just get one days",
+     "I have the ten day off"
+    ]
+   },
+   {
+    "title": "Ngôi 3 số ít và câu hỏi với does",
+    "formula": "it / he / the company + V-s · Which … does he + V?",
+    "rule": "Lỗi lặp lại: chủ ngữ số ít thì động từ thêm -s (it follows, không 'it's follows'). Câu hỏi có từ hỏi vẫn cần does và động từ nguyên mẫu.",
+    "right": [
+     "It follows the government calendar.",
+     "Each worker works almost the whole year.",
+     "Which state does he live in?",
+     "Does your family go to church at Christmas?"
+    ],
+    "wrong": [
+     "it's follows",
+     "the worker they work",
+     "which state he live in",
+     "do your family come to church"
+    ]
+   },
+   {
+    "title": "Mạo từ với sự kiện cụ thể",
+    "formula": "the + sự kiện đã biết (the competition, the dragon dance, the National Sports Games)",
+    "rule": "Khi cả hai người đã biết đang nói sự kiện nào thì dùng the. Preply khen \"the last day\" nhưng còn thiếu the trước competition.",
+    "right": [
+     "Thursday is the last day of the competition.",
+     "We have two days for the dragon dance.",
+     "I took him to the National Sports Games."
+    ],
+    "wrong": [
+     "the last day of competition",
+     "for dragon dance",
+     "the national sport game"
+    ]
+   },
+   {
+    "title": "Thuật ngữ khi kể chuyện trượt thầu",
+    "formula": "submit a bid · fail the technical round · be accepted as equivalent · be written for a specific manufacturer",
+    "rule": "Những cụm này giúp kể chuyện thầu gọn, chính xác và khách quan (không đổ lỗi trực tiếp).",
+    "right": [
+     "In the first round, only one consortium submitted a bid, so it was cancelled.",
+     "We failed on just one technical criterion: the baggage conveyor system.",
+     "In my view, the specification was written for a specific manufacturer.",
+     "Our German equipment wasn't accepted as equivalent."
+    ],
+    "wrong": [
+     "one consortium offered a tender submit",
+     "we fell just on one technical bond",
+     "it wasn't accepted as every violin"
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "id": "s1",
+    "title": "Bài 1 · Quá khứ đơn: kể lại chuyện trượt thầu",
+    "items": [
+     {
+      "type": "choice",
+      "q": "Tonight, before this lesson, we just ___ home.",
+      "options": [
+       "come",
+       "came",
+       "comes"
+      ],
+      "answer": [
+       "came"
+      ],
+      "explain": "Đã xảy ra → quá khứ came (Preply sửa)."
+     },
+     {
+      "type": "choice",
+      "q": "My boss ___ very disappointed.",
+      "options": [
+       "feel",
+       "felt",
+       "feels"
+      ],
+      "answer": [
+       "felt"
+      ],
+      "explain": "Quá khứ của feel là felt."
+     },
+     {
+      "type": "choice",
+      "q": "We ___ the technical round.",
+      "options": [
+       "don't pass",
+       "didn't pass",
+       "didn't passed"
+      ],
+      "answer": [
+       "didn't pass"
+      ],
+      "explain": "didn't + V nguyên mẫu."
+     },
+     {
+      "type": "choice",
+      "q": "Germany ___ a letter to the Vietnamese government.",
+      "options": [
+       "send",
+       "sent",
+       "sended"
+      ],
+      "answer": [
+       "sent"
+      ],
+      "explain": "send → sent (bất quy tắc)."
+     },
+     {
+      "type": "choice",
+      "q": "In the end, we ___ the bid.",
+      "options": [
+       "lose",
+       "lost",
+       "losed"
+      ],
+      "answer": [
+       "lost"
+      ],
+      "explain": "lose → lost."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'We fail just on one technical point.'",
+      "answer": [
+       "we failed on just one technical point.",
+       "we failed on just one technical point",
+       "we failed just on one technical point.",
+       "we failed just on one technical point",
+       "we failed on only one technical point.",
+       "we failed on only one technical point"
+      ],
+      "explain": "Câu chuyện đã xong → failed."
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Bài 2 · Bị động: led by, has been delayed",
+    "items": [
+     {
+      "type": "choice",
+      "q": "One consortium ___ by a Chinese contractor.",
+      "options": [
+       "lead",
+       "was led",
+       "leaded"
+      ],
+      "answer": [
+       "was led"
+      ],
+      "explain": "be + V3: was led by."
+     },
+     {
+      "type": "choice",
+      "q": "Long Thanh airport ___ until mid-2027.",
+      "options": [
+       "delays",
+       "has delayed",
+       "has been delayed"
+      ],
+      "answer": [
+       "has been delayed"
+      ],
+      "explain": "Dự án bị hoãn → bị động has been delayed."
+     },
+     {
+      "type": "choice",
+      "q": "Our equipment wasn't ___ as equivalent.",
+      "options": [
+       "accept",
+       "accepted",
+       "accepting"
+      ],
+      "answer": [
+       "accepted"
+      ],
+      "explain": "wasn't + V3."
+     },
+     {
+      "type": "choice",
+      "q": "Some materials were changed ___ approval.",
+      "options": [
+       "without",
+       "no",
+       "not"
+      ],
+      "answer": [
+       "without"
+      ],
+      "explain": "without approval = không có phê duyệt."
+     },
+     {
+      "type": "choice",
+      "q": "Choose the natural order:",
+      "options": [
+       "the contractor, Chinese",
+       "a Chinese contractor",
+       "a contractor Chinese"
+      ],
+      "answer": [
+       "a Chinese contractor"
+      ],
+      "explain": "Tính từ quốc tịch đứng trước danh từ."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'One consortium lead by the contractor, Chinese.'",
+      "answer": [
+       "one consortium was led by a chinese contractor.",
+       "one consortium was led by a chinese contractor",
+       "one consortium is led by a chinese contractor.",
+       "one consortium is led by a chinese contractor",
+       "one consortium was led by the chinese contractor.",
+       "one consortium was led by the chinese contractor",
+       "one consortium is led by the chinese contractor.",
+       "one consortium is led by the chinese contractor"
+      ],
+      "explain": "be led by + a Chinese contractor."
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Bài 3 · Ngày nghỉ, số nhiều, mạo từ",
+    "items": [
+     {
+      "type": "choice",
+      "q": "We only get one ___ off for New Year.",
+      "options": [
+       "day",
+       "days"
+      ],
+      "answer": [
+       "day"
+      ],
+      "explain": "one → số ít (Lorraine sửa)."
+     },
+     {
+      "type": "choice",
+      "q": "I have ___ off for Tet.",
+      "options": [
+       "the ten day",
+       "ten days",
+       "ten day"
+      ],
+      "answer": [
+       "ten days"
+      ],
+      "explain": "Không the; ten → days."
+     },
+     {
+      "type": "choice",
+      "q": "The bookstore had many Christmas ___.",
+      "options": [
+       "tree",
+       "trees"
+      ],
+      "answer": [
+       "trees"
+      ],
+      "explain": "many + số nhiều."
+     },
+     {
+      "type": "choice",
+      "q": "Thursday is the last day of ___ competition.",
+      "options": [
+       "—",
+       "the",
+       "a"
+      ],
+      "answer": [
+       "the"
+      ],
+      "explain": "Cuộc thi cụ thể → the (Preply sửa)."
+     },
+     {
+      "type": "choice",
+      "q": "We have two days for ___ dragon dance.",
+      "options": [
+       "—",
+       "the",
+       "a"
+      ],
+      "answer": [
+       "the"
+      ],
+      "explain": "Loại múa cụ thể → the (Lorraine sửa)."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'I have the ten day off.'",
+      "answer": [
+       "i have ten days off.",
+       "i have ten days off",
+       "i get ten days off.",
+       "i get ten days off"
+      ],
+      "explain": "Bỏ the; ten days."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Bài 4 · Ngôi 3 số ít và câu hỏi",
+    "items": [
+     {
+      "type": "choice",
+      "q": "Normally, it ___ the government calendar.",
+      "options": [
+       "follow",
+       "follows",
+       "it's follows"
+      ],
+      "answer": [
+       "follows"
+      ],
+      "explain": "it + V-s (Lorraine sửa)."
+     },
+     {
+      "type": "choice",
+      "q": "Each worker ___ almost the whole year.",
+      "options": [
+       "work",
+       "works"
+      ],
+      "answer": [
+       "works"
+      ],
+      "explain": "Chủ ngữ số ít → works."
+     },
+     {
+      "type": "choice",
+      "q": "Which state ___ he live in?",
+      "options": [
+       "do",
+       "does",
+       "is"
+      ],
+      "answer": [
+       "does"
+      ],
+      "explain": "Câu hỏi hiện tại đơn ngôi 3 → does."
+     },
+     {
+      "type": "choice",
+      "q": "___ your family go to church at Christmas?",
+      "options": [
+       "Do",
+       "Does",
+       "Is"
+      ],
+      "answer": [
+       "Does"
+      ],
+      "explain": "your family (số ít) → Does."
+     },
+     {
+      "type": "choice",
+      "q": "How many days off ___ people usually get at Christmas?",
+      "options": [
+       "—",
+       "do",
+       "are"
+      ],
+      "answer": [
+       "do"
+      ],
+      "explain": "Câu hỏi cần trợ động từ do."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'The worker they work a whole year.'",
+      "answer": [
+       "the worker works the whole year.",
+       "the worker works the whole year",
+       "the worker works a whole year.",
+       "the worker works a whole year",
+       "the workers work the whole year.",
+       "the workers work the whole year",
+       "the workers work all year.",
+       "the workers work all year",
+       "workers work the whole year.",
+       "workers work the whole year",
+       "the worker works all year.",
+       "the worker works all year"
+      ],
+      "explain": "Bỏ 'they' thừa; ngôi 3 → works."
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "title": "Bài 5 · Thuật ngữ và từ vựng buổi học",
+    "items": [
+     {
+      "type": "choice",
+      "q": "In the first round, only one consortium ___ a bid.",
+      "options": [
+       "offered a tender submit",
+       "submitted",
+       "submit"
+      ],
+      "answer": [
+       "submitted"
+      ],
+      "explain": "submit a bid."
+     },
+     {
+      "type": "choice",
+      "q": "We failed on the baggage ___ system.",
+      "options": [
+       "conserving",
+       "conveyor",
+       "convey"
+      ],
+      "answer": [
+       "conveyor"
+      ],
+      "explain": "baggage conveyor system = hệ thống băng chuyền hành lý."
+     },
+     {
+      "type": "choice",
+      "q": "Our equipment wasn't accepted as ___.",
+      "options": [
+       "equal",
+       "equivalent",
+       "every violin"
+      ],
+      "answer": [
+       "equivalent"
+      ],
+      "explain": "equivalent = tương đương."
+     },
+     {
+      "type": "choice",
+      "q": "Losing that tender was a ___ in disguise.",
+      "options": [
+       "blessing",
+       "bless",
+       "blessed"
+      ],
+      "answer": [
+       "blessing"
+      ],
+      "explain": "a blessing in disguise = trong cái rủi có cái may."
+     },
+     {
+      "type": "choice",
+      "q": "Thirteen people ___ charged.",
+      "options": [
+       "have been",
+       "has been",
+       "have"
+      ],
+      "answer": [
+       "have been"
+      ],
+      "explain": "Bị động hiện tại hoàn thành, số nhiều."
+     },
+     {
+      "type": "choice",
+      "q": "Teams from many provinces ___ the Games.",
+      "options": [
+       "take back in",
+       "take part in",
+       "join to"
+      ],
+      "answer": [
+       "take part in"
+      ],
+      "explain": "take part in = tham gia."
+     },
+     {
+      "type": "choice",
+      "q": "They believe ___ in their products.",
+      "options": [
+       "very",
+       "strongly",
+       "very much"
+      ],
+      "answer": [
+       "strongly"
+      ],
+      "explain": "very không đứng trước động từ: strongly believe."
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "title": "Bài 6 · Từ nhận xét Preply (5 lỗi + từ mới)",
+    "items": [
+     {
+      "type": "choice",
+      "q": "Tonight, before this lesson, we just ___ home.",
+      "options": [
+       "come",
+       "came"
+      ],
+      "answer": [
+       "came"
+      ],
+      "explain": "Preply: quá khứ came."
+     },
+     {
+      "type": "choice",
+      "q": "One consortium ___ led by the Chinese contractor.",
+      "options": [
+       "—",
+       "is",
+       "has"
+      ],
+      "answer": [
+       "is"
+      ],
+      "explain": "Preply: bị động is led."
+     },
+     {
+      "type": "choice",
+      "q": "I have ___ off.",
+      "options": [
+       "the ten day",
+       "ten days"
+      ],
+      "answer": [
+       "ten days"
+      ],
+      "explain": "Preply: không the, số nhiều."
+     },
+     {
+      "type": "choice",
+      "q": "The worker ___ a whole year.",
+      "options": [
+       "work",
+       "works"
+      ],
+      "answer": [
+       "works"
+      ],
+      "explain": "Preply: ngôi 3 số ít."
+     },
+     {
+      "type": "choice",
+      "q": "They turned ___ the lights.",
+      "options": [
+       "up",
+       "on"
+      ],
+      "answer": [
+       "on"
+      ],
+      "explain": "Preply: turn on the lights (bật đèn); turn up = vặn to."
+     },
+     {
+      "type": "choice",
+      "q": "Huge crowds caused ___ near the stadium.",
+      "options": [
+       "congestion",
+       "corruption"
+      ],
+      "answer": [
+       "congestion"
+      ],
+      "explain": "congestion = ùn tắc; corruption = tham nhũng."
+     }
+    ]
+   }
+  ],
+  "rewrites": [
+   {
+    "orig": "Yeah, and one consortium lead by the contractor, Chinese. So three bids.",
+    "err": "Bị động led by; tính từ trước danh từ",
+    "b2": "One consortium was led by a Chinese contractor, so there were three bids.",
+    "c1": "The third consortium was Chinese-led, which brought the field to three bidders.",
+    "work": "The consortium is led by [CLIENT]'s preferred main contractor, with us as the MEP partner."
+   },
+   {
+    "orig": "We fell just on one technical bond. The package conserving system.",
+    "err": "Quá khứ failed; technical round; baggage conveyor system",
+    "b2": "We failed on just one technical point: the baggage conveyor system.",
+    "c1": "We were knocked out on a single technical criterion, the baggage handling system.",
+    "work": "Please confirm whether an equivalent conveyor brand will be accepted at the technical evaluation stage."
+   },
+   {
+    "orig": "In the tender document, in my view, the specification was written for recent manufacture.",
+    "err": "specific manufacturer",
+    "b2": "In my view, the specification was written for one specific manufacturer.",
+    "c1": "Frankly, the specification seemed to be tailored to a single manufacturer.",
+    "work": "We would ask the Employer to confirm that 'or equivalent' products will be considered for this item."
+   },
+   {
+    "orig": "My boss felt very disbonded and we sent the letter to the government why we failed.",
+    "err": "disappointed; to explain why",
+    "b2": "My boss felt very disappointed, and we sent a letter to explain why we had failed.",
+    "c1": "My boss was bitterly disappointed, and we formally asked the authorities to review the technical evaluation.",
+    "work": "We have submitted a formal request for clarification of the evaluation results."
+   },
+   {
+    "orig": "Because the budget you fix and the markets rate go up. You have to buy the way to catch up.",
+    "err": "Bị động is fixed; giá thị trường tăng",
+    "b2": "The budget is fixed, but market prices keep going up, so contractors look for ways to catch up.",
+    "c1": "With the budget capped and market prices climbing, contractors come under pressure to cut corners.",
+    "work": "Since the contract price is fixed, we need a price adjustment clause for steel and cement."
+   },
+   {
+    "orig": "I have the 10 day off. But for the government they allow just five days.",
+    "err": "ten days off; số nhiều",
+    "b2": "I have ten days off for Tet, but the government only gives five days by law.",
+    "c1": "Our company gives us ten days off for Tet, which is twice the statutory five days.",
+    "work": "Please note that the site will close for Tet from [DATE] to [DATE]; this is already in our programme."
+   }
+  ],
+  "pron": [
+   {
+    "word": "round",
+    "ipa": "/raʊnd/",
+    "tip": "Âm cuối /nd/ và nguyên âm /aʊ/; máy nghe 'technical round' thành 'technical bond'.",
+    "example": "We didn't pass the technical round."
+   },
+   {
+    "word": "baggage conveyor",
+    "ipa": "/ˈbæɡ.ɪdʒ kənˈveɪ.ər/",
+    "tip": "baggage bắt đầu bằng /b/ (không 'package'); conveyor nhấn VEY.",
+    "example": "We failed on the baggage conveyor system."
+   },
+   {
+    "word": "consortium",
+    "ipa": "/kənˈsɔː.ti.əm/",
+    "tip": "Nhấn SOR; /ti/ nhẹ, không đọc 'con-xê-đi-um'.",
+    "example": "Our consortium submitted the bid."
+   },
+   {
+    "word": "thirteen / thirty-one",
+    "ipa": "/θɜːˈtiːn/ · /ˌθɜː.tiˈwʌn/",
+    "tip": "thirteen nhấn TEEN; thirty-one nhấn ONE. Lorraine nhắc lại '13 people' nên có thể cô nghe nhầm số; báo chí nói 31 người.",
+    "example": "Thirty-one people are under investigation."
+   },
+   {
+    "word": "think",
+    "ipa": "/θɪŋk/",
+    "tip": "Preply đánh dấu: lưỡi giữa hai răng cho /θ/.",
+    "example": "I don't think I used the right phrase."
+   },
+   {
+    "word": "national · huge",
+    "ipa": "/ˈnæʃ.ən.əl/ · /hjuːdʒ/",
+    "tip": "Lorraine khen: lần này anh đọc đúng cả hai. Giữ như vậy.",
+    "example": "It's a huge national project."
+   }
+  ],
+  "prep": {
+   "upgrades": [
+    {
+     "b1": "Because watching is like you feel fantastic, because the fans cheering and the team waiting is different from the normal festival.",
+     "c1": "Watching it live is electric: the crowd cheering, the teams waiting for their scores. No festival comes close."
+    },
+    {
+     "b1": "Because there are very many risks when you get the job of national project.",
+     "c1": "National projects carry enormous risk, so losing that tender may have saved us a lot of trouble."
+    },
+    {
+     "b1": "Because the budget you fix and the markets rate go up, you have to buy the way to catch up.",
+     "c1": "When the budget is capped but prices keep climbing, contractors are tempted to cut corners, and that's a trap."
+    }
+   ],
+   "vocab": [
+    {
+     "term": "a blessing in disguise",
+     "ipa": "/ə ˈbles.ɪŋ ɪn dɪsˈɡaɪz/",
+     "vi": "trong cái rủi có cái may",
+     "example": "Losing that tender was a blessing in disguise."
+    },
+    {
+     "term": "consortium",
+     "ipa": "/kənˈsɔː.ti.əm/",
+     "vi": "liên danh",
+     "example": "Our consortium was led by a Vietnamese contractor."
+    },
+    {
+     "term": "be charged",
+     "ipa": "/biː tʃɑːdʒd/",
+     "vi": "bị khởi tố, bị buộc tội",
+     "example": "Several people have been charged."
+    },
+    {
+     "term": "equivalent",
+     "ipa": "/ɪˈkwɪv.əl.ənt/",
+     "vi": "tương đương",
+     "example": "It wasn't accepted as equivalent."
+    },
+    {
+     "term": "baggage conveyor system",
+     "ipa": "/ˈbæɡ.ɪdʒ kənˈveɪ.ər ˈsɪs.təm/",
+     "vi": "hệ thống băng chuyền hành lý",
+     "example": "We failed on the baggage conveyor system."
+    },
+    {
+     "term": "glow-in-the-dark",
+     "ipa": "/ˌɡləʊ.ɪn.ðəˈdɑːk/",
+     "vi": "dạ quang, phát sáng",
+     "example": "Tonight we saw the glow-in-the-dark dragons."
+    },
+    {
+     "term": "host city",
+     "ipa": "/həʊst ˈsɪt.i/",
+     "vi": "thành phố đăng cai",
+     "example": "This year, Ho Chi Minh City is the host city."
+    },
+    {
+     "term": "congestion",
+     "ipa": "/kənˈdʒes.tʃən/",
+     "vi": "ùn tắc",
+     "example": "Tan Son Nhat suffers from serious congestion."
+    }
+   ],
+   "compareTitle": "Giáo án Buổi 31 và thực tế",
+   "compareHead": [
+    "Phần",
+    "Giáo án (70')",
+    "Thực tế (53')"
+   ],
+   "compare": [
+    [
+     "Khởi động: lân sư rồng + Giáng sinh",
+     "16'",
+     "≈ 20': kể chuyện, ngày nghỉ, Tết, nhà thờ, Lễ Tạ ơn, thời tiết Mỹ"
+    ],
+    [
+     "Long Thành + chuyện đấu thầu",
+     "22'",
+     "≈ 22': teaser, 13 tỷ USD, hub, khởi tố, 2 vòng thầu, trượt kỹ thuật, khiếu nại. Bỏ ý Tân Sơn Nhất, hợp đồng 39 tháng, đường kết nối"
+    ],
+    [
+     "Sân bay & du lịch VN – PH, APEC 2027",
+     "12'",
+     "Không kịp nói (chuyển sang Buổi 32)"
+    ],
+    [
+     "Công và tư, vì sao chậm",
+     "10'",
+     "≈ 8': luật đấu thầu, định mức, giá cố định, vật tư đổi không phê duyệt"
+    ],
+    [
+     "Nhận xét cuối buổi",
+     "10'",
+     "≈ 6': it follows, one day off, does he live, the dragon dance; khen national, huge"
+    ],
+    [
+     "Anh nói",
+     "≥ 65%",
+     "58% (27/47 phút)"
+    ]
+   ]
+  },
+  "speaking": {
+   "task": "Nói 2 phút: kể lại chuyện liên danh trượt thầu bằng quá khứ đơn và bị động (was led by, didn't pass, wasn't accepted as equivalent), kết bằng a blessing in disguise.",
+   "starter": "A few years ago, my company was part of a consortium that bid for the passenger terminal at Long Thanh airport."
+  },
+  "transcriptTab": "06_Lesson_Library",
+  "preplyLogId": "PLB31X2026113",
+  "newWords": [
+   {
+    "term": "shopping mall",
+    "vi": "trung tâm thương mại",
+    "ipa": "/ˈʃɒp.ɪŋ mɔːl/"
+   },
+   {
+    "term": "decoration",
+    "vi": "đồ trang trí",
+    "ipa": "/ˌdek.əˈreɪ.ʃən/"
+   },
+   {
+    "term": "ornament",
+    "vi": "đồ trang trí treo cây thông",
+    "ipa": "/ˈɔː.nə.mənt/"
+   },
+   {
+    "term": "put up the tree",
+    "vi": "dựng cây thông",
+    "ipa": "/pʊt ʌp ðə triː/"
+   },
+   {
+    "term": "competition",
+    "vi": "cuộc thi",
+    "ipa": "/ˌkɒm.pəˈtɪʃ.ən/"
+   },
+   {
+    "term": "glow",
+    "vi": "phát sáng",
+    "ipa": "/ɡləʊ/"
+   },
+   {
+    "term": "take part in",
+    "vi": "tham gia",
+    "ipa": "/teɪk pɑːt ɪn/"
+   },
+   {
+    "term": "host",
+    "vi": "đăng cai",
+    "ipa": "/həʊst/"
+   },
+   {
+    "term": "fascinated",
+    "vi": "say mê",
+    "ipa": "/ˈfæs.ɪ.neɪ.tɪd/"
+   },
+   {
+    "term": "crowd",
+    "vi": "đám đông",
+    "ipa": "/kraʊd/"
+   },
+   {
+    "term": "locals",
+    "vi": "người dân địa phương",
+    "ipa": "/ˈləʊ.kəlz/"
+   },
+   {
+    "term": "immerse",
+    "vi": "cho đắm mình vào",
+    "ipa": "/ɪˈmɜːs/"
+   },
+   {
+    "term": "Advent",
+    "vi": "Mùa Vọng",
+    "ipa": "/ˈæd.vent/"
+   },
+   {
+    "term": "flood-prone",
+    "vi": "dễ ngập lụt",
+    "ipa": "/ˈflʌd.prəʊn/"
+   },
+   {
+    "term": "consortium",
+    "vi": "liên danh",
+    "ipa": "/kənˈsɔː.ti.əm/"
+   },
+   {
+    "term": "be charged",
+    "vi": "bị khởi tố",
+    "ipa": "/tʃɑːdʒd/"
+   },
+   {
+    "term": "be sued",
+    "vi": "bị kiện",
+    "ipa": "/suːd/"
+   },
+   {
+    "term": "corruption",
+    "vi": "tham nhũng",
+    "ipa": "/kəˈrʌp.ʃən/"
+   },
+   {
+    "term": "bidder",
+    "vi": "nhà thầu dự thầu",
+    "ipa": "/ˈbɪd.ər/"
+   },
+   {
+    "term": "a dozen",
+    "vi": "một tá, khoảng mười hai",
+    "ipa": "/ə ˈdʌz.ən/"
+   },
+   {
+    "term": "technical round",
+    "vi": "vòng kỹ thuật",
+    "ipa": "/ˈtek.nɪ.kəl raʊnd/"
+   },
+   {
+    "term": "baggage conveyor system",
+    "vi": "hệ thống băng chuyền hành lý",
+    "ipa": "/ˈbæɡ.ɪdʒ kənˈveɪ.ər/"
+   },
+   {
+    "term": "equivalent",
+    "vi": "tương đương",
+    "ipa": "/ɪˈkwɪv.əl.ənt/"
+   },
+   {
+    "term": "a blessing in disguise",
+    "vi": "trong cái rủi có cái may",
+    "ipa": "/ˈbles.ɪŋ ɪn dɪsˈɡaɪz/"
+   },
+   {
+    "term": "frustrated",
+    "vi": "bực bội, thất vọng",
+    "ipa": "/frʌsˈtreɪ.tɪd/"
+   },
+   {
+    "term": "complaint",
+    "vi": "đơn khiếu nại",
+    "ipa": "/kəmˈpleɪnt/"
+   },
+   {
+    "term": "be in hot water",
+    "vi": "gặp rắc rối lớn",
+    "ipa": "/ɪn hɒt ˈwɔː.tər/"
+   },
+   {
+    "term": "fishy",
+    "vi": "đáng ngờ",
+    "ipa": "/ˈfɪʃ.i/"
+   },
+   {
+    "term": "congestion",
+    "vi": "ùn tắc",
+    "ipa": "/kənˈdʒes.tʃən/"
+   },
+   {
+    "term": "evaluate",
+    "vi": "đánh giá, chấm thầu",
+    "ipa": "/ɪˈvæl.ju.eɪt/"
+   }
+  ],
+  "audio": {
+   "name": "HeroHub_L31.m4a",
+   "duration": 3188.1,
+   "mb": 20,
+   "start": 0
+  },
+  "insights": {
+   "source": "Preply Lesson Insights (AI tự tạo, có thể sai)",
+   "scores": [
+    [
+     "Ngữ pháp",
+     22,
+     "Ổn định"
+    ],
+    [
+     "Từ vựng",
+     38,
+     "Ổn định"
+    ],
+    [
+     "Nói",
+     41,
+     "+2 điểm"
+    ]
+   ],
+   "talk": {
+    "you": 27,
+    "teacher": 20,
+    "youPct": 58,
+    "target": 70
+   },
+   "topics": [
+    {
+     "t": "Hoạt động gia đình và ngày lễ",
+     "b": [
+      "Đưa con đi xem thi múa lân, múa rồng",
+      "Tả đồ trang trí Giáng sinh, ngày nghỉ lễ",
+      "So sánh Tết Việt Nam với Giáng sinh ở Philippines"
+     ]
+    },
+    {
+     "t": "Thời tiết, an toàn và sự kiện địa phương",
+     "b": [
+      "Lũ, động đất, đám đông ở sự kiện",
+      "Vì sao xem trực tiếp hấp dẫn hơn xem online",
+      "Từ vựng: glow, crowd, locals, host city"
+     ]
+    },
+    {
+     "t": "Dự án sân bay và chuyện đấu thầu",
+     "b": [
+      "Liên danh, quy trình đấu thầu, yêu cầu kỹ thuật, chi phí",
+      "Sửa: charged và sued, technical round, contractors, baggage conveyor system",
+      "Diễn tả sự nhẹ nhõm: a blessing in disguise"
+     ]
+    }
+   ],
+   "well": [
+    {
+     "said": "Thursday is the last day of competition.",
+     "type": "Mạo từ",
+     "vi": "Preply khen dùng the trước last day (ngày cụ thể). Lưu ý: vẫn thiếu the trước competition."
+    },
+    {
+     "said": "We bought some books. · national · huge",
+     "type": "Lorraine khen",
+     "vi": "Quá khứ bought đúng; phát âm national và huge (giống human) đã chuẩn."
+    }
+   ],
+   "fixes": [
+    {
+     "said": "Tonight, before this lesson, we just come home.",
+     "fix": "Tonight, before this lesson, we just came home.",
+     "type": "Quá khứ đơn",
+     "recurring": false,
+     "vi": "Việc đã xong → came.",
+     "c1": "We've only just got back, right before this lesson."
+    },
+    {
+     "said": "One consortium lead by the contractor, Chinese.",
+     "fix": "One consortium is led by the Chinese contractor.",
+     "type": "Bị động",
+     "recurring": false,
+     "vi": "be led by; tính từ quốc tịch đứng trước danh từ. Khi kể chuyện đã qua: was led by.",
+     "c1": "The third consortium was Chinese-led."
+    },
+    {
+     "said": "Thursday is the last day of competition.",
+     "fix": "Thursday is the last day of the competition.",
+     "type": "Mạo từ",
+     "recurring": true,
+     "vi": "Cuộc thi cụ thể → of the competition.",
+     "c1": "Thursday is the grand final."
+    },
+    {
+     "said": "I have the ten day off.",
+     "fix": "I have ten days off.",
+     "type": "Mạo từ / số nhiều",
+     "recurring": true,
+     "vi": "Không dùng the; ten → days.",
+     "c1": "We get a ten-day break for Tet."
+    },
+    {
+     "said": "The worker they work a whole year.",
+     "fix": "The worker works a whole year.",
+     "type": "Hiện tại đơn ngôi 3",
+     "recurring": true,
+     "vi": "Bỏ 'they' thừa; ngôi 3 số ít → works.",
+     "c1": "Our workers put in a full year on site."
+    }
+   ],
+   "vocab": [
+    [
+     "shopping mall",
+     "A2",
+     "danh từ",
+     "trung tâm thương mại"
+    ],
+    [
+     "bookstore",
+     "A2",
+     "danh từ",
+     "nhà sách"
+    ],
+    [
+     "decoration",
+     "A2",
+     "danh từ",
+     "đồ trang trí"
+    ],
+    [
+     "competition",
+     "A2",
+     "danh từ",
+     "cuộc thi"
+    ],
+    [
+     "glow",
+     "A2",
+     "động từ",
+     "phát sáng"
+    ],
+    [
+     "take part",
+     "A2",
+     "cụm",
+     "tham gia"
+    ],
+    [
+     "fascinate",
+     "B1",
+     "động từ",
+     "làm say mê"
+    ],
+    [
+     "charge",
+     "B1",
+     "động từ",
+     "khởi tố"
+    ],
+    [
+     "contractor",
+     "B1",
+     "danh từ",
+     "nhà thầu"
+    ],
+    [
+     "bidder",
+     "B1",
+     "danh từ",
+     "nhà thầu dự thầu"
+    ],
+    [
+     "a blessing in disguise",
+     "B2",
+     "cụm",
+     "trong cái rủi có cái may"
+    ],
+    [
+     "frustrated",
+     "B1",
+     "tính từ",
+     "bực bội"
+    ],
+    [
+     "atmosphere",
+     "B1",
+     "danh từ",
+     "bầu không khí"
+    ],
+    [
+     "congestion",
+     "B1",
+     "danh từ",
+     "ùn tắc"
+    ],
+    [
+     "corruption",
+     "B2",
+     "danh từ",
+     "tham nhũng"
+    ],
+    [
+     "tender",
+     "B2",
+     "danh từ",
+     "gói thầu, cuộc đấu thầu"
+    ],
+    [
+     "consortium",
+     "C1",
+     "danh từ",
+     "liên danh"
+    ],
+    [
+     "evaluate",
+     "B1",
+     "động từ",
+     "đánh giá"
+    ]
+   ],
+   "synonyms": [
+    [
+     "They turn up the, yeah, the lights.",
+     "They turn on the lights."
+    ]
+   ],
+   "pron": [
+    {
+     "word": "think",
+     "ctx": "... I don't think I ...",
+     "ipa": "/θɪŋk/",
+     "tip": "Âm /θ/: lưỡi giữa hai răng, thổi hơi."
+    },
+    {
+     "word": "round",
+     "ctx": "... one technical bond.",
+     "ipa": "/raʊnd/",
+     "tip": "Anh định nói 'technical round'; Preply nghe thành 'bond'. Mở miệng /aʊ/ và giữ /nd/ cuối."
+    }
+   ],
+   "pronNote": "Lorraine khen national và huge. Ưu tiên: round, baggage conveyor, consortium và đọc số thirteen / thirty-one cho rõ.",
+   "homework": [
+    "From your saved words (từ vựng, 3 phút)"
+   ],
+   "plan": [
+    {
+     "when": "Trước Buổi 32 (thứ Sáu 04/12, 22:00)",
+     "what": "Làm Bài 1, 2 và 6. Kể lại to chuyện trượt thầu 2 phút theo bài nói (quá khứ đơn + was led by)."
+    },
+    {
+     "when": "Trong buổi học",
+     "what": "Anh nói 58%. Mục tiêu ≥ 65%: phần sân bay và du lịch đã chuẩn bị sẵn từ Buổi 31, dùng lại."
+    },
+    {
+     "when": "Sau buổi 2 ngày",
+     "what": "Làm lại câu sai của Bài 3 và 4. Ôn 18 từ khoá bằng flashcard."
+    },
+    {
+     "when": "Sau 1 tuần",
+     "what": "Làm lại toàn bộ. Đúng ≥ 85% thì chuyển lỗi tương ứng trong Mistake Bank sang Mastered."
+    }
+   ]
+  }
+ },
+ {
   "id": "L30",
   "no": 30,
   "date": "2026-11-27",
