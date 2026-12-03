@@ -997,6 +997,552 @@
     }
    ],
    "note": "Hi Lorraine,\n\nFor tonight's lesson I'd like to focus on conversation, so I can speak as much as possible. I'd like it to flow like one natural conversation, so I'll try to link each topic to the next myself.\n\n1. Warm-up (12'): my weekend at the lion and dragon dance competition at the National Sports Games, then I'd like to ask you about Christmas and New Year in the Philippines.\n2. Long Thanh International Airport (14'): from there I'll move on to a big construction project in Vietnam that is seriously delayed and is connected to me personally (you can try to guess!). Then: why Ho Chi Minh City needs a new airport (Tan Son Nhat is inside the city and overloaded), and Vietnam's biggest airport project, which has just been delayed to 2027. I'll tell you how my company's joint venture took part in the terminal tender in two rounds (we needed a truck to deliver our bid!), how long the contract was and how late it is now, why the roads and rail links are still not ready, how public tenders are evaluated in Vietnam, why we lost on just one technical point, and why I now think losing was a blessing in disguise.\n3. Airports and tourism (8'): I'd like to ask you about airports in the Philippines, especially Manila and Cebu, and compare them with Vietnam and Ho Chi Minh City. Then a quick update on the new airports Vietnam is racing to finish for APEC 2027 (Phu Quoc and Gia Binh near Hanoi).\n4. Public vs private projects (8'): the APEC airports are moving much faster than Long Thanh, which leads to how bidding for state projects in Vietnam is different from private projects, and why I think this is part of the reason for the delay. Please challenge my opinions!\n5. Feedback (8'): please note my mistakes during the conversation instead of stopping me, then type my top three errors and three better phrases in the chat at the end.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung"
+  },
+  {
+   "no": 32,
+   "date": "2026-12-04",
+   "time": "22:00",
+   "duration": 70,
+   "teacher": "Ms. Lorraine",
+   "title": "Buổi 32 · Final night of the lion dance, the tender story retold, airports and the Tet rush",
+   "vi": "Buổi hội thoại, anh nói là chính, có ôn ngữ pháp từ lỗi Buổi 31: (1) hỏi thăm Lorraine (Thứ Hai cô bị ốm) và kể đêm chung kết múa lân thứ Năm bằng quá khứ đơn; (2) ôn nhanh 8 câu sai và kể lại chuyện trượt thầu Long Thành (quá khứ đơn + bị động); (3) phần Buổi 31 chưa kịp nói: vì sao TP.HCM cần sân bay mới, sân bay và du lịch Việt Nam – Philippines, sân bay APEC 2027; (4) chủ đề anh mở ra hôm Thứ Hai: Tết và cao điểm cuối năm ở công trường so với Giáng sinh ở Philippines; (5) nhận xét và anh tự nói 3 điều rút ra.",
+   "skills": null,
+   "basedOn": [
+    "L29",
+    "L30",
+    "L31"
+   ],
+   "aims": [
+    "Tell two short stories in the past simple without slipping into the present (Lesson 31: about 5 past-tense errors).",
+    "Use the passive correctly when telling the tender story: was led by, has been delayed, wasn't accepted as equivalent.",
+    "Explain and compare airports and tourism in Vietnam and the Philippines with comparatives and numbers.",
+    "Describe habits around Tet and the year-end rush with correct plurals and third-person -s (ten days off, it follows, most workers go home).",
+    "Speak at least 65% of the lesson (Lessons 29–31: 58%, 50%, 58%)."
+   ],
+   "prep": [
+    "Làm Bài 1, 2 và 6 của Buổi 31 trong Thư viện bài học (quá khứ đơn, bị động, nhận xét Preply).",
+    "Đọc to bài mẫu B2 'kể lại chuyện trượt thầu' 2 lần, rồi kể lại không nhìn (điền số thật của anh vào [AMOUNT] khi nói, không ghi vào app).",
+    "Ghi 3 câu về đêm chung kết múa lân tối thứ Năm (đội nào thắng, con phản ứng thế nào) để dùng trong phần khởi động.",
+    "Xem 'Thông tin nền' phần sân bay và phần Tết: Tết 2027 mùng 1 là thứ Bảy 06/02/2027; công chức nghỉ 7 ngày liên tục."
+   ],
+   "targets": [
+    {
+     "k": "talk",
+     "op": ">=",
+     "v": 65,
+     "vi": "Anh nói ≥ 65% thời lượng (Buổi 31: 58%)"
+    },
+    {
+     "k": "cat:past",
+     "op": "<=",
+     "v": 2,
+     "vi": "Sai quá khứ đơn ≤ 2 lần (Buổi 31: 5)"
+    },
+    {
+     "k": "cat:passive",
+     "op": "<=",
+     "v": 1,
+     "vi": "Sai bị động ≤ 1 lần (Buổi 31: 4)"
+    },
+    {
+     "k": "cat:plural",
+     "op": "<=",
+     "v": 3,
+     "vi": "Sai số nhiều / days off ≤ 3 lần (Buổi 31: 6)"
+    },
+    {
+     "k": "cat:core",
+     "op": "<=",
+     "v": 4,
+     "vi": "Thiếu to be / động từ ≤ 4 lần (Buổi 31: 5)"
+    },
+    {
+     "k": "cat:s3",
+     "op": "<=",
+     "v": 2,
+     "vi": "Sai ngôi 3 số ít ≤ 2 lần (Buổi 31: 3)"
+    },
+    {
+     "k": "cat:very",
+     "op": "<=",
+     "v": 0,
+     "vi": "Không còn 'very + động từ' (Buổi 31: they very believe)"
+    },
+    {
+     "k": "score:Ngữ pháp",
+     "op": ">=",
+     "v": 23,
+     "vi": "Điểm ngữ pháp Preply ≥ 23 (đang 22)"
+    }
+   ],
+   "note": "Hi Lorraine,\n\nI hope you're feeling better! For Friday's lesson I'd like to keep it conversational, with a short grammar review at the start.\n\n1. Warm-up (10'): I'll ask how you are, and then tell you about the final night of the lion dance competition.\n2. Quick review (12'): please read eight of my mistakes from Monday and I'll correct them quickly. Then I'd like to retell my tender story using the past simple and the passive. Please ask me again about my boss's reaction.\n3. Airports (18'): the part we didn't reach on Monday: why Ho Chi Minh City needs a new airport, then I'd like to ask you about airports in the Philippines, especially Manila and Cebu, and compare them with Vietnam. Then a short update on the new airports for APEC 2027.\n4. Tet and the year-end rush (18'): what happens on construction sites before and after Tet, and how it compares with Christmas in the Philippines. I'd love to hear about the 13th-month pay and whether sites close over Christmas.\n5. Feedback (12'): please note my mistakes instead of stopping me, then type my top three errors and three better phrases in the chat. I'll also tell you my three take-aways.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung",
+   "stages": [
+    {
+     "min": 10,
+     "min50": 8,
+     "part": "Review",
+     "talk": 7,
+     "t": "Warm-up: are you feeling better? + the final night of the lion dance",
+     "aim": "Natural small talk, then a short story in the past simple. Hero opens by following up on what Lorraine said on Monday (she was sick, she hadn't put up the tree), then tells how the final night of the lion dance went.",
+     "teacher": "Let Hero open. Answer his questions briefly (30 seconds) so he has to react and ask a follow-up. Then ask: 'So, did you take him to the final night?' and let him talk for 2–3 minutes without interrupting. Note past-simple and plural mistakes for the feedback; correct only if he asks.",
+     "student": "Open with the follow-up lines (she was sick, the tree). Then tell the final-night story in the past simple: when you went, what you saw (lion dance on plum-blossom poles), who won (if you know), how your son reacted, how you felt. Finish with one sentence comparing it with Sunday's traditional dragon.",
+     "lines": [
+      "Opening (B2): Hi Lorraine! Are you feeling better? On Monday you said you were sick.",
+      "Opening (C1): Hi Lorraine! I hope you're over that bug from Monday. Are you feeling better now?",
+      "Follow-up (B2): Have you put up your Christmas tree yet?",
+      "Follow-up (C1): So, has the Grinch got some company yet, or is the tree still in the box?",
+      "Link → my story (B2): By the way, I did what I said: I took my son to the final night of the lion dance.",
+      "Link → my story (C1): Remember the lion dance competition I told you about? We made it to the final night.",
+      "Lorraine: So, did you take him to the final night? How was it?",
+      "Lorraine: What was the most exciting moment?",
+      "Lorraine: How did your son react this time?"
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "On Thursday evening, I took my son to the final night of the lion dance competition. We arrived at about seven, and the stadium was already full. The lions performed on plum-blossom poles, which were about two or three metres high. The dancers jumped from pole to pole, and the drums were very loud. My son was fascinated. He stood up and cheered every time a lion jumped. [Team] won the competition. We got home quite late, but it was worth it. It was even more exciting than the traditional dragon dance on Sunday."
+      },
+      {
+       "lv": "C1",
+       "txt": "We made it to the grand final on Thursday. The stadium was packed by the time we arrived, and the atmosphere was electric. The lions performed on plum-blossom poles a few metres high, leaping from one pole to the next in time with the drums. My son was on the edge of his seat the whole evening and cheered every jump. [Team] took first place. It was a late night, but absolutely worth it, and honestly it topped Sunday's traditional dragon dance."
+      }
+     ],
+     "vocab": [
+      [
+       "plum-blossom poles",
+       "mai hoa thung (cọc nhảy lân)"
+      ],
+      [
+       "the final night / the grand final",
+       "đêm chung kết"
+      ],
+      [
+       "leap / jump from pole to pole",
+       "nhảy từ cọc này sang cọc khác"
+      ],
+      [
+       "the stadium was packed",
+       "sân vận động chật kín"
+      ],
+      [
+       "cheer",
+       "reo hò cổ vũ"
+      ],
+      [
+       "take first place / win",
+       "giành giải nhất"
+      ],
+      [
+       "it was worth it",
+       "đáng công"
+      ],
+      [
+       "put up the Christmas tree",
+       "dựng cây thông Noel"
+      ],
+      [
+       "get over (a cold)",
+       "khỏi (cảm)"
+      ]
+     ],
+     "traps": [
+      [
+       "We go there at seven and the stadium is full.",
+       "We went there at seven, and the stadium was full.",
+       "Chuyện tối thứ Năm đã qua → went, was (Buổi 31 sai quá khứ khoảng 5 lần)."
+      ],
+      [
+       "He very excited.",
+       "He was very excited.",
+       "Thiếu to be (was) trước tính từ."
+      ],
+      [
+       "The lion jump on many pole.",
+       "The lions jumped from pole to pole. / The lions jumped on many poles.",
+       "Quá khứ + số nhiều sau many."
+      ],
+      [
+       "Thursday is the last day of competition.",
+       "Thursday was the last day of the competition.",
+       "Đã qua → was; cuộc thi cụ thể → the."
+      ],
+      [
+       "Are you feel better?",
+       "Are you feeling better? / Do you feel better?",
+       "Không trộn are với feel nguyên mẫu."
+      ]
+     ],
+     "cut50": "Bỏ câu hỏi về cây thông; kể chuyện 2 phút."
+    },
+    {
+     "min": 12,
+     "min50": 8,
+     "part": "Review",
+     "talk": 9,
+     "t": "Grammar review from Lesson 31: retell the tender story (past simple + passive)",
+     "aim": "Fix the two error groups that appeared when Hero told the tender story on Monday: past simple (came, saw, decided, didn't pass) and the passive (was led by, has been delayed, wasn't accepted as equivalent). Also: one day off / ten days off, it follows, Which state does he live in?",
+     "teacher": "Step 1 (4'): read the eight wrong sentences below one by one; Hero corrects each one in under 5 seconds and says it twice. Step 2 (5'): ask Hero to retell the tender story in 2 minutes using the past simple, then ask the two questions he couldn't answer well on Monday. Step 3 (2'): note any past-simple slips.",
+     "student": "Step 1: correct fast, say the right sentence twice. Step 2: retell in 6 steps: round 1 (one bid, cancelled), printing cost and the truck, round 2 (three consortia, who led them), failed on one technical point (baggage conveyor system, not accepted as equivalent), complaint and the German letter, blessing in disguise. Then answer: 'What was your boss's reaction?' and 'How did you feel when you heard about the investigation?'",
+     "lines": [
+      "Link from warm-up (B2): Before we start the new topic, can I retell my tender story from Monday? I made a lot of past-tense mistakes.",
+      "Link from warm-up (C1): Before we move on, I'd like another go at Monday's tender story. My tenses were all over the place.",
+      "Drill 1: we just come home → We just came home.",
+      "Drill 2: when I see on the news, I decide I have to take him → When I saw it on the news, I decided to take him.",
+      "Drill 3: we don't pass the technical round → We didn't pass the technical round.",
+      "Drill 4: one consortium lead by the contractor, Chinese → One consortium was led by a Chinese contractor.",
+      "Drill 5: the airport delays → The airport has been delayed.",
+      "Drill 6: I have the ten day off → I have ten days off. / We only get one day off.",
+      "Drill 7: it's follows the government calendar → It follows the government calendar.",
+      "Drill 8: which state he live in? → Which state does he live in?",
+      "Lorraine: What was your boss's reaction when you lost?",
+      "Lorraine: How did you feel when you heard about the investigation?"
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "A few years ago, my company was part of a consortium that bid for the passenger terminal at Long Thanh airport. In the first round, only one consortium submitted a bid, so the tender was cancelled. We spent about [AMOUNT] just on printing, and we had to deliver the documents by truck. In the second round, there were three consortia: one was led by a Turkish contractor, one was led by a Chinese contractor, and ours was the only all-Vietnamese one. We failed on just one technical point: the baggage conveyor system. We offered German equipment, but it wasn't accepted as equivalent. My boss felt very disappointed, and we sent a complaint. Now several people have been charged, so losing was a blessing in disguise."
+      },
+      {
+       "lv": "C1",
+       "txt": "We bid for the Long Thanh passenger terminal as part of an all-Vietnamese consortium. The first round collapsed because only one bid came in, so the tender was re-run. The second time, there were three bidders: a Turkish-led consortium, a Chinese-led one and us. We were knocked out on a single technical criterion, the baggage handling system: our German equipment wasn't deemed equivalent, although in my view the specification was tailored to one manufacturer. My boss was bitterly disappointed and we lodged a formal complaint. Looking back, with dozens of people now under investigation, losing was clearly a blessing in disguise."
+      }
+     ],
+     "traps": [
+      [
+       "My boss felt very disbonded.",
+       "My boss felt very disappointed.",
+       "Phát âm disappointed /ˌdɪs.əˈpɔɪn.tɪd/ (không 'disbonded')."
+      ],
+      [
+       "We sent the letter to the government why we failed.",
+       "We sent a letter to the authorities to explain why we had failed.",
+       "Thiếu động từ: to explain why …"
+      ],
+      [
+       "They very believe in their products.",
+       "They strongly believe in their products.",
+       "very không đứng trước động từ."
+      ],
+      [
+       "13 people have been charged.",
+       "Thirty-one people are under investigation.",
+       "Đọc rõ thirty-one (nhấn ONE); thirteen nhấn TEEN. Báo chí: 31 người."
+      ]
+     ],
+     "cut50": "Bỏ drill 6–8; kể lại 90 giây."
+    },
+    {
+     "min": 18,
+     "min50": 14,
+     "talk": 13,
+     "part": "New",
+     "t": "Main conversation 1: why HCMC needs a new airport + airports and tourism, Vietnam vs the Philippines (HCMC vs Cebu) + APEC 2027 airports",
+     "aim": "The part we didn't reach on Monday. Hero explains why Ho Chi Minh City needs Long Thanh (Tan Son Nhat is inside the city and overloaded), then asks Lorraine about airports in the Philippines and compares the two countries with comparatives and numbers. Finally a short update on the two airports being rushed for APEC 2027.",
+     "teacher": "Hero links from the tender story himself. Step 1 (3'): let him explain why HCMC needs a new airport. Step 2 (6'): he asks you about airports in the Philippines (Manila, Cebu); answer briefly, then let him compare. Push for comparatives (busier than, about three times as many as, whereas). Step 3 (4'): ask him about the APEC 2027 airports.",
+     "student": "Start with the tender → airports line. Step 1: Tan Son Nhat is inside the city, about 40 million passengers, two runways too close together, traffic jams. Step 2: ask 3 questions first, then compare Tan Son Nhat vs NAIA, HCMC vs Cebu, tourist arrivals. Step 3: Phu Quoc and Gia Binh: use 'is due to', 'is racing to', 'on track / behind schedule'.",
+     "lines": [
+      "Tender → airports (B2): Enough about the tender! I never explained why Vietnam needs Long Thanh in the first place. Can I tell you?",
+      "Tender → airports (C1): Setting the tender aside, I realise I never explained why Ho Chi Minh City needs a second airport at all.",
+      "Why Long Thanh (B2): Tan Son Nhat is right in the middle of the city, and it's completely overloaded.",
+      "Why Long Thanh (C1): Tan Son Nhat is hemmed in by the city, so there's simply no room to grow.",
+      "Hero → Lorraine: How many international airports are there in the Philippines?",
+      "Hero → Lorraine: Is Manila airport as crowded as people say?",
+      "Hero → Lorraine: How big is Cebu airport compared with Manila?",
+      "Airports → APEC (B2): Next year, Vietnam is hosting APEC, so two new airports are racing to be ready.",
+      "Lorraine: Will the APEC airports be ready in time?"
+     ],
+     "facts": [
+      "Why Vietnam needs Long Thanh: Tan Son Nhat, HCMC's only airport, sits inside the city (Tan Binh area, roughly 6–7 km from the centre) with no room to expand. It handled about 40 million passengers in 2024 against a design capacity of about 30 million before Terminal 3; T3 (20 million/yr, ≈US$470 million) opened in 4/2025, lifting capacity to about 50 million. Its two runways are only 365 m apart, so they cannot operate independently (max ≈44–48 movements an hour). Record peaks: over 1,000 flights and 170,000 passengers a day at Tet 2026; check-in queues of over an hour; the airport asked passengers to arrive 2 hours early. Roads around the airport are chronically jammed (Wikipedia; Dân trí 2/2026 & 6/2026).",
+      "Philippines: about 88 government-run airports, 8 of them international (CAAP classification, via Wikipedia).",
+      "Manila NAIA: 52 million passengers in 2025 (record), built for about 35 million; a new terminal is planned.",
+      "Mactan-Cebu: 11.6 million passengers in 2025 (about 3 million international); capacity about 20 million.",
+      "New Manila International Airport (Bulacan, San Miguel, about PHP735 billion): first runway targeted for 2028; terminal may take longer.",
+      "Tan Son Nhat (HCMC): about 40 million passengers in 2024; capacity about 50 million since the new domestic Terminal 3 opened in 4/2025.",
+      "International arrivals 2025: Vietnam 21.2 million (record, +20%); the Philippines 6.5 million (still below pre-pandemic). Vietnam Jan–Oct 2026: 19.5 million.",
+      "HCMC (after the 7/2025 merger): over 14 million people, about 23% of Vietnam's GDP, about 8.6 million international visitors. Metro Cebu: about 3.2 million people; BPO, electronics and beach tourism.",
+      "APEC 2027: Vietnam hosts APEC Economic Leaders' Week in Phu Quoc in November 2027; the Government lists 21 APEC-related projects worth about VND137 trillion (≈US$5.4 billion) (Viet Nam News).",
+      "Phu Quoc airport expansion: about VND22 trillion (≈US$840–870 million), started 9/2025; new 'phoenix-shaped' Terminal 2 and a second 3.3 km runway; capacity rises to about 18 million passengers a year (about 4.5 times today), 20–24 million by 2030. By 10/2026: about 7,600 workers on site, main concrete ≈95%, roof steel done, baggage system ≈60%. Technical test flight planned 30/12/2026; operations from 4/2027 (VnExpress 8/2026 & 10/2026).",
+      "Gia Binh airport (Bac Ninh, about 40 km east of Hanoi, to relieve Noi Bai): about VND196 trillion (≈US$7.5 billion), no state budget (private investor Masterise Group); construction began 12/2024. First phase two runways, 30 million passengers by 2030, four runways and 50 million by 2050; dual civil and defence use. Over 94% of land cleared by 9/2026; the VIP terminal for APEC is due in early 2027 (VnExpress 9/2026).",
+      "Sources: Manila Bulletin, Philstar, Daily Tribune, VnExpress, Viet Nam News, Tuổi Trẻ, Dân trí, Wikipedia. Figures are the latest published; APEC airport progress is as of 9–10/2026."
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "Vietnam receives about three times as many international tourists as the Philippines: 21 million last year, compared with about 6.5 million. But Manila airport is busier than Tan Son Nhat: 52 million passengers versus about 40 million. Ho Chi Minh City is much bigger than Cebu. It has more than 14 million people, while Metro Cebu has about 3 million. Cebu airport handles about 11 or 12 million passengers a year, so it's more like Da Nang than Ho Chi Minh City. Both countries are building huge new airports, Long Thanh here and Bulacan near Manila, and both projects are facing delays."
+      },
+      {
+       "lv": "C1",
+       "txt": "The numbers tell an interesting story. Vietnam now attracts roughly three times as many international visitors as the Philippines, yet Manila's airport is actually busier than Tan Son Nhat, which shows how much Filipino traffic is domestic and overseas-worker travel. Ho Chi Minh City dwarfs Cebu in population, but Cebu punches above its weight as a beach and business gateway. And both countries are betting on mega-airports, Long Thanh and Bulacan, which are both running behind schedule."
+      }
+     ],
+     "vocab": [
+      [
+       "about three times as many … as",
+       "gấp khoảng ba lần"
+      ],
+      [
+       "compared with / versus",
+       "so với"
+      ],
+      [
+       "whereas / while",
+       "trong khi"
+      ],
+      [
+       "busier than / the busiest",
+       "đông hơn / đông nhất"
+      ],
+      [
+       "international arrivals",
+       "lượt khách quốc tế"
+      ],
+      [
+       "passenger throughput",
+       "sản lượng hành khách"
+      ],
+      [
+       "design capacity",
+       "công suất thiết kế"
+      ],
+      [
+       "transit hub",
+       "trung tâm trung chuyển"
+      ],
+      [
+       "mega-airport",
+       "siêu sân bay"
+      ],
+      [
+       "domestic flights",
+       "chuyến bay nội địa"
+      ],
+      [
+       "dwarf / punch above its weight",
+       "lấn át / mạnh hơn quy mô của mình"
+      ],
+      [
+       "host a summit",
+       "đăng cai hội nghị thượng đỉnh"
+      ],
+      [
+       "be on track / behind schedule",
+       "đúng tiến độ / chậm tiến độ"
+      ],
+      [
+       "a hard deadline",
+       "hạn chót không thể lùi"
+      ],
+      [
+       "be racing to finish",
+       "chạy đua để hoàn thành"
+      ],
+      [
+       "a private investor / no state budget",
+       "nhà đầu tư tư nhân / không dùng ngân sách"
+      ]
+     ],
+     "traps": [
+      [
+       "Vietnam has tourist more than Philippines three times.",
+       "Vietnam has about three times as many tourists as the Philippines.",
+       "Cấu trúc so sánh gấp: three times as many + N + as; the Philippines."
+      ],
+      [
+       "Manila airport is more busy than Tan Son Nhat.",
+       "Manila airport is busier than Tan Son Nhat.",
+       "Tính từ 1–2 âm tiết tận cùng -y → -ier."
+      ],
+      [
+       "52 millions passengers",
+       "52 million passengers",
+       "Sau con số, million không thêm -s."
+      ],
+      [
+       "Phu Quoc airport will finish on April 2027.",
+       "Phu Quoc airport is due to open in April 2027.",
+       "in + tháng; 'be due to' cho kế hoạch đã định."
+      ]
+     ],
+     "dl": {
+      "title": "Lorraine hỏi anh (gợi ý trả lời)",
+      "follow": "Cô có thể hỏi thêm",
+      "cmp": "Gợi ý trả lời"
+     },
+     "dialogue": [
+      {
+       "q": "Is Vietnam building other new airports?",
+       "follow": [
+        "Why Phu Quoc?",
+        "Who is paying for them?"
+       ],
+       "vn": "Yes, two big ones for APEC 2027. Vietnam will host the APEC leaders' meeting in Phu Quoc next November. Phu Quoc airport is getting a new terminal and a second runway, about 850 million US dollars, and the capacity will go up to about 18 million passengers a year. Near Hanoi, a private company is building Gia Binh airport, about 7.5 billion US dollars, and the VIP terminal must be ready for APEC."
+      },
+      {
+       "q": "Will they be ready in time?",
+       "follow": [
+        "What happens if they're late?",
+        "Is it the same story as Long Thanh?"
+       ],
+       "vn": "Phu Quoc looks on track. The main structure is almost finished, there are about 7,600 workers on site, and they plan to start operating in April 2027. Gia Binh is much bigger, so only the VIP terminal will be ready for APEC. The full airport will take years. Interestingly, both are moving much faster than Long Thanh, partly because there's a hard deadline and a special legal framework."
+      }
+     ],
+     "cut50": "Bỏ phần Gia Binh; chỉ nói Phu Quoc."
+    },
+    {
+     "min": 18,
+     "min50": 14,
+     "part": "New",
+     "talk": 13,
+     "t": "Main conversation 2: Tet and the year-end rush on construction sites vs Christmas in the Philippines",
+     "aim": "Pick up the topic Hero started on Monday (workers going home for Tet, longer days off for contractors) and turn it into a real discussion: the year-end rush, Tet bonuses, labour shortage after Tet, and how it compares with Christmas in the Philippines. Practise days off, plurals and present simple for habits (it follows, workers go home, most companies give).",
+     "teacher": "Hero links from APEC deadlines to year-end deadlines himself. Step 1 (5'): let him explain what happens on a construction site before and after Tet. Step 2 (5'): ask the questions below; push for reasons and examples. Step 3 (5'): Hero asks you about Christmas bonuses, the '13th-month pay' and how Filipino companies handle the holiday season, then compares. Note plural and third-person mistakes.",
+     "student": "Start with the APEC → year-end line. Use present simple for habits: 'Most workers go home…', 'The company gives…', 'It usually follows the government calendar.' Use: 'one day off / ten days off', 'the year-end rush', 'a labour shortage', 'a Tet bonus'. In step 3 ask Lorraine at least 3 questions and react before you compare.",
+     "lines": [
+      "APEC → year-end (B2): Speaking of deadlines, the end of the year is always the busiest time for contractors in Vietnam.",
+      "APEC → year-end (C1): Talking of deadlines, December and January are crunch time for every contractor here.",
+      "Tet days off (B2): By law, people get five days off for Tet, but this year the government is giving seven days in a row.",
+      "Tet days off (C1): The statutory Tet break is five days, but civil servants will get seven consecutive days this time.",
+      "Hero → Lorraine: Do Filipino workers get a Christmas bonus, like a 13th-month salary?",
+      "Hero → Lorraine: Do construction sites in the Philippines close over Christmas?",
+      "Hero → Lorraine: Is it hard to find workers in January?"
+     ],
+     "facts": [
+      "Tet 2027 (Year of the Goat): the first day of the Lunar New Year is Saturday 6 February 2027.",
+      "Public holiday by law (Labour Code 2019): 5 days for Tet. For Tet 2027, the Ministry of Home Affairs announced 7 consecutive days off for civil servants and public employees, with weekend days swapped (cafef.vn, hatinh.gov.vn, 10/2026). Private companies decide their own schedule and often follow the government calendar.",
+      "On Monday Hero said: his company gives about 10 days off because workers travel back to their hometowns; government offices get 5 by law.",
+      "In the Philippines, the 13th-month pay is required by law (Presidential Decree 851) and must be paid by 24 December (well-known rule; check with Lorraine).",
+      "Anything about labour shortages after Tet, the year-end rush or bonuses in Hero's company is his own experience: say 'In my experience…' / 'At my company…', and keep company details general."
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "In Vietnam, the weeks before Tet are the busiest time of the year for contractors. Clients want to finish as much work as possible before the holiday, and we have to pay the workers and suppliers before Tet. Most construction workers come from other provinces, so they go back to their hometowns for about ten days. After Tet, some of them don't come back, so there's often a labour shortage in February. That's why many contractors give a Tet bonus: it helps them keep their workers. By law, people get five days off, but this year the government is giving seven days in a row."
+      },
+      {
+       "lv": "C1",
+       "txt": "For contractors here, the run-up to Tet is crunch time. Clients push to hit year-end milestones, and every worker and supplier expects to be paid before the holiday. Since most of our labour comes from the provinces, sites effectively shut down for around ten days while people go home. The real headache comes afterwards: a share of the workforce never returns, so February is often short-staffed. A decent Tet bonus is as much a retention tool as a reward."
+      }
+     ],
+     "vocab": [
+      [
+       "the year-end rush / crunch time",
+       "cao điểm cuối năm"
+      ],
+      [
+       "a Tet bonus / a 13th-month salary",
+       "thưởng Tết / lương tháng 13"
+      ],
+      [
+       "go back to their hometowns",
+       "về quê"
+      ],
+      [
+       "a labour shortage",
+       "thiếu nhân công"
+      ],
+      [
+       "be short-staffed",
+       "thiếu người"
+      ],
+      [
+       "seven days in a row / consecutive days",
+       "bảy ngày liên tục"
+      ],
+      [
+       "the statutory holiday",
+       "ngày nghỉ theo luật"
+      ],
+      [
+       "follow the government calendar",
+       "theo lịch của nhà nước"
+      ],
+      [
+       "hit a milestone",
+       "đạt mốc tiến độ"
+      ],
+      [
+       "retain workers",
+       "giữ chân công nhân"
+      ]
+     ],
+     "traps": [
+      [
+       "It's follows the government calendar.",
+       "It follows the government calendar.",
+       "Ngôi 3 số ít: follows (Lorraine sửa Buổi 31)."
+      ],
+      [
+       "The worker they go home ten day.",
+       "The workers go home for ten days.",
+       "Bỏ 'they' thừa; ten days; go home for."
+      ],
+      [
+       "We just get one days off.",
+       "We only get one day off.",
+       "one → day (số ít)."
+      ],
+      [
+       "Many worker don't come back.",
+       "Many workers don't come back.",
+       "many + số nhiều."
+      ],
+      [
+       "The company give the bonus for the worker.",
+       "The company gives the workers a bonus.",
+       "Ngôi 3: gives."
+      ]
+     ],
+     "dl": {
+      "title": "Lorraine hỏi anh (gợi ý trả lời)",
+      "follow": "Cô có thể hỏi thêm",
+      "cmp": "Gợi ý trả lời"
+     },
+     "dialogue": [
+      {
+       "q": "What happens on a construction site just before Tet?",
+       "follow": [
+        "Do you stop work completely?",
+        "Is it hard to pay everyone on time?"
+       ],
+       "vn": "It's the busiest time of the year. Clients want to finish as much as possible, and we have to pay workers and suppliers before the holiday. Then most sites close for about ten days."
+      },
+      {
+       "q": "Do all the workers come back after Tet?",
+       "follow": [
+        "What do you do if they don't?",
+        "How long does it take to get back to full speed?"
+       ],
+       "vn": "Not all of them. Some find a job closer to home, so in February we are often short-staffed. That's one reason contractors give a Tet bonus: it helps us keep our workers."
+      },
+      {
+       "q": "Which do you prefer: a long break or a shorter one?",
+       "follow": [
+        "What will you do with your son during Tet?"
+       ],
+       "vn": "Personally, I prefer a long break, because it's the only time I can really rest. But as a manager, a long break makes the schedule harder."
+      }
+     ],
+     "cut50": "Bỏ câu hỏi 3; Hero hỏi Lorraine 2 câu thay vì 3."
+    },
+    {
+     "min": 12,
+     "min50": 6,
+     "part": "Wrap-up",
+     "talk": 5,
+     "t": "Feedback: Lorraine's top errors + Hero's own three take-aways",
+     "aim": "Close the loop: Lorraine's corrections from tonight, then Hero says in his own words what he will change (speaking practice, not just listening).",
+     "teacher": "Type Hero's top three errors and three better phrases in the chat. Hero says each correct version twice. Then ask him: 'What are your three take-aways from tonight?' and let him answer in full sentences. Finally, tell him roughly how much of the lesson he spoke.",
+     "student": "Ask for feedback with the wrap-up line. Repeat each correction twice. Then give your three take-aways in full sentences (past simple: 'Tonight I learned…', 'I made a mistake with…'). Copy the chat after the lesson and send it to Claude.",
+     "lines": [
+      "Wrap-up → feedback (B2): I think we're almost out of time. Could you tell me my top three mistakes tonight?",
+      "Wrap-up → feedback (C1): Before we wrap up, could you give me your top three corrections and a few better phrases?",
+      "Take-aways (B2): Tonight I learned that… / I still made mistakes with… / Next time I'm going to…",
+      "Closing (B2): Thank you, Lorraine. Have a lovely weekend, and I hope you put up your tree!",
+      "Homework: record the tender story (2 minutes) and the Tet story (1 minute) and send them to Claude."
+     ],
+     "cut50": "Chỉ 3 lỗi + 1 câu take-away."
+    }
+   ]
   }
  ]
 }
