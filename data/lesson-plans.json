@@ -1005,7 +1005,7 @@
    "duration": 70,
    "teacher": "Ms. Lorraine",
    "title": "Buổi 32 · Lion dance final, education reforms, school systems and AI at school",
-   "vi": "Theo dàn ý anh chốt 03/12: (1) hỏi thăm Lorraine, kể đêm chung kết múa lân, hỏi lễ hội trẻ em ở Philippines; (2) đổi mới giáo dục Việt Nam (tiếng Anh từ lớp 1, đề kiểm tra chung lớp 5, 9, 12, sáp nhập đại học), ưu và nhược, hỏi K-12 / MATATAG của Philippines; (3) so sánh Singapore, Phần Lan, Trung Quốc; (4) AI trong trường học: dạy hay cấm, liên hệ con, và từ của năm 2026 'slopaganda' (Oxford); (5) dự phòng: El Niño và ô nhiễm Hà Nội; (6) nhận xét và 3 điều rút ra. Trọng tâm ngữ pháp: quá khứ đơn, bị động, số nhiều.",
+   "vi": "Theo dàn ý anh chốt 03/12 (đã đổi thứ tự): (1) hỏi thăm Lorraine, kể đêm chung kết múa lân, hỏi lễ hội trẻ em ở Philippines; (2) đổi mới giáo dục Việt Nam (tiếng Anh từ lớp 1, đề kiểm tra chung lớp 5, 9, 12), ưu và nhược, hỏi K-12 / MATATAG của Philippines; (3) AI trong trường học: dạy hay cấm, liên hệ con, từ của năm 2026 'slopaganda'; (4) Singapore và Phần Lan: kết quả PISA, mô hình, triết lý, so sánh với Việt Nam và Philippines, hỏi cô về giáo viên, trường công và tư, PISA ở Philippines; (5) dự phòng: El Niño và ô nhiễm Hà Nội; (6) nhận xét và 3 điều rút ra. Trung Quốc chỉ còn 1 ý trong phần AI. Mỗi phần đều có câu hỏi về Philippines hiện nay. Trọng tâm ngữ pháp: quá khứ đơn, bị động, số nhiều.",
    "skills": null,
    "basedOn": [
     "L29",
@@ -1015,8 +1015,8 @@
    "aims": [
     "Tell the lion-dance story in the past simple without slipping into the present (Lesson 31: about 5 past-tense errors).",
     "Explain education reforms with the passive: English will be taught…, tests are set by…, students won't be ranked…",
-    "Compare three school systems with whereas / by contrast, and give an opinion with 'If I could borrow one thing…'.",
     "Debate 'ban or teach AI' with reasons and a personal example, explain 'slopaganda' (Oxford Word of the Year 2026), and separate reported facts from opinions.",
+    "Explain what makes Singapore and Finland successful (results, model, philosophy) and compare them with Vietnam and the Philippines using whereas / by contrast / compared with; give an opinion with 'If I could borrow one thing…'.",
     "Speak at least 70% of the lesson (Lessons 29–31: 58%, 50%, 58%)."
    ],
    "prep": [
@@ -1068,7 +1068,7 @@
      "vi": "Điểm ngữ pháp Preply ≥ 23 (đang 22)"
     }
    ],
-   "note": "Hi Lorraine,\n\nI hope you're feeling better! For Friday's lesson I'd like to keep it conversational and talk as much as possible. My focus is the past simple, the passive and plurals.\n\n1. Warm-up (about 9'): I'll ask how you are and tell you about the final night of the lion dance competition. I'd also like to ask you about festivals for children in the Philippines.\n2. Education in Vietnam (about 17'): there are big changes in Vietnamese schools, for example English from Grade 1 and new common tests. I'll explain the pros and cons, and then I'd love to hear about the latest changes in the Philippines, like K-12 and MATATAG.\n3. Three school systems (about 13'): Singapore, Finland and China. Please ask me which one I would choose and why.\n4. AI at school (about 17'): what Vietnam and China are doing, and whether schools should ban AI or teach it. Then I'd like to explain 'slopaganda', Oxford's Word of the Year 2026, and ask what you think about it. Please challenge my opinion!\n5. Only if we have time: the warm winter and air pollution in Hanoi.\n6. Feedback (about 5'): please note my mistakes instead of stopping me, then type my top three errors and three better phrases in the chat. I'll tell you my three take-aways.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung",
+   "note": "Hi Lorraine,\n\nI hope you're feeling better! For Friday's lesson I'd like to keep it conversational and talk as much as possible. My focus is the past simple, the passive and plurals. In every part I'd also love to hear how things are in the Philippines today.\n\n1. Warm-up (about 9'): I'll ask how you are and tell you about the final night of the lion dance competition. I'd also like to ask you about festivals for children in the Philippines.\n2. Education in Vietnam (about 16'): there are big changes in Vietnamese schools, for example English from Grade 1 and new common tests. I'll explain the pros and cons, and then I'd love to hear about the latest changes in the Philippines, like K-12 and MATATAG.\n3. AI at school (about 16'): what Vietnam is doing, and whether schools should ban AI or teach it. Then I'd like to explain 'slopaganda', Oxford's Word of the Year 2026, and ask what you think about it. Please challenge my opinion!\n4. Singapore and Finland (about 15'): why they are so successful, how their systems work and the ideas behind them. I'll compare them with Vietnam, and I'd like to ask you about teachers, schools and the PISA results in the Philippines.\n5. Only if we have time: the warm winter and air pollution in Hanoi.\n6. Feedback (about 6'): please note my mistakes instead of stopping me, then type my top three errors and three better phrases in the chat. I'll tell you my three take-aways.\n\nPlease keep your turns short, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung",
    "stages": [
     {
      "min": 9,
@@ -1153,13 +1153,13 @@
      "cut50": "Bỏ câu hỏi cây thông; kể chuyện 2 phút."
     },
     {
-     "min": 17,
-     "min50": 12,
+     "min": 16,
+     "min50": 11,
      "part": "New",
-     "talk": 12,
+     "talk": 11,
      "t": "Main conversation 1: Vietnam's education reforms (what's new, pros and cons) + the Philippines' K-12 / MATATAG",
      "aim": "Hero explains the main changes in Vietnamese schools, compares them with the old system, gives pros and cons, then asks Lorraine about the latest changes in the Philippines. Practise the passive (English will be taught…, students won't be ranked…) and comparisons (before…, now…).",
-     "teacher": "Step 1 (5'): Hero presents three or four changes; let him finish. Step 2 (4'): ask for pros and cons and push for reasons. Step 3 (5'): Hero asks you about K-12, senior high school and the MATATAG curriculum; answer briefly so he can react and compare. Correct only the passive and plurals.",
+     "teacher": "Step 1 (5'): Hero presents three or four changes; let him finish. Step 2 (4'): ask for pros and cons and push for reasons. Step 3 (4'): Hero asks you about K-12, senior high school and the MATATAG curriculum; answer briefly so he can react and compare. Correct only the passive and plurals.",
      "student": "For each change use: 'Before, … Now / From 2028, …'. Then: 'The upside is… The downside is…'. Ask Lorraine at least 3 questions about the Philippines; react before comparing.",
      "lines": [
       "Change (B2): Before, English started in Grade 3. Now the plan is to make it compulsory from Grade 1, from about 2028.",
@@ -1169,7 +1169,7 @@
       "Hero → Lorraine: How has K-12 changed education in the Philippines?",
       "Hero → Lorraine: What do teachers think about the new MATATAG curriculum?",
       "Hero → Lorraine: Is English taught from Grade 1 in the Philippines?",
-      "Philippines → other models (B2): It's interesting to compare. Have you heard about how Singapore, Finland and China do it?"
+      "Philippines → AI (B2): Another big change in both our countries is AI. Vietnam has just put it into the school curriculum."
      ],
      "facts": [
       "English as a second language: Decision 2371/QĐ-TTg (27/10/2025) approved the scheme 'Making English the second language in schools, 2025–2035, vision to 2045'. Goal: 100% of schools teach English as a compulsory subject from Grade 1. Press reports say compulsory English from Grade 1 is expected from 2028 (previously from Grade 3). The figure of about 70 periods a year for Grades 1–2 comes from headlines and has not been checked against the circular (luatvietnam.vn 10/2025; Dân trí).",
@@ -1276,111 +1276,17 @@
      "cut50": "Bỏ ý sáp nhập đại học; hỏi Lorraine 2 câu."
     },
     {
-     "min": 13,
-     "min50": 10,
-     "part": "New",
-     "talk": 9,
-     "t": "Main conversation 2: three school systems: Singapore, Finland and China",
-     "aim": "Hero compares three well-known education models with whereas / while / by contrast and ends with his own opinion: 'If I could borrow one thing for Vietnam…'.",
-     "teacher": "Hero links from the Philippines himself. Step 1 (7'): he describes each model in about 2 minutes; ask one follow-up after each. Step 2 (5'): ask 'Which one would you choose for your son?' and 'If you could borrow one thing for Vietnam, what would it be?'. Push for reasons.",
-     "student": "One model at a time, 3–4 sentences each, then compare with 'whereas' and 'by contrast'. Finish with: 'If I could borrow one thing for Vietnam, it would be…, because…'.",
-     "lines": [
-      "Link (B2): Let me compare three very different systems: Singapore, Finland and China.",
-      "Compare (B2): Singapore is very exam-focused, whereas Finland hardly has any exams before the age of 18.",
-      "Compare (C1): Finland trusts its teachers, while China relies on high-stakes exams.",
-      "Opinion (B2): If I could borrow one thing for Vietnam, it would be Finland's trust in teachers, because…",
-      "Hero → Lorraine: Which system do you think works best, and why?"
-     ],
-     "facts": [
-      "Singapore: famous for high PISA scores and the PSLE exam at the end of primary school. Since 2019, report books no longer show class or level position; mid-year exams were removed for all levels by 2023; since 2021 PSLE uses broad Achievement Levels instead of an exact T-score. Aim: less focus on competition, more on learning.",
-      "Finland: school starts at 7; no national standardised exams until the matriculation exam at about 18; short school days, little homework, long breaks and lots of play; teachers need a master's degree and are highly trusted. Results have fallen in recent PISA rounds, which is debated.",
-      "China: the gaokao university entrance exam (about 13 million candidates a year) decides a student's future. In July 2021 the 'double reduction' policy cut homework and banned for-profit tutoring in core subjects. From autumn 2025, Beijing schools teach at least 8 hours of AI a year, and Ministry guidelines (2025) stop primary pupils from using generative AI on their own to produce open-ended content.",
-      "These are general, well-known facts; years are from official announcements reported in the press. Say 'as far as I know' if unsure."
-     ],
-     "models": [
-      {
-       "lv": "B2",
-       "txt": "Singapore is very exam-focused, but it's trying to reduce competition: schools no longer rank students in their report books, and mid-year exams have been removed. Finland is the opposite: there are almost no exams before 18, children have short school days and little homework, and teachers are highly trusted because they all have a master's degree. China, by contrast, still depends on the gaokao, a very hard university entrance exam, although in 2021 the government cut homework and private tutoring. If I could borrow one thing for Vietnam, it would be Finland's trust in teachers, because good teachers matter more than more tests."
-      },
-      {
-       "lv": "C1",
-       "txt": "The three systems sit at very different points on the spectrum. China remains exam-driven, with the gaokao effectively deciding a teenager's future, even after the 'double reduction' crackdown on homework and tutoring. Singapore is deliberately dialling down competition by scrapping class rankings and mid-year exams. Finland sits at the other extreme: few exams, short days and enormous trust in highly qualified teachers. If I could import one idea into Vietnam, it would be that trust, because no reform works without teachers who are well paid and well respected."
-      }
-     ],
-     "vocab": [
-      [
-       "exam-focused / exam-driven",
-       "nặng thi cử"
-      ],
-      [
-       "high-stakes exam",
-       "kỳ thi quyết định"
-      ],
-      [
-       "university entrance exam",
-       "kỳ thi vào đại học"
-      ],
-      [
-       "private tutoring",
-       "học thêm"
-      ],
-      [
-       "scrap rankings",
-       "bỏ xếp hạng"
-      ],
-      [
-       "highly qualified",
-       "trình độ cao"
-      ],
-      [
-       "whereas / by contrast",
-       "trong khi / ngược lại"
-      ],
-      [
-       "at the other extreme",
-       "ở thái cực kia"
-      ],
-      [
-       "If I could borrow one thing…",
-       "Nếu được học một điều…"
-      ]
-     ],
-     "traps": [
-      [
-       "Finland don't have exam.",
-       "Finland doesn't have many exams.",
-       "Ngôi 3: doesn't; số nhiều exams."
-      ],
-      [
-       "In China, student must to study very hard.",
-       "In China, students have to study very hard.",
-       "Số nhiều; must không có to."
-      ],
-      [
-       "Homework was reduce in 2021.",
-       "Homework was reduced in 2021.",
-       "Bị động: was + V3."
-      ],
-      [
-       "If I can borrow, I will borrow…",
-       "If I could borrow one thing, it would be…",
-       "Câu điều kiện loại 2."
-      ]
-     ],
-     "cut50": "Nói 2 mô hình (Singapore và Phần Lan), Trung Quốc chuyển sang phần AI."
-    },
-    {
-     "min": 17,
-     "min50": 12,
+     "min": 16,
+     "min50": 11,
      "part": "New",
      "talk": 11,
-     "t": "Main conversation 3: AI at school: teach it or ban it? + 'slopaganda', Oxford's Word of the Year 2026",
+     "t": "Main conversation 2: AI at school: teach it or ban it? + 'slopaganda', Oxford's Word of the Year 2026",
      "aim": "Hero explains Vietnam's new AI education, compares it with China's rules, links it to his own son, and debates 'ban or teach?'. Practise the passive (AI is taught…, students are not allowed to…) and giving opinions. Then explain 'slopaganda', Oxford's Word of the Year 2026, and discuss why children need to learn to spot AI-made propaganda.",
-     "teacher": "Hero links from China himself. Step 1 (4'): he explains what Vietnam is doing. Step 2 (3'): ask about the rules on cheating with AI. Step 3 (5'): ask 'Should schools ban AI or teach it?' and 'How do you manage AI with your son?'. Step 4 (3'): Hero explains 'slopaganda' (Oxford's Word of the Year 2026) and asks you the discussion questions; push him to give an example and an opinion. Step 5 (1'): Hero asks how Filipino schools deal with AI.",
+     "teacher": "Hero links from the education reforms himself. Step 1 (4'): he explains what Vietnam is doing. Step 2 (3'): ask about the rules on cheating with AI. Step 3 (5'): ask 'Should schools ban AI or teach it?' and 'How do you manage AI with your son?'. Step 4 (3'): Hero explains 'slopaganda' (Oxford's Word of the Year 2026) and asks you the discussion questions; push him to give an example and an opinion. Step 5 (1'): Hero asks how Filipino schools deal with AI.",
      "student": "Use: 'From this school year, every student…', 'Students are (not) allowed to…', 'In my view, schools should…, because…'. Give one personal example about your son. For slopaganda: say what it means, where the word comes from (slop + propaganda), one number (usage up 1,300%), then ask Lorraine 2 questions and link it back to AI lessons at school.",
      "lines": [
-      "Link (B2): Speaking of China, both China and Vietnam have just put AI into the school curriculum.",
-      "Link (C1): China's approach to AI in schools is a good bridge to what Vietnam is doing.",
+      "Link (B2): Another big change is AI. From this school year, AI is taught in every school in Vietnam, and China is doing the same.",
+      "Link (C1): The biggest shift, though, is AI: Vietnam, like China, has just written it into the school curriculum.",
       "Fact (B2): From this school year, every student in Vietnam has twelve AI lessons a year, and in Hanoi it starts in Grade 1.",
       "Opinion (B2): In my view, schools should teach AI rather than ban it, because…",
       "Hero → Lorraine: Are students in the Philippines allowed to use ChatGPT for homework?",
@@ -1390,7 +1296,8 @@
       "Origin (B2): It's a blend of 'slop', which means cheap AI content, and 'propaganda'.",
       "Hero → Lorraine: Have you seen any slopaganda on your Facebook or TikTok?",
       "Hero → Lorraine: Is it a big problem in the Philippines, for example around elections?",
-      "Link back (B2): That's exactly why I think schools should teach children how to spot AI content, not just ban it."
+      "Link back (B2): That's exactly why I think schools should teach children how to spot AI content, not just ban it.",
+      "AI → Singapore & Finland (B2): In the end, it depends on the education system behind it. Let me tell you what I've read about Singapore and Finland."
      ],
      "facts": [
       "Vietnam: MOET's AI education framework applies nationwide from the 2026–2027 school year: 12 core periods per grade per year, through AI modules, integration into subjects, or clubs. Schools must review AI tools for age-appropriateness and protect students' data (VietNamNet 21/08/2026).",
@@ -1554,6 +1461,164 @@
       }
      ],
      "cut50": "Bỏ bước 5 (hỏi Philippines); slopaganda nói 2 phút."
+    },
+    {
+     "min": 15,
+     "min50": 12,
+     "part": "New",
+     "talk": 11,
+     "t": "Main conversation 3: what makes Singapore and Finland successful? Results, model and philosophy, compared with Vietnam and the Philippines",
+     "aim": "Hero explains why Singapore and Finland are seen as successful (results, model, philosophy), compares them with Vietnam and the Philippines using whereas / by contrast / compared with, and asks Lorraine for her view from the Philippines.",
+     "teacher": "Hero links from AI himself. Step 1 (4'): he presents Singapore: results, model, philosophy; ask one follow-up. Step 2 (4'): he presents Finland the same way; ask one follow-up. Step 3 (4'): he compares both with Vietnam, then asks you about the Philippines (teachers, public vs private schools, PISA). Answer briefly so he can react. Step 4 (3'): ask 'If you could borrow one thing for Vietnam, what would it be?' and 'Would it work in the Philippines too?'. Push for reasons. Correct plurals and comparatives.",
+     "student": "Use the same three points for each country: 1) results, 2) how the system works, 3) the idea behind it. Then compare: 'Compared with Singapore, Vietnam…', 'Whereas Finland…, the Philippines…'. Finish with: 'If I could borrow one thing for Vietnam, it would be…, because…'.",
+     "lines": [
+      "Link (B2): I've been reading about two very successful but very different systems: Singapore and Finland.",
+      "Results (B2): In PISA 2022, Singapore came first in maths, reading and science. Finland was still above the OECD average, but its scores have fallen since the 2000s.",
+      "Singapore (B2): Singapore's idea is 'Teach Less, Learn More': fewer facts, more thinking. Teachers are carefully selected and trained by one national institute.",
+      "Finland (B2): Finland's idea is equity: every child goes to the same kind of school until 16, and teachers are trusted, not inspected.",
+      "Compare (B2): Singapore is centrally planned and still has big exams, whereas Finland has almost no exams before 18.",
+      "Compare (C1): Singapore pursues excellence through tight central planning; Finland pursues equity through trust. Both, however, invest heavily in their teachers.",
+      "Vietnam (B2): Compared with Singapore, Vietnam is similar in one way: parents push children very hard and extra classes are everywhere.",
+      "Vietnam (B2): Vietnam's PISA scores in 2022 were a little below the OECD average, but they are still high for a middle-income country.",
+      "Hero → Lorraine: Are teachers in the Philippines well respected and well paid, like in Finland?",
+      "Hero → Lorraine: Is there a big gap between public and private schools in the Philippines?",
+      "Hero → Lorraine: How did people in the Philippines react to the PISA results?",
+      "Opinion (B2): If I could borrow one thing for Vietnam, it would be Finland's trust in teachers, because no reform works without good teachers.",
+      "Hero → Lorraine: If the Philippines could borrow one idea from Singapore or Finland, what should it be?"
+     ],
+     "facts": [
+      "PISA 2022 mean scores, maths / reading / science (Singapore MOE, Annex A to its PISA 2022 press release, quoting OECD): Singapore 575 / 543 / 561 (first in all three); Finland 484 / 490 / 511; OECD average 472 / 476 / 485; Vietnam 469 / 462 / 472; Philippines 355 / 347 / 356. OECD notes that Vietnam's 2022 results cannot be compared with its earlier rounds.",
+      "Singapore, the model: one national system run by the Ministry of Education; all teachers trained at the National Institute of Education (NIE); bilingual policy (English plus a mother tongue); 'Singapore maths' (concrete → pictorial → abstract). Streaming into Express / Normal was replaced by Full Subject-Based Banding in secondary schools from 2024 (as far as I know). Recent reforms cut competition: no class or level position in report books (2019), PSLE Achievement Levels instead of T-scores (2021), mid-year exams removed at all levels by 2023.",
+      "Singapore, the philosophy: 'Thinking Schools, Learning Nation' (1997) and 'Teach Less, Learn More' (2005): less content, more understanding; 'Every school a good school'; education as the engine of a small country with no natural resources. Criticism: high stress and heavy private tuition.",
+      "Finland, the model: one comprehensive school (peruskoulu) for ages 7–16, with no streaming; no national standardised exams until the matriculation exam at about 18; free school meals for all pupils (since 1948, as widely reported); short school days, little homework, a break after each lesson; no school inspections. Teachers need a master's degree; entry to teacher training is very selective (often reported as about 10% of applicants accepted, an estimate).",
+      "Finland, the philosophy: equity first ('every child is equally valuable'), trust and autonomy for teachers, learning through play, and well-being before competition. Finland topped PISA in the early 2000s; its scores have fallen in every round since about 2006, and there is a debate in Finland about why.",
+      "Vietnam: in earlier PISA rounds (2012, 2015) Vietnam scored above the OECD average, which was widely reported as remarkable for its income level (exact earlier scores not checked here). Strengths: discipline, family investment. Weaknesses: exam pressure, rote learning, heavy extra classes (Circular 29/2024 restricts paid extra classes, as far as I know), and a gap between cities and rural areas.",
+      "Philippines: K-12 reform (2013 law, senior high school from 2016) and the MATATAG curriculum (from 2024). PISA 2022 scores were among the lowest of all participants; the Philippines first took part in 2018. Ask Lorraine rather than state more: her view is the point.",
+      "China is no longer a separate topic; its AI policy stays as one fact in the AI section. Say 'as far as I know' for anything marked as an estimate."
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "Singapore and Finland are both very successful, but in different ways. In PISA 2022, Singapore came first in maths, reading and science. Its idea is 'Teach Less, Learn More', and all its teachers are trained by one national institute. Finland's scores have fallen, but they are still above the OECD average. Its idea is equity: every child goes to the same kind of school until 16, there are almost no exams before 18, and teachers are trusted because they all have a master's degree. Compared with them, Vietnam is a bit like Singapore: parents push children very hard and there are a lot of extra classes. Our scores are a little below the OECD average, but they are still high for a middle-income country. If I could borrow one thing for Vietnam, it would be Finland's trust in teachers, because no reform works without good teachers."
+      },
+      {
+       "lv": "C1",
+       "txt": "Singapore and Finland are often held up as models, yet they sit at opposite ends of the spectrum. Singapore pursues excellence through tight central planning, carefully selected teachers and, until recently, a great deal of competition, which it is now deliberately dialling down. Finland pursues equity through trust: one comprehensive school for everyone, hardly any high-stakes testing and highly qualified, well-respected teachers. What they share is a serious investment in teachers. Vietnam punches above its weight for its income level, largely thanks to family pressure and extra classes, but that comes at a cost. If I could import one idea, it would be Finland's trust in teachers, because reforms on paper mean little without the people who deliver them."
+      }
+     ],
+     "vocab": [
+      [
+       "equity",
+       "công bằng (cơ hội như nhau)"
+      ],
+      [
+       "comprehensive school",
+       "trường phổ thông chung cho mọi học sinh"
+      ],
+      [
+       "streaming / subject-based banding",
+       "phân luồng / chia mức theo từng môn"
+      ],
+      [
+       "centrally planned",
+       "do trung ương hoạch định"
+      ],
+      [
+       "teacher autonomy",
+       "quyền tự chủ của giáo viên"
+      ],
+      [
+       "a well-respected profession",
+       "nghề được xã hội tôn trọng"
+      ],
+      [
+       "rote learning",
+       "học vẹt"
+      ],
+      [
+       "extra classes / private tuition",
+       "học thêm"
+      ],
+      [
+       "above / below the OECD average",
+       "trên / dưới mức trung bình OECD"
+      ],
+      [
+       "punch above its weight",
+       "làm tốt hơn mức mong đợi so với điều kiện"
+      ],
+      [
+       "whereas / by contrast / compared with",
+       "trong khi / ngược lại / so với"
+      ],
+      [
+       "If I could borrow one thing…",
+       "Nếu được học một điều…"
+      ]
+     ],
+     "traps": [
+      [
+       "Singapore student is very good at math.",
+       "Singaporean students are very good at maths.",
+       "Số nhiều students; tính từ quốc tịch."
+      ],
+      [
+       "In Finland, teacher must to have master.",
+       "In Finland, teachers must have a master's degree.",
+       "Số nhiều; must không có to; a master's degree."
+      ],
+      [
+       "Vietnam score is higher than Philippines.",
+       "Vietnam's scores are higher than the Philippines'.",
+       "Sở hữu cách; scores số nhiều; the Philippines."
+      ],
+      [
+       "Finland don't have exam.",
+       "Finland doesn't have many exams.",
+       "Ngôi 3: doesn't; số nhiều exams."
+      ],
+      [
+       "The scores was fall since 2006.",
+       "The scores have fallen since 2006.",
+       "since → hiện tại hoàn thành; fall–fell–fallen."
+      ],
+      [
+       "If I can borrow, I will borrow…",
+       "If I could borrow one thing, it would be…",
+       "Câu điều kiện loại 2."
+      ]
+     ],
+     "dl": {
+      "title": "Lorraine hỏi anh (gợi ý trả lời)",
+      "follow": "Cô có thể hỏi thêm",
+      "cmp": "Gợi ý trả lời"
+     },
+     "dialogue": [
+      {
+       "q": "Why do you think Singapore does so well?",
+       "follow": [
+        "Is it only because of tuition?",
+        "Would you send your son to school there?"
+       ],
+       "vn": "I think it's mainly the teachers: they are carefully selected and trained by one national institute. The system is also very clear and well planned. But students are under a lot of pressure, and many families pay for extra tuition."
+      },
+      {
+       "q": "Would Finland's model work in Vietnam?",
+       "follow": [
+        "What would parents say?",
+        "What is the first step?"
+       ],
+       "vn": "Not completely. Our classes are much bigger, and parents care a lot about exams. But we could start by giving teachers more trust and better pay, and by reducing tests in primary school."
+      },
+      {
+       "q": "Which is more important: excellence or equity?",
+       "follow": [
+        "What about Vietnam's rural areas?"
+       ],
+       "vn": "For a developing country, I'd say equity first, because talented children in rural areas need the same chance as children in Hanoi."
+      }
+     ],
+     "cut50": "Mỗi nước 3 câu (kết quả, mô hình, triết lý); so sánh Việt Nam 2 câu; hỏi Lorraine 2 câu Philippines."
     },
     {
      "min": 8,
