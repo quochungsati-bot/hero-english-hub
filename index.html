@@ -63,6 +63,16 @@ main{padding:clamp(20px,3.5vw,44px) max(4vw,16px) 110px;max-width:1140px;width:1
 .hero .talk{font-family:Lora,serif;font-size:clamp(20px,2.6vw,27px);line-height:1.35;margin:10px 0 14px}
 .hero .btn{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);color:inherit}
 .hero .btn.pri{background:#fff;color:#0b5d63;border-color:#fff}
+.hero .toc{border-top:1px solid rgba(255,255,255,.28);margin-top:18px;padding-top:14px}
+.hero .tocl{max-height:360px;overflow-y:auto;margin-top:6px;padding-right:4px;scrollbar-width:thin}
+.hero .tocg{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;opacity:.75;margin:10px 0 2px}
+.hero .toc ol{list-style:none;margin:0;padding:0}
+.hero .toc li button{display:flex;gap:10px;align-items:baseline;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid rgba(255,255,255,.14);color:inherit;font:inherit;font-size:15px;line-height:1.4;padding:8px 2px;cursor:pointer;min-height:40px}
+.hero .toc li button:hover .hl,.hero .toc li button:focus-visible .hl{text-decoration:underline}
+.hero .toc .tt{flex:0 0 112px;font-size:12px;opacity:.75;line-height:1.5}.hero .toc .hl{flex:1;min-width:0}.hero .toc .ck{flex:0 0 auto;opacity:.9}
+.hero .toc button.dn .hl{opacity:.65}
+.nw.flash{box-shadow:0 0 0 3px var(--teal);transition:box-shadow .3s}
+@media (max-width:600px){.hero .toc li button{flex-direction:column;gap:2px}.hero .toc .tt{flex:none}.hero .tocl{max-height:420px}}
 .stat b{display:block;font-size:30px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
 .stat span{font-size:14px;color:var(--mute)}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
@@ -628,6 +638,7 @@ function renderHome(){{const n=C.learner||'Hùng';$('#pfName').textContent=n;$('
   $('#tShadow').onclick=()=>shadow(b.en_quick_talk);
   let rec=null;$('#tRec').onclick=async e=>{if(!rec){rec=await recorder();if(rec){e.target.textContent='Dừng ghi';say(b.en_quick_talk,.9)}}else{const url=await rec.stop();rec=null;e.target.textContent='Ghi âm & so sánh';$('#tOut').innerHTML=`<div class="row"><span class="lbl">Giọng anh:</span><audio controls src="${url}"></audio><button class="btn sm" id="tAgain">Nghe lại mẫu</button></div>`;$('#tAgain').onclick=()=>say(b.en_quick_talk,.9);active()}};
  }
+ $('#talkCard').insertAdjacentHTML('beforeend',nwToc());
  const mbOpen=D.mb.filter(m=>m.status!=='Mastered').length,kbM=D.kb.filter(k=>k.status==='Mastered').length;
  const next=[...D.wa].filter(w=>w.status!=='Done'&&daysTo(w.target_date)>=0).sort((a,b)=>String(a.target_date).localeCompare(String(b.target_date)))[0];
  $('#stats').innerHTML=[[rmPct()+'%','Lộ trình đã đi'],[mbOpen,'Lỗi cần ôn'],[`${kbM}/${D.kb.length}`,'Thuật ngữ đã thuộc'],[next?daysTo(next.target_date)+' ngày':'—','Đến sự kiện kế tiếp']].map(s=>`<div class="card stat"><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join('');
@@ -692,6 +703,17 @@ function nwCard(n){const done=nwIsDone(n),voc=nwVocab(n.vocab),url=nwUrl(n.sourc
   <textarea data-a="ans" placeholder="Trả lời bằng tiếng Anh, 2–4 câu (gõ hoặc bấm Nói)…" lang="en">${esc(NWAns[n.id]||'')}</textarea>
   <div class="row" style="margin-top:8px"><button class="btn sm" data-a="q">Nghe câu hỏi</button><button class="btn sm" data-a="mic">Nói</button><button class="btn sm" data-a="fb">AI nhận xét B2/C1</button></div><div class="nwfb" style="margin-top:8px"></div></div>`:''}
  <div class="sec row sp"><span class="mute">${esc(fmtD(normDate(n.date)))} · ${id}</span><button class="btn sm${done?'':' pri'}" data-a="done">${done?'Bỏ đánh dấu':'Đánh dấu đã học'}</button></div></article>`}
+/* Mục lục bản tin trong ngày (Trang chủ): tin của hôm nay, hoặc ngày gần nhất nếu hôm nay chưa có. Chia Sáng (id 01–20, lịch 07:05) / Tối (id 21–99, lịch 19:47). Chạm tiêu đề → mở đúng tin ở tab Bản tin. */
+function nwToc(){const all=newsAll();if(!all.length)return '';const t=todayISO(),d=all.some(n=>normDate(n.date)===t)?t:normDate(all[0].date),ns=all.filter(n=>normDate(n.date)===d);if(!ns.length)return '';
+ const sl=n=>{const m=String(n.id).match(/-(\d+)$/);return m&&+m[1]>20?1:0},dn=ns.filter(nwIsDone).length,tl=k=>(NW_TOP.find(x=>x[0]===k)||[])[1]||'';
+ const x=new Date(d),lab=d===t?'hôm nay':(isNaN(x)?d:x.toLocaleDateString('vi-VN',{weekday:'long',day:'numeric',month:'numeric'}));
+ const grp=[['Sáng · 07:05',ns.filter(n=>!sl(n))],['Tối · 19:47',ns.filter(n=>sl(n))]].filter(g=>g[1].length);
+ return `<div class="toc"><div class="row sp"><span class="lbl"><b>Mục lục bản tin ${esc(lab)}</b> · ${ns.length} tin</span><span class="lbl">${dn}/${ns.length} đã học</span></div>
+ <div class="tocl">${grp.map(([g,l])=>`<div class="tocg">${esc(g)} · ${l.length} tin</div><ol>${l.map(n=>`<li><button type="button" data-toc="${esc(n.id)}" class="${nwIsDone(n)?'dn':''}"><span class="tt">${esc(tl(nwTopic(n)))}</span><span class="hl" lang="en">${esc(n.headline_en)}</span>${nwIsDone(n)?'<span class="ck" aria-label="đã học">✓</span>':''}</button></li>`).join('')}</ol>`).join('')}</div>
+ <a class="btn sm" href="#news" style="margin-top:10px">Mở tab Bản tin →</a></div>`}
+function nwGo(id){NWF={...NWF,s:'',t:'',r:'',q:''};if(location.hash!=='#news')location.hash='#news';else renderNews();
+ setTimeout(()=>{const c=[...$$('[data-nw]')].find(e=>e.dataset.nw===id);if(!c)return;c.scrollIntoView({behavior:'smooth',block:'start'});c.classList.add('flash');setTimeout(()=>c.classList.remove('flash'),1800)},80)}
+$('#talkCard').addEventListener('click',e=>{const b=e.target.closest('[data-toc]');if(b)nwGo(b.dataset.toc)});
 function renderNews(){if(!$('#nwList'))return;const all=newsAll(),left=all.filter(n=>!nwIsDone(n));
  $('#nwProg').textContent=all.length?`${all.length-left.length}/${all.length} đã học`:'';
  const RO=Object.keys(NW_REG),regs=[...new Set(all.map(n=>n.region).filter(Boolean))].sort((x,y)=>(RO.indexOf(x)+1||99)-(RO.indexOf(y)+1||99));if(NWF.r&&!regs.includes(NWF.r))NWF.r='';
