@@ -1068,7 +1068,7 @@
      "vi": "Điểm ngữ pháp Preply ≥ 23 (đang 22)"
     }
    ],
-   "note": "Hi Lorraine,\n\nI hope you're feeling better! Tonight I'd like to keep it conversational and talk as much as possible, in three parts. My grammar focus is the past simple, the passive and plurals.\n\nPart I. Warm-up (about 11'): I'll tell you what happened last night: we missed the lion dance final, so we went to a big festival of local products instead. I'd also like to ask you about lion and dragon dance in the Philippines, especially in Cebu.\n\nPart II. Education (about 38'):\nA) Two changes in Vietnam: English from Grade 1, and this week's proposal to stop international programmes for Vietnamese children up to Grade 9, with the pros and cons. I'll also compare the Steiner approach with traditional schooling, because I'm thinking about it for my son.\nB) AI in learning in Vietnam and the Philippines, and the latest rules in the US, the EU, China, Japan and South Korea. I'd love to hear how Filipino schools deal with AI.\nC) A quick look at Singapore and Finland.\n\nPart III. My progress and my goal (about 15'): after about 30 lessons, I'd really like your honest assessment: what has improved and what I should work on first. I'm not planning to take any exam. My goal is to speak English fluently and confidently as a manager, especially when presenting, leading meetings and negotiating. I'd love to hear how you would design our lessons for this goal: IELTS-style speaking or any other approach. I think listening and reading should support my speaking, and I can use AI to help with writing.\n\nFeedback (about 6'): please note my mistakes instead of stopping me, then type my top three errors and three better phrases in the chat.\n\nPlease keep your turns short in Parts I and II, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung",
+   "note": "Hi Lorraine,\n\nI hope you're feeling better! Tonight I'd like to keep it conversational and talk as much as possible, in three parts. My grammar focus is the past simple, the passive and plurals.\n\nPart I. Warm-up (about 11'): I'll tell you what happened last night: we missed the lion dance final, so we went to a big festival of local products instead. I'd also like to ask you about lion and dragon dance in the Philippines, especially in Cebu.\n\nPart II. Education (about 38'):\nA) Two changes in Vietnam: English from Grade 1, and this week's proposal to stop international programmes for Vietnamese children up to Grade 9, with the pros and cons. I'll also compare the Steiner approach with traditional schooling, because I'm thinking about it for my son.\nB) AI in learning in Vietnam and the Philippines, and the latest rules in the US, the EU, China, Japan and South Korea. I'd love to hear how Filipino schools deal with AI.\nC) A quick look at Singapore and Finland.\n\nPart III. My progress and my goal (about 15'): after about 30 lessons, I'd really like your honest assessment: what has improved and what I should work on first. I'm not planning to take any exam. My goal is to speak English fluently and confidently as a manager, especially when presenting, leading meetings and negotiating. My idea is that you plan the syllabus and send me materials, I do the listening, reading, writing and homework every day, and our lessons are mainly speaking. I'd love to hear how you would design it, IELTS-style speaking or any other approach, and whether presenting fluently by June 2027 is realistic. I think listening and reading should support my speaking, and I can use AI to help with writing.\n\nFeedback (about 6'): please note my mistakes instead of stopping me, then type my top three errors and three better phrases in the chat.\n\nPlease keep your turns short in Parts I and II, because I'd like to speak at least 70% of the lesson.\n\nThank you!\nHung",
    "stages": [
     {
      "min": 11,
@@ -1801,7 +1801,7 @@
      "talk": 9,
      "t": "Part III · My progress after 30 lessons and my goal (manager-level English): Lorraine's assessment and a programme designed for that goal",
      "aim": "Hero gives an honest self-assessment, explains his goal (fluent, confident English for a manager: presenting, leading meetings, negotiating; no exam), and opens a discussion: how would Lorraine design the programme for this goal, IELTS-style speaking or any other approach, with listening and reading supporting speaking and writing assisted by AI.",
-     "teacher": "Step 1 (3'): Hero gives his self-assessment and goal; listen. Step 2 (5'): give your honest assessment after about 30 lessons: strengths, top 3 weaknesses. Step 3 (5'): Hero asks how you would design lessons for manager-level speaking; suggest an approach (for example IELTS-style speaking practice, presentations, meeting role-plays, or something else) and what self-study materials you can send for listening and reading. Step 4 (2'): agree on next steps: the format from the next lesson and how progress will be checked.",
+     "teacher": "Step 1 (3'): Hero gives his self-assessment and goal; listen. Step 2 (5'): give your honest assessment after about 30 lessons: strengths, top 3 weaknesses. Step 3 (5'): Hero proposes a model (you send materials, he self-studies daily, lessons are mainly speaking) and asks how you would design lessons for manager-level speaking; suggest an approach (for example IELTS-style speaking practice, presentations, meeting role-plays, or something else) and what self-study materials you can send for listening and reading. Step 4 (2'): agree on next steps: the format from the next lesson and how progress will be checked.",
      "student": "Self-assessment in 4 sentences: better, still weak, goal, no exam. Then ask 3 open questions and listen. Finish by summarising what you agreed: 'So, from next lesson, we'll…'.",
      "lines": [
       "Opening (B2): We've had about 30 lessons together since August, so I'd like to use the last part tonight to talk about my progress and my goal.",
@@ -1814,7 +1814,11 @@
       "Benchmark (B2): I think that level is roughly the same as a good IELTS speaking level, so we could use IELTS speaking as a reference, but it doesn't have to be IELTS.",
       "Skills (B2): In my view, to speak well I need to listen and read well, so those two skills should support my speaking. For writing, I can use AI to help me.",
       "Hero → Lorraine: If you designed a programme for this goal, what would it look like? IELTS-style speaking, presentations, meeting role-plays, or something else?",
-      "Self-study (B2): With two 50-minute lessons a week, I'd like to focus on speaking. Could you suggest materials for listening and reading that I can do on my own?",
+      "My idea (B2): Here's what I have in mind. You plan the syllabus and send me the materials. Every day I do the listening, reading, writing and homework on my own.",
+      "My idea (B2): Then our 50-minute lessons are mainly speaking: a short chat, then speaking practice on a hot topic of the day or on the topic of your syllabus, using what I prepared.",
+      "My idea (B2): For example, each unit could have a short video or podcast, an article, some key phrases, and a speaking task like a 3-minute presentation or a meeting role-play.",
+      "My idea (C1): In other words, I'd like to move the input outside the lesson, so that our time together is almost entirely output and feedback.",
+      "Timeline (B2): My target is to present fluently and confidently at work by June 2027. Do you think that's realistic?",
       "Hero → Lorraine: How can we check my progress, for example every month?",
       "Summary (B2): So, from next lesson, we'll… / I'll… / You'll send me…"
      ],
@@ -1824,12 +1828,16 @@
       "IELTS Speaking (well known): 11–14 minutes; Part 1 short questions on familiar topics, Part 2 a 2-minute long turn after 1 minute of preparation, Part 3 a two-way discussion of abstract issues. Four criteria, each 25%: Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy, Pronunciation.",
       "Hero's self-assessment mapped to IELTS: 'logical thinking' = Fluency and Coherence; 'vocabulary' = Lexical Resource; 'structures' = Grammatical Range and Accuracy; listening and a clearer voice support Pronunciation.",
       "Hùng's position (04/12/2026): no plan to take IELTS or any exam, no band target. Goal: proficient English for a manager role, above all presenting fluently. IELTS Speaking is only a reference point for the level. Listening and reading support speaking; writing can be assisted by AI. Lorraine is invited to design the programme (IELTS-style or any other approach).",
-      "Self-study time: weekday evenings 21:00–23:00, weekends 20:00–23:00."
+      "Self-study time: weekday evenings 21:00–23:00, weekends 20:00–23:00.",
+      "Proposed model (Hùng 04/12): Lorraine designs the syllabus and sends materials; Hùng self-studies daily (listening, reading, writing, homework); the 50' lesson = 5' greeting + mainly speaking (hot topic of the day or the syllabus topic, built on the prep), ending with feedback.",
+      "Suggested weekly cycle (Mon and Fri lessons): lesson day: receive the unit pack (5–10' listening, 600–800-word article, 10–15 key phrases, 1 speaking task). Day 2: listen and shadow 15', learn phrases. Day 3: read, write 150–200 words, check with AI. Day 4: record a 2–3' answer to the speaking task and listen back. Lesson: 5' chat, 10' 2' talk on a hot topic, 25' main task (presentation / meeting role-play / Q&A), 10' feedback (top 3 errors, say them again).",
+      "Suggested 6-month syllabus (Dec 2026 – Jun 2027): 1) structuring ideas (PREP, signposting); 2) presenting progress and data; 3) running meetings; 4) handling questions and objections; 5) negotiating; 6) a 10' presentation + Q&A as a final check. Each month: record the same type of 5' presentation and compare.",
+      "Honest estimate (not a test result): Hùng is at B1.1 (Preply, 23/11). Cambridge's rough guide is about 180–200 guided learning hours per CEFR level. With about 14–16 hours a week to June 2027 (~350–400 hours), a solid B2 in speaking is realistic: a prepared 10' presentation in his own field and normal Q&A. Unscripted C1-level negotiation is unlikely by June 2027; more realistic by the end of 2027."
      ],
      "models": [
       {
        "lv": "B2",
-       "txt": "We've had about 30 lessons together since August, so I'd like to talk about my progress and my goal. I feel my listening has improved a lot, and my pronunciation is clearer. But I still find it hard to organise my ideas logically, my vocabulary is limited, and I keep using the same simple structures. I'm not planning to take any exam. My goal is to speak English fluently and confidently as a manager: to present clearly, lead meetings and negotiate with international clients. I think that's roughly a good IELTS speaking level, so IELTS could be a reference, but it doesn't have to be IELTS. To speak well, I need to listen and read well, and for writing I can use AI. So my question is: if you designed a programme for this goal, what would it look like? And how would you assess my progress so far?"
+       "txt": "We've had about 30 lessons together since August, so I'd like to talk about my progress and my goal. I feel my listening has improved a lot, and my pronunciation is clearer. But I still find it hard to organise my ideas logically, my vocabulary is limited, and I keep using the same simple structures. I'm not planning to take any exam. My goal is to speak English fluently and confidently as a manager: to present clearly, lead meetings and negotiate with international clients. I think that's roughly a good IELTS speaking level, so IELTS could be a reference, but it doesn't have to be IELTS. To speak well, I need to listen and read well, and for writing I can use AI. Here's what I have in mind: you plan the syllabus and send me the materials, I do the listening, reading, writing and homework every day, and our 50-minute lessons are mainly speaking, on a hot topic or on the topic of your syllabus. My target is to present fluently at work by June 2027. Do you think that's realistic, and how would you design it? And how would you assess my progress so far?"
       },
       {
        "lv": "C1",
@@ -1896,6 +1904,22 @@
       [
        "role-play",
        "nhập vai"
+      ],
+      [
+       "a syllabus",
+       "giáo trình, khung chương trình"
+      ],
+      [
+       "a unit pack",
+       "bộ tài liệu cho một bài"
+      ],
+      [
+       "shadowing",
+       "nói nhại theo bản ghi"
+      ],
+      [
+       "input / output",
+       "nạp vào (nghe, đọc) / xuất ra (nói, viết)"
       ]
      ],
      "traps": [
