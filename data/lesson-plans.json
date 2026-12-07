@@ -2261,7 +2261,7 @@
    "duration": 70,
    "teacher": "Ms. Lorraine",
    "title": "Buổi 33 · Weekend, El Niño and the viral rescue in Da Nang (IELTS Part 3 on core values) + our new routine",
-   "vi": "Kịch bản 70 phút anh Hùng đã chốt (07/12), không có bản 50 phút. Phần 1 (6'): chào hỏi, cuối tuần. Phần 2 (9'): El Niño cuối 2026 và năm 2027. Phần 3 (35', phần chính): video cứu người ở đường ngang Đà Nẵng: hỏi mở → gửi link cho cô xem → tóm tắt → ba chi tiết → Hỏi đáp IELTS Phần 3 theo A.R.E.A về giá trị cốt lõi (tình người, nổi tiếng, giá trị thật, hiệu ứng người ngoài cuộc) → hỏi cô về Philippines. Phần 4 (20'): đề xuất cách học mới, vòng câu hỏi ngẫu nhiên, phát âm, nhận xét. Mỗi phần cô hỏi tối đa 2 câu. Buổi thật chỉ 50 phút: nếu thiếu giờ thì bỏ Q4–Q6, rút Phần 2 còn 1 câu hỏi, bỏ vòng câu hỏi ngẫu nhiên ở Phần 4.",
+   "vi": "Kịch bản 70 phút anh Hùng đã chốt (07/12), có thêm bản 50 phút (bấm 'Bản 50 phút'). Phần 1 (6'): chào hỏi, cuối tuần. Phần 2 (9'): El Niño cuối 2026 và năm 2027. Phần 3 (35', phần chính): video cứu người ở đường ngang Đà Nẵng: hỏi mở → gửi link cho cô xem → tóm tắt → ba chi tiết → Hỏi đáp IELTS Phần 3 theo A.R.E.A về giá trị cốt lõi (tình người, nổi tiếng, giá trị thật, hiệu ứng người ngoài cuộc) → hỏi cô về Philippines. Phần 4 (20'): đề xuất cách học mới, vòng câu hỏi ngẫu nhiên, phát âm, nhận xét. Mỗi phần cô hỏi tối đa 2 câu. Buổi thật chỉ 50 phút: nếu thiếu giờ thì bỏ Q4–Q6, rút Phần 2 còn 1 câu hỏi, bỏ vòng câu hỏi ngẫu nhiên ở Phần 4.",
    "skills": null,
    "basedOn": [
     "L31",
@@ -2282,7 +2282,7 @@
    "stages": [
     {
      "min": 6,
-     "min50": 6,
+     "min50": 4,
      "part": "Review",
      "talk": 4,
      "t": "Phần 1 · Greeting and my weekend",
@@ -2314,11 +2314,12 @@
        "the air felt unhealthy",
        "Cách nói tự nhiên hơn."
       ]
-     ]
+     ],
+     "cut50": "00:00–04:00. Chào 30 giây, hỏi cô cuối tuần 1 phút, anh kể cuối tuần 2 phút (mưa, nhà sách, đá banh, sở thú hoãn), câu nối sang thời tiết 30 giây. Bỏ câu hỏi thêm về sách."
     },
     {
      "min": 9,
-     "min50": 9,
+     "min50": 5,
      "part": "Review",
      "talk": 6,
      "t": "Phần 2 · El Niño: late 2026 and 2027 (short version)",
@@ -2379,11 +2380,12 @@
        "there will be less rain",
        "Cấu trúc there will be."
       ]
-     ]
+     ],
+     "cut50": "04:00–09:00. Anh nói 4 câu: NOAA, mạnh đến khoảng 3/2027, Việt Nam nóng và khô, công trường (đổ bê tông, sốc nhiệt) trong 2 phút. Cô sửa 1 phút. Chỉ hỏi 1 câu: 'Does El Niño affect the Philippines too?' (2 phút). Bỏ phần 2027 chi tiết, chỉ nói 'it's too early to say'."
     },
     {
      "min": 9,
-     "min50": 9,
+     "min50": 8,
      "part": "New",
      "talk": 6,
      "t": "Phần 3 (chính) · Bước 1–4: the viral rescue at a level crossing in Da Nang",
@@ -2473,11 +2475,12 @@
        "he couldn't sleep",
        "Quá khứ."
       ]
-     ]
+     ],
+     "cut50": "09:00–17:00. 09:00 hỏi mở + gửi link (1'). 10:00 cô xem video (khoảng 1'30''). 11:30 cô phản ứng (30''). 12:00 anh tóm tắt câu chuyện (2'). 14:00 3 chi tiết: đứa cháu 12 tuổi, cách khoảng 1 giây, từ chối tiền quyên góp (2'). 16:00 cô sửa 1–2 lỗi (1'). Dùng 5–6 cụm từ trong danh sách, không cố nhồi đủ 9."
     },
     {
      "min": 20,
-     "min50": 20,
+     "min50": 15,
      "part": "New",
      "talk": 15,
      "t": "Phần 3 (chính) · Bước 5: IELTS Part 3 Q&A on core values (A.R.E.A)",
@@ -2609,11 +2612,12 @@
        "Many people just film instead of helping.",
        "instead of + V-ing."
       ]
-     ]
+     ],
+     "cut50": "17:00–32:00. Chỉ Q1, Q2, Q3; mỗi câu khoảng 5': trả lời A.R.E.A 1 phút → cô sửa 1–2 điểm 2 phút → anh nói lại Answer + Reason 1 phút → dự phòng 1 phút. Bỏ Q4–Q6 (để luyện ở nhà). Nếu 31:00 mới xong Q2 thì bỏ Q3, sang phần Philippines."
     },
     {
      "min": 6,
-     "min50": 6,
+     "min50": 5,
      "part": "New",
      "talk": 3,
      "t": "Phần 3 (chính) · Bước 6: ask Lorraine about the Philippines",
@@ -2625,11 +2629,12 @@
       "Q2 (B2): Has anyone in the Philippines become famous overnight after saving someone? How did their life change?",
       "React (B2): Really? That's surprising. / That makes sense.",
       "Compare (B2): In Vietnam, it's quite similar: … / In Vietnam, it's different: …"
-     ]
+     ],
+     "cut50": "32:00–37:00. Chỉ hỏi 1 câu (chọn Q2 về người bỗng nổi tiếng, hoặc Q1 về tàu qua khu dân cư nếu thích hơn). Cô trả lời 1–2 phút, anh: 1 câu phản hồi + 1 câu hỏi thêm + 1 câu so sánh với Việt Nam."
     },
     {
      "min": 12,
-     "min50": 12,
+     "min50": 6,
      "part": "Wrap-up",
      "talk": 8,
      "t": "Phần 4 · New chapter: how to speak fluently (proposal + a random IELTS round)",
@@ -2643,11 +2648,12 @@
       "Ask (B2): What do you think? Would you change anything?",
       "Ask (B2): Could you send me the links to the IELTS websites you mentioned?",
       "Summary (B2): So, from now on, we'll…"
-     ]
+     ],
+     "cut50": "37:00–43:00. Đề xuất cách học trong 2 phút (nửa đầu chủ đề thật, nửa sau câu hỏi ngẫu nhiên, sửa ngay, đọc to ở nhà), cô phản hồi 2 phút, xin link tài liệu IELTS. Vòng câu hỏi ngẫu nhiên: chỉ 1 câu Phần 1 nếu còn giờ, không thì bỏ."
     },
     {
      "min": 8,
-     "min50": 8,
+     "min50": 7,
      "part": "Wrap-up",
      "talk": 4,
      "t": "Phần 4 · Pronunciation + feedback and take-aways",
@@ -2660,7 +2666,8 @@
       "Feedback (B2): Could you type my top three mistakes in the chat?",
       "Take-aways (B2): Tonight I learned that… / I still made mistakes with… / Before Friday, I'm going to…",
       "Closing (B2): Thank you, Lorraine. See you on Friday!"
-     ]
+     ],
+     "cut50": "43:00–50:00. Phát âm 3' (think, weather, right, change/chance), cô gõ 3 lỗi chính vào chat và anh đọc lại 2 lần (3'), anh nói 1 điều rút ra + chào (1'). Copy chat gửi Claude."
     }
    ],
    "targets": [
