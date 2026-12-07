@@ -2260,531 +2260,421 @@
    "time": "22:00",
    "duration": 70,
    "teacher": "Ms. Lorraine",
-   "title": "Buổi 33 · New chapter: IELTS-style speaking on random topics (Part 1, listening, Part 2, Part 3)",
-   "vi": "Buổi đầu tiên của cách học mới chốt ở Buổi 32: Lorraine chọn chủ đề ngẫu nhiên theo khung IELTS Speaking, thêm phần nghe, sửa ngay sau mỗi câu trả lời rồi cho anh nói lại. Vì chủ đề không biết trước, giáo án này là BỘ CÔNG CỤ chứ không phải kịch bản: khung trả lời cho từng phần (Phần 1: trả lời + lý do + ví dụ; Phần 2: 5 ô ghi chú, nói liền 2 phút; Phần 3: Point → Reasons → Example → Point), câu câu giờ, câu nối và bẫy lỗi cũ. Câu hỏi và thẻ đề trong từng module chỉ để anh luyện ở nhà, đừng gửi trước cho cô. Thứ tự thật do cô quyết; M6 chỉ khi còn giờ; M7 phát âm cô đã hẹn từ Buổi 32.",
+   "title": "Buổi 33 · Weekend, El Niño and the viral rescue in Da Nang (IELTS Part 3 on core values) + our new routine",
+   "vi": "Kịch bản 70 phút anh Hùng đã chốt (07/12), không có bản 50 phút. Phần 1 (6'): chào hỏi, cuối tuần. Phần 2 (9'): El Niño cuối 2026 và năm 2027. Phần 3 (35', phần chính): video cứu người ở đường ngang Đà Nẵng: hỏi mở → gửi link cho cô xem → tóm tắt → ba chi tiết → Hỏi đáp IELTS Phần 3 theo A.R.E.A về giá trị cốt lõi (tình người, nổi tiếng, giá trị thật, hiệu ứng người ngoài cuộc) → hỏi cô về Philippines. Phần 4 (20'): đề xuất cách học mới, vòng câu hỏi ngẫu nhiên, phát âm, nhận xét. Mỗi phần cô hỏi tối đa 2 câu. Buổi thật chỉ 50 phút: nếu thiếu giờ thì bỏ Q4–Q6, rút Phần 2 còn 1 câu hỏi, bỏ vòng câu hỏi ngẫu nhiên ở Phần 4.",
    "skills": null,
    "basedOn": [
     "L31",
     "L32"
    ],
    "aims": [
-    "Answer Part 1 questions in 2–3 sentences: answer + reason + example (no one-word answers).",
-    "Summarise Lorraine's audio in 3–4 sentences with reported speech (the speaker said that…), then give an opinion.",
-    "Speak for two minutes straight on a cue card, using a 5-box plan and the past simple for stories.",
-    "Give longer Part 3 answers with the main point first, two reasons, one example and a closing point.",
-    "After each correction, say the whole sentence again correctly; speak at least 60% of the lesson (Lesson 32: 44%)."
+    "Tell the weekend story in the past simple (Part 1) and explain the El Niño forecast with the main point first (Part 2).",
+    "Describe the Da Nang rescue briefly after Lorraine watches the video, using the new phrases (split-second decision, narrow escape, viral sensation…).",
+    "Answer IELTS Part 3 questions with A.R.E.A (Answer → Reason → Example → Alternative/Result), generalising to society.",
+    "Ask Lorraine two real questions about the Philippines and react, follow up and compare.",
+    "Agree the new routine and speak at least 70% of the lesson (Lesson 32: 44%)."
    ],
    "prep": [
-    "Trước 22:00: luyện 2 thẻ đề Phần 2 trong M4 (mỗi thẻ: 1 phút ghi 5 ô, nói 2 phút, ghi âm bằng điện thoại). Nghe lại, đếm lỗi thiếu động từ và số nhiều.",
-    "Đọc to 10 phút một bài báo ngắn (lời khuyên của Lorraine). Đọc to 3 câu trả lời mẫu Phần 3 trong M5 để quen khung P-R-E-P, không học thuộc.",
-    "Thuộc 5 câu: 'Let me think for a second.' · 'There are two main reasons.' · 'For example, in my company…' · 'So, overall, …' · 'Could you play that part again?'"
+    "Đọc to phần tóm tắt Bước 3–4 hai lần, bấm giờ: mục tiêu dưới 4 phút.",
+    "Luyện Q1–Q3 theo A.R.E.A, mỗi câu 1 phút, ghi âm bằng điện thoại. Không học thuộc nguyên văn: chỉ nhớ 4 câu mở đầu A–R–E–A và 2–3 cụm từ mỗi câu.",
+    "Mở sẵn link VnExpress International (dự phòng Malay Mail/AFP) để dán vào chat Preply."
    ],
    "stages": [
     {
-     "min": 3,
-     "min50": 2,
+     "min": 6,
+     "min50": 6,
      "part": "Review",
-     "talk": 2,
-     "t": "M1 · Opening: agree the new rules",
-     "aim": "Start the new chapter: confirm the format (random topics, correction after each answer, say it again) in Hero's own words.",
-     "teacher": "Greet Hero and let him confirm the rules. Then start with Part 1.",
-     "student": "3 câu: chào, xác nhận cách học mới, nhờ cô sửa ngay và cho nói lại. Không kể chuyện dài ở đây.",
+     "talk": 4,
+     "t": "Phần 1 · Greeting and my weekend",
+     "aim": "Warm up with a short weekend story in the past simple, then link to the weather and El Niño.",
+     "teacher": "Ask 'How was your weekend?' and at most one follow-up ('What books did you buy?'). Correct past-tense slips straight away.",
+     "student": "Chào, hỏi cuối tuần của cô, phản hồi 1 câu. Nhờ cô sửa ngay sau mỗi câu trả lời. Kể 4–5 câu quá khứ đơn. Chuyển sang El Niño.",
      "lines": [
-      "Opening (B2): Hi Lorraine! I'm ready for our new chapter tonight.",
-      "Rules (B2): Please stop me after each answer and correct me. Then I'll say it again.",
-      "Rules (C1): Feel free to interrupt me whenever I go off topic or make the same mistake twice.",
-      "Ask (B2): Could you also send me the links to the IELTS websites you mentioned?",
-      "If she asks about the weekend (B2): It was a quiet weekend. I spent most of it with my son."
+      "Opening (B2): Hi Lorraine! How was your weekend? Did you get some rest?",
+      "Rules (B2): Tonight, please stop me after each answer and correct me. Then I'll say it again.",
+      "Weekend (B2): Mine was quiet. It rained a lot, so we didn't go anywhere special.",
+      "Weekend (B2): On Saturday, I took my son to a bookstore, and we bought some more English books for him.",
+      "Weekend (B2): On Sunday morning, I played football with my friends, as I do every week.",
+      "Weekend (B2): We wanted to take him to the zoo, but it was hot and dusty, and the air felt unhealthy, so we changed our plans.",
+      "Transition (B2): The weather has been so strange lately. I read that it's because of El Niño."
      ],
      "traps": [
       [
-       "Can you correct me after each answer and I say again?",
-       "Could you correct me after each answer? Then I'll say it again.",
-       "Câu hỏi lịch sự could; tương lai I'll."
+       "we buy some English book",
+       "we bought some English books",
+       "Quá khứ + số nhiều."
+      ],
+      [
+       "I very like football",
+       "I really like football",
+       "very + động từ."
+      ],
+      [
+       "the air is toxic",
+       "the air felt unhealthy",
+       "Cách nói tự nhiên hơn."
       ]
-     ],
-     "cut50": "2 câu: chào + nhờ cô sửa ngay sau mỗi câu trả lời."
+     ]
     },
     {
-     "min": 8,
-     "min50": 7,
-     "part": "New",
+     "min": 9,
+     "min50": 9,
+     "part": "Review",
      "talk": 6,
-     "t": "M2 · IELTS Part 1: short questions on everyday topics",
-     "aim": "Answer 6–8 short questions in 2–3 sentences each: answer + reason + example. No one-word answers, no 5-minute stories.",
-     "teacher": "Ask Part 1 questions on any familiar topic (work, home, weekends, weather, food, transport, reading). After each answer, correct one thing and let Hero say it again.",
-     "student": "Mỗi câu: Trả lời thẳng → 1 lý do (because…) → 1 ví dụ (for example / last weekend…). 15–25 giây. Dùng hiện tại đơn cho thói quen (I usually…, my son likes…).",
+     "t": "Phần 2 · El Niño: late 2026 and 2027 (short version)",
+     "aim": "Explain the forecast in 4–5 sentences (main point first), link it to construction, ask about the Philippines.",
+     "teacher": "Listen, then ask at most two questions: 'Does El Niño affect the Philippines too?' and 'How do you protect workers from the heat?'.",
+     "student": "Ý chính → thế giới (NOAA) → Việt Nam → công việc. Nói 'it's too early to say' cho cuối 2027.",
      "lines": [
-      "Formula (B2): Answer + because… + for example…",
-      "Buy time (B2): That's a good question. Let me think for a second.",
-      "Buy time (C1): Hmm, I've never really thought about that, but I'd say…",
-      "Habit (B2): I usually… / I tend to… / On weekdays, I…",
-      "Contrast (B2): I used to…, but now I…"
+      "Point (B2): According to NOAA, this is a very strong El Niño, maybe one of the strongest ever recorded.",
+      "World (B2): It should stay strong until about March 2027 and then weaken in the spring.",
+      "Vietnam (B2): In Vietnam, it's warmer than usual, and the Centre is drier. The North could be 2 to 3 degrees hotter than normal this month.",
+      "Mekong (B2): The big worry is the Mekong Delta: drought and saltwater intrusion next year could be as bad as in 2016 and 2020.",
+      "End of 2027 (B2): For the end of 2027, it's too early to say.",
+      "Work (B2): In my job, it means heat stress for workers and water shortages for concrete curing, so we may change working hours on site.",
+      "Transition (B2): Speaking of the news, there's a story from Vietnam that has gone viral around the world this week."
      ],
-     "flow": [
-      "Câu hỏi → 2–3 câu (answer + reason + example)",
-      "Cô sửa 1 lỗi → anh nói lại cả câu một lần",
-      "Không hỏi lại cô ở phần này (để dành thời gian nói)"
-     ],
-     "dl": {
-      "title": "Câu hỏi cô có thể hỏi (gợi ý trả lời, KHÔNG học thuộc)",
-      "follow": "Cô có thể hỏi thêm",
-      "cmp": "Gợi ý trả lời B2"
-     },
-     "dialogue": [
-      {
-       "q": "Do you work or are you a student?",
-       "follow": [
-        "What do you like most about your job?"
-       ],
-       "vn": "I work for a construction company. I'm the head of the tendering department, so I prepare bids for factories, data centres and high-rise buildings. What I like most is that every project is different."
-      },
-      {
-       "q": "How do you usually spend your weekends?",
-       "follow": [
-        "Did you do anything special last weekend?"
-       ],
-       "vn": "I usually spend my weekends with my son. We often go to a bookstore or a park, because he loves books and running around. Last Sunday, for example, we went to a festival on a walking street."
-      },
-      {
-       "q": "Do you prefer hot or cool weather?",
-       "follow": [
-        "What's the weather like in Ho Chi Minh City now?"
-       ],
-       "vn": "I prefer cool weather, because it's easier to work on site. In Ho Chi Minh City it's hot all year, so I really enjoy a trip to Da Lat, where the weather is cool."
-      },
-      {
-       "q": "How do you usually get to work?",
-       "follow": [
-        "Is traffic a big problem in your city?"
-       ],
-       "vn": "I usually drive, because I often have to visit construction sites. The traffic is heavy at peak times, so I leave home early, at about seven."
-      },
-      {
-       "q": "Do you like reading?",
-       "follow": [
-        "Do you read in English?"
-       ],
-       "vn": "Yes, but I mostly read news and technical documents. Recently I've started reading English articles aloud for ten minutes a day, as you suggested."
-      },
-      {
-       "q": "What kind of music do you like?",
-       "follow": [
-        "Do you listen to English songs?"
-       ],
-       "vn": "I like soft music, especially when I drive. My son and I sometimes listen to English children's songs together, which is good for both of us."
-      }
+     "facts": [
+      "NOAA CPC (8 Oct 2026): El Niño Advisory, Niño-3.4 about +2.1°C, strengthening. CPC 19 Nov 2026: October Niño-3.4 +2.5°C; about 60% chance of a historic event (RONI ≥ +2.5°C) for Oct–Dec and Nov–Jan; >79% chance strong–very strong El Niño persists through Jan–Mar 2027; weakening expected from spring 2027.",
+      "Vietnam NCHMF (via Báo Đồng Tháp/Nhân Dân, 01/12/2026): late Nov Niño-3.4 ≈ +2.4°C; 79% very strong through Dec–Feb; Mar–May 2027 weakening, ~20% neutral. Dec 2026: North +2–3°C; Hue–Da Nang, Central Highlands 15–30% less rain; few storms. Heat may start Feb 2027 in the South-East; Mekong upstream flow 20–35% below normal; drought/saline intrusion similar to 2015–16 and 2019–20."
      ],
      "vocab": [
       [
-       "I tend to…",
-       "tôi thường có xu hướng…"
+       "a very strong El Niño",
+       "El Niño rất mạnh"
       ],
       [
-       "on weekdays / at weekends",
-       "ngày thường / cuối tuần"
+       "weaken / ease off",
+       "yếu dần"
       ],
       [
-       "peak hours",
-       "giờ cao điểm"
+       "drought",
+       "hạn hán"
       ],
       [
-       "I used to…, but now…",
-       "trước đây… nhưng giờ…"
+       "saltwater intrusion",
+       "xâm nhập mặn"
       ],
       [
-       "to be honest",
-       "thật lòng mà nói"
+       "heat stress",
+       "sốc nhiệt"
+      ],
+      [
+       "concrete curing",
+       "bảo dưỡng bê tông"
+      ],
+      [
+       "it's too early to say",
+       "còn quá sớm để nói"
       ]
      ],
      "traps": [
       [
-       "My son like books.",
-       "My son likes books.",
-       "Ngôi 3: likes (lỗi Buổi 31–32)."
-      ],
-      [
-       "I usually go to many bookstore.",
-       "I usually go to bookstores.",
+       "2 to 3 degree",
+       "2 to 3 degrees",
        "Số nhiều."
       ],
       [
-       "Yes.",
-       "Yes, I do, because…",
-       "Không trả lời một từ: thêm lý do."
+       "the rain is less",
+       "there will be less rain",
+       "Cấu trúc there will be."
       ]
-     ],
-     "cut50": "4–5 câu hỏi, mỗi câu 2–3 câu trả lời."
+     ]
     },
     {
-     "min": 12,
+     "min": 9,
      "min50": 9,
-     "part": "New",
-     "talk": 7,
-     "t": "M3 · Listening: Lorraine's audio, then summary and discussion",
-     "aim": "Listen for the main idea, then summarise it in 3–4 sentences (past/reported speech) and give an opinion with one reason.",
-     "teacher": "Play a short audio (2–4 minutes). Ask Hero to summarise it, then ask 1–2 discussion questions. Correct reported speech and missing verbs.",
-     "student": "Khi nghe: ghi 3–5 từ khoá (ai, cái gì, con số, kết luận). Sau đó: tóm tắt 3–4 câu → 1 ý kiến + 1 lý do. Không hiểu thì xin nghe lại một đoạn.",
-     "lines": [
-      "Ask (B2): Sorry, could you play that part again? I missed the number.",
-      "Summary (B2): The audio was about… The speaker said that… The main point was that…",
-      "Summary (C1): In a nutshell, the speaker argued that…, mainly because…",
-      "Opinion (B2): I agree with the speaker, mainly because… / I partly agree, but…",
-      "Link to work (B2): This reminds me of my work. In construction, we…"
-     ],
-     "flow": [
-      "Nghe lần 1: ý chính",
-      "(Nếu được) nghe lần 2: con số, ví dụ",
-      "Tóm tắt 3–4 câu → ý kiến → nối với công việc 1 câu"
-     ],
-     "vocab": [
-      [
-       "the speaker said that…",
-       "diễn giả nói rằng… (lùi thì)"
-      ],
-      [
-       "the main point was…",
-       "ý chính là…"
-      ],
-      [
-       "in a nutshell",
-       "tóm lại"
-      ],
-      [
-       "I partly agree",
-       "tôi đồng ý một phần"
-      ],
-      [
-       "Could you play it again?",
-       "cô mở lại được không?"
-      ]
-     ],
-     "traps": [
-      [
-       "The speaker say that people is too busy.",
-       "The speaker said that people were too busy.",
-       "Tường thuật: said + lùi thì; people + were."
-      ],
-      [
-       "He said he go to the market.",
-       "He said he wanted to go to the market.",
-       "Lỗi Buổi 32."
-      ]
-     ],
-     "cut50": "Nghe 1 lần, tóm tắt 3 câu, 1 ý kiến."
-    },
-    {
-     "min": 14,
-     "min50": 12,
-     "part": "New",
-     "talk": 10,
-     "t": "M4 · IELTS Part 2: talk for two minutes straight (1 minute to plan)",
-     "aim": "Plan in 1 minute, speak for 2 minutes without stopping, get feedback, then give a shorter, better second version.",
-     "teacher": "Give a cue card on any topic. Time 1 minute for notes, then 2 minutes. Don't interrupt during the 2 minutes. Then correct 2–3 points and ask Hero to say the improved version (1 minute).",
-     "student": "1 phút ghi chú theo 5 ô: Intro – What/When/Where – Story (quá khứ đơn) – Why/Feelings – Wrap-up. Nói 2 phút; bí ý thì dùng câu kéo dài. Sau khi cô sửa: nói lại 1 phút.",
-     "lines": [
-      "Intro (B2): I'd like to talk about…",
-      "Intro (C1): The … that comes to mind straight away is…",
-      "Details (B2): It happened about two years ago, when I was…",
-      "Story (B2): First, … Then, … In the end, …",
-      "Feelings (B2): The reason it's important to me is that…",
-      "Keep going (B2): Another thing I remember is… / What's more, …",
-      "Wrap-up (B2): So that's why I'll never forget…"
-     ],
-     "flow": [
-      "Ghi chú 1 phút: 5 ô, mỗi ô 2–3 từ khoá (không viết câu)",
-      "Nói 2 phút liền: Intro → Details → Story → Why → Wrap-up",
-      "Cô sửa → nói lại phiên bản ngắn 1 phút"
-     ],
-     "facts": [
-      "IELTS Speaking Part 2 (long turn): the candidate gets a task card, has 1 minute to prepare notes, then speaks for 1–2 minutes; the examiner may ask one or two short questions afterwards (IELTS official test format).",
-      "Lorraine (Buổi 32): Part 2 = talk for two minutes straight on one topic; Part 3 = longer follow-up discussion linked to Part 2."
-     ],
-     "dl": {
-      "title": "Thẻ đề luyện ở nhà (cô sẽ chọn đề khác, KHÔNG gửi trước cho cô)",
-      "follow": "Gợi ý ý",
-      "cmp": "Dàn ý 5 ô"
-     },
-     "dialogue": [
-      {
-       "q": "Describe a difficult decision you made at work.",
-       "follow": [
-        "What was it?",
-        "Who did you discuss it with?",
-        "What happened in the end?",
-        "How did you feel?"
-       ],
-       "vn": "Intro: deciding whether to bid for a big project · Details: two years ago, tight deadline, high risk · Story: studied the tender documents, discussed with my director, decided not to bid / to join a consortium · Why: protected the company from big risks · Wrap-up: learned to say no to the wrong projects."
-      },
-      {
-       "q": "Describe a person who taught you something important.",
-       "follow": [
-        "Who is this person?",
-        "What did they teach you?",
-        "Why was it important?"
-       ],
-       "vn": "Intro: my first manager · Details: when I started in tendering · Story: he checked every number with me late at night · Why: taught me accuracy and honesty with clients · Wrap-up: I do the same with my team now."
-      },
-      {
-       "q": "Describe a time you had to persuade someone.",
-       "follow": [
-        "Who did you persuade?",
-        "What did you say?",
-        "Were you successful?"
-       ],
-       "vn": "Intro: persuading a client to accept an alternative solution · Details: [PROJECT], foundation design · Story: prepared a cost comparison, explained the time saving · Why: saved money and time · Wrap-up: data persuades better than opinions."
-      },
-      {
-       "q": "Describe a project you are proud of.",
-       "follow": [
-        "What was the project?",
-        "What was your role?",
-        "Why are you proud of it?"
-       ],
-       "vn": "Intro: a factory project we won last year · Details: [CLIENT], tight schedule · Story: our team prepared the bid in three weeks, presented the method statement · Why: we won against bigger contractors · Wrap-up: proud of the team."
-      }
-     ],
-     "models": [
-      {
-       "lv": "B2",
-       "txt": "I'd like to talk about a difficult decision I made at work about two years ago. At that time, we received an invitation to bid for a very large project, but the deadline was very tight and the risks were high. First, my team studied the tender documents for two days. Then I discussed the risks with my director: the payment terms were unclear, and the penalty for delay was very high. In the end, we decided not to bid. Some colleagues were disappointed, because it was a famous project. But a year later, the project was delayed and the contractor had serious financial problems. The reason this decision is important to me is that it taught me to look at the risks, not only the size of the project. So that's why I'll never forget it: sometimes the best bid is the one you don't submit."
-      }
-     ],
-     "vocab": [
-      [
-       "it comes to mind",
-       "nó hiện ra trong đầu"
-      ],
-      [
-       "a tight deadline",
-       "hạn chót gấp"
-      ],
-      [
-       "in the end",
-       "cuối cùng"
-      ],
-      [
-       "looking back",
-       "nhìn lại"
-      ],
-      [
-       "it taught me to…",
-       "nó dạy tôi…"
-      ],
-      [
-       "I'll never forget…",
-       "tôi sẽ không bao giờ quên…"
-      ]
-     ],
-     "traps": [
-      [
-       "Two years ago, I decide not to bid.",
-       "Two years ago, I decided not to bid.",
-       "Chuyện đã qua → quá khứ (Buổi 31: 5 lỗi, Buổi 32: 2)."
-      ],
-      [
-       "The project delay and the contractor have problem.",
-       "The project was delayed, and the contractor had problems.",
-       "Bị động was delayed; quá khứ had; số nhiều."
-      ],
-      [
-       "My director very agree.",
-       "My director completely agreed.",
-       "very + động từ (lỗi hoá thạch)."
-      ]
-     ],
-     "cut50": "1 thẻ đề: 1 phút chuẩn bị, 2 phút nói, 1 phút nói lại."
-    },
-    {
-     "min": 12,
-     "min50": 9,
-     "part": "New",
-     "talk": 8,
-     "t": "M5 · IELTS Part 3: discussion (longer answers, main idea first)",
-     "aim": "Give 4–5 longer answers (40–60 seconds) with the structure Point → Reasons → Example → Point, using hedging and contrast.",
-     "teacher": "Ask 3–4 follow-up questions linked to the Part 2 topic (more abstract: society, companies, the future). Stop Hero when he goes off topic and ask him to restate the main point.",
-     "student": "Khung P-R-E-P: Point (I'd say…) → Reason (mainly because… / First… Second…) → Example (For example, in my company…) → Point (So, overall…). Dùng hedging: it depends, in most cases, I'd say.",
-     "lines": [
-      "Point (B2): I'd say that… / In my opinion, …",
-      "Point (C1): On balance, I'd argue that…",
-      "Reasons (B2): There are two main reasons. First, … Second, …",
-      "Example (B2): For example, in my company, …",
-      "Contrast (B2): On the other hand, … / However, …",
-      "Hedge (B2): It depends on… / In most cases, …",
-      "Back to point (B2): So, overall, I think…"
-     ],
-     "flow": [
-      "1 câu ý chính",
-      "2 lý do (First / Second)",
-      "1 ví dụ thật từ công việc (không nêu tên khách hàng)",
-      "1 câu chốt"
-     ],
-     "dl": {
-      "title": "Câu hỏi cô có thể hỏi (gợi ý trả lời, KHÔNG học thuộc)",
-      "follow": "Cô có thể hỏi thêm",
-      "cmp": "Gợi ý trả lời B2"
-     },
-     "dialogue": [
-      {
-       "q": "What makes a good leader in a company?",
-       "follow": [
-        "Are leaders born or made?"
-       ],
-       "vn": "I'd say a good leader needs two things. First, clear communication: the team must know the goal and the deadline. Second, trust: people work harder when they feel safe to speak up. For example, in my department, we review every lost bid together, without blaming anyone. So, overall, communication and trust matter more than a title."
-      },
-      {
-       "q": "Should young people take risks in their careers?",
-       "follow": [
-        "What risks did you take?"
-       ],
-       "vn": "In most cases, yes, but they should be smart risks. When you're young, you can recover from mistakes more easily, and you learn faster. On the other hand, they need a plan B. For example, I changed companies twice when I was young, and each time I learned a lot. So, overall, I think calculated risks are worth it."
-      },
-      {
-       "q": "Will AI replace people in office jobs?",
-       "follow": [
-        "Which jobs are safe?"
-       ],
-       "vn": "I'd say AI will change most office jobs, but it won't replace good professionals. First, AI is very good at routine work, like drafting documents. Second, clients still want to deal with people they trust. For example, AI can help us prepare a tender faster, but a person still has to present it and negotiate. So, overall, people who use AI will replace people who don't."
-      },
-      {
-       "q": "Is it better to work for a big company or a small one?",
-       "follow": [
-        "Which do you prefer?"
-       ],
-       "vn": "It depends on your stage in life. A big company gives you stability and good training, whereas a small company gives you more responsibility early. For example, in a big contractor like mine, you can work on huge projects and learn proper systems. So I'd say big companies are better at the start, and small ones later, if you want to grow faster."
-      }
-     ],
-     "vocab": [
-      [
-       "on balance",
-       "cân nhắc mọi mặt"
-      ],
-      [
-       "it depends on…",
-       "còn tuỳ vào…"
-      ],
-      [
-       "whereas",
-       "trong khi đó"
-      ],
-      [
-       "calculated risks",
-       "rủi ro có tính toán"
-      ],
-      [
-       "routine work",
-       "công việc lặp lại"
-      ],
-      [
-       "speak up",
-       "dám lên tiếng"
-      ]
-     ],
-     "traps": [
-      [
-       "Because AI can do many work.",
-       "Because AI can do a lot of routine work.",
-       "work không đếm được: a lot of work."
-      ],
-      [
-       "The leader must to communicate.",
-       "A leader must communicate clearly.",
-       "must + V (không to)."
-      ],
-      [
-       "I think have two reasons.",
-       "I think there are two reasons.",
-       "there are (không 'have')."
-      ]
-     ],
-     "cut50": "3 câu hỏi, mỗi câu ~45 giây theo P-R-E-P."
-    },
-    {
-     "min": 8,
-     "min50": 0,
      "part": "New",
      "talk": 6,
-     "t": "M6 (nếu còn giờ) · Manager version: turn an answer into a 1-minute meeting statement",
-     "aim": "Re-use one Part 3 answer as a short statement in a client meeting: position → reasons → next step.",
-     "teacher": "Only if there is time. Ask Hero to give one of his answers again, this time as a manager speaking to a client. Correct tone and structure.",
-     "student": "Dùng lại 1 câu trả lời Phần 3, đổi sang giọng họp: 'Our position is… for two reasons… We propose… Next step…'. 1 phút.",
+     "t": "Phần 3 (chính) · Bước 1–4: the viral rescue at a level crossing in Da Nang",
+     "aim": "Open naturally, share the video, then describe the story briefly after Lorraine watches it, with three extra details.",
+     "teacher": "Watch the video Hero sends. Give your reaction, then let him describe the story without interrupting. Ask at most one question ('Why didn't he accept the money?').",
+     "student": "Hỏi mở → gửi link (VnExpress International; dự phòng Malay Mail/AFP) → cô xem → tóm tắt 2 phút → 3 chi tiết thú vị → chuyển sang Q&A.",
      "lines": [
-      "Position (B2): Our position is that…",
-      "Reasons (B2): This is for two reasons. First, … Second, …",
-      "Proposal (B2): So we propose that…",
-      "Next step (B2): As a next step, we'll send you… by Friday.",
-      "C1: To sum up, we'd recommend…, and we're happy to discuss the details."
+      "Step 1 (B2): Oh, by the way, Lorraine, have you seen the video from Vietnam that's become a viral sensation around the world this week?",
+      "Step 2 (B2): Let me send you the link. It's a short CCTV clip, so you can watch it first. Watch the right side of the screen, near the barrier.",
+      "Step 2 link: https://e.vnexpress.net/news/life/trend/vietnamese-man-draws-global-praise-for-pulling-childhood-friend-off-tracks-seconds-before-train-passes-5152966.html",
+      "Step 2 backup link: https://www.malaymail.com/news/world/2026/12/06/he-yanked-a-man-from-a-trains-path-in-vietnam-then-realised-it-was-an-old-friend/246188",
+      "After she watches (B2): What did you think? … I know! I had the same reaction.",
+      "Step 3 (B2): So here's what happened. It was around noon, and the sun was really strong. An older man was riding his motorbike near the level crossing. He was blinded by the sun, crashed into the barrier, fell onto the tracks and lost consciousness.",
+      "Step 3 (B2): At that moment, Mr Nhon, who is 59, was taking his 12-year-old grandson to school. He made a split-second decision: without a second thought, he dropped his motorbike, ran to the tracks and pulled the man away, just before the train barrelled past. It was a really narrow escape.",
+      "Step 3 (B2): Since then, he's received certificates from the local authorities and the city, and even a Bravery Order from the President and General Secretary.",
+      "Step 4 (B2): There are three things I really like about this story. First, the two men are old friends from the same village, but Mr Nhon only realised it after the rescue.",
+      "Step 4 (B2): Second, his grandson was amazing. He's only 12, but when the motorbike started rolling towards the tracks, he stayed calm and held it up.",
+      "Step 4 (B2): Third, many people called the family to offer money, but he refused it. He said his family is fine, and he wants to use most of his award money to buy rice for poor families in his village for Tet.",
+      "Step 4 (B2): In an interview, he said he couldn't sleep well for several nights, because he isn't used to being famous. He just wants to go back to work and his normal life. He even said, 'Others in my position would have done the same.'",
+      "Step 4 (B2): Honestly, stories like this restore my faith in humanity.",
+      "Transition (B2): That's exactly what I'd like to discuss with you. Could you ask me some IELTS Part 3 questions about it?"
      ],
-     "models": [
+     "facts": [
+      "Rescue (VnExpress Intl, Kenh14, Malay Mail/AFP): around noon on 2 Dec 2026 at a level crossing in Tam Anh commune, Da Nang. Nguyen Dinh Dinh (62 per VnExpress/AFP, 65 per Kenh14: say 'in his sixties') was blinded by the sun, hit the lowered barrier and lay unconscious on the tracks as train SE2 (12 carriages, over 460 tonnes) approached. Than Nhon, 59, taking his 12-year-old grandson to school, ran about 20 m and pulled him clear in about 6 seconds; the train passed about 1 second later and touched the victim's shoe. The driver braked; the train stopped only after passing.",
+      "Grandson Le Hoang Phuc, 12, Grade 6: the motorbike rolled about 3 m towards the rails; he climbed on and held it upright (Tien Phong).",
+      "Awards (VnExpress): certificates from Tam Anh commune and the railway sector; certificate of merit from the Da Nang People's Committee chairman; Bravery Order (Huân chương Dũng cảm) by decision of General Secretary and President To Lam.",
+      "Money (VnExpress, Dan Tri, Tien Phong, CafeF): refused donations, savings books and fundraising offers; family warned of impostors; plans to use most of the award money to buy rice and essentials for poor households in My Son village for Tet.",
+      "Fame (Dan Tri, VnExpress): slept restlessly for several nights; 'Nổi tiếng quá cũng ngại'; wants to go back to work and normal life; 'Tôi đâu phải người hùng gì đâu'. AFP: 'Others in my position would have done the same.'",
+      "Coverage: New York Times, People ('heroic'), ABC, Fox News, New York Post (about 10,000 likes in 16 hours on Facebook), The Independent, The Sun, CNA, NDTV, Indian Express ('hero')."
+     ],
+     "vocab": [
+      [
+       "bombarded with negative news",
+       "bị dội tin tiêu cực"
+      ],
+      [
+       "a breath of fresh air",
+       "luồng gió mới"
+      ],
+      [
+       "raw and unscripted",
+       "chân thực, không kịch bản"
+      ],
+      [
+       "civic responsibility",
+       "trách nhiệm công dân"
+      ],
+      [
+       "excessive media spotlight",
+       "sự chú ý quá mức của truyền thông"
+      ],
+      [
+       "split-second decision",
+       "quyết định trong tích tắc"
+      ],
+      [
+       "without a second thought",
+       "không chút do dự"
+      ],
+      [
+       "narrow escape",
+       "thoát chết trong gang tấc"
+      ],
+      [
+       "restore one's faith in humanity",
+       "khôi phục niềm tin vào con người"
+      ]
+     ],
+     "traps": [
+      [
+       "he fall onto the tracks",
+       "he fell onto the tracks",
+       "Quá khứ."
+      ],
+      [
+       "he was gave a medal",
+       "he was given a medal / he received a medal",
+       "Bị động V3."
+      ],
+      [
+       "the poor family",
+       "poor families",
+       "Số nhiều."
+      ],
+      [
+       "he can't sleep",
+       "he couldn't sleep",
+       "Quá khứ."
+      ]
+     ]
+    },
+    {
+     "min": 20,
+     "min50": 20,
+     "part": "New",
+     "talk": 15,
+     "t": "Phần 3 (chính) · Bước 5: IELTS Part 3 Q&A on core values (A.R.E.A)",
+     "aim": "Answer Part 3 questions with generalised, structured answers: Answer → Reason → Example → Alternative/Result, using the new phrases.",
+     "teacher": "Ask Q1 → Q2 → Q3 (Q4–Q6 if time). After each answer, correct 1–2 points and ask Hero to repeat his Answer + Reason. Stop him if he only tells the personal story instead of generalising.",
+     "student": "Mỗi câu 45–60 giây, nói về xã hội nói chung, câu chuyện Đà Nẵng chỉ là ví dụ. Cô sửa → nói lại Answer + Reason.",
+     "lines": [
+      "Answer: I think… / In my opinion, … / It depends, but generally…",
+      "Reason: The main reason is that… / This is because… / On top of that, …",
+      "Example: For example, … / A good example is… / Just last week, …",
+      "Alternative/Result: On the other hand, … / As a result, … / So in the long run, …",
+      "Buy time: That's an interesting question. Let me think for a second."
+     ],
+     "flow": [
+      "Cô hỏi",
+      "A: 1 câu trả lời thẳng",
+      "R: 1–2 lý do (xã hội nói chung)",
+      "E: 1 ví dụ (Đà Nẵng hoặc công trường)",
+      "A: mở rộng góc nhìn hoặc kết quả",
+      "Cô sửa → nói lại A + R"
+     ],
+     "dl": {
+      "title": "Câu hỏi IELTS Phần 3 (trả lời theo A.R.E.A)",
+      "follow": "Từ khoá nên dùng",
+      "cmp": "Câu trả lời mẫu B2 (A.R.E.A)"
+     },
+     "dialogue": [
       {
-       "lv": "B2",
-       "txt": "Thank you for the question. Our position is that we can use AI to prepare the documents faster, but our engineers will check every figure. This is for two reasons. First, AI saves time on routine drafting. Second, the client needs a person who is responsible for every number. So we propose to use AI only for the first draft. As a next step, we'll send you our quality control procedure by Friday."
+       "q": "Why do you think stories about ordinary people doing heroic things go viral so easily nowadays?",
+       "follow": [
+        "bombarded with negative news",
+        "a breath of fresh air",
+        "raw and unscripted",
+        "viral sensation"
+       ],
+       "vn": "Answer: I think they go viral because people are bombarded with negative news every day, so a hero story feels like a breath of fresh air. Reason: Most headlines are about wars, disasters and scandals. When an ordinary person acts on pure instinct to save someone, it restores people's faith in humanity. Viewers also trust these videos because they're raw and unscripted, not made by a PR team. Example: For example, last week a CCTV clip from Da Nang showed a man pulling a stranger off the tracks just before a train barrelled past. Within days it was a viral sensation, even in American newspapers. Alternative/Result: On the other hand, social media algorithms love short, dramatic clips, so these stories now spread much faster than they did twenty years ago."
+      },
+      {
+       "q": "In emergencies, some people risk their lives to help, while others just stand back and record videos. What causes this difference in human behaviour?",
+       "follow": [
+        "bystander effect",
+        "act on pure instinct",
+        "without a second thought",
+        "civic responsibility"
+       ],
+       "vn": "Answer: In my opinion, it's a mix of personality, training and something called the bystander effect. Reason: Some people act on pure instinct and help without a second thought, especially if they've been trained, like nurses or construction workers. Others freeze. And when there's a crowd, everyone assumes someone else will step in: that's the bystander effect. Filming feels safer than getting involved. Example: For example, on construction sites we train workers in first aid, so they usually react fast. But on the street, many people just take out their phones. Alternative/Result: As a result, I think schools and companies should teach first aid and civic responsibility. If people know what to do, they're more likely to help than to record."
+      },
+      {
+       "q": "Do you think governments and media should publicly reward everyday heroes, or could too much attention negatively affect their quiet lives?",
+       "follow": [
+        "civic responsibility",
+        "excessive media spotlight"
+       ],
+       "vn": "Answer: I think they should be recognised, but in a limited and careful way. Reason: A medal shows that society values civic responsibility, and it encourages others to help. However, excessive media spotlight can be stressful: reporters and YouTubers keep calling, and the hero loses their privacy. Example: For instance, the man in Da Nang received a Bravery Order, which is great. But when people offered him money, he refused and decided to give most of his award to poor families for Tet. He also said he couldn't sleep because of the sudden fame. Alternative/Result: So in the long run, the best approach is to honour them once, protect their privacy, and let them return to a normal life."
+      },
+      {
+       "q": "Why do some people refuse money or rewards after doing something heroic?",
+       "follow": [
+        "civic responsibility",
+        "split-second decision",
+        "restore one's faith in humanity"
+       ],
+       "vn": "Answer: I think they refuse because they see helping as their civic responsibility, not a job. Reason: They made a split-second decision to help, not to earn money. Accepting a reward might make people doubt their real reasons. Example: He said his family was fine, and he plans to buy rice for poor neighbours instead. He also said others in his position would have done the same. Alternative/Result: As a result, people respect him even more, and his story restores their faith in humanity."
+      },
+      {
+       "q": "Should social media platforms do more to stop people using rescues for views and likes?",
+       "follow": [
+        "viral sensation"
+       ],
+       "vn": "Answer: Yes, I think platforms should take more responsibility. Reason: When a clip becomes a viral sensation, many accounts copy it, add fake details, or even set up fake fundraising pages. Example: A good example is the scam warnings after the Da Nang rescue: the family had to say they hadn't opened any account for donations. Alternative/Result: On the other hand, users also have a duty to check the source before sharing or sending money."
+      },
+      {
+       "q": "How can cities make level crossings in busy residential areas safer?",
+       "follow": [
+        "level crossing",
+        "narrow escape",
+        "against all odds"
+       ],
+       "vn": "Answer: I think the best long-term solution is to separate roads and railways. Reason: A train of over 460 tonnes can't stop quickly. In the Da Nang case, the driver braked, but the train only stopped after it had passed them. It was a narrow escape, against all odds. Example: Many modern cities build overpasses or underpasses, so nobody crosses the tracks. Alternative/Result: But that's expensive, so in the short term, better warning lights, cameras and barriers can already save lives."
       }
      ],
      "vocab": [
       [
-       "our position is that…",
-       "quan điểm của chúng tôi là…"
+       "bystander effect",
+       "hiệu ứng người ngoài cuộc"
       ],
       [
-       "we propose that…",
-       "chúng tôi đề xuất…"
+       "ride-or-die friend (lóng, chỉ dùng thân mật)",
+       "bạn sống chết có nhau"
       ],
       [
-       "as a next step",
-       "bước tiếp theo"
+       "level crossing (BrE)",
+       "đường ngang đường sắt"
       ],
       [
-       "to sum up",
-       "tóm lại"
+       "lose consciousness",
+       "bất tỉnh"
+      ],
+      [
+       "barrel past",
+       "lao vút qua"
+      ],
+      [
+       "against all odds",
+       "bất chấp mọi khả năng"
+      ],
+      [
+       "act on pure instinct",
+       "hành động theo bản năng"
+      ],
+      [
+       "viral sensation",
+       "hiện tượng lan truyền"
       ]
      ],
-     "cut50": "Bỏ ở bản 50 phút."
+     "traps": [
+      [
+       "People is tired of bad news.",
+       "People are tired of bad news.",
+       "people + are."
+      ],
+      [
+       "It make people feel hope.",
+       "It makes people feel hopeful.",
+       "Ngôi 3 + tính từ hopeful."
+      ],
+      [
+       "Many people just film, they don't help.",
+       "Many people just film instead of helping.",
+       "instead of + V-ing."
+      ]
+     ]
     },
     {
      "min": 6,
-     "min50": 5,
-     "part": "Review",
-     "talk": 4,
-     "t": "M7 · Pronunciation (Lorraine promised it last time)",
-     "aim": "Fix the sounds Preply flagged twice (think, weather, right) and two pairs that changed the meaning (change/chance, son/song).",
-     "teacher": "Model each word and short sentence; Hero repeats twice. Then a quick minimal-pair check.",
-     "student": "Đọc to từng câu 2 lần, chậm rồi nhanh. Chú ý /θ/ /ð/ và âm cuối.",
+     "min50": 6,
+     "part": "New",
+     "talk": 3,
+     "t": "Phần 3 (chính) · Bước 6: ask Lorraine about the Philippines",
+     "aim": "Ask two real questions, listen, react, follow up and compare with Vietnam.",
+     "teacher": "Answer Hero's two questions in about one minute each, so he has to react and follow up.",
+     "student": "Sau mỗi câu cô trả lời: 1 câu phản hồi + 1 câu hỏi thêm + 1 câu so sánh với Việt Nam.",
      "lines": [
-      "Ask (B2): Last time you said we'd look at my pronunciation. Could we do that now?",
-      "/θ/ /ð/: I think the weather is better there.",
-      "/r/ /aɪt/: That's right.",
-      "/ndʒ/ vs /ns/: Another big change is AI. · It's a good chance.",
-      "/n/ vs /ŋ/: My son likes this song.",
-      "Stress: ideas /aɪˈdɪəz/ · organise /ˈɔː.ɡən.aɪz/ · compulsory /kəmˈpʌl.sər.i/"
-     ],
-     "cut50": "think, weather, change/chance."
+      "Q1 (B2): In the Philippines, do trains run through residential areas? Is it safe?",
+      "Q2 (B2): Has anyone in the Philippines become famous overnight after saving someone? How did their life change?",
+      "React (B2): Really? That's surprising. / That makes sense.",
+      "Compare (B2): In Vietnam, it's quite similar: … / In Vietnam, it's different: …"
+     ]
     },
     {
-     "min": 7,
-     "min50": 6,
+     "min": 12,
+     "min50": 12,
      "part": "Wrap-up",
-     "talk": 3,
-     "t": "M8 · Feedback + Hero's three take-aways",
-     "aim": "Close the loop: Lorraine's top corrections, Hero repeats them, then says what he'll practise before Friday.",
-     "teacher": "Type Hero's top three errors and better versions in the chat; he says each twice. Ask for his take-aways and next lesson's focus.",
-     "student": "Nhắc lại mỗi câu sửa 2 lần. 3 câu rút ra: 'Tonight I learned… / I still made mistakes with… / Before Friday, I'm going to…'. Copy chat gửi Claude.",
+     "talk": 8,
+     "t": "Phần 4 · New chapter: how to speak fluently (proposal + a random IELTS round)",
+     "aim": "Agree the routine, then answer 3–4 random Part 1 questions with instant correction.",
+     "teacher": "React to Hero's proposal, then ask 3–4 random Part 1 questions. Correct straight after each answer.",
+     "student": "Đề xuất cách học (nửa đầu anh dẫn chủ đề thật, nửa sau cô hỏi ngẫu nhiên, sửa ngay; ở nhà đọc to 10 phút/ngày). Xin link tài liệu IELTS. Trả lời Phần 1: trả lời + because + for example.",
      "lines": [
-      "Wrap-up (B2): Could you type my top three mistakes in the chat?",
-      "Take-aways (B2): Tonight I learned to give the main point first.",
-      "Take-aways (B2): I still made mistakes with… / Before Friday, I'm going to read aloud every day and practise one Part 2 card.",
-      "Ask (B2): Is this format working for you, or should we change anything?",
+      "Proposal (B2): Here's my idea: in the first half, I bring real topics like tonight. In the second half, you give me random IELTS questions.",
+      "Proposal (B2): Please correct me straight after each answer, and I'll say it again.",
+      "Proposal (B2): At home, I'll read aloud for ten minutes a day and practise one Part 2 cue card.",
+      "Ask (B2): What do you think? Would you change anything?",
+      "Ask (B2): Could you send me the links to the IELTS websites you mentioned?",
+      "Summary (B2): So, from now on, we'll…"
+     ]
+    },
+    {
+     "min": 8,
+     "min50": 8,
+     "part": "Wrap-up",
+     "talk": 4,
+     "t": "Phần 4 · Pronunciation + feedback and take-aways",
+     "aim": "Do the pronunciation work Lorraine promised, then close with the top three corrections and Hero's take-aways.",
+     "teacher": "Model think, weather, right, change/chance, son/song. Then type Hero's top three mistakes in the chat; he repeats each twice.",
+     "student": "Đọc to mỗi từ/câu 2 lần. Nói 3 điều rút ra. Copy chat gửi Claude.",
+     "lines": [
+      "Ask (B2): Last time you said we'd look at my pronunciation. Could we do it now?",
+      "Practice: I think the weather is better there. · That's right. · Another big change is AI. · My son likes this song.",
+      "Feedback (B2): Could you type my top three mistakes in the chat?",
+      "Take-aways (B2): Tonight I learned that… / I still made mistakes with… / Before Friday, I'm going to…",
       "Closing (B2): Thank you, Lorraine. See you on Friday!"
-     ],
-     "cut50": "3 lỗi + 1 câu rút ra."
+     ]
     }
    ],
    "targets": [
     {
      "k": "talk",
      "op": ">=",
-     "v": 60,
-     "vi": "Anh nói ≥ 60% thời lượng (Buổi 32: 44%; đích lâu dài 70%)"
+     "v": 70,
+     "vi": "Anh nói ≥ 70% thời lượng (Buổi 32: 44%)"
+    },
+    {
+     "k": "cat:past",
+     "op": "<=",
+     "v": 2,
+     "vi": "Quá khứ đơn ≤ 2 lỗi (kể chuyện nhiều)"
     },
     {
      "k": "cat:core",
@@ -2796,34 +2686,22 @@
      "k": "cat:plural",
      "op": "<=",
      "v": 3,
-     "vi": "Sai số nhiều ≤ 3 lần (Buổi 32: 6)"
-    },
-    {
-     "k": "cat:question",
-     "op": "<=",
-     "v": 2,
-     "vi": "Câu hỏi sai cấu trúc ≤ 2 lần (Buổi 32: 4)"
+     "vi": "Số nhiều ≤ 3 lần (Buổi 32: 6)"
     },
     {
      "k": "cat:article",
      "op": "<=",
-     "v": 2,
-     "vi": "Mạo từ (the Philippines…) ≤ 2 lần (Buổi 32: 5)"
-    },
-    {
-     "k": "cat:past",
-     "op": "<=",
-     "v": 2,
-     "vi": "Quá khứ đơn ≤ 2 lần khi kể thẻ đề Phần 2 (Buổi 32: 2)"
+     "v": 1,
+     "vi": "Mạo từ ≤ 1 lần, 'the Philippines' đúng 100% (Buổi 32: 5)"
     },
     {
      "k": "score:Nói",
      "op": ">=",
      "v": 41,
-     "vi": "Điểm Nói Preply ≥ 41 (Buổi 32: 39, Buổi 31: 41)"
+     "vi": "Điểm Nói Preply ≥ 41 (Buổi 32: 39)"
     }
    ],
-   "note": "Hi Lorraine,\n\nThank you for agreeing to the new format last Friday. I'm really looking forward to it! Tonight I'm happy to follow your plan: random topics, IELTS-style Part 1, a listening task, a Part 2 long turn and Part 3 discussion.\n\nA few requests:\n1. Please stop me after each answer and correct one or two things, then ask me to say it again. I don't mind being interrupted.\n2. Please stop me if I go off topic, and remind me to give the main point first.\n3. My recurring mistakes are missing verbs (\"I not planning\"), plurals, question forms and \"the Philippines\". Please be strict on these.\n4. You mentioned we would look at my pronunciation this time (think, weather, right). Ten minutes at the end would be great.\n5. Sometimes, if possible, please choose a topic that a manager might face: presenting an idea, a meeting, a difficult decision or persuading a client.\n\nCould you also send me the links to the IELTS websites you recommended? I've started reading aloud for ten minutes a day.\n\nThank you!\nHero"
+   "note": "Hi Lorraine,\n\nThank you for agreeing to our new approach last Friday. I'm really excited to start!\n\nTonight I'd like to try this:\n1. A quick chat about the weekend and the El Niño forecast.\n2. Main part: a viral video from Vietnam this week (I'll send you the link to watch first). Then could you ask me some IELTS Part 3 questions about it? The theme is 'everyday heroes': kindness, fame, social media and the bystander effect.\n3. Then a few random IELTS questions, and the pronunciation practice you mentioned (think, weather, right).\n\nPlease stop me after each answer and correct me, and I'll say it again. My recurring mistakes are missing verbs, plurals, the past simple and 'the Philippines', so please be strict on those.\n\nCould you also send me the links to the IELTS websites you recommended?\n\nThank you!\nHero"
   }
  ]
 }
