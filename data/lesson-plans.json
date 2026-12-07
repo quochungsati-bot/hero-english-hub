@@ -2708,7 +2708,431 @@
      "vi": "Điểm Nói Preply ≥ 41 (Buổi 32: 39)"
     }
    ],
-   "note": "Hi Lorraine,\n\nThank you for agreeing to our new approach last Friday. I'm really excited to start!\n\nTonight I'd like to try this:\n1. A quick chat about the weekend and the El Niño forecast.\n2. Main part: a viral video from Vietnam this week (I'll send you the link to watch first). Then could you ask me some IELTS Part 3 questions about it? The theme is 'everyday heroes': kindness, fame, social media and the bystander effect.\n3. Then a few random IELTS questions, and the pronunciation practice you mentioned (think, weather, right).\n\nPlease stop me after each answer and correct me, and I'll say it again. My recurring mistakes are missing verbs, plurals, the past simple and 'the Philippines', so please be strict on those.\n\nCould you also send me the links to the IELTS websites you recommended?\n\nThank you!\nHero"
+   "note": "Hi Lorraine,\n\nThank you for agreeing to our new approach last Friday. I'm really excited to start!\n\nTonight I'd like to try this:\n1. A quick chat about the weekend and the El Niño forecast.\n2. Main part: a viral video from Vietnam this week (I'll send you the link to watch first). Then could you ask me some IELTS Part 3 questions about it? The theme is 'everyday heroes': kindness, fame, social media and the bystander effect.\n3. Then a few random IELTS questions, and the pronunciation practice you mentioned (think, weather, right).\n\nPlease stop me after each answer and correct me, and I'll say it again. My recurring mistakes are missing verbs, plurals, the past simple and 'the Philippines', so please be strict on those.\n\nCould you also send me the links to the IELTS websites you recommended?\n\nThank you!\nHero",
+   "ielts": {
+    "topic": "Everyday heroes, helping strangers and the bystander effect",
+    "vi": "Đề IELTS đồng bộ Buổi 33: cùng chủ đề vụ cứu người ở đường ngang Đà Nẵng. Học từ/cụm/cấu trúc trước, rồi Nghe → Đọc → Viết → Nói. Mỗi kỹ năng đều tái dùng 17 cụm K48–K64.",
+    "kb": [
+     "K48",
+     "K49",
+     "K50",
+     "K51",
+     "K52",
+     "K53",
+     "K54",
+     "K55",
+     "K56",
+     "K57",
+     "K58",
+     "K59",
+     "K60",
+     "K61",
+     "K62",
+     "K63",
+     "K64"
+    ],
+    "vocab": [
+     [
+      "step in",
+      "can thiệp, ra tay giúp",
+      "When nobody else moved, an old man stepped in."
+     ],
+     [
+      "intervene",
+      "can thiệp",
+      "Studies show that bystanders usually intervene in public conflicts."
+     ],
+     [
+      "diffusion of responsibility",
+      "sự phân tán trách nhiệm",
+      "In a crowd, diffusion of responsibility makes each person feel less responsible."
+     ],
+     [
+      "first-aid training",
+      "huấn luyện sơ cứu",
+      "All site workers receive first-aid training in their first week."
+     ],
+     [
+      "put oneself at risk",
+      "tự đặt mình vào nguy hiểm",
+      "He put himself at risk to save a stranger."
+     ],
+     [
+      "turn down an offer",
+      "từ chối lời đề nghị",
+      "He turned down offers of money from strangers."
+     ],
+     [
+      "in the public eye",
+      "được công chúng chú ý",
+      "He never wanted to be in the public eye."
+     ],
+     [
+      "role model",
+      "tấm gương",
+      "Everyday heroes can be role models for young people."
+     ]
+    ],
+    "grammar": [
+     {
+      "t": "Past continuous + past simple (kể chuyện)",
+      "vi": "Hành động đang diễn ra (was/were + V-ing) bị một hành động ngắn cắt ngang (quá khứ đơn). Lỗi cũ của anh: quên chia quá khứ khi kể chuyện.",
+      "pattern": "S + was/were + V-ing … when + S + V2",
+      "ex": [
+       "He was taking his grandson to school when he saw the accident.",
+       "The train was approaching when the man fell onto the tracks."
+      ],
+      "drill": [
+       [
+        "He / ride his motorbike / when / he / hit the barrier",
+        "He was riding his motorbike when he hit the barrier."
+       ],
+       [
+        "We / have dinner / when / the video / appear on my phone",
+        "We were having dinner when the video appeared on my phone."
+       ]
+      ]
+     },
+     {
+      "t": "Passive: be given / be awarded",
+      "vi": "Người nhận làm chủ ngữ: was/were + V3. Lỗi cũ: 'he was gave', thiếu to be.",
+      "pattern": "S + was/has been + given/awarded + N",
+      "ex": [
+       "He was awarded a certificate of merit by the city.",
+       "He has been given a Bravery Order."
+      ],
+      "drill": [
+       [
+        "The city gave him a certificate. (bị động, bắt đầu bằng He)",
+        "He was given a certificate by the city."
+       ],
+       [
+        "They awarded the grandson a prize. (bị động)",
+        "The grandson was awarded a prize."
+       ]
+      ]
+     },
+     {
+      "t": "instead of + V-ing / rather than + V",
+      "vi": "So sánh hai lựa chọn, sau 'instead of' luôn là V-ing.",
+      "pattern": "S + V … instead of + V-ing",
+      "ex": [
+       "Many people film the scene instead of helping.",
+       "He chose to work rather than give interviews."
+      ],
+      "drill": [
+       [
+        "Many people just film, they don't help. (instead of)",
+        "Many people just film instead of helping."
+       ]
+      ]
+     },
+     {
+      "t": "Make + O + adj / bare infinitive",
+      "vi": "make sb feel hopeful (adj) / make sb think (V nguyên mẫu, không 'to'). Ngôi 3: makes.",
+      "pattern": "S + make(s) + O + adj / V",
+      "ex": [
+       "Stories like this make people feel hopeful.",
+       "The video made me think about my own reaction."
+      ],
+      "drill": [
+       [
+        "It make people feel hope.",
+        "It makes people feel hopeful."
+       ]
+      ]
+     },
+     {
+      "t": "Third conditional (thử sức C1)",
+      "vi": "Giả định trái với quá khứ: If + had V3, would have V3. Dùng để nói 'nếu không có…'.",
+      "pattern": "If + S + had + V3, S + would (not) have + V3",
+      "ex": [
+       "If he hadn't acted so quickly, his friend would have died.",
+       "If the boy hadn't held the motorbike, it would have rolled onto the rails."
+      ],
+      "drill": [
+       [
+        "He acted quickly, so his friend survived. (If he hadn't…)",
+        "If he hadn't acted quickly, his friend wouldn't have survived."
+       ]
+      ],
+      "lv": "c1"
+     },
+     {
+      "t": "Cleft sentence: What … is/was …",
+      "vi": "Nhấn ý chính (Answer trong A.R.E.A) ngay câu đầu.",
+      "pattern": "What + S + V + is/was + …",
+      "ex": [
+       "What impressed me most was the grandson's courage.",
+       "What worries me is the bystander effect."
+      ],
+      "drill": [
+       [
+        "The grandson's courage impressed me most. (What…)",
+        "What impressed me most was the grandson's courage."
+       ]
+      ],
+      "lv": "b2"
+     }
+    ],
+    "listen": {
+     "t": "Section 2-style: a radio news feature",
+     "vi": "Bản tin radio ~230 từ (giọng máy đọc). IELTS chỉ nghe 1 lần: ở mức C1 app chỉ cho nghe 1 lần.",
+     "txt": "Good evening, and welcome to Good News Tonight. Our first story comes from central Vietnam, where a short CCTV clip has become a viral sensation. It happened at around noon on the second of December, at a level crossing in Da Nang. A man in his sixties was riding his motorbike when he was blinded by the sun. He crashed into the barrier, fell onto the tracks and lost consciousness. A passenger train was approaching. At that moment, a fifty-nine-year-old man was taking his twelve-year-old grandson to school. Without a second thought, he dropped his bike, ran about twenty metres and pulled the injured man off the rails. The whole rescue took about six seconds, and the train barrelled past roughly one second later. It was an incredibly narrow escape. Only afterwards did the rescuer realise that the man he had saved was an old friend from his village. His grandson also deserves credit: the boy held the motorbike upright to stop it rolling onto the tracks. Since then, the rescuer has received several awards, but he has turned down offers of money from the public. He says he simply wants to return to his normal life.",
+     "gaps": [
+      [
+       "The accident happened at around ____ on 2 December.",
+       [
+        "noon",
+        "midday"
+       ]
+      ],
+      [
+       "The victim was blinded by the ____.",
+       [
+        "sun"
+       ]
+      ],
+      [
+       "The rescuer ran about ____ metres.",
+       [
+        "20",
+        "twenty"
+       ]
+      ],
+      [
+       "The rescue took about ____ seconds.",
+       [
+        "6",
+        "six"
+       ]
+      ],
+      [
+       "The train passed roughly ____ second later.",
+       [
+        "1",
+        "one"
+       ]
+      ],
+      [
+       "The grandson kept the ____ upright.",
+       [
+        "motorbike",
+        "bike",
+        "motorcycle"
+       ]
+      ]
+     ],
+     "mcq": [
+      [
+       "How did the rescuer know the victim?",
+       [
+        "They worked together",
+        "They were old friends from the same village",
+        "They had never met"
+       ],
+       1
+      ],
+      [
+       "What did the rescuer do with offers of money?",
+       [
+        "He accepted them for his village",
+        "He turned them down",
+        "He gave them to his grandson"
+       ],
+       1
+      ],
+      [
+       "Why was the story described as good news?",
+       [
+        "It showed an ordinary person acting bravely",
+        "The railway changed its rules",
+        "The train driver was praised"
+       ],
+       0
+      ]
+     ]
+    },
+    "read": {
+     "t": "Why we help (and why we sometimes don't)",
+     "vi": "Bài đọc kiểu IELTS Academic ~350 từ, 20 phút. Dạng: True/False/Not Given, điền câu (ONE WORD), trắc nghiệm.",
+     "txt": "A In 1964, a young woman named Kitty Genovese was murdered outside her apartment in New York. A newspaper later reported that 38 neighbours had watched the attack and done nothing. Although historians now believe this figure was greatly exaggerated, the story shocked the public and inspired a famous line of research.\n\nB In 1968, the psychologists John Darley and Bibb Latané invited students to take part in a discussion over an intercom. During the conversation, one participant appeared to have a seizure. When students believed they were the only listener, most of them went for help before the seizure ended. When they believed four other people were also listening, fewer than a third did so. The researchers called this the bystander effect: the more people who witness an emergency, the less likely any single person is to step in. One explanation is the diffusion of responsibility. In a crowd, each person assumes that someone else will act.\n\nC More recent research offers a more hopeful picture. In 2020, an international team studied CCTV footage of real arguments and fights in public places in the United Kingdom, the Netherlands and South Africa. In about nine out of ten cases, at least one bystander intervened, and the chance that somebody helped rose as the number of people present increased.\n\nD Experts point out that knowing what to do makes a big difference. People with first-aid training, or with experience of dangerous workplaces, are often quicker to act because they do not waste time deciding whether they are able to help. For this reason, many safety specialists argue that first-aid skills should be taught at school and at work, not only to healthcare professionals.",
+     "tfng": [
+      [
+       "The newspaper's figure of 38 witnesses is now thought to be accurate.",
+       "F"
+      ],
+      [
+       "Darley and Latané's experiment took place in a hospital.",
+       "NG"
+      ],
+      [
+       "Students were more likely to help when they thought they were alone.",
+       "T"
+      ],
+      [
+       "The 2020 study used video recordings of real events.",
+       "T"
+      ],
+      [
+       "In the 2020 study, larger groups made help less likely.",
+       "F"
+      ]
+     ],
+     "complete": [
+      [
+       "When many people are present, each person feels less responsible; this is called the ____ of responsibility.",
+       [
+        "diffusion"
+       ]
+      ],
+      [
+       "In Darley and Latané's study, the conversation took place over an ____.",
+       [
+        "intercom"
+       ]
+      ],
+      [
+       "Safety specialists believe first-aid skills should be taught at school and at ____.",
+       [
+        "work"
+       ]
+      ]
+     ],
+     "mcq": [
+      [
+       "What is the main idea of paragraph D?",
+       [
+        "Healthcare professionals are the best helpers",
+        "Training helps people react faster in emergencies",
+        "Dangerous workplaces should be closed"
+       ],
+       1
+      ]
+     ]
+    },
+    "write": [
+     {
+      "k": "t2",
+      "t": "Task 2 · Discuss both views + opinion",
+      "p": "Some people believe that ordinary people who perform heroic acts should be publicly rewarded with money and media attention. Others think this does more harm than good. Discuss both views and give your own opinion.",
+      "min": 250,
+      "min_b1": 180,
+      "time": 40,
+      "outline": [
+       "Mở bài (2 câu): paraphrase đề + nêu quan điểm (I believe recognition is right, but it should be limited).",
+       "Thân 1: lợi ích của khen thưởng (encourage civic responsibility, role models) + ví dụ Đà Nẵng.",
+       "Thân 2: tác hại (excessive media spotlight, loss of privacy, money changes motives).",
+       "Kết bài: nhắc lại quan điểm + đề xuất (a certificate yes, constant media attention no)."
+      ],
+      "phrases": [
+       "It is often argued that…",
+       "On the one hand,…",
+       "On the other hand,…",
+       "A case in point is…",
+       "This suggests that…",
+       "In my view, the best approach is to…",
+       "To sum up,…"
+      ]
+     },
+     {
+      "k": "t1",
+      "t": "Task 1 (General) · Thư gửi báo địa phương",
+      "p": "You recently read a news story about a local person who saved someone's life. Write a letter to the editor of a local newspaper. In your letter: describe what the person did; explain why you think this story is important; suggest how the community could recognise this person.",
+      "min": 150,
+      "min_b1": 120,
+      "time": 20,
+      "outline": [
+       "Dear Editor, + lý do viết (I am writing in response to your article about…)",
+       "Đoạn 1: chuyện gì xảy ra (quá khứ đơn + quá khứ tiếp diễn).",
+       "Đoạn 2: vì sao quan trọng (restore faith in humanity, encourage others).",
+       "Đoạn 3: đề xuất (a small ceremony, a first-aid course in his name).",
+       "Yours faithfully,"
+      ],
+      "phrases": [
+       "I am writing in response to…",
+       "What impressed me most was…",
+       "I strongly believe that…",
+       "I would like to suggest that…",
+       "I look forward to seeing…"
+      ]
+     },
+     {
+      "k": "work",
+      "t": "Cầu nối công việc · Toolbox talk 1 phút",
+      "p": "Write a short message (80–120 words) to your site supervisors for Monday's toolbox talk: use the Da Nang story to explain the bystander effect and ask every worker to step in, or call for help, when they see an unsafe situation.",
+      "min": 80,
+      "min_b1": 60,
+      "time": 10,
+      "outline": [
+       "Hook: the viral video.",
+       "Lesson: bystander effect on site.",
+       "Action: 'If you see it, stop it or report it.'"
+      ],
+      "phrases": [
+       "You may have seen…",
+       "On site, this means…",
+       "Please remind your team to…",
+       "Nobody should assume that someone else will…"
+      ]
+     }
+    ],
+    "speak": {
+     "p1": [
+      {
+       "q": "Do you know your neighbours well?",
+       "m": "Yes, fairly well. We live in an apartment building, so I usually chat with the people on my floor in the lift. We're not close friends, but we help each other, for example when someone needs a parcel collected.",
+       "c1": "Reasonably well. We're on nodding terms with most people on our floor, and a couple of families have become genuine friends."
+      },
+      {
+       "q": "Have you ever helped a stranger?",
+       "m": "Yes. Last month I saw a tourist who was lost near my office, so I stopped and showed her the way to the station. It only took five minutes, but she was really grateful.",
+       "c1": "Yes, just last month I helped a lost tourist find her way. It was a small thing, but it clearly made her day."
+      },
+      {
+       "q": "Do you prefer reading good news or bad news?",
+       "m": "Definitely good news. I'm bombarded with negative news every day at work, so a positive story is like a breath of fresh air.",
+       "c1": "Good news, without a doubt. After a day of tight deadlines and risk registers, an uplifting story is a welcome breath of fresh air."
+      },
+      {
+       "q": "How often do you watch videos on social media?",
+       "m": "Quite often, maybe twenty minutes a day, usually in the evening. I mostly watch news clips and some videos about construction technology.",
+       "c1": "More than I'd like to admit, probably twenty minutes a day, mostly news and construction tech."
+      }
+     ],
+     "p2": {
+      "q": "Describe a time when you saw someone help a stranger.",
+      "bul": [
+       "when and where it happened",
+       "who the people were",
+       "what the person did",
+       "and explain how you felt about it."
+      ],
+      "notes": [
+       "When/where: 2 Dec, noon, level crossing, Da Nang (on the news)",
+       "Who: a 59-year-old man + grandson; victim in his sixties",
+       "What: ran ~20 m, pulled him off the tracks, ~1 second before the train",
+       "Feeling: shocked → moved; restored my faith in humanity",
+       "Extra: turned down money, rice for poor families at Tet"
+      ],
+      "m": "I'd like to talk about a rescue I saw on the news last week. It happened at around noon on the second of December, at a level crossing in Da Nang. An older man was riding his motorbike when he was blinded by the sun. He crashed into the barrier and lost consciousness on the tracks, just as a train was approaching. At that moment, a 59-year-old man was taking his grandson to school. He made a split-second decision: without a second thought, he ran about twenty metres and pulled the man away. The train barrelled past about one second later, so it was a really narrow escape. What impressed me most came afterwards. He found out that the man he had saved was an old friend from his village, and he turned down offers of money from strangers. Instead, he wants to buy rice for poor families at Tet. When I watched the video, I was shocked at first, and then deeply moved. Honestly, stories like this restore my faith in humanity, and they remind me that safety is everyone's responsibility, including on construction sites."
+     },
+     "p3": [
+      {
+       "q": "Why do you think stories about ordinary people doing heroic things go viral so easily nowadays?",
+       "from": "plan"
+      },
+      {
+       "q": "Should schools teach children what to do in an emergency?",
+       "m": "Answer: Yes, definitely. Reason: Children who know basic first aid are more confident, so they're more likely to step in instead of just watching. Example: For example, in Japan, children practise earthquake drills from primary school, and they know exactly what to do. Alternative: On the other hand, schools shouldn't push children to put themselves at risk; the first lesson should be how to call for help."
+      },
+      {
+       "q": "Do you think people in cities are less willing to help strangers than people in the countryside?",
+       "m": "Answer: I think so, to some extent. Reason: In big cities, people are busy and surrounded by strangers, so diffusion of responsibility is stronger. In villages, everyone knows each other. Example: The Da Nang rescue is a good example: the two men were from the same village. Alternative: However, research shows that in most public incidents, at least one person does intervene, so city people are not as cold as we think."
+      }
+     ]
+    }
+   }
   }
  ]
 }
