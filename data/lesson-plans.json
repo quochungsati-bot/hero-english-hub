@@ -2253,6 +2253,577 @@
      "cut50": "3 lỗi + 1 câu rút ra."
     }
    ]
+  },
+  {
+   "no": 33,
+   "date": "2026-12-07",
+   "time": "22:00",
+   "duration": 70,
+   "teacher": "Ms. Lorraine",
+   "title": "Buổi 33 · New chapter: IELTS-style speaking on random topics (Part 1, listening, Part 2, Part 3)",
+   "vi": "Buổi đầu tiên của cách học mới chốt ở Buổi 32: Lorraine chọn chủ đề ngẫu nhiên theo khung IELTS Speaking, thêm phần nghe, sửa ngay sau mỗi câu trả lời rồi cho anh nói lại. Vì chủ đề không biết trước, giáo án này là BỘ CÔNG CỤ chứ không phải kịch bản: khung trả lời cho từng phần (Phần 1: trả lời + lý do + ví dụ; Phần 2: 5 ô ghi chú, nói liền 2 phút; Phần 3: Point → Reasons → Example → Point), câu câu giờ, câu nối và bẫy lỗi cũ. Câu hỏi và thẻ đề trong từng module chỉ để anh luyện ở nhà, đừng gửi trước cho cô. Thứ tự thật do cô quyết; M6 chỉ khi còn giờ; M7 phát âm cô đã hẹn từ Buổi 32.",
+   "skills": null,
+   "basedOn": [
+    "L31",
+    "L32"
+   ],
+   "aims": [
+    "Answer Part 1 questions in 2–3 sentences: answer + reason + example (no one-word answers).",
+    "Summarise Lorraine's audio in 3–4 sentences with reported speech (the speaker said that…), then give an opinion.",
+    "Speak for two minutes straight on a cue card, using a 5-box plan and the past simple for stories.",
+    "Give longer Part 3 answers with the main point first, two reasons, one example and a closing point.",
+    "After each correction, say the whole sentence again correctly; speak at least 60% of the lesson (Lesson 32: 44%)."
+   ],
+   "prep": [
+    "Trước 22:00: luyện 2 thẻ đề Phần 2 trong M4 (mỗi thẻ: 1 phút ghi 5 ô, nói 2 phút, ghi âm bằng điện thoại). Nghe lại, đếm lỗi thiếu động từ và số nhiều.",
+    "Đọc to 10 phút một bài báo ngắn (lời khuyên của Lorraine). Đọc to 3 câu trả lời mẫu Phần 3 trong M5 để quen khung P-R-E-P, không học thuộc.",
+    "Thuộc 5 câu: 'Let me think for a second.' · 'There are two main reasons.' · 'For example, in my company…' · 'So, overall, …' · 'Could you play that part again?'"
+   ],
+   "stages": [
+    {
+     "min": 3,
+     "min50": 2,
+     "part": "Review",
+     "talk": 2,
+     "t": "M1 · Opening: agree the new rules",
+     "aim": "Start the new chapter: confirm the format (random topics, correction after each answer, say it again) in Hero's own words.",
+     "teacher": "Greet Hero and let him confirm the rules. Then start with Part 1.",
+     "student": "3 câu: chào, xác nhận cách học mới, nhờ cô sửa ngay và cho nói lại. Không kể chuyện dài ở đây.",
+     "lines": [
+      "Opening (B2): Hi Lorraine! I'm ready for our new chapter tonight.",
+      "Rules (B2): Please stop me after each answer and correct me. Then I'll say it again.",
+      "Rules (C1): Feel free to interrupt me whenever I go off topic or make the same mistake twice.",
+      "Ask (B2): Could you also send me the links to the IELTS websites you mentioned?",
+      "If she asks about the weekend (B2): It was a quiet weekend. I spent most of it with my son."
+     ],
+     "traps": [
+      [
+       "Can you correct me after each answer and I say again?",
+       "Could you correct me after each answer? Then I'll say it again.",
+       "Câu hỏi lịch sự could; tương lai I'll."
+      ]
+     ],
+     "cut50": "2 câu: chào + nhờ cô sửa ngay sau mỗi câu trả lời."
+    },
+    {
+     "min": 8,
+     "min50": 7,
+     "part": "New",
+     "talk": 6,
+     "t": "M2 · IELTS Part 1: short questions on everyday topics",
+     "aim": "Answer 6–8 short questions in 2–3 sentences each: answer + reason + example. No one-word answers, no 5-minute stories.",
+     "teacher": "Ask Part 1 questions on any familiar topic (work, home, weekends, weather, food, transport, reading). After each answer, correct one thing and let Hero say it again.",
+     "student": "Mỗi câu: Trả lời thẳng → 1 lý do (because…) → 1 ví dụ (for example / last weekend…). 15–25 giây. Dùng hiện tại đơn cho thói quen (I usually…, my son likes…).",
+     "lines": [
+      "Formula (B2): Answer + because… + for example…",
+      "Buy time (B2): That's a good question. Let me think for a second.",
+      "Buy time (C1): Hmm, I've never really thought about that, but I'd say…",
+      "Habit (B2): I usually… / I tend to… / On weekdays, I…",
+      "Contrast (B2): I used to…, but now I…"
+     ],
+     "flow": [
+      "Câu hỏi → 2–3 câu (answer + reason + example)",
+      "Cô sửa 1 lỗi → anh nói lại cả câu một lần",
+      "Không hỏi lại cô ở phần này (để dành thời gian nói)"
+     ],
+     "dl": {
+      "title": "Câu hỏi cô có thể hỏi (gợi ý trả lời, KHÔNG học thuộc)",
+      "follow": "Cô có thể hỏi thêm",
+      "cmp": "Gợi ý trả lời B2"
+     },
+     "dialogue": [
+      {
+       "q": "Do you work or are you a student?",
+       "follow": [
+        "What do you like most about your job?"
+       ],
+       "vn": "I work for a construction company. I'm the head of the tendering department, so I prepare bids for factories, data centres and high-rise buildings. What I like most is that every project is different."
+      },
+      {
+       "q": "How do you usually spend your weekends?",
+       "follow": [
+        "Did you do anything special last weekend?"
+       ],
+       "vn": "I usually spend my weekends with my son. We often go to a bookstore or a park, because he loves books and running around. Last Sunday, for example, we went to a festival on a walking street."
+      },
+      {
+       "q": "Do you prefer hot or cool weather?",
+       "follow": [
+        "What's the weather like in Ho Chi Minh City now?"
+       ],
+       "vn": "I prefer cool weather, because it's easier to work on site. In Ho Chi Minh City it's hot all year, so I really enjoy a trip to Da Lat, where the weather is cool."
+      },
+      {
+       "q": "How do you usually get to work?",
+       "follow": [
+        "Is traffic a big problem in your city?"
+       ],
+       "vn": "I usually drive, because I often have to visit construction sites. The traffic is heavy at peak times, so I leave home early, at about seven."
+      },
+      {
+       "q": "Do you like reading?",
+       "follow": [
+        "Do you read in English?"
+       ],
+       "vn": "Yes, but I mostly read news and technical documents. Recently I've started reading English articles aloud for ten minutes a day, as you suggested."
+      },
+      {
+       "q": "What kind of music do you like?",
+       "follow": [
+        "Do you listen to English songs?"
+       ],
+       "vn": "I like soft music, especially when I drive. My son and I sometimes listen to English children's songs together, which is good for both of us."
+      }
+     ],
+     "vocab": [
+      [
+       "I tend to…",
+       "tôi thường có xu hướng…"
+      ],
+      [
+       "on weekdays / at weekends",
+       "ngày thường / cuối tuần"
+      ],
+      [
+       "peak hours",
+       "giờ cao điểm"
+      ],
+      [
+       "I used to…, but now…",
+       "trước đây… nhưng giờ…"
+      ],
+      [
+       "to be honest",
+       "thật lòng mà nói"
+      ]
+     ],
+     "traps": [
+      [
+       "My son like books.",
+       "My son likes books.",
+       "Ngôi 3: likes (lỗi Buổi 31–32)."
+      ],
+      [
+       "I usually go to many bookstore.",
+       "I usually go to bookstores.",
+       "Số nhiều."
+      ],
+      [
+       "Yes.",
+       "Yes, I do, because…",
+       "Không trả lời một từ: thêm lý do."
+      ]
+     ],
+     "cut50": "4–5 câu hỏi, mỗi câu 2–3 câu trả lời."
+    },
+    {
+     "min": 12,
+     "min50": 9,
+     "part": "New",
+     "talk": 7,
+     "t": "M3 · Listening: Lorraine's audio, then summary and discussion",
+     "aim": "Listen for the main idea, then summarise it in 3–4 sentences (past/reported speech) and give an opinion with one reason.",
+     "teacher": "Play a short audio (2–4 minutes). Ask Hero to summarise it, then ask 1–2 discussion questions. Correct reported speech and missing verbs.",
+     "student": "Khi nghe: ghi 3–5 từ khoá (ai, cái gì, con số, kết luận). Sau đó: tóm tắt 3–4 câu → 1 ý kiến + 1 lý do. Không hiểu thì xin nghe lại một đoạn.",
+     "lines": [
+      "Ask (B2): Sorry, could you play that part again? I missed the number.",
+      "Summary (B2): The audio was about… The speaker said that… The main point was that…",
+      "Summary (C1): In a nutshell, the speaker argued that…, mainly because…",
+      "Opinion (B2): I agree with the speaker, mainly because… / I partly agree, but…",
+      "Link to work (B2): This reminds me of my work. In construction, we…"
+     ],
+     "flow": [
+      "Nghe lần 1: ý chính",
+      "(Nếu được) nghe lần 2: con số, ví dụ",
+      "Tóm tắt 3–4 câu → ý kiến → nối với công việc 1 câu"
+     ],
+     "vocab": [
+      [
+       "the speaker said that…",
+       "diễn giả nói rằng… (lùi thì)"
+      ],
+      [
+       "the main point was…",
+       "ý chính là…"
+      ],
+      [
+       "in a nutshell",
+       "tóm lại"
+      ],
+      [
+       "I partly agree",
+       "tôi đồng ý một phần"
+      ],
+      [
+       "Could you play it again?",
+       "cô mở lại được không?"
+      ]
+     ],
+     "traps": [
+      [
+       "The speaker say that people is too busy.",
+       "The speaker said that people were too busy.",
+       "Tường thuật: said + lùi thì; people + were."
+      ],
+      [
+       "He said he go to the market.",
+       "He said he wanted to go to the market.",
+       "Lỗi Buổi 32."
+      ]
+     ],
+     "cut50": "Nghe 1 lần, tóm tắt 3 câu, 1 ý kiến."
+    },
+    {
+     "min": 14,
+     "min50": 12,
+     "part": "New",
+     "talk": 10,
+     "t": "M4 · IELTS Part 2: talk for two minutes straight (1 minute to plan)",
+     "aim": "Plan in 1 minute, speak for 2 minutes without stopping, get feedback, then give a shorter, better second version.",
+     "teacher": "Give a cue card on any topic. Time 1 minute for notes, then 2 minutes. Don't interrupt during the 2 minutes. Then correct 2–3 points and ask Hero to say the improved version (1 minute).",
+     "student": "1 phút ghi chú theo 5 ô: Intro – What/When/Where – Story (quá khứ đơn) – Why/Feelings – Wrap-up. Nói 2 phút; bí ý thì dùng câu kéo dài. Sau khi cô sửa: nói lại 1 phút.",
+     "lines": [
+      "Intro (B2): I'd like to talk about…",
+      "Intro (C1): The … that comes to mind straight away is…",
+      "Details (B2): It happened about two years ago, when I was…",
+      "Story (B2): First, … Then, … In the end, …",
+      "Feelings (B2): The reason it's important to me is that…",
+      "Keep going (B2): Another thing I remember is… / What's more, …",
+      "Wrap-up (B2): So that's why I'll never forget…"
+     ],
+     "flow": [
+      "Ghi chú 1 phút: 5 ô, mỗi ô 2–3 từ khoá (không viết câu)",
+      "Nói 2 phút liền: Intro → Details → Story → Why → Wrap-up",
+      "Cô sửa → nói lại phiên bản ngắn 1 phút"
+     ],
+     "facts": [
+      "IELTS Speaking Part 2 (long turn): the candidate gets a task card, has 1 minute to prepare notes, then speaks for 1–2 minutes; the examiner may ask one or two short questions afterwards (IELTS official test format).",
+      "Lorraine (Buổi 32): Part 2 = talk for two minutes straight on one topic; Part 3 = longer follow-up discussion linked to Part 2."
+     ],
+     "dl": {
+      "title": "Thẻ đề luyện ở nhà (cô sẽ chọn đề khác, KHÔNG gửi trước cho cô)",
+      "follow": "Gợi ý ý",
+      "cmp": "Dàn ý 5 ô"
+     },
+     "dialogue": [
+      {
+       "q": "Describe a difficult decision you made at work.",
+       "follow": [
+        "What was it?",
+        "Who did you discuss it with?",
+        "What happened in the end?",
+        "How did you feel?"
+       ],
+       "vn": "Intro: deciding whether to bid for a big project · Details: two years ago, tight deadline, high risk · Story: studied the tender documents, discussed with my director, decided not to bid / to join a consortium · Why: protected the company from big risks · Wrap-up: learned to say no to the wrong projects."
+      },
+      {
+       "q": "Describe a person who taught you something important.",
+       "follow": [
+        "Who is this person?",
+        "What did they teach you?",
+        "Why was it important?"
+       ],
+       "vn": "Intro: my first manager · Details: when I started in tendering · Story: he checked every number with me late at night · Why: taught me accuracy and honesty with clients · Wrap-up: I do the same with my team now."
+      },
+      {
+       "q": "Describe a time you had to persuade someone.",
+       "follow": [
+        "Who did you persuade?",
+        "What did you say?",
+        "Were you successful?"
+       ],
+       "vn": "Intro: persuading a client to accept an alternative solution · Details: [PROJECT], foundation design · Story: prepared a cost comparison, explained the time saving · Why: saved money and time · Wrap-up: data persuades better than opinions."
+      },
+      {
+       "q": "Describe a project you are proud of.",
+       "follow": [
+        "What was the project?",
+        "What was your role?",
+        "Why are you proud of it?"
+       ],
+       "vn": "Intro: a factory project we won last year · Details: [CLIENT], tight schedule · Story: our team prepared the bid in three weeks, presented the method statement · Why: we won against bigger contractors · Wrap-up: proud of the team."
+      }
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "I'd like to talk about a difficult decision I made at work about two years ago. At that time, we received an invitation to bid for a very large project, but the deadline was very tight and the risks were high. First, my team studied the tender documents for two days. Then I discussed the risks with my director: the payment terms were unclear, and the penalty for delay was very high. In the end, we decided not to bid. Some colleagues were disappointed, because it was a famous project. But a year later, the project was delayed and the contractor had serious financial problems. The reason this decision is important to me is that it taught me to look at the risks, not only the size of the project. So that's why I'll never forget it: sometimes the best bid is the one you don't submit."
+      }
+     ],
+     "vocab": [
+      [
+       "it comes to mind",
+       "nó hiện ra trong đầu"
+      ],
+      [
+       "a tight deadline",
+       "hạn chót gấp"
+      ],
+      [
+       "in the end",
+       "cuối cùng"
+      ],
+      [
+       "looking back",
+       "nhìn lại"
+      ],
+      [
+       "it taught me to…",
+       "nó dạy tôi…"
+      ],
+      [
+       "I'll never forget…",
+       "tôi sẽ không bao giờ quên…"
+      ]
+     ],
+     "traps": [
+      [
+       "Two years ago, I decide not to bid.",
+       "Two years ago, I decided not to bid.",
+       "Chuyện đã qua → quá khứ (Buổi 31: 5 lỗi, Buổi 32: 2)."
+      ],
+      [
+       "The project delay and the contractor have problem.",
+       "The project was delayed, and the contractor had problems.",
+       "Bị động was delayed; quá khứ had; số nhiều."
+      ],
+      [
+       "My director very agree.",
+       "My director completely agreed.",
+       "very + động từ (lỗi hoá thạch)."
+      ]
+     ],
+     "cut50": "1 thẻ đề: 1 phút chuẩn bị, 2 phút nói, 1 phút nói lại."
+    },
+    {
+     "min": 12,
+     "min50": 9,
+     "part": "New",
+     "talk": 8,
+     "t": "M5 · IELTS Part 3: discussion (longer answers, main idea first)",
+     "aim": "Give 4–5 longer answers (40–60 seconds) with the structure Point → Reasons → Example → Point, using hedging and contrast.",
+     "teacher": "Ask 3–4 follow-up questions linked to the Part 2 topic (more abstract: society, companies, the future). Stop Hero when he goes off topic and ask him to restate the main point.",
+     "student": "Khung P-R-E-P: Point (I'd say…) → Reason (mainly because… / First… Second…) → Example (For example, in my company…) → Point (So, overall…). Dùng hedging: it depends, in most cases, I'd say.",
+     "lines": [
+      "Point (B2): I'd say that… / In my opinion, …",
+      "Point (C1): On balance, I'd argue that…",
+      "Reasons (B2): There are two main reasons. First, … Second, …",
+      "Example (B2): For example, in my company, …",
+      "Contrast (B2): On the other hand, … / However, …",
+      "Hedge (B2): It depends on… / In most cases, …",
+      "Back to point (B2): So, overall, I think…"
+     ],
+     "flow": [
+      "1 câu ý chính",
+      "2 lý do (First / Second)",
+      "1 ví dụ thật từ công việc (không nêu tên khách hàng)",
+      "1 câu chốt"
+     ],
+     "dl": {
+      "title": "Câu hỏi cô có thể hỏi (gợi ý trả lời, KHÔNG học thuộc)",
+      "follow": "Cô có thể hỏi thêm",
+      "cmp": "Gợi ý trả lời B2"
+     },
+     "dialogue": [
+      {
+       "q": "What makes a good leader in a company?",
+       "follow": [
+        "Are leaders born or made?"
+       ],
+       "vn": "I'd say a good leader needs two things. First, clear communication: the team must know the goal and the deadline. Second, trust: people work harder when they feel safe to speak up. For example, in my department, we review every lost bid together, without blaming anyone. So, overall, communication and trust matter more than a title."
+      },
+      {
+       "q": "Should young people take risks in their careers?",
+       "follow": [
+        "What risks did you take?"
+       ],
+       "vn": "In most cases, yes, but they should be smart risks. When you're young, you can recover from mistakes more easily, and you learn faster. On the other hand, they need a plan B. For example, I changed companies twice when I was young, and each time I learned a lot. So, overall, I think calculated risks are worth it."
+      },
+      {
+       "q": "Will AI replace people in office jobs?",
+       "follow": [
+        "Which jobs are safe?"
+       ],
+       "vn": "I'd say AI will change most office jobs, but it won't replace good professionals. First, AI is very good at routine work, like drafting documents. Second, clients still want to deal with people they trust. For example, AI can help us prepare a tender faster, but a person still has to present it and negotiate. So, overall, people who use AI will replace people who don't."
+      },
+      {
+       "q": "Is it better to work for a big company or a small one?",
+       "follow": [
+        "Which do you prefer?"
+       ],
+       "vn": "It depends on your stage in life. A big company gives you stability and good training, whereas a small company gives you more responsibility early. For example, in a big contractor like mine, you can work on huge projects and learn proper systems. So I'd say big companies are better at the start, and small ones later, if you want to grow faster."
+      }
+     ],
+     "vocab": [
+      [
+       "on balance",
+       "cân nhắc mọi mặt"
+      ],
+      [
+       "it depends on…",
+       "còn tuỳ vào…"
+      ],
+      [
+       "whereas",
+       "trong khi đó"
+      ],
+      [
+       "calculated risks",
+       "rủi ro có tính toán"
+      ],
+      [
+       "routine work",
+       "công việc lặp lại"
+      ],
+      [
+       "speak up",
+       "dám lên tiếng"
+      ]
+     ],
+     "traps": [
+      [
+       "Because AI can do many work.",
+       "Because AI can do a lot of routine work.",
+       "work không đếm được: a lot of work."
+      ],
+      [
+       "The leader must to communicate.",
+       "A leader must communicate clearly.",
+       "must + V (không to)."
+      ],
+      [
+       "I think have two reasons.",
+       "I think there are two reasons.",
+       "there are (không 'have')."
+      ]
+     ],
+     "cut50": "3 câu hỏi, mỗi câu ~45 giây theo P-R-E-P."
+    },
+    {
+     "min": 8,
+     "min50": 0,
+     "part": "New",
+     "talk": 6,
+     "t": "M6 (nếu còn giờ) · Manager version: turn an answer into a 1-minute meeting statement",
+     "aim": "Re-use one Part 3 answer as a short statement in a client meeting: position → reasons → next step.",
+     "teacher": "Only if there is time. Ask Hero to give one of his answers again, this time as a manager speaking to a client. Correct tone and structure.",
+     "student": "Dùng lại 1 câu trả lời Phần 3, đổi sang giọng họp: 'Our position is… for two reasons… We propose… Next step…'. 1 phút.",
+     "lines": [
+      "Position (B2): Our position is that…",
+      "Reasons (B2): This is for two reasons. First, … Second, …",
+      "Proposal (B2): So we propose that…",
+      "Next step (B2): As a next step, we'll send you… by Friday.",
+      "C1: To sum up, we'd recommend…, and we're happy to discuss the details."
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "Thank you for the question. Our position is that we can use AI to prepare the documents faster, but our engineers will check every figure. This is for two reasons. First, AI saves time on routine drafting. Second, the client needs a person who is responsible for every number. So we propose to use AI only for the first draft. As a next step, we'll send you our quality control procedure by Friday."
+      }
+     ],
+     "vocab": [
+      [
+       "our position is that…",
+       "quan điểm của chúng tôi là…"
+      ],
+      [
+       "we propose that…",
+       "chúng tôi đề xuất…"
+      ],
+      [
+       "as a next step",
+       "bước tiếp theo"
+      ],
+      [
+       "to sum up",
+       "tóm lại"
+      ]
+     ],
+     "cut50": "Bỏ ở bản 50 phút."
+    },
+    {
+     "min": 6,
+     "min50": 5,
+     "part": "Review",
+     "talk": 4,
+     "t": "M7 · Pronunciation (Lorraine promised it last time)",
+     "aim": "Fix the sounds Preply flagged twice (think, weather, right) and two pairs that changed the meaning (change/chance, son/song).",
+     "teacher": "Model each word and short sentence; Hero repeats twice. Then a quick minimal-pair check.",
+     "student": "Đọc to từng câu 2 lần, chậm rồi nhanh. Chú ý /θ/ /ð/ và âm cuối.",
+     "lines": [
+      "Ask (B2): Last time you said we'd look at my pronunciation. Could we do that now?",
+      "/θ/ /ð/: I think the weather is better there.",
+      "/r/ /aɪt/: That's right.",
+      "/ndʒ/ vs /ns/: Another big change is AI. · It's a good chance.",
+      "/n/ vs /ŋ/: My son likes this song.",
+      "Stress: ideas /aɪˈdɪəz/ · organise /ˈɔː.ɡən.aɪz/ · compulsory /kəmˈpʌl.sər.i/"
+     ],
+     "cut50": "think, weather, change/chance."
+    },
+    {
+     "min": 7,
+     "min50": 6,
+     "part": "Wrap-up",
+     "talk": 3,
+     "t": "M8 · Feedback + Hero's three take-aways",
+     "aim": "Close the loop: Lorraine's top corrections, Hero repeats them, then says what he'll practise before Friday.",
+     "teacher": "Type Hero's top three errors and better versions in the chat; he says each twice. Ask for his take-aways and next lesson's focus.",
+     "student": "Nhắc lại mỗi câu sửa 2 lần. 3 câu rút ra: 'Tonight I learned… / I still made mistakes with… / Before Friday, I'm going to…'. Copy chat gửi Claude.",
+     "lines": [
+      "Wrap-up (B2): Could you type my top three mistakes in the chat?",
+      "Take-aways (B2): Tonight I learned to give the main point first.",
+      "Take-aways (B2): I still made mistakes with… / Before Friday, I'm going to read aloud every day and practise one Part 2 card.",
+      "Ask (B2): Is this format working for you, or should we change anything?",
+      "Closing (B2): Thank you, Lorraine. See you on Friday!"
+     ],
+     "cut50": "3 lỗi + 1 câu rút ra."
+    }
+   ],
+   "targets": [
+    {
+     "k": "talk",
+     "op": ">=",
+     "v": 60,
+     "vi": "Anh nói ≥ 60% thời lượng (Buổi 32: 44%; đích lâu dài 70%)"
+    },
+    {
+     "k": "cat:core",
+     "op": "<=",
+     "v": 3,
+     "vi": "Thiếu to be / động từ ≤ 3 lần (Buổi 32: 5)"
+    },
+    {
+     "k": "cat:plural",
+     "op": "<=",
+     "v": 3,
+     "vi": "Sai số nhiều ≤ 3 lần (Buổi 32: 6)"
+    },
+    {
+     "k": "cat:question",
+     "op": "<=",
+     "v": 2,
+     "vi": "Câu hỏi sai cấu trúc ≤ 2 lần (Buổi 32: 4)"
+    },
+    {
+     "k": "cat:article",
+     "op": "<=",
+     "v": 2,
+     "vi": "Mạo từ (the Philippines…) ≤ 2 lần (Buổi 32: 5)"
+    },
+    {
+     "k": "cat:past",
+     "op": "<=",
+     "v": 2,
+     "vi": "Quá khứ đơn ≤ 2 lần khi kể thẻ đề Phần 2 (Buổi 32: 2)"
+    },
+    {
+     "k": "score:Nói",
+     "op": ">=",
+     "v": 41,
+     "vi": "Điểm Nói Preply ≥ 41 (Buổi 32: 39, Buổi 31: 41)"
+    }
+   ],
+   "note": "Hi Lorraine,\n\nThank you for agreeing to the new format last Friday. I'm really looking forward to it! Tonight I'm happy to follow your plan: random topics, IELTS-style Part 1, a listening task, a Part 2 long turn and Part 3 discussion.\n\nA few requests:\n1. Please stop me after each answer and correct one or two things, then ask me to say it again. I don't mind being interrupted.\n2. Please stop me if I go off topic, and remind me to give the main point first.\n3. My recurring mistakes are missing verbs (\"I not planning\"), plurals, question forms and \"the Philippines\". Please be strict on these.\n4. You mentioned we would look at my pronunciation this time (think, weather, right). Ten minutes at the end would be great.\n5. Sometimes, if possible, please choose a topic that a manager might face: presenting an idea, a meeting, a difficult decision or persuading a client.\n\nCould you also send me the links to the IELTS websites you recommended? I've started reading aloud for ten minutes a day.\n\nThank you!\nHero"
   }
  ]
 }

@@ -1,5 +1,1237 @@
 [
  {
+  "id": "L32",
+  "no": 32,
+  "date": "2026-12-04",
+  "duration": 52,
+  "title": "Buổi 32 · Education in Vietnam & the Philippines, AI at School and a New Way to Learn",
+  "topic": "Lân sư rồng ở Penang và Cebu, tiếng Anh từ lớp 1 và đề xuất cấm chương trình quốc tế, tiếng Anh ở Philippines, AI và tư duy phản biện, slopaganda, tự đánh giá sau 30 buổi và cách học mới kiểu IELTS Speaking",
+  "summary": "Buổi học thứ Sáu 04/12 (Preply: \"Building speaking fluency\"). Mở đầu anh kể liên hoan lân quốc tế ở Penang không có đội Philippines; Lorraine kể lân ở khu phố Tàu Cebu và Manila. Phần giáo dục: tiếng Anh bắt buộc từ lớp 1 (từ 2028), thiếu giáo viên giỏi ở nông thôn, đề xuất cấm chương trình quốc tế đến lớp 9; Lorraine kể Philippines dạy ba ngôn ngữ (Cebuano, tiếng Anh, Filipino) và dùng tiếng Anh làm ngôn ngữ giảng dạy. Anh nêu ý kiến không nên cho trẻ dùng AI quá sớm vì tư duy phản biện, giới thiệu từ của năm 'slopaganda'. Lorraine hỏi lớp 1 nên tập trung kỹ năng nào. Hơn 25 phút cuối là phần chiến lược: anh tự đánh giá, nói rõ không thi IELTS mà muốn nói lưu loát như một nhà quản lý. Hai bên chốt cách học mới từ Buổi 33: chủ đề ngẫu nhiên theo khung IELTS Speaking (Phần 1, nói liền 2 phút, thảo luận), thêm phần nghe audio, cô sửa ngay sau mỗi câu trả lời rồi cho nói lại; tự học nghe và đọc to ở nhà, viết dùng AI.",
+  "review": {
+   "vi": "Giáo án Buổi 32 có 12 module; thực tế anh dùng khoảng 5: lân Penang/Cebu, Việt Nam – Philippines về tiếng Anh, tiếng Anh từ lớp 1 và cấm chương trình quốc tế, AI, slopaganda, rồi dành hơn 25 phút cho M11 (chiến lược). Steiner, quy định AI các nước, Singapore/Phần Lan bị bỏ. Kết quả lớn nhất không nằm ở ngữ pháp mà ở cách học: Lorraine đồng ý chương trình nói theo khung IELTS với chủ đề ngẫu nhiên và sửa ngay trong buổi. Anh chỉ nói 44% (Buổi 31: 58%) vì phần chiến lược chủ yếu là cô giải thích. Ngữ pháp: quá khứ đơn giảm còn 2 lỗi (Buổi 31: 5), bị động 0 lỗi, không còn 'very + động từ'; nhưng số nhiều (6) và thiếu động từ (5) vẫn cao, câu hỏi sai cấu trúc (4) và 'the Philippines' sai 3 lần."
+  },
+  "strengths": [
+   "Dẫn dắt được cuộc nói chuyện về cách học: tự đánh giá, nêu mục tiêu (không thi IELTS, nói như nhà quản lý) và đề xuất dùng IELTS Speaking làm khung, Lorraine đồng ý.",
+   "Quá khứ đơn chỉ sai 2 lần (Buổi 31: 5); bị động đúng: 'AI is taught in every school', 'the Philippines is influenced by Spain and America'.",
+   "Không còn 'very + động từ'. Preply khen 'Can I learn this program?' và cách nhấn mạnh 'the weather is hot, very hot'.",
+   "Dùng đúng 'I don't agree with that opinion' và nêu lý do (tư duy phản biện), giới thiệu được một từ mới (slopaganda) và nối với bài ảnh AI đã học."
+  ],
+  "focus": [
+   "Trả lời theo cấu trúc: ý chính trước, rồi 2 lý do/ví dụ, rồi chốt lại (khung mới của Lorraine)",
+   "Câu hỏi: Do you have…? / Does your son…? / Should I…? (không 'have you have', không 'should I have to')",
+   "Thiếu động từ: I'm not planning, children learn faster, my speaking isn't fluent",
+   "Số nhiều: rural areas, simple sentences, exercises, errors, materials, ideas",
+   "the Philippines (luôn có the); English (không England); change (không chance)",
+   "be good at / listen well / read aloud"
+  ],
+  "errors": [
+   {
+    "group": "Số nhiều & lượng từ",
+    "n": 6,
+    "repeat": true,
+    "cat": "plural",
+    "ex": "rural area / some simple sentence / many exercise and my error / the IELTS material / organise the idea / some simple subject",
+    "fix": "rural areas / a few simple sentences / more exercises and my errors / IELTS materials / organise my ideas / simple things"
+   },
+   {
+    "group": "Câu thiếu to be / động từ chính",
+    "n": 5,
+    "repeat": true,
+    "cat": "core",
+    "ex": "I not planning to take IELTS / the children language is faster / I'm not develop the whole answer / speaking … not fluent / the listening skill, I can understand you",
+    "fix": "I'm not planning to take IELTS / children learn languages faster / I can't develop a full answer / my speaking still isn't fluent / my listening is OK: I can understand you"
+   },
+   {
+    "group": "Mạo từ (the Philippines)",
+    "n": 5,
+    "repeat": true,
+    "cat": "article",
+    "ex": "I didn't see Philippines / if Philippines is influenced / in Philippine they use / the good way / use the AI support",
+    "fix": "I didn't see the Philippines / the Philippines was influenced / in the Philippines they use / a good way / use AI"
+   },
+   {
+    "group": "Câu hỏi",
+    "n": 4,
+    "repeat": true,
+    "cat": "question",
+    "ex": "I think have you have the plan? / do you do your son like that? / should I have to do many exercise? / keep the current method or change the way?",
+    "fix": "Do you have a plan? / Does your son like it? / Should I do more exercises? / Should we keep the current method or change it?"
+   },
+   {
+    "group": "Ngôi 3 số ít",
+    "n": 3,
+    "repeat": true,
+    "cat": "s3",
+    "ex": "the government want / the government don't allow / IELTS, they have four skills",
+    "fix": "the government wants / the government is planning to ban / IELTS has four skills"
+   },
+   {
+    "group": "Quá khứ đơn",
+    "n": 2,
+    "repeat": true,
+    "cat": "past",
+    "ex": "I see many countries (đã xem tin) / He said he go to the market",
+    "fix": "I saw many countries / He said he wanted to go to the market"
+   },
+   {
+    "group": "Cấu trúc câu / giới từ",
+    "n": 6,
+    "repeat": false,
+    "cat": "structure",
+    "ex": "they have a time for teacher can grow up level / want is to be compulsory / they will popular the lion dance / you should do good at / listen in good / speak one phase 10 minutes",
+    "fix": "they need time to train teachers / want it to be compulsory / the lion dance is popular / you need to be good at / listen well / speak for ten minutes on one topic"
+   },
+   {
+    "group": "Từ dễ nhầm",
+    "n": 3,
+    "repeat": false,
+    "cat": "word",
+    "ex": "another big chance is AI / starting early in England / do you do your song",
+    "fix": "another big change is AI / starting English early / does your son"
+   },
+   {
+    "group": "Từ loại",
+    "n": 2,
+    "repeat": false,
+    "cat": "wordform",
+    "ex": "you shouldn't silence reading / read loudly",
+    "fix": "you shouldn't read silently / read aloud"
+   },
+   {
+    "group": "Phát âm (Preply)",
+    "n": 3,
+    "repeat": true,
+    "cat": "pron",
+    "ex": "weather / right / think",
+    "fix": "weather /ˈweð.ər/ · right /raɪt/ · think /θɪŋk/"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Khung trả lời mới: ý chính trước, chi tiết sau",
+    "formula": "Point (ý chính) → Reason 1 + Reason 2 (First, … Second, …) → Example → Point lại (So, …)",
+    "rule": "Lorraine chốt: nói chuyện thì câu ngắn, đơn giản là ổn; nhưng câu trả lời dài phải có ý chính trước rồi chi tiết hỗ trợ, không lạc đề. Đây là khung cho mọi câu trả lời từ Buổi 33.",
+    "right": [
+     "I agree that English should start early, mainly for two reasons.",
+     "First, young children learn languages faster. Second, Vietnam needs more English speakers for foreign investment.",
+     "For example, my son picks up English songs much faster than I do.",
+     "So, overall, it's a good policy, but rural schools need more qualified teachers."
+    ],
+    "wrong": [
+     "I think the children language is faster when they were young. And I think because now Vietnamese will receive investment from many foreign…"
+    ]
+   },
+   {
+    "title": "Câu hỏi: một trợ động từ, đúng vị trí",
+    "formula": "Do/Does + S + V? · Should + S + V? · Can you tell me how I can…? (câu hỏi gián tiếp không đảo)",
+    "rule": "Lỗi lặp lại (Preply đánh dấu recurring): không thêm 'have' thừa, không 'should have to'. Câu hỏi gián tiếp sau 'tell me / a plan for' giữ thứ tự S + V.",
+    "right": [
+     "Do you have a plan for how I can improve?",
+     "Does your son like it?",
+     "Should I do more exercises after the lesson?",
+     "Should we keep the current method or change it?"
+    ],
+    "wrong": [
+     "I think have you have the plan?",
+     "do you do your son like that?",
+     "should I have to do many exercise?"
+    ]
+   },
+   {
+    "title": "Đừng bỏ động từ: am/is + V-ing, learn, isn't",
+    "formula": "I'm not + V-ing · S + V (learn) + O · S + is/isn't + adj",
+    "rule": "Tiếng Việt hay bỏ 'là/đang'. Tiếng Anh luôn cần động từ: I'm not planning (Preply sửa), children learn faster, my speaking isn't fluent.",
+    "right": [
+     "I'm not planning to take IELTS or any exam.",
+     "Children learn languages faster when they're young.",
+     "My speaking still isn't fluent.",
+     "My listening is OK: I can understand you easily."
+    ],
+    "wrong": [
+     "I not planning to take IELTS",
+     "the children language is faster",
+     "speaking … not fluent"
+    ]
+   },
+   {
+    "title": "the Philippines, the government wants, IELTS has",
+    "formula": "the Philippines + has/is · the government + wants/is · IELTS (một kỳ thi) + has",
+    "rule": "Tên nước số nhiều luôn có the. Chủ ngữ là một tổ chức/kỳ thi → động từ số ít có -s.",
+    "right": [
+     "I didn't see the Philippines on the list.",
+     "The Philippines was influenced more by Spain and America.",
+     "The government wants English to be compulsory from Grade 1.",
+     "IELTS has four skills."
+    ],
+    "wrong": [
+     "I didn't see Philippines",
+     "the government want is to be",
+     "IELTS, they have four skills"
+    ]
+   },
+   {
+    "title": "Số nhiều sau some / a few / more / many",
+    "formula": "a few / some / many / more + N-s",
+    "rule": "Lỗi số nhiều vẫn cao nhất (6). Sau các lượng từ này danh từ đếm được luôn có -s.",
+    "right": [
+     "In rural areas, there aren't enough good teachers.",
+     "I can only say a few simple sentences.",
+     "Should I do more exercises and correct my errors?",
+     "I want to learn how to organise my ideas."
+    ],
+    "wrong": [
+     "rural area",
+     "some simple sentence",
+     "many exercise and correct my error",
+     "organise the idea"
+    ]
+   },
+   {
+    "title": "be good at, listen well, read aloud",
+    "formula": "be good at + N/V-ing · V + well (trạng từ) · read aloud ≠ read loudly",
+    "rule": "good là tính từ (be good at), well là trạng từ (listen well). read aloud = đọc thành tiếng (Lorraine khuyên), read loudly = đọc to tiếng.",
+    "right": [
+     "You need to be good at listening and reading.",
+     "You have to listen well and read well.",
+     "I should read aloud, not silently."
+    ],
+    "wrong": [
+     "you should do good at three skills",
+     "listen in good",
+     "read loudly"
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "id": "s1",
+    "title": "Bài 1 · Câu hỏi đúng cấu trúc",
+    "items": [
+     {
+      "type": "choice",
+      "q": "___ you have a plan for how I can improve?",
+      "options": [
+       "Have",
+       "Do",
+       "Does"
+      ],
+      "answer": [
+       "Do"
+      ],
+      "explain": "Câu hỏi với have (động từ thường): Do you have…? (Preply)"
+     },
+     {
+      "type": "choice",
+      "q": "___ your son like it?",
+      "options": [
+       "Do",
+       "Does",
+       "Is"
+      ],
+      "answer": [
+       "Does"
+      ],
+      "explain": "Ngôi 3 số ít: Does + S + V."
+     },
+     {
+      "type": "choice",
+      "q": "Should I ___ more exercises after the lesson?",
+      "options": [
+       "have to do",
+       "do",
+       "doing"
+      ],
+      "answer": [
+       "do"
+      ],
+      "explain": "should + V nguyên mẫu, không 'should have to'."
+     },
+     {
+      "type": "choice",
+      "q": "Could you tell me how ___?",
+      "options": [
+       "can I improve",
+       "I can improve",
+       "do I improve"
+      ],
+      "answer": [
+       "I can improve"
+      ],
+      "explain": "Câu hỏi gián tiếp: không đảo trợ động từ."
+     },
+     {
+      "type": "choice",
+      "q": "___ we keep the current method or change it?",
+      "options": [
+       "Should",
+       "Do",
+       "Are"
+      ],
+      "answer": [
+       "Should"
+      ],
+      "explain": "Hỏi ý kiến về lựa chọn: Should we…?"
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'I think have you have the plan?'",
+      "answer": [
+       "do you have a plan?",
+       "do you have a plan for how i can improve?"
+      ],
+      "explain": "Bỏ 'I think' và 'have' thừa."
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Bài 2 · Đừng bỏ động từ",
+    "items": [
+     {
+      "type": "choice",
+      "q": "For me, I ___ planning to take IELTS.",
+      "options": [
+       "not",
+       "am not",
+       "don't"
+      ],
+      "answer": [
+       "am not"
+      ],
+      "explain": "Hiện tại tiếp diễn: am not + V-ing (Preply)."
+     },
+     {
+      "type": "choice",
+      "q": "Children ___ languages faster when they're young.",
+      "options": [
+       "—",
+       "learn",
+       "are learn"
+      ],
+      "answer": [
+       "learn"
+      ],
+      "explain": "Cần động từ chính learn."
+     },
+     {
+      "type": "choice",
+      "q": "My speaking still ___ fluent.",
+      "options": [
+       "not",
+       "isn't",
+       "doesn't"
+      ],
+      "answer": [
+       "isn't"
+      ],
+      "explain": "Tính từ fluent → cần to be: isn't."
+     },
+     {
+      "type": "choice",
+      "q": "At work, I can answer in simple sentences, but I ___ develop a full answer.",
+      "options": [
+       "not",
+       "can't",
+       "am not"
+      ],
+      "answer": [
+       "can't"
+      ],
+      "explain": "Thiếu động từ: can't develop."
+     },
+     {
+      "type": "choice",
+      "q": "My listening ___ OK now.",
+      "options": [
+       "—",
+       "is",
+       "are"
+      ],
+      "answer": [
+       "is"
+      ],
+      "explain": "listening (số ít) + is."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'I think the children language is faster when they were young.'",
+      "answer": [
+       "i think children learn languages faster when they're young.",
+       "i think children learn languages faster when they are young."
+      ],
+      "explain": "learn + hiện tại they're."
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Bài 3 · the Philippines, ngôi 3, số nhiều",
+    "items": [
+     {
+      "type": "choice",
+      "q": "I saw many countries, but I didn't see ___.",
+      "options": [
+       "Philippines",
+       "the Philippines",
+       "Philippine"
+      ],
+      "answer": [
+       "the Philippines"
+      ],
+      "explain": "Tên nước số nhiều luôn có the (Preply)."
+     },
+     {
+      "type": "choice",
+      "q": "The government ___ English to be compulsory from Grade 1.",
+      "options": [
+       "want",
+       "wants",
+       "want is"
+      ],
+      "answer": [
+       "wants"
+      ],
+      "explain": "Ngôi 3 số ít; want + O + to be."
+     },
+     {
+      "type": "choice",
+      "q": "IELTS ___ four skills.",
+      "options": [
+       "have",
+       "has",
+       "they have"
+      ],
+      "answer": [
+       "has"
+      ],
+      "explain": "Một kỳ thi → has."
+     },
+     {
+      "type": "choice",
+      "q": "In rural ___, there aren't enough good teachers.",
+      "options": [
+       "area",
+       "areas"
+      ],
+      "answer": [
+       "areas"
+      ],
+      "explain": "rural areas (số nhiều)."
+     },
+     {
+      "type": "choice",
+      "q": "I can only say a few simple ___.",
+      "options": [
+       "sentence",
+       "sentences"
+      ],
+      "answer": [
+       "sentences"
+      ],
+      "explain": "a few + số nhiều."
+     },
+     {
+      "type": "choice",
+      "q": "Should I use IELTS ___?",
+      "options": [
+       "material",
+       "materials"
+      ],
+      "answer": [
+       "materials"
+      ],
+      "explain": "materials (tài liệu, số nhiều)."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Bài 4 · Khung trả lời: ý chính → lý do → ví dụ → chốt",
+    "items": [
+     {
+      "type": "choice",
+      "q": "Câu nào nên nói ĐẦU TIÊN khi được hỏi 'Should English start in Grade 1?'",
+      "options": [
+       "Because now Vietnam receives a lot of investment…",
+       "I think it's a good idea, mainly for two reasons.",
+       "My son likes English songs."
+      ],
+      "answer": [
+       "I think it's a good idea, mainly for two reasons."
+      ],
+      "explain": "Ý chính trước (Lorraine, Preply: state the main idea first)."
+     },
+     {
+      "type": "choice",
+      "q": "Từ nối để đưa lý do thứ hai:",
+      "options": [
+       "Second,",
+       "But,",
+       "So,"
+      ],
+      "answer": [
+       "Second,"
+      ],
+      "explain": "First… Second… giúp người nghe theo kịp."
+     },
+     {
+      "type": "choice",
+      "q": "Từ để đưa ví dụ:",
+      "options": [
+       "For example,",
+       "However,",
+       "Finally,"
+      ],
+      "answer": [
+       "For example,"
+      ],
+      "explain": "Ví dụ cụ thể làm câu trả lời dài và thuyết phục hơn."
+     },
+     {
+      "type": "choice",
+      "q": "Từ để chốt lại ý chính:",
+      "options": [
+       "So, overall,",
+       "Because",
+       "Firstly"
+      ],
+      "answer": [
+       "So, overall,"
+      ],
+      "explain": "Chốt bằng cách nhắc lại ý chính."
+     },
+     {
+      "type": "choice",
+      "q": "Khi cần thời gian suy nghĩ, câu nào tự nhiên?",
+      "options": [
+       "Ehh… ehh…",
+       "That's an interesting question. Let me think.",
+       "I don't know."
+      ],
+      "answer": [
+       "That's an interesting question. Let me think."
+      ],
+      "explain": "Câu câu giờ lịch sự, thay cho im lặng."
+     },
+     {
+      "type": "text",
+      "q": "Viết câu ý chính (B2) cho: 'Should children use AI at school?' bắt đầu bằng 'I think…'",
+      "answer": [
+       "i think children should use ai at school, but only with clear rules.",
+       "i think children shouldn't use ai too early."
+      ],
+      "explain": "Ý chính một câu, rõ lập trường."
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "title": "Bài 5 · Từ dễ nhầm và từ vựng buổi học",
+    "items": [
+     {
+      "type": "choice",
+      "q": "Another big ___ is AI.",
+      "options": [
+       "chance",
+       "change"
+      ],
+      "answer": [
+       "change"
+      ],
+      "explain": "change /tʃeɪndʒ/ = thay đổi; chance = cơ hội."
+     },
+     {
+      "type": "choice",
+      "q": "So starting ___ early is a good way to go.",
+      "options": [
+       "England",
+       "English"
+      ],
+      "answer": [
+       "English"
+      ],
+      "explain": "English = tiếng Anh; England = nước Anh."
+     },
+     {
+      "type": "choice",
+      "q": "You need to be good ___ listening.",
+      "options": [
+       "in",
+       "at",
+       "on"
+      ],
+      "answer": [
+       "at"
+      ],
+      "explain": "be good at."
+     },
+     {
+      "type": "choice",
+      "q": "You have to listen ___.",
+      "options": [
+       "good",
+       "well",
+       "in good"
+      ],
+      "answer": [
+       "well"
+      ],
+      "explain": "Trạng từ well."
+     },
+     {
+      "type": "choice",
+      "q": "Lorraine recommends reading ___.",
+      "options": [
+       "aloud",
+       "loudly",
+       "silence"
+      ],
+      "answer": [
+       "aloud"
+      ],
+      "explain": "read aloud = đọc thành tiếng."
+     },
+     {
+      "type": "choice",
+      "q": "In the Philippines, English is the ___ of instruction.",
+      "options": [
+       "medium",
+       "media",
+       "middle"
+      ],
+      "answer": [
+       "medium"
+      ],
+      "explain": "medium of instruction = ngôn ngữ giảng dạy."
+     },
+     {
+      "type": "choice",
+      "q": "If children use AI too early, they may not develop ___ thinking.",
+      "options": [
+       "critical",
+       "critic",
+       "criticise"
+      ],
+      "answer": [
+       "critical"
+      ],
+      "explain": "critical thinking = tư duy phản biện."
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "title": "Bài 6 · Từ nhận xét Preply (3 lỗi + từ mới)",
+    "items": [
+     {
+      "type": "choice",
+      "q": "I saw many countries, but ___ didn't see the Philippines.",
+      "options": [
+       "—",
+       "I"
+      ],
+      "answer": [
+       "I"
+      ],
+      "explain": "Preply: thêm chủ ngữ I sau but."
+     },
+     {
+      "type": "choice",
+      "q": "For me, I ___ planning to take IELTS or any exam.",
+      "options": [
+       "not plan",
+       "am not"
+      ],
+      "answer": [
+       "am not"
+      ],
+      "explain": "Preply: am not planning."
+     },
+     {
+      "type": "choice",
+      "q": "I think you ___ a plan.",
+      "options": [
+       "have have",
+       "have"
+      ],
+      "answer": [
+       "have"
+      ],
+      "explain": "Preply: bỏ have thừa."
+     },
+     {
+      "type": "choice",
+      "q": "And another ___ change is AI.",
+      "options": [
+       "major",
+       "mere"
+      ],
+      "answer": [
+       "major"
+      ],
+      "explain": "Preply gợi ý: major change (thay big)."
+     },
+     {
+      "type": "choice",
+      "q": "So I don't agree with that ___.",
+      "options": [
+       "view",
+       "see"
+      ],
+      "answer": [
+       "view"
+      ],
+      "explain": "Preply: view = opinion."
+     },
+     {
+      "type": "choice",
+      "q": "I can ___ you. (= hiểu, theo kịp)",
+      "options": [
+       "follow",
+       "walk"
+      ],
+      "answer": [
+       "follow"
+      ],
+      "explain": "Preply: I can follow you."
+     }
+    ]
+   }
+  ],
+  "rewrites": [
+   {
+    "orig": "I think the children language is faster when they were young. And I think because now Vietnamese will receive investment from many foreign…",
+    "err": "Thiếu động từ learn; ý chính chưa rõ",
+    "b2": "I think English should start early, for two reasons. Children learn languages faster when they're young, and Vietnam needs English speakers for foreign investment.",
+    "c1": "Starting early makes sense: young children pick up languages far more easily, and with so much FDI coming in, English is becoming a core workplace skill.",
+    "work": "Our site teams work with [CLIENT]'s engineers every day, so basic English is now a job requirement, not a bonus."
+   },
+   {
+    "orig": "I still find it hard to organise my ideas, long story. And I kept using the same simple structure.",
+    "err": "keep using (thói quen hiện tại); structures",
+    "b2": "I still find it hard to organise my ideas in a long answer, and I keep using the same simple structures.",
+    "c1": "My weak spot is structure: in longer answers I lose the thread and fall back on the same few patterns.",
+    "work": "In the clarification meeting, I'll answer each question with the main point first, then the supporting details."
+   },
+   {
+    "orig": "For me, I not planning to take IELTS or any exam. My goal is speak fluently and confidently as a manager to present clearly, lead the clients.",
+    "err": "I'm not planning; goal is to + V",
+    "b2": "I'm not planning to take IELTS or any exam. My goal is to speak fluently and confidently as a manager: to present clearly and lead client meetings.",
+    "c1": "I'm not after a certificate. What I need is to present, run meetings and negotiate with clients confidently.",
+    "work": "I'll lead the tender interview presentation and take the commercial questions myself."
+   },
+   {
+    "orig": "Relate to my work, some client Q&A, I can answer the simple sentence but I'm not develop the whole phase.",
+    "err": "Thiếu động từ; simple sentences; develop an answer",
+    "b2": "At work, in client Q&A sessions, I can answer in short sentences, but I can't develop a full answer yet.",
+    "c1": "In client Q&As I can give short answers, but I struggle to build them into a structured argument.",
+    "work": "Thank you for the question. The short answer is yes. Let me explain why, in two points."
+   },
+   {
+    "orig": "Because if you use AI very soon, the children can have the critical thinking skills.",
+    "err": "too early; ý phủ định: may not develop",
+    "b2": "If children use AI too early, they may not develop critical thinking skills.",
+    "c1": "Introducing AI too early risks children outsourcing their thinking before they've learned to think for themselves.",
+    "work": "AI tools can draft the method statement, but our engineers must still check every assumption."
+   },
+   {
+    "orig": "I think have you have the plan, how can I improve?",
+    "err": "Câu hỏi thừa have (lặp lại)",
+    "b2": "Do you have a plan for how I can improve?",
+    "c1": "How would you suggest I build on this over the next few months?",
+    "work": "Could you share your plan for how we can close the remaining technical gaps before submission?"
+   }
+  ],
+  "pron": [
+   {
+    "word": "weather",
+    "ipa": "/ˈweð.ər/",
+    "tip": "Preply đánh dấu: /ð/ lưỡi giữa hai răng, rung; không đọc 'we-đờ'.",
+    "example": "The weather is very hot today."
+   },
+   {
+    "word": "right",
+    "ipa": "/raɪt/",
+    "tip": "Preply đánh dấu: /r/ không rung lưỡi, nguyên âm /aɪ/, bật /t/ cuối nhẹ.",
+    "example": "That's right."
+   },
+   {
+    "word": "think",
+    "ipa": "/θɪŋk/",
+    "tip": "Preply đánh dấu lần thứ 2 liên tiếp (Buổi 31 cũng có): /θ/ thổi hơi, không /t/.",
+    "example": "I think many countries love the lion dance."
+   },
+   {
+    "word": "change vs chance",
+    "ipa": "/tʃeɪndʒ/ · /tʃɑːns/",
+    "tip": "change kết thúc /ndʒ/ (giống 'j'); chance kết thúc /ns/. Anh nói 'big chance' khi định nói 'big change'.",
+    "example": "Another big change is AI."
+   },
+   {
+    "word": "son vs song",
+    "ipa": "/sʌn/ · /sɒŋ/",
+    "tip": "son kết thúc /n/ (lưỡi chạm lợi trên); song kết thúc /ŋ/. Whisper nghe 'your son' thành 'your song'.",
+    "example": "Does your son like it?"
+   },
+   {
+    "word": "organise / ideas",
+    "ipa": "/ˈɔː.ɡən.aɪz/ · /aɪˈdɪəz/",
+    "tip": "ideas nhấn DI, có /z/ cuối; máy nghe thành 'ID's'.",
+    "example": "I want to organise my ideas."
+   }
+  ],
+  "prep": {
+   "upgrades": [
+    {
+     "b1": "I think the children language is faster when they were young.",
+     "c1": "Young children pick up languages far more easily, so starting early makes sense."
+    },
+    {
+     "b1": "I just talk some simple sentence, not the whole phase.",
+     "c1": "I can give short answers, but I struggle to develop them into a full, structured response."
+    },
+    {
+     "b1": "If you want to speak fluently, you should do good at three skills.",
+     "c1": "Fluency rests on three skills: listening, reading aloud and speaking."
+    }
+   ],
+   "vocab": [
+    {
+     "term": "compulsory subject",
+     "ipa": "/kəmˈpʌl.sər.i ˈsʌb.dʒekt/",
+     "vi": "môn bắt buộc",
+     "example": "English will be a compulsory subject from Grade 1."
+    },
+    {
+     "term": "medium of instruction",
+     "ipa": "/ˈmiː.di.əm əv ɪnˈstrʌk.ʃən/",
+     "vi": "ngôn ngữ giảng dạy",
+     "example": "In the Philippines, English is the medium of instruction for maths."
+    },
+    {
+     "term": "critical thinking",
+     "ipa": "/ˈkrɪt.ɪ.kəl ˈθɪŋ.kɪŋ/",
+     "vi": "tư duy phản biện",
+     "example": "Children need critical thinking before they use AI."
+    },
+    {
+     "term": "rural areas",
+     "ipa": "/ˈrʊə.rəl ˈeə.ri.əz/",
+     "vi": "vùng nông thôn",
+     "example": "Rural areas don't have enough qualified teachers."
+    },
+    {
+     "term": "supporting details",
+     "ipa": "/səˈpɔː.tɪŋ ˈdiː.teɪlz/",
+     "vi": "chi tiết hỗ trợ",
+     "example": "State your main point, then give supporting details."
+    },
+    {
+     "term": "two minutes straight",
+     "ipa": "/tuː ˈmɪn.ɪts streɪt/",
+     "vi": "nói liền hai phút",
+     "example": "In Part 2, you talk for two minutes straight."
+    },
+    {
+     "term": "read aloud",
+     "ipa": "/riːd əˈlaʊd/",
+     "vi": "đọc thành tiếng",
+     "example": "Read one article aloud every day."
+    },
+    {
+     "term": "a new chapter",
+     "ipa": "/ə njuː ˈtʃæp.tər/",
+     "vi": "một chương mới",
+     "example": "Lesson 33 is a new chapter for us."
+    }
+   ],
+   "compareTitle": "Giáo án Buổi 32 và thực tế",
+   "compareHead": [
+    "Phần",
+    "Giáo án (70')",
+    "Thực tế (52')"
+   ],
+   "compare": [
+    [
+     "M1–M2 Chào hỏi, lân sư rồng, OCOP",
+     "10'",
+     "≈ 3' trong audio: Penang không có Philippines, lân ở Cebu (đầu buổi có thể không ghi âm)"
+    ],
+    [
+     "M3 Vì sao hay quên quá khứ",
+     "3'",
+     "Không nói"
+    ],
+    [
+     "M4–M5 VN – PH, tiếng Anh lớp 1, cấm chương trình quốc tế",
+     "13'",
+     "≈ 8': 2028, giáo viên nông thôn, ý kiến của anh, lệnh cấm; Lorraine kể 3 ngôn ngữ, medium of instruction"
+    ],
+    [
+     "M6 Steiner",
+     "5'",
+     "Không nói"
+    ],
+    [
+     "M7–M9 AI, quy định các nước, slopaganda",
+     "14'",
+     "≈ 7': AI dạy ở mọi trường, tư duy phản biện, slopaganda (quy định các nước bỏ)"
+    ],
+    [
+     "Câu hỏi của Lorraine: lớp 1 học kỹ năng gì",
+     "—",
+     "≈ 3' (ngoài giáo án): môi trường tự nhiên, trò chơi"
+    ],
+    [
+     "M10 Singapore & Phần Lan",
+     "4'",
+     "Không nói"
+    ],
+    [
+     "M11 Tiến bộ và mục tiêu, chương trình mới",
+     "15'",
+     "≈ 26': tự đánh giá, không thi IELTS, chốt khung IELTS Speaking + nghe, sửa trong buổi, đọc to, bắt đầu Buổi 33"
+    ],
+    [
+     "M12 Nhận xét",
+     "6'",
+     "≈ 3': 3 lỗi Preply, khen 'Can I learn this program?'; phát âm để buổi sau"
+    ],
+    [
+     "Anh nói",
+     "≥ 70%",
+     "44% (23/52 phút)"
+    ]
+   ]
+  },
+  "speaking": {
+   "task": "Nói 2 phút (luyện khung mới): 'Should English be compulsory from Grade 1?' Ý chính → 2 lý do (First, Second) → 1 ví dụ → chốt (So, overall). Ghi âm, nghe lại, đếm số lần thiếu động từ.",
+   "starter": "I think English should be compulsory from Grade 1, mainly for two reasons."
+  },
+  "transcriptTab": "06_Lesson_Library",
+  "preplyLogId": "PLB32X2026124",
+  "newWords": [
+   {
+    "term": "compulsory",
+    "vi": "bắt buộc",
+    "ipa": "/kəmˈpʌl.sər.i/"
+   },
+   {
+    "term": "be phased in",
+    "vi": "được áp dụng dần",
+    "ipa": "/biː feɪzd ɪn/"
+   },
+   {
+    "term": "rural",
+    "vi": "nông thôn",
+    "ipa": "/ˈrʊə.rəl/"
+   },
+   {
+    "term": "qualified teachers",
+    "vi": "giáo viên đủ chuẩn",
+    "ipa": "/ˈkwɒl.ɪ.faɪd ˈtiː.tʃəz/"
+   },
+   {
+    "term": "native tongue",
+    "vi": "tiếng mẹ đẻ",
+    "ipa": "/ˈneɪ.tɪv tʌŋ/"
+   },
+   {
+    "term": "medium of instruction",
+    "vi": "ngôn ngữ giảng dạy",
+    "ipa": "/ˈmiː.di.əm əv ɪnˈstrʌk.ʃən/"
+   },
+   {
+    "term": "critical thinking",
+    "vi": "tư duy phản biện",
+    "ipa": "/ˈkrɪt.ɪ.kəl ˈθɪŋ.kɪŋ/"
+   },
+   {
+    "term": "slopaganda",
+    "vi": "tuyên truyền rác do AI tạo",
+    "ipa": "/ˌslɒp.əˈɡæn.də/"
+   },
+   {
+    "term": "theory versus application",
+    "vi": "lý thuyết và ứng dụng",
+    "ipa": "/ˈθɪə.ri ˌæp.lɪˈkeɪ.ʃən/"
+   },
+   {
+    "term": "immerse in",
+    "vi": "cho đắm mình vào",
+    "ipa": "/ɪˈmɜːs ɪn/"
+   },
+   {
+    "term": "fluency",
+    "vi": "sự lưu loát",
+    "ipa": "/ˈfluː.ən.si/"
+   },
+   {
+    "term": "random topics",
+    "vi": "chủ đề ngẫu nhiên",
+    "ipa": "/ˈræn.dəm ˈtɒp.ɪks/"
+   },
+   {
+    "term": "supporting details",
+    "vi": "chi tiết hỗ trợ",
+    "ipa": "/səˈpɔː.tɪŋ ˈdiː.teɪlz/"
+   },
+   {
+    "term": "go off topic",
+    "vi": "lạc đề",
+    "ipa": "/ɡəʊ ɒf ˈtɒp.ɪk/"
+   },
+   {
+    "term": "read aloud",
+    "vi": "đọc thành tiếng",
+    "ipa": "/riːd əˈlaʊd/"
+   },
+   {
+    "term": "silent reading",
+    "vi": "đọc thầm",
+    "ipa": "/ˈsaɪ.lənt ˈriː.dɪŋ/"
+   },
+   {
+    "term": "comprehension",
+    "vi": "đọc hiểu",
+    "ipa": "/ˌkɒm.prɪˈhen.ʃən/"
+   },
+   {
+    "term": "follow-up question",
+    "vi": "câu hỏi nối tiếp",
+    "ipa": "/ˈfɒl.əʊ ʌp ˈkwes.tʃən/"
+   }
+  ],
+  "audio": {
+   "name": "HeroHub_L32.m4a",
+   "duration": 2938.6,
+   "mb": 18,
+   "start": 0
+  },
+  "insights": {
+   "source": "Preply Lesson Insights (AI tự tạo, có thể sai)",
+   "scores": [
+    [
+     "Ngữ pháp",
+     22,
+     "Ổn định"
+    ],
+    [
+     "Từ vựng",
+     39,
+     "+1 điểm"
+    ],
+    [
+     "Nói",
+     39,
+     "-2 điểm"
+    ]
+   ],
+   "talk": {
+    "you": 23,
+    "teacher": 29,
+    "youPct": 44,
+    "target": 70
+   },
+   "topics": [
+    {
+     "t": "Văn hoá và tin giáo dục",
+     "b": [
+      "Lân sư rồng ở Malaysia, Philippines, Trung Quốc",
+      "So sánh dạy tiếng Anh, đào tạo giáo viên, chương trình ngôn ngữ ở Việt Nam và Philippines",
+      "Lo ngại giáo viên nông thôn, kỹ năng giao tiếp, AI ảnh hưởng tư duy phản biện của trẻ"
+     ]
+    },
+    {
+     "t": "Mục tiêu nói lưu loát",
+     "b": [
+      "Mục tiêu: dẫn dắt cuộc họp và đàm phán với khách hàng quốc tế tự tin",
+      "Sửa: 'I'm not planning to take IELTS'",
+      "Câu ngắn, rõ là đủ cho giao tiếp công việc hằng ngày"
+     ]
+    },
+    {
+     "t": "Luyện nói chủ đề ngẫu nhiên",
+     "b": [
+      "Lên kế hoạch luyện nói kiểu IELTS với câu hỏi bất ngờ",
+      "Sửa lỗi ngay trong buổi thay vì đợi cuối buổi",
+      "Các phần thi nói, gồm nói liền hai phút một chủ đề"
+     ]
+    }
+   ],
+   "keyLearning": "Câu ngắn, đơn giản là ổn khi nói chuyện. Câu trả lời dài: nói ý chính trước, rồi thêm chi tiết hỗ trợ nối với nhau logic. Ví dụ: 'I think English should start early because young children learn faster.' · 'I agree with the policy, but rural schools need more qualified teachers.'",
+   "well": [
+    {
+     "said": "Can I learn this program?",
+     "type": "Dạng động từ",
+     "vi": "Preply và Lorraine khen: câu hỏi với can rõ ràng, lịch sự."
+    },
+    {
+     "said": "The weather is hot, very hot.",
+     "type": "Nhấn mạnh",
+     "vi": "Lặp lại để nhấn mạnh rất tự nhiên."
+    }
+   ],
+   "fixes": [
+    {
+     "said": "I see many countries, but didn't see Philippine.",
+     "fix": "I see many countries, but I didn't see the Philippines.",
+     "type": "Quá khứ đơn",
+     "recurring": false,
+     "vi": "Thêm chủ ngữ I sau but; the Philippines. Chuyện đã đọc tin → nên dùng saw.",
+     "c1": "Plenty of countries took part, but the Philippines wasn't one of them."
+    },
+    {
+     "said": "For me, I not plan planning to take IELTS or any exam.",
+     "fix": "For me, I am not planning to take IELTS or any exam.",
+     "type": "Hiện tại tiếp diễn",
+     "recurring": false,
+     "vi": "am not + V-ing.",
+     "c1": "I'm not aiming for any exam."
+    },
+    {
+     "said": "I think have you have the plan?",
+     "fix": "I think you have a plan.",
+     "type": "Câu hỏi / hiện tại đơn",
+     "recurring": true,
+     "vi": "Bỏ have thừa. Lorraine nhớ anh hỏi 'Do you have a plan?' (Preply có thể nghe sai).",
+     "c1": "How would you suggest I improve?"
+    }
+   ],
+   "vocab": [
+    [
+     "upscaling",
+     "B2",
+     "danh từ",
+     "nâng cấp (Preply ghi nhận, có thể nghe nhầm từ upskilling)"
+    ],
+    [
+     "communicate",
+     "A2",
+     "động từ",
+     "giao tiếp"
+    ],
+    [
+     "natural",
+     "B1",
+     "tính từ",
+     "tự nhiên"
+    ],
+    [
+     "mere",
+     "B2",
+     "tính từ",
+     "chỉ là"
+    ],
+    [
+     "straight",
+     "B2",
+     "trạng từ",
+     "liền, liên tục (two minutes straight)"
+    ],
+    [
+     "follow-up question",
+     "B1",
+     "danh từ",
+     "câu hỏi nối tiếp"
+    ],
+    [
+     "influence",
+     "B1",
+     "động từ",
+     "ảnh hưởng"
+    ],
+    [
+     "investment",
+     "B1",
+     "danh từ",
+     "đầu tư"
+    ],
+    [
+     "rural",
+     "B1",
+     "tính từ",
+     "nông thôn"
+    ],
+    [
+     "thinking",
+     "B1",
+     "danh từ",
+     "tư duy"
+    ],
+    [
+     "pronunciation",
+     "A2",
+     "danh từ",
+     "phát âm"
+    ],
+    [
+     "fluently",
+     "B1",
+     "trạng từ",
+     "lưu loát"
+    ]
+   ],
+   "synonyms": [
+    [
+     "And another big change is AI.",
+     "And another major change is AI."
+    ],
+    [
+     "So I don't agree with that opinion.",
+     "So I don't agree with that view."
+    ],
+    [
+     "I can understand you.",
+     "I can follow you."
+    ]
+   ],
+   "pron": [
+    {
+     "word": "weather",
+     "ctx": "... the weather is ...",
+     "ipa": "/ˈweð.ər/",
+     "tip": "/ð/ lưỡi giữa hai răng, có rung."
+    },
+    {
+     "word": "right",
+     "ctx": "Right?",
+     "ipa": "/raɪt/",
+     "tip": "/r/ tròn môi, không rung lưỡi; /t/ cuối nhẹ."
+    },
+    {
+     "word": "think",
+     "ctx": "I think many ...",
+     "ipa": "/θɪŋk/",
+     "tip": "Lần thứ hai liên tiếp: /θ/ thổi hơi."
+    }
+   ],
+   "pronNote": "Lorraine chưa kịp chữa phát âm, hẹn Buổi 33. Ưu tiên: think, weather (/θ/ /ð/) và change ≠ chance, son ≠ song.",
+   "homework": [
+    "From your saved words (từ vựng, 3 phút)",
+    "Present simple for facts and general truths (ngữ pháp, 3 phút)"
+   ],
+   "plan": [
+    {
+     "when": "Trước Buổi 33 (thứ Hai 07/12, 22:00)",
+     "what": "Làm Bài 1, 2 và 4. Luyện khung trả lời 3 lần với 3 câu hỏi Phần 3 trong giáo án Buổi 33 (ghi âm, mỗi câu 1 phút)."
+    },
+    {
+     "when": "Mỗi ngày",
+     "what": "Đọc to 10 phút (một bài báo ngắn hoặc bài đọc IELTS), đúng trọng âm và nhịp, theo lời khuyên của Lorraine."
+    },
+    {
+     "when": "Trong buổi học",
+     "what": "Chủ đề ngẫu nhiên: trả lời ý chính trước, rồi First/Second/For example/So. Khi cô sửa, nói lại cả câu một lần."
+    },
+    {
+     "when": "Sau 1 tuần",
+     "what": "Làm lại toàn bộ. Đúng ≥ 85% thì chuyển M52–M57 sang Mastered."
+    }
+   ]
+  }
+ },
+ {
   "id": "L31",
   "no": 31,
   "date": "2026-11-30",
