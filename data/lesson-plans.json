@@ -3133,6 +3133,877 @@
      ]
     }
    }
+  },
+  {
+   "no": 34,
+   "date": "2026-12-11",
+   "time": "22:00",
+   "duration": 70,
+   "teacher": "Ms. Lorraine",
+   "title": "Buổi 34 · Kick-off of our new routine: random IELTS-style questions, a listening task and instant correction",
+   "vi": "Buổi 33 hết giờ nên cách học mới dời sang hôm nay (Lorraine hẹn 'see you on Friday' cho phần nói + nghe). Vì cô hỏi ngẫu nhiên, giáo án là bộ công cụ: khung trả lời, câu cứu nguy, bẫy lỗi và câu hỏi dự đoán, không phải kịch bản. Thứ tự: chào và mời cô bắt đầu ngay (5') → 3 phút sửa lỗi Buổi 33 (7') → Phần 1 ngẫu nhiên (14') → Phần 2 nói liền 2 phút (16') → nghe audio của cô + Phần 3 (16') → phát âm và nhận xét (12'). Bản 50 phút: bấm 'Bản 50 phút'. Mục tiêu số 1: anh nói ≥ 60% và mỗi câu trả lời ≥ 4 câu.",
+   "skills": null,
+   "basedOn": [
+    "L32",
+    "L33"
+   ],
+   "aims": [
+    "Start the new routine from minute 1: random questions, correction straight after each answer, then say it again.",
+    "Answer every Part 1 question in 3–4 sentences (answer + reason + example), never one word.",
+    "Talk for two minutes without stopping in Part 2, using 1-minute notes (5 boxes).",
+    "Listen to Lorraine's audio, summarise it in three sentences and discuss it with A.R.E.A.",
+    "Fix the Lesson 33 errors: missing verbs, he thinks / people were / it depends, rare (not rarely); speak at least 60% of the lesson (Lesson 33: 48%)."
+   ],
+   "prep": [
+    "Đọc to 6 câu sửa lỗi ở Phần 2, mỗi câu 3 lần (2 phút).",
+    "Luyện 3 câu Phần 1 bất kỳ trong danh sách: trả lời 20–30 giây, ghi âm.",
+    "Luyện 1 thẻ Phần 2 (bấm giờ 1 phút ghi chú + 2 phút nói). Không học thuộc: chỉ nhớ 5 ô ghi chú.",
+    "Nhắc Lorraine ngay đầu buổi: hôm nay bắt đầu cách học mới, và xin link tài liệu IELTS cô hứa."
+   ],
+   "stages": [
+    {
+     "min": "5",
+     "min50": "4",
+     "part": "Review",
+     "talk": "3",
+     "t": "Phần 1 · Greeting + start the new routine",
+     "aim": "Short warm-up, then invite Lorraine to start the new routine straight away so we don't run out of time again.",
+     "teacher": "Ask one question about Hero's week, then begin the random questions. Correct straight after each answer.",
+     "student": "Hỏi thăm con cô sau buổi khám bác sĩ nhi và cây thông Noel (1 câu mỗi ý). Nói 2–3 câu về tuần của mình. Mời cô bắt đầu cách học mới ngay.",
+     "lines": [
+      "Opening (B2): Hi Lorraine! How's your son? Is he feeling better after the visit to the paediatrician?",
+      "Follow-up (B2): Did you finish putting up the Christmas tree?",
+      "My week (B2): My week was busy. We had two tender meetings, but I managed to read aloud every evening.",
+      "Start (B2): Last time we ran out of time, so tonight could we start the new routine straight away?",
+      "Rules (B2): Please stop me after each answer and correct me. Then I'll say it again."
+     ],
+     "traps": [
+      [
+       "Did you go somewhere for a weekend?",
+       "Did you do anything nice at the weekend?",
+       "the weekend (Preply)."
+      ],
+      [
+       "my week is busy",
+       "my week was busy",
+       "Tuần đã qua → was."
+      ],
+      [
+       "How is your son health?",
+       "How's your son? Is he feeling better?",
+       "Câu hỏi tự nhiên."
+      ]
+     ],
+     "cut50": "00:00–04:00. Chào + hỏi con cô 1 phút, anh nói về tuần 1 phút, câu mời cô bắt đầu cách học mới 30 giây. Bỏ câu hỏi cây thông."
+    },
+    {
+     "min": "7",
+     "min50": "5",
+     "part": "Review",
+     "talk": "5",
+     "t": "Phần 2 · 3-minute error drill from Lesson 33 + 60-second retell",
+     "aim": "Say the corrected Lesson 33 sentences, then retell the Da Nang rescue in 60 seconds in the past simple with full verbs.",
+     "teacher": "Listen to the six sentences and the retell. Only stop Hero for missing verbs, he thinks / people were, and rare vs rarely.",
+     "student": "Đọc to 6 câu đã sửa (không nhìn nếu được). Rồi kể lại vụ cứu người 60 giây: quá khứ đơn, đủ động từ.",
+     "lines": [
+      "1. He was only 12, but he stayed calm.",
+      "2. Many people were calling the family to offer money, but he refused it.",
+      "3. I think he thinks his actions are normal.",
+      "4. It depends on the situation.",
+      "5. Nowadays that kind of action is very rare.",
+      "6. There's a limit to the information available on TV and social media.",
+      "Retell (B2): A man in his sixties hit the barrier at a level crossing and fell onto the tracks. He was unconscious. Another man, who was taking his grandson to school, ran over and pulled him off the rails about one second before the train passed. Later he was recognised for his bravery, but he declined the money and gave the reward to poor families."
+     ],
+     "traps": [
+      [
+       "He only 12",
+       "He was only 12",
+       "Thiếu was."
+      ],
+      [
+       "many people was",
+       "many people were",
+       "many + were."
+      ],
+      [
+       "very rarely",
+       "very rare",
+       "be + adj."
+      ],
+      [
+       "it depend",
+       "it depends on",
+       "-s."
+      ]
+     ],
+     "cut50": "04:00–09:00. 6 câu sửa lỗi 2 phút, kể lại 60 giây, cô sửa 1–2 điểm 1 phút."
+    },
+    {
+     "min": "14",
+     "min50": "10",
+     "part": "New",
+     "talk": "10",
+     "t": "Phần 3 · IELTS Part 1: random questions (Answer + Reason + Example)",
+     "aim": "Answer 5–7 random Part 1 questions in 3–4 sentences each, with instant correction and a second try.",
+     "teacher": "Ask random Part 1 questions (any topic). After each answer, correct one or two points and ask Hero to say the answer again.",
+     "student": "Mỗi câu 20–30 giây: trả lời thẳng → because → for example. Khi chưa nghĩ ra, dùng câu cứu nguy, không im lặng.",
+     "lines": [
+      "Answer: Yes, I do. / Not really. / It depends, but generally…",
+      "Reason: …because… / The main reason is that…",
+      "Example: For example, … / Just last weekend, …",
+      "Buy time: That's a good question. Let me think for a second.",
+      "Rescue: Off the top of my head, I can't think of a specific example, but…",
+      "Retry: Let me say that again: …"
+     ],
+     "flow": [
+      "Cô hỏi",
+      "Trả lời thẳng (1 câu)",
+      "because… (1 câu)",
+      "For example… (1–2 câu)",
+      "Cô sửa → anh nói lại cả câu"
+     ],
+     "dl": {
+      "title": "Câu hỏi Phần 1 có thể gặp (dự đoán, cô hỏi ngẫu nhiên)",
+      "follow": "Từ khoá nên dùng",
+      "cmp": "Câu trả lời mẫu B2"
+     },
+     "dialogue": [
+      {
+       "q": "Do you like reading?",
+       "follow": [
+        "read aloud",
+        "bilingual picture book"
+       ],
+       "vn": "Yes, I do, but I don't have much free time. I usually read news articles in the evening, and now I read them aloud to practise my pronunciation. For example, last weekend I also bought some English books for my son, so we read together."
+      },
+      {
+       "q": "How do you usually spend your weekends?",
+       "follow": [
+        "change our plans",
+        "the air felt unhealthy"
+       ],
+       "vn": "I usually spend my weekends with my family. On Saturday morning I still work, but in the afternoon we go out together. For example, last Sunday we wanted to go to the zoo, but it was too hot and dusty, so we changed our plans and went to a bookshop."
+      },
+      {
+       "q": "How much time do you spend on social media?",
+       "follow": [
+        "shut off notifications",
+        "quiet time"
+       ],
+       "vn": "Probably too much, about an hour a day. Most of it is news and videos about construction. Recently I've tried to keep some quiet time in the evening, so I turn off notifications after nine o'clock."
+      },
+      {
+       "q": "Do you think you are a brave person?",
+       "follow": [
+        "it depends on the situation",
+        "act on instinct"
+       ],
+       "vn": "It depends on the situation. At work I'm quite brave: I can say no to a client if the risk is too high. But in a real emergency, honestly, I'm not sure what I would do, because everything happens so fast."
+      },
+      {
+       "q": "Do you often help strangers?",
+       "follow": [
+        "a simple gesture of kindness"
+       ],
+       "vn": "Yes, in small ways. For example, I give directions to tourists near my office, or I help an old person cross the street. They're simple gestures of kindness, but I think they matter."
+      },
+      {
+       "q": "What's the weather like in your city at the moment?",
+       "follow": [
+        "weather /ˈweð.ər/",
+        "dry season"
+       ],
+       "vn": "It's quite hot and dry at the moment, around thirty-three degrees in the afternoon. It's the dry season in Ho Chi Minh City, so it rarely rains. I think the weather is nicer in the early morning."
+      }
+     ],
+     "vocab": [
+      [
+       "off the top of my head",
+       "nghĩ ngay lúc này"
+      ],
+      [
+       "it depends on the situation",
+       "tuỳ tình huống"
+      ],
+      [
+       "a simple gesture of kindness",
+       "cử chỉ tử tế nhỏ"
+      ],
+      [
+       "turn off notifications",
+       "tắt thông báo"
+      ]
+     ],
+     "traps": [
+      [
+       "I very like reading",
+       "I really like reading",
+       "very + động từ."
+      ],
+      [
+       "I don't have information to reply",
+       "I can't think of an example right now, but…",
+       "Câu cứu nguy."
+      ],
+      [
+       "the weather is hot very",
+       "it's very hot",
+       "Trật tự từ."
+      ]
+     ],
+     "cut50": "09:00–19:00. Khoảng 4 câu hỏi, mỗi câu: trả lời 30 giây → cô sửa 1 phút → nói lại 30 giây. Hết 19:00 thì chuyển Phần 2 dù còn câu."
+    },
+    {
+     "min": "16",
+     "min50": "12",
+     "part": "New",
+     "talk": "12",
+     "t": "Phần 4 · IELTS Part 2: two minutes straight",
+     "aim": "Take one minute to make notes in five boxes, then talk for two minutes without stopping.",
+     "teacher": "Give Hero a random cue card. One minute to prepare, two minutes to talk; don't interrupt. Then give feedback on structure and two grammar points, and ask one or two follow-up questions.",
+     "student": "1 phút ghi 5 ô: Ai/Cái gì · Khi nào/Ở đâu · Chuyện gì xảy ra · Vì sao/Cảm thấy thế nào · Câu kết. Nói 2 phút liền theo thứ tự đó. Nếu bí: 'What I remember most is…'.",
+     "lines": [
+      "Start: I'd like to talk about…",
+      "When/where: It happened… / I first met him…",
+      "What: What happened was… / The main thing he did was…",
+      "Why/feelings: The reason I chose this is… / It made me feel…",
+      "Keep going: What I remember most is… / Another thing I should mention is…",
+      "Finish: So overall, … That's why it's so special to me.",
+      "Cue card 1: Describe a person you admire.",
+      "Cue card 2: Describe a time you helped someone (or someone helped you).",
+      "Cue card 3: Describe a book you bought or read recently.",
+      "Cue card 4: Describe a piece of news that surprised you.",
+      "Cue card 5: Describe a habit you would like to change (for example, using your phone)."
+     ],
+     "flow": [
+      "Cô đưa thẻ",
+      "1 phút: 5 ô ghi chú",
+      "2 phút: nói liền",
+      "Cô nhận xét cấu trúc + 2 lỗi",
+      "1–2 câu hỏi nối tiếp"
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "Cue card: Describe a person you admire. · I'd like to talk about a man I read about last week, a retired farmer in Da Nang. He's in his late fifties and he was a soldier when he was young. What happened was this: he was taking his grandson to school when an older man fell onto the railway tracks at a level crossing. A train was coming, but he ran over without a second thought and pulled the man away, about one second before the train passed. The reason I admire him is not only his bravery. After the video went viral, many people offered him money, but he declined it and said he just wanted a normal life. He even plans to use the reward money to buy rice for poor families. What I remember most is that he said anyone would do the same. So overall, he's a real role model, especially for children, because he shows that kindness doesn't need an audience."
+      },
+      {
+       "lv": "C1",
+       "txt": "I'd like to talk about someone I've never met but genuinely admire: the retired farmer from Da Nang whose rescue went viral this month. He was walking his grandson to school when an older man was knocked onto the tracks at a level crossing. Without hesitating, he hauled him clear with a second to spare. What sets him apart, though, isn't the split-second decision; it's what came after. Offers of money poured in, and he turned them all down, insisting he'd simply done what anyone would. In an age when people chase attention online, that kind of humility is rare, and it's exactly what I'd like my son to learn."
+      }
+     ],
+     "vocab": [
+      [
+       "role model",
+       "tấm gương"
+      ],
+      [
+       "decline an offer",
+       "từ chối lời đề nghị"
+      ],
+      [
+       "without a second thought",
+       "không chút do dự"
+      ],
+      [
+       "kindness doesn't need an audience",
+       "tử tế không cần khán giả"
+      ]
+     ],
+     "traps": [
+      [
+       "He is a farmer when he was young",
+       "He was a soldier when he was young",
+       "Quá khứ."
+      ],
+      [
+       "he refuse the money",
+       "he refused / declined the money",
+       "Quá khứ."
+      ],
+      [
+       "I admire him because his bravery",
+       "I admire him because of his bravery",
+       "because of + danh từ."
+      ]
+     ],
+     "cut50": "19:00–31:00. Cô đưa thẻ, 1 phút ghi chú, 2 phút nói (bấm giờ), cô nhận xét 3 phút, 1 câu hỏi nối tiếp. Còn thời gian: thẻ thứ hai chỉ 1 phút."
+    },
+    {
+     "min": "16",
+     "min50": "12",
+     "part": "New",
+     "talk": "10",
+     "t": "Phần 5 · Listening audio + IELTS Part 3 discussion",
+     "aim": "Listen to Lorraine's audio, summarise it in three sentences, then discuss two or three Part 3 questions with A.R.E.A.",
+     "teacher": "Play the audio you chose (2–4 minutes). Ask Hero to summarise it, then ask Part 3 questions on the same theme. Correct straight after each answer.",
+     "student": "Trước khi nghe: đoán nội dung từ tiêu đề. Trong khi nghe: ghi từ khoá, số, tên, lý do. Sau khi nghe: tóm tắt 3 câu (The audio is about… / The speaker says… / I agree because…). Không hiểu thì hỏi lại.",
+     "lines": [
+      "Before: From the title, I guess it's about…",
+      "Clarify: Sorry, could you play that part again? / Did she say fifteen or fifty?",
+      "Summary 1: The audio is about…",
+      "Summary 2: The speaker says that… and gives the example of…",
+      "Summary 3: I agree / partly agree, because…",
+      "Part 3 (A.R.E.A): Answer → Reason → Example → Alternative/Result"
+     ],
+     "flow": [
+      "Đoán nội dung",
+      "Nghe + ghi từ khoá",
+      "Tóm tắt 3 câu",
+      "Cô sửa",
+      "Phần 3: 2–3 câu hỏi A.R.E.A"
+     ],
+     "dl": {
+      "title": "Câu hỏi Phần 3 có thể gặp (mạng xã hội, lòng tốt, trẻ em)",
+      "follow": "Từ khoá nên dùng",
+      "cmp": "Câu trả lời mẫu B2 (A.R.E.A)"
+     },
+     "dialogue": [
+      {
+       "q": "Does social media make people kinder or less kind?",
+       "follow": [
+        "spread hate",
+        "go viral",
+        "restore one's faith in humanity"
+       ],
+       "vn": "Answer: I think it does both. Reason: On the one hand, people can spread hate very easily because they hide behind a screen. On the other hand, kind stories go viral too and restore our faith in humanity. Example: For example, the Da Nang rescue video was shared all over the world, and many people wanted to help poor families after watching it. Alternative: So the problem isn't the technology itself; it's what we choose to share."
+      },
+      {
+       "q": "Should parents limit how much time children spend on screens?",
+       "follow": [
+        "screen time",
+        "be a role model",
+        "information diet"
+       ],
+       "vn": "Answer: Yes, definitely. Reason: Young children copy what they see, and too much screen time affects their sleep and attention. Example: In my family, we don't give our son a phone; we read picture books together instead. Alternative: But limits only work if parents are role models: if I'm on my phone all evening, a rule for my son won't work."
+      },
+      {
+       "q": "Why do people share bad news more than good news?",
+       "follow": [
+        "grab attention",
+        "negativity",
+        "a breath of fresh air"
+       ],
+       "vn": "Answer: I think it's because bad news grabs our attention faster. Reason: Our brains are designed to notice danger, so shocking headlines get more clicks, and the platforms show us more of them. Example: When I open my news app, most stories are about accidents or scandals. Alternative: That's why a positive story, like the Da Nang rescue, feels like a breath of fresh air and spreads so quickly."
+      }
+     ],
+     "vocab": [
+      [
+       "summarise",
+       "tóm tắt"
+      ],
+      [
+       "key point",
+       "ý chính"
+      ],
+      [
+       "screen time",
+       "thời gian dùng màn hình"
+      ],
+      [
+       "information diet",
+       "lượng thông tin mình tiêu thụ"
+      ]
+     ],
+     "traps": [
+      [
+       "The audio talk about",
+       "The audio is about / The speaker talks about",
+       "Ngôi 3 + -s."
+      ],
+      [
+       "And how do you think about that?",
+       "What do you think about that?",
+       "What, không How."
+      ],
+      [
+       "people is",
+       "people are",
+       "people số nhiều."
+      ]
+     ],
+     "cut50": "31:00–43:00. Nghe 2–3 phút, tóm tắt 1 phút, cô sửa 1 phút, 2 câu Phần 3 (mỗi câu 1 phút trả lời + 1 phút sửa + nói lại)."
+    },
+    {
+     "min": "12",
+     "min50": "7",
+     "part": "Wrap-up",
+     "talk": "5",
+     "t": "Phần 6 · Pronunciation + feedback and take-aways",
+     "aim": "Finally do the pronunciation work promised since Lesson 32, then agree how every lesson will run from now on.",
+     "teacher": "Model think, weather, right (promised since Lesson 32) plus consciousness, bravery, newspaper. Type Hero's top three mistakes in the chat; he repeats each twice. Please send the IELTS website links.",
+     "student": "Đọc to mỗi từ/câu 2 lần. Chốt với cô: mỗi buổi đều theo thứ tự này (Phần 1 → Phần 2 → nghe + Phần 3). Xin link tài liệu. Copy chat gửi Claude.",
+     "lines": [
+      "Ask (B2): Could we finally practise think, weather and right? You mentioned them two weeks ago.",
+      "Practice: I think the weather is better today. · That's right. · He was recognised for his bravery. · Consciousness is one of the four kinds of food. · He told the newspaper he declined the money.",
+      "Routine (B2): Can we keep this order every lesson: Part 1, Part 2, then listening and Part 3?",
+      "Links (B2): Could you send me the links to the IELTS websites you mentioned?",
+      "Take-away (B2): Tonight I learned that I need to… / The most useful correction was…"
+     ],
+     "cut50": "43:00–50:00. Phát âm 3' (think, weather, right, consciousness), cô gõ 3 lỗi chính vào chat, anh đọc lại 2 lần (2'), chốt thứ tự buổi học + xin link (1'), 1 điều rút ra + chào (1')."
+    }
+   ],
+   "targets": [
+    {
+     "k": "talk",
+     "op": ">=",
+     "v": 60,
+     "vi": "Anh nói ≥ 60% thời lượng (Buổi 33: 48%)"
+    },
+    {
+     "k": "cat:core",
+     "op": "<=",
+     "v": 3,
+     "vi": "Thiếu to be / trợ động từ ≤ 3 lần (Buổi 33: 4)"
+    },
+    {
+     "k": "cat:s3",
+     "op": "<=",
+     "v": 2,
+     "vi": "Hoà hợp chủ ngữ – động từ ≤ 2 lần (Buổi 33: 4)"
+    },
+    {
+     "k": "cat:wordform",
+     "op": "<=",
+     "v": 1,
+     "vi": "Tính từ/trạng từ ≤ 1 lần (Buổi 33: 3)"
+    },
+    {
+     "k": "cat:question",
+     "op": "<=",
+     "v": 1,
+     "vi": "Câu hỏi sai cấu trúc ≤ 1 lần (Buổi 33: 3)"
+    },
+    {
+     "k": "cat:plural",
+     "op": "<=",
+     "v": 2,
+     "vi": "Số nhiều ≤ 2 lần (Buổi 33: 3)"
+    },
+    {
+     "k": "score:Nói",
+     "op": ">=",
+     "v": 39,
+     "vi": "Điểm Nói Preply ≥ 39 (Buổi 33: 37)"
+    }
+   ],
+   "note": "Hi Lorraine,\n\nThank you for Monday's lesson. I really enjoyed our talk about the rescue in Da Nang, but we ran out of time for our new routine, so I'd love to start it properly tonight.\n\nCould we try this order?\n1. A quick hello, then random IELTS Part 1 questions.\n2. One Part 2 cue card: one minute to prepare, two minutes non-stop.\n3. The listening audio you mentioned, then a few Part 3 questions about it.\n4. The pronunciation practice (think, weather, right), and my top three mistakes in the chat.\n\nPlease stop me after each answer, correct me, and I'll say it again. My recurring mistakes are missing verbs (he was only 12), he thinks / people were / it depends, and 'rare' vs 'rarely', so please be strict on those.\n\nCould you also send me the links to the IELTS websites when you have a moment?\n\nSee you on Friday!\nHero",
+   "ielts": {
+    "topic": "Social media, our 'information diet' and raising kind children",
+    "vi": "Đề IELTS đồng bộ Buổi 34: nối tiếp phần anh tự mở ở Buổi 33 (mạng xã hội, 'You are what you eat', bốn loại thức ăn trong Phật giáo, dạy con biết chia sẻ). Học từ/cụm/cấu trúc trước, rồi Nghe → Đọc → Viết → Nói. Tái dùng các cụm K65–K79.",
+    "kb": [
+     "K65",
+     "K66",
+     "K67",
+     "K68",
+     "K69",
+     "K70",
+     "K71",
+     "K72",
+     "K73",
+     "K74",
+     "K75",
+     "K76",
+     "K77",
+     "K78",
+     "K79"
+    ],
+    "vocab": [
+     [
+      "information diet",
+      "lượng/loại thông tin mình tiêu thụ mỗi ngày",
+      "Just like food, a healthy information diet needs balance."
+     ],
+     [
+      "screen time",
+      "thời gian dùng màn hình",
+      "Many parents try to limit their children's screen time."
+     ],
+     [
+      "spread hate",
+      "lan truyền thù ghét",
+      "Anonymous accounts make it easy to spread hate."
+     ],
+     [
+      "go viral",
+      "lan truyền mạnh trên mạng",
+      "Kind stories can go viral too."
+     ],
+     [
+      "be a role model for",
+      "làm gương cho",
+      "Parents have to be role models for their children."
+     ],
+     [
+      "a simple gesture of kindness",
+      "một cử chỉ tử tế nhỏ",
+      "Buying a meal for a stranger is a simple gesture of kindness."
+     ],
+     [
+      "there's a limit to",
+      "có giới hạn đối với",
+      "There's a limit to the information children can handle."
+     ],
+     [
+      "it depends on",
+      "tuỳ thuộc vào",
+      "Whether it helps or harms depends on how we use it."
+     ],
+     [
+      "turn off notifications",
+      "tắt thông báo",
+      "I turn off notifications after nine o'clock."
+     ],
+     [
+      "minimum age",
+      "độ tuổi tối thiểu",
+      "Australia set a minimum age of sixteen for major platforms."
+     ]
+    ],
+    "grammar": [
+     {
+      "t": "Hoà hợp chủ ngữ – động từ (lỗi Buổi 33)",
+      "vi": "he/she/it + V-s; many people/children + are/were; it depends on. Preply sửa 3 lỗi loại này ở Buổi 33.",
+      "pattern": "He thinks… · Many people were… · It depends on…",
+      "ex": [
+       "He thinks his actions are normal.",
+       "Many children spend too much time online.",
+       "It depends on how parents use technology."
+      ],
+      "drill": [
+       [
+        "Many people / was / call the family",
+        "Many people were calling the family."
+       ],
+       [
+        "It / depend / on the situation",
+        "It depends on the situation."
+       ],
+       [
+        "My son / like / picture books",
+        "My son likes picture books."
+       ],
+       [
+        "Social media / have / an upside and a downside",
+        "Social media has an upside and a downside."
+       ]
+      ]
+     },
+     {
+      "t": "be + tính từ; động từ + trạng từ",
+      "vi": "Sau is/are/was dùng tính từ (rare, normal, harmful); trạng từ bổ nghĩa động từ (rarely, normally, carefully).",
+      "pattern": "S + be + adj · S + V + adv",
+      "ex": [
+       "Acts of kindness like this are rare.",
+       "Children who use social media carefully are usually fine.",
+       "It was very brave of him."
+      ],
+      "drill": [
+       [
+        "That kind of action / be / very (rare/rarely)",
+        "That kind of action is very rare."
+       ],
+       [
+        "His actions / be / (normal/normally)",
+        "His actions are normal."
+       ],
+       [
+        "Children / should use / phones (careful/carefully)",
+        "Children should use phones carefully."
+       ]
+      ]
+     },
+     {
+      "t": "Câu hỏi và cách hỏi ý kiến",
+      "vi": "Đảo trợ động từ: Have you…? / Did you…? Hỏi ý kiến: What do you think about…? (không How do you think).",
+      "pattern": "Have/Did/Do + S + V…? · What do you think about…? · What's your take on…?",
+      "ex": [
+       "Have you ever turned off social media for a week?",
+       "What do you think about the ban in Australia?",
+       "What's your take on 'you are what you eat'?"
+      ],
+      "drill": [
+       [
+        "(câu sai) And you have seen the video?",
+        "Have you seen the video?"
+       ],
+       [
+        "(câu sai) How do you think about that?",
+        "What do you think about that?"
+       ],
+       [
+        "(câu sai) You read the news this Friday?",
+        "Did you read the news on Friday?"
+       ]
+      ]
+     }
+    ],
+    "listen": {
+     "t": "Section 2-style: a parenting podcast",
+     "vi": "Đoạn podcast ~220 từ (giọng máy đọc). Ở mức C1 chỉ nghe 1 lần.",
+     "txt": "Welcome back to Family Matters. Today's topic is what one of our listeners calls an information diet. The idea is simple: just as the food we eat affects our body, the news and videos we consume affect our mind. Our guest today is a primary school teacher with fifteen years of experience. She says the biggest change she has noticed is attention. Children who spend hours scrolling short videos find it harder to concentrate on a story for more than a few minutes. Her advice to parents has three parts. First, be a role model. If parents are on their phones during dinner, rules for children won't work. Second, replace, don't just remove. Instead of simply taking the tablet away, offer something better, such as a picture book, a board game or a walk in the park. Third, talk about what children see online. When a child watches a video about someone helping a stranger, ask: why do you think he did that? Would you do the same? She believes these small conversations teach kindness better than any lecture. Finally, she reminds parents that technology is not the enemy. It depends on how we use it. A video can spread hate, but it can also show a simple gesture of kindness to millions of people.",
+     "gaps": [
+      [
+       "The guest has worked as a teacher for ____ years.",
+       [
+        "15",
+        "fifteen"
+       ]
+      ],
+      [
+       "Her first piece of advice is to be a ____.",
+       [
+        "role model"
+       ]
+      ],
+      [
+       "Instead of removing the tablet, parents should ____ it with something better.",
+       [
+        "replace"
+       ]
+      ],
+      [
+       "She suggests a picture book, a board game or a ____ in the park.",
+       [
+        "walk"
+       ]
+      ],
+      [
+       "She says technology is not the ____.",
+       [
+        "enemy"
+       ]
+      ]
+     ],
+     "mcq": [
+      [
+       "What change has the teacher noticed most in children?",
+       [
+        "They are less kind",
+        "They find it harder to concentrate",
+        "They read more books"
+       ],
+       1
+      ],
+      [
+       "Why should parents talk about videos with children?",
+       [
+        "To ban certain websites",
+        "To teach kindness through small conversations",
+        "To check their homework"
+       ],
+       1
+      ],
+      [
+       "What is the speaker's final view of technology?",
+       [
+        "It should be removed from homes",
+        "Its effect depends on how we use it",
+        "It only spreads hate"
+       ],
+       1
+      ]
+     ]
+    },
+    "read": {
+     "t": "You are what you consume",
+     "vi": "Bài đọc kiểu IELTS Academic ~330 từ, 20 phút. Dạng: True/False/Not Given, điền từ (ONE WORD), trắc nghiệm.",
+     "txt": "A The saying 'you are what you eat' is often linked to modern diet culture, but the idea is much older. In 1826, the French writer Jean Anthelme Brillat-Savarin wrote: 'Tell me what you eat, and I will tell you what you are.' For most people today, the phrase is about the body: what we put on our plate shows up in our health.\n\nB Buddhist teaching takes a broader view. It describes four kinds of 'food', or nutriments, that keep a person going: edible food, sense impressions, mental volition and consciousness. In other words, what we see, hear and think also feeds us. A mind that is fed with anger and fear every day will grow in that direction, just as a body grows on what it eats.\n\nC This old idea has found a new audience in the age of social media. In December 2025, Australia became the first country to ban children under sixteen from major social media platforms. Supporters argued that young people needed protection from harmful content and endless scrolling. Critics replied that a ban was hard to enforce, and reports in 2026 suggested that many teenagers were still finding ways to stay online.\n\nD Many experts believe the most effective solution starts at home. They argue that children copy the habits of the adults around them, so parents who manage their own screen time are more likely to raise children who do the same. Simple steps, such as phone-free meals or reading together before bed, can change a family's 'information diet' without a single law.",
+     "tfng": [
+      [
+       "The phrase 'you are what you eat' was first used by modern diet companies.",
+       "F"
+      ],
+      [
+       "Buddhist teaching describes four kinds of food.",
+       "T"
+      ],
+      [
+       "Australia's ban applies to children under sixteen.",
+       "T"
+      ],
+      [
+       "The Australian ban was supported by every political party.",
+       "NG"
+      ],
+      [
+       "Experts say laws are the only effective solution.",
+       "F"
+      ]
+     ],
+     "complete": [
+      [
+       "Brillat-Savarin wrote his famous line in ____.",
+       [
+        "1826"
+       ]
+      ],
+      [
+       "In Buddhism, one of the four foods is mental ____.",
+       [
+        "volition"
+       ]
+      ],
+      [
+       "Critics said the ban was hard to ____.",
+       [
+        "enforce"
+       ]
+      ],
+      [
+       "Experts say children ____ the habits of adults around them.",
+       [
+        "copy"
+       ]
+      ]
+     ],
+     "mcq": [
+      [
+       "What is the main idea of paragraph B?",
+       [
+        "Buddhists avoid certain foods",
+        "What we see and think also 'feeds' us",
+        "Consciousness is more important than food"
+       ],
+       1
+      ],
+      [
+       "What does the writer suggest in paragraph D?",
+       [
+        "Families can improve their information diet with simple habits",
+        "Parents should not use phones at all",
+        "Schools should ban reading before bed"
+       ],
+       0
+      ]
+     ]
+    },
+    "write": [
+     {
+      "k": "t2",
+      "t": "Task 2 · Opinion essay",
+      "p": "Some countries have banned children under sixteen from using social media. To what extent do you agree or disagree with this policy?",
+      "min": 250,
+      "min_b1": 180,
+      "time": 40,
+      "outline": [
+       "Mở bài (2 câu): paraphrase đề + quan điểm (I partly agree: protection is needed, but a ban alone is not enough).",
+       "Thân 1: lý do ủng hộ (harmful content, attention, sleep) + ví dụ Australia 2025.",
+       "Thân 2: giới hạn của lệnh cấm (hard to enforce, children find ways around it) + giải pháp gia đình (role models, phone-free meals).",
+       "Kết bài: nhắc lại quan điểm + đề xuất kết hợp luật và giáo dục ở nhà."
+      ],
+      "phrases": [
+       "It is often argued that…",
+       "There is no doubt that…",
+       "However, a ban alone…",
+       "A case in point is…",
+       "In my view, the most effective approach is to…",
+       "To sum up,…"
+      ]
+     },
+     {
+      "k": "t1",
+      "t": "Task 1 (General) · Thư cho giáo viên của con",
+      "p": "Your child's teacher has asked parents for ideas to help children use technology in a healthy way. Write a letter to the teacher. In your letter: describe your child's screen habits; explain one rule that works in your family; suggest one activity the school could organise.",
+      "min": 150,
+      "min_b1": 120,
+      "time": 20,
+      "outline": [
+       "Dear Ms …, + lý do viết (Thank you for asking parents for ideas…)",
+       "Đoạn 1: thói quen của con (hiện tại đơn: he watches…, he likes…).",
+       "Đoạn 2: quy tắc trong nhà (phone-free dinner, reading before bed) và vì sao hiệu quả.",
+       "Đoạn 3: đề xuất hoạt động (a reading week, a kindness project).",
+       "Yours sincerely,"
+      ],
+      "phrases": [
+       "Thank you for asking parents for…",
+       "At the moment, my son…",
+       "One rule that works well for us is…",
+       "I would like to suggest…",
+       "I hope this is helpful."
+      ]
+     },
+     {
+      "k": "work",
+      "t": "Cầu nối công việc · Tin nhắn cho đội dự án",
+      "p": "Write a short message (80–120 words) to your tender team proposing 'focus time': no messages or social media from 8:00 to 10:00 on submission days, so the team can concentrate on checking the documents.",
+      "min": 80,
+      "min_b1": 60,
+      "time": 10,
+      "outline": [
+       "Bối cảnh: deadline, nhiều lỗi do bị gián đoạn.",
+       "Đề xuất: focus time 8:00–10:00.",
+       "Ngoại lệ: chỉ gọi điện khi khẩn cấp.",
+       "Kêu gọi: try it for the next submission."
+      ],
+      "phrases": [
+       "I'd like to propose…",
+       "On submission days,…",
+       "The only exception is…",
+       "Let's try it for the next tender and see how it goes."
+      ]
+     }
+    ],
+    "speak": {
+     "p1": [
+      {
+       "q": "How much time do you spend on social media?",
+       "m": "Probably about an hour a day, mostly news and videos about construction. Recently I've started turning off notifications after nine o'clock, so I have some quiet time with my family.",
+       "c1": "More than I'd like, around an hour a day, so I've started switching off notifications in the evening."
+      },
+      {
+       "q": "Do you like reading?",
+       "m": "Yes, I do. I usually read news articles in the evening, and now I read them aloud to practise my English. I also read picture books with my son at the weekend.",
+       "c1": "I do, though mostly news. These days I read aloud to work on my pronunciation, and I read picture books with my son."
+      },
+      {
+       "q": "Did you read a lot when you were a child?",
+       "m": "Not really. When I was a child, we didn't have many books at home, so I read mostly at school. That's why I want my son to have more books than I did.",
+       "c1": "Not as much as I'd have liked; books were a luxury, which is partly why I buy so many for my son."
+      },
+      {
+       "q": "Do you think you are a kind person?",
+       "m": "I hope so. I try to help people in small ways, for example giving directions to tourists or helping colleagues when they're busy. I think kindness is mostly about small things.",
+       "c1": "I'd like to think so. For me, kindness is less about grand gestures and more about small, everyday ones."
+      }
+     ],
+     "p2": {
+      "q": "Describe a person you admire.",
+      "bul": [
+       "who the person is",
+       "how you know about this person",
+       "what he or she did",
+       "and explain why you admire this person."
+      ],
+      "notes": [
+       "Who: retired farmer, late 50s, former soldier (Da Nang)",
+       "How: viral video, news, Lesson 33",
+       "What: pulled a man off the tracks ~1 s before the train",
+       "Why: bravery + declined money, wants a normal life",
+       "End: a role model for my son"
+      ],
+      "m": "I'd like to talk about a man I read about recently, a retired farmer from Da Nang. I first heard about him when a video of him went viral around the world. He was taking his grandson to school when an older man fell onto the railway tracks at a level crossing and lost consciousness. A train was coming, but he ran over without a second thought and pulled the man away about one second before the train passed. The reason I admire him is not only his bravery. After the video went viral, many people offered him money, but he declined it. He said he just wanted to go back to his normal life, and he plans to use the reward money to buy rice for poor families. In a world where people chase attention online, that kind of humility is rare. So overall, I admire him because he's a real role model, especially for children: he shows that kindness doesn't need an audience."
+     },
+     "p3": [
+      {
+       "q": "Does social media make people kinder or less kind?",
+       "from": "plan"
+      },
+      {
+       "q": "Should parents limit how much time children spend on screens?",
+       "from": "plan"
+      },
+      {
+       "q": "Should governments ban social media for children?",
+       "m": "Answer: I partly agree with it. Reason: Children need protection from harmful content, and they can't always control themselves. Example: For example, Australia banned under-16s in December 2025, but reports suggest many teenagers are still finding ways to stay online. Alternative: So I think a ban only works together with education at home, where parents are role models."
+      },
+      {
+       "q": "What can schools do to teach children kindness?",
+       "m": "Answer: I think schools should teach it through action, not just lessons. Reason: Children remember what they do much better than what they hear. Example: For example, a class could collect books or food for poor families before Tet, like the farmer who used his reward money to buy rice. Alternative: As a result, kindness becomes a habit, not just a rule in a textbook."
+      }
+     ]
+    }
+   }
   }
  ],
  "work": [
