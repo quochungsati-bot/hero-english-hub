@@ -3134,5 +3134,268 @@
     }
    }
   }
+ ],
+ "work": [
+  {
+   "id": "W1",
+   "date": "2026-12-09",
+   "stage": "Pre-Tender",
+   "t": "Tender clarification: excavation permits (mineral extraction & soil disposal)",
+   "vi": "Đoạn trả lời làm rõ HSMT thật của anh (đã ẩn danh: [CONTRACTOR], [CITY A], [CITY B]). Luyện: đọc hiểu kiểu IELTS → học cụm → nói lại 2 phút theo PREP → trả lời câu hỏi vặn của CĐT/tư vấn → viết một email tương tự.",
+   "better": "[CONTRACTOR] is able to obtain, on the Employer's behalf, the mineral extraction approval and the soil disposal approvals required for the basement excavation works, in accordance with the prevailing regulations. On recent projects in [CITY A], [CONTRACTOR] and its specialist subcontractors carried out these procedures on behalf of the Employer: preparing and submitting the dossiers, arranging approved receiving or disposal sites, and following up until the approvals were issued. The Employer remained the registrant, provided the relevant project documents and funded the statutory fees, which [CONTRACTOR] paid to the authorities on its behalf. On recent projects in [CITY B], these procedures were mostly carried out by the Employers directly, with [CONTRACTOR] coordinating the technical data, excavation programme and haulage arrangements. Should the Employer so require, [CONTRACTOR] will adopt the same approach for this project, in full compliance with the applicable laws, and will build the permit milestone into the baseline programme. The approval process is expected to take approximately 30–45 days from the date on which the authorities receive a complete dossier.",
+   "changes": [
+    [
+     "On recent projects… / On our recent projects…",
+     "Dùng một cách gọi nhất quán (On recent projects)",
+     "Văn bản thầu nên giữ một ngôi: [CONTRACTOR] hoặc we, không trộn."
+    ],
+    [
+     "Should the Employer require,",
+     "Should the Employer so require,",
+     "require cần tân ngữ; 'so' thay cho tân ngữ (cách viết hợp đồng)."
+    ],
+    [
+     "indicatively takes about 30–45 days",
+     "is expected to take approximately 30–45 days",
+     "'indicatively' + 'about' bị lặp nghĩa ước lượng."
+    ],
+    [
+     "…paid to the authorities on the Employer's behalf (lặp lần 3)",
+     "…paid to the authorities on its behalf",
+     "Tránh lặp 'the Employer's behalf' ba lần trong một đoạn."
+    ]
+   ],
+   "vocab": [
+    [
+     "on the Employer's behalf / on behalf of the Employer",
+     "thay mặt Chủ đầu tư",
+     "[CONTRACTOR] will obtain the approvals on the Employer's behalf."
+    ],
+    [
+     "in accordance with the prevailing regulations",
+     "theo quy định hiện hành",
+     "All dossiers will be prepared in accordance with the prevailing regulations."
+    ],
+    [
+     "prepare and submit the dossiers",
+     "lập và nộp hồ sơ",
+     "Our subcontractor prepared and submitted the dossiers within two weeks."
+    ],
+    [
+     "follow up until the approvals are issued",
+     "theo dõi, đôn đốc đến khi được cấp phép",
+     "We followed up with the authorities until the approvals were issued."
+    ],
+    [
+     "registrant",
+     "đơn vị đứng tên đăng ký (hồ sơ, giấy phép)",
+     "The Employer remained the registrant throughout the process."
+    ],
+    [
+     "fund the statutory fees",
+     "chi trả lệ phí theo quy định pháp luật",
+     "The Employer funded the statutory fees, and we paid them on its behalf."
+    ],
+    [
+     "approved receiving or disposal sites",
+     "bãi tiếp nhận / bãi đổ thải được chấp thuận",
+     "We arranged approved disposal sites before excavation started."
+    ],
+    [
+     "haulage arrangements",
+     "phương án vận chuyển (đất đào)",
+     "The Employer handled the permits, and we coordinated the haulage arrangements."
+    ],
+    [
+     "Should the Employer so require, …",
+     "Nếu Chủ đầu tư yêu cầu, … (đảo ngữ trang trọng)",
+     "Should the Employer so require, we will submit a detailed permit schedule."
+    ],
+    [
+     "build the permit milestone into the baseline programme",
+     "đưa mốc cấp phép vào tiến độ cơ sở",
+     "We have built the permit milestone into the baseline programme."
+    ],
+    [
+     "a complete dossier as required by regulations",
+     "hồ sơ đầy đủ, hợp lệ theo quy định",
+     "The 30–45 days start only when the authorities receive a complete dossier."
+    ]
+   ],
+   "traps": [
+    [
+     "Should the Employer require, we will apply the same approach.",
+     "Should the Employer so require, we will apply the same approach.",
+     "require là ngoại động từ: cần tân ngữ hoặc 'so'."
+    ],
+    [
+     "The approval process take about 30–45 days.",
+     "The approval process takes about 30–45 days.",
+     "Lỗi cũ ngôi 3 số ít: process → takes."
+    ],
+    [
+     "Last year we submit the dossiers for two projects.",
+     "Last year we submitted the dossiers for two projects.",
+     "Lỗi cũ quá khứ đơn với mốc thời gian quá khứ."
+    ],
+    [
+     "The approval were issued after 40 days.",
+     "The approvals were issued after 40 days.",
+     "Lỗi cũ số nhiều: approvals ↔ were."
+    ]
+   ],
+   "read": {
+    "t": "Tender clarification: excavation permits",
+    "vi": "Đọc đoạn A–D (bản gốc của anh, đã ẩn danh), 10 phút. Rồi làm True/False/Not Given, điền 1 từ, trắc nghiệm.",
+    "txt": "A [CONTRACTOR] has the capability to obtain, on the Employer's behalf, the mineral extraction approval and the soil disposal approvals required for basement excavation works, in accordance with the prevailing regulations.\n\nB On recent projects in [CITY A], [CONTRACTOR] carried out these procedures on behalf of the Employer, with its specialist subcontractors, including preparing and submitting the dossiers, arranging approved receiving or disposal sites, and following up until the approvals were issued. The Employer remained the registrant, provided the relevant project documents and funded the statutory fees, which [CONTRACTOR] and its subcontractors paid to the authorities on the Employer's behalf.\n\nC On our recent projects in [CITY B], these procedures were mostly carried out directly by the Employers, with [CONTRACTOR] coordinating the technical data, excavation programme and haulage arrangements.\n\nD Should the Employer require, [CONTRACTOR] will apply the same approach as in [CITY A] to this project, in full compliance with the applicable laws, with the permit milestone built into the baseline programme (the approval process indicatively takes about 30–45 days from the date the authorities receive a complete dossier as required by regulations).",
+    "tfng": [
+     [
+      "When [CONTRACTOR] handled the procedures in [CITY A], the Employer was still the registrant.",
+      "T"
+     ],
+     [
+      "In [CITY A], [CONTRACTOR] paid the statutory fees from its own budget.",
+      "F"
+     ],
+     [
+      "In [CITY B], the Employers usually handled the approval procedures themselves.",
+      "T"
+     ],
+     [
+      "[CONTRACTOR] owns a licensed soil disposal site.",
+      "NG"
+     ],
+     [
+      "The 30–45 days start from the first submission, even if the dossier is incomplete.",
+      "F"
+     ]
+    ],
+    "complete": [
+     [
+      "[CONTRACTOR]'s specialist subcontractors helped prepare and submit the ____.",
+      [
+       "dossiers",
+       "dossier"
+      ]
+     ],
+     [
+      "The Employer funded the statutory ____.",
+      [
+       "fees"
+      ]
+     ],
+     [
+      "The permit milestone will be built into the baseline ____.",
+      [
+       "programme",
+       "program"
+      ]
+     ]
+    ],
+    "mcq": [
+     [
+      "What is the main purpose of paragraph D?",
+      [
+       "To describe what happened on past projects",
+       "To offer to handle the approvals and show how the timing will be managed",
+       "To ask the Employer to pay extra fees"
+      ],
+      1
+     ]
+    ]
+   },
+   "speak": {
+    "p2": {
+     "q": "Explain to the Employer's project manager how your company can handle the excavation permits for this project.",
+     "bul": [
+      "Point: what you can do",
+      "Reason: why it helps the Employer",
+      "Example: what you did on a recent project",
+      "Point: what you propose for this project"
+     ],
+     "notes": [
+      "P: obtain mineral extraction + soil disposal approvals on the Employer's behalf",
+      "R: one team handles dossier, sites, haulage → fewer interfaces, less risk to the programme",
+      "E: [CITY A]: subcontractors prepared + submitted dossiers, arranged disposal sites, followed up; Employer = registrant, funded fees",
+      "Contrast: [CITY B]: Employers did it, we coordinated data + programme + haulage",
+      "P: same approach here, milestone in baseline programme, ~30–45 days from complete dossier"
+     ],
+     "m": "I'd like to explain how we can support you with the excavation permits. Our main point is simple: we can obtain the mineral extraction approval and the soil disposal approvals on your behalf, in accordance with the current regulations. The reason is that one team then handles everything: the dossiers, the disposal sites and the haulage. That means fewer interfaces and less risk to the programme. For example, on our recent projects in [CITY A], our specialist subcontractors prepared and submitted the dossiers, arranged approved disposal sites and followed up until the approvals were issued. The Employer stayed the registrant, provided the project documents and funded the statutory fees, which we paid on its behalf. In [CITY B], it was different: the Employers did the procedures themselves, and we coordinated the technical data, the excavation programme and the haulage. So, for this project, if you wish, we will use the same approach as in [CITY A]. We have built the permit milestone into the baseline programme, and the approval normally takes about 30 to 45 days from the date the authorities receive a complete dossier."
+    },
+    "p3": [
+     {
+      "q": "Who will be the registrant, and who carries the risk if the approval is delayed?",
+      "kw": [
+       "registrant",
+       "on the Employer's behalf",
+       "complete dossier",
+       "baseline programme"
+      ],
+      "m": "Answer: The Employer will remain the registrant, as on our previous projects. Reason: The approvals are issued for the Employer's project, so the authorities expect the Employer's name on the dossier. Example: In [CITY A], the Employer signed the application and provided the project documents, and we did the rest of the work. Alternative/Result: As for delays, we take responsibility for a complete and timely dossier. If the authorities take longer than the period set by the regulations, we would notify you straight away and agree the impact on the programme under the contract.",
+      "c1": "The Employer remains the registrant; we own the quality and timing of the dossier. Any delay on the authorities' side beyond the statutory period would be notified promptly and dealt with under the contract's provisions on delays caused by authorities."
+     },
+     {
+      "q": "What happens if the approval takes longer than 45 days?",
+      "kw": [
+       "build into the programme",
+       "follow up",
+       "haulage arrangements"
+      ],
+      "m": "Answer: First, we try to make sure it does not happen. Reason: The 30–45 days only start when the authorities receive a complete dossier, so we submit early and check every document before submission. Example: On our recent projects, we followed up with the authorities every week until the approvals were issued. Alternative/Result: If there is still a delay, we would re-sequence the works, for example start piling or other activities that do not need the approval, and inform you early so that we can agree the next steps together.",
+      "c1": "Our first line of defence is a complete dossier submitted early, because the clock only starts on receipt. Should a delay still occur, we would re-sequence the works around it and notify you early, so that the impact is managed rather than discovered."
+     },
+     {
+      "q": "Why did Employers in some cities prefer to handle these procedures themselves?",
+      "kw": [
+       "coordinate",
+       "technical data",
+       "excavation programme"
+      ],
+      "m": "Answer: I think it mainly depends on the Employer's own experience and local relationships. Reason: Some Employers already have a team that works with the local authorities, so they prefer to keep control. Example: In [CITY B], most Employers did the procedures directly, and we only coordinated the technical data, the excavation programme and the haulage. Alternative/Result: Both models can work. What matters is that the responsibilities are clear in the contract from day one.",
+      "c1": "It largely comes down to in-house capability and local relationships. Where Employers already have a permitting team, they tend to keep it in-house; either model works, provided the split of responsibilities is written into the contract from day one."
+     },
+     {
+      "q": "Are the statutory fees included in your tender price?",
+      "kw": [
+       "fund the statutory fees",
+       "on the Employer's behalf"
+      ],
+      "m": "Answer: No, the statutory fees themselves are funded by the Employer, as on our previous projects. Reason: They are paid to the authorities in the Employer's name, because the Employer is the registrant. Example: In [CITY A], the Employer funded the fees and we paid them on its behalf, with receipts. Alternative/Result: Our own cost for preparing the dossiers and following up is [included in the preliminaries / priced separately: confirm with the commercial team before the meeting].",
+      "c1": "The statutory fees are an Employer's cost and will be paid on its behalf against official receipts. Our own handling cost is [included in the preliminaries / priced separately: confirm before the meeting]."
+     }
+    ]
+   },
+   "frames": [
+    "Point: We are able to… / Our main point is that…",
+    "Reason: This is because… / That means fewer interfaces and less risk.",
+    "Example: On a recent project in [CITY A], we… / In contrast, in [CITY B], …",
+    "Point: So, should you so require, we will… / In short, …"
+   ],
+   "write": [
+    {
+     "k": "work",
+     "t": "Việc thật · Email làm rõ HSMT",
+     "p": "The Employer's consultant writes: \"Please confirm who will obtain the permit to discharge dewatering water from the basement excavation, what your role will be, and how long the permit is expected to take.\" Write a reply (120–160 words) with the same structure as the text: capability → recent experience → proposal + programme. Use [CONTRACTOR], [CITY A], [X] days; do not invent facts or figures.",
+     "min": 120,
+     "min_b1": 100,
+     "time": 20,
+     "outline": [
+      "Câu 1: năng lực (has the capability to obtain, on the Employer's behalf, … in accordance with the prevailing regulations).",
+      "Câu 2–3: kinh nghiệm gần đây (quá khứ đơn): ai làm gì, ai đứng tên, ai trả phí.",
+      "Câu 4: đề xuất (Should the Employer so require, …) + mốc trong baseline programme.",
+      "Câu 5: thời gian dự kiến tính từ khi hồ sơ đầy đủ ([X] days, đừng bịa số)."
+     ],
+     "phrases": [
+      "We are able to obtain, on the Employer's behalf,",
+      "in accordance with the prevailing regulations",
+      "On recent projects in [CITY A],",
+      "The Employer remained the registrant",
+      "Should the Employer so require,",
+      "built into the baseline programme",
+      "from the date the authorities receive a complete dossier"
+     ]
+    }
+   ]
+  }
  ]
 }
