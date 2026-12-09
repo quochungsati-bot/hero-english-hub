@@ -1,5 +1,1206 @@
 [
  {
+  "id": "L33",
+  "no": 33,
+  "date": "2026-12-07",
+  "duration": 53,
+  "title": "Buổi 33 · The Viral Rescue in Da Nang: Courage, Kindness and Social Media",
+  "topic": "Cuối tuần (sở thú hoãn vì nóng, bụi → nhà sách), video cứu người ở đường ngang Đà Nẵng, vì sao ông từ chối tiền, có giúp người lạ không, Philippines, mạng xã hội và 'You are what you eat', bốn loại thức ăn trong Phật giáo, dạy con biết chia sẻ",
+  "summary": "Buổi học thứ Hai 07/12 (Preply: \"Discussing courage and kindness\"). Mở đầu anh kể cuối tuần: định đưa con đi sở thú nhưng trời nóng, bụi nên đổi sang nhà sách mua sách tiếng Anh song ngữ. Phần chính (gần 40 phút): anh hỏi Lorraine đã xem video lan truyền chưa, gửi link, rồi kể lại vụ cứu người ở đường ngang Đà Nẵng: người bị nạn là bạn cũ, cháu 12 tuổi bình tĩnh, ông từ chối tiền ủng hộ, muốn dùng tiền thưởng mua gạo cho người nghèo, là cựu chiến binh. Lorraine hỏi nhiều câu kiểu IELTS Phần 3: tai nạn đường ngang có phổ biến không, vì sao ông từ chối tiền, nếu là anh thì có làm vậy không, bài học rút ra, người Việt có hay giúp người lạ không; cô kể con trai lớn mua suất ăn cho người đói. Anh tự mở thêm chủ đề mạng xã hội, câu 'You are what you eat' và bốn loại thức ăn trong Phật giáo. Phần cách học mới và El Niño chưa kịp làm; 7 phút cuối là nhận xét Preply và luyện phát âm bravery, consciousness.",
+  "review": {
+   "vi": "Giáo án Buổi 33 có 4 phần; thực tế anh dùng Phần 1 (≈3') và Phần 3 (≈38'), còn El Niño và Phần 4 (cách học mới, vòng câu hỏi ngẫu nhiên) bị bỏ vì hết giờ. Điểm tốt: anh chủ động mở chủ đề đúng kịch bản (hỏi cô đã xem video chưa, gửi link), kể được nhiều chi tiết thật và tự dẫn sang một chủ đề sâu (Phật giáo, mạng xã hội), 'the Philippines' đúng 100%. Điểm chưa đạt: anh nói 48% (mục tiêu 70%), câu trả lời Phần 3 còn ngắn, chưa theo A.R.E.A; khi cô hỏi ví dụ thì anh chưa nghĩ ra ('I don't have information to reply'). Lỗi nổi bật: thiếu động từ/to be (He only 12, vehicles not follow, you easy to), hoà hợp chủ ngữ – động từ (many people was, he think, it depend) và tính từ/trạng từ (very rarely, normally). Điểm Nói Preply giảm 39 → 37, Ngữ pháp vẫn 22."
+  },
+  "strengths": [
+   "Mở chủ đề tự nhiên đúng kịch bản: 'By the way, have you seen the video from Vietnam?' rồi gửi link, kể lại câu chuyện có trình tự.",
+   "'the Philippines' đúng 100% (Buổi 32 sai 3 lần): 'How about in the Philippines?', 'Has anyone in the Philippines become famous overnight after saving someone?'.",
+   "Dùng được từ mới: unconscious, bravery, veteran, refused, recognized, split second, viral sensation, instinct; Preply khen 'He's a very special guy' và 'You are what you eat'.",
+   "Tự dẫn dắt một ý sâu: bốn loại thức ăn trong Phật giáo, ảnh hưởng của tin bạo lực trên mạng xã hội, dạy con bằng 'thức ăn tốt'."
+  ],
+  "focus": [
+   "Trả lời Phần 3 dài hơn: Answer → Reason → Example (A.R.E.A), tối thiểu 4 câu",
+   "Khi chưa có ví dụ: 'Off the top of my head, I can't think of one, but…' rồi nói ví dụ chung",
+   "Đừng bỏ động từ: He was only 12 · vehicles don't follow · it's easy to",
+   "Hoà hợp chủ ngữ – động từ: many people were, he thinks, it depends on",
+   "Sau is dùng tính từ: it's very rare / normal (không rarely / normally)",
+   "Phát âm: consciousness (3 âm tiết), bravery (danh từ), think /θ/"
+  ],
+  "errors": [
+   {
+    "group": "Câu thiếu to be / trợ động từ",
+    "n": 4,
+    "repeat": true,
+    "cat": "core",
+    "ex": "He only 12 / some vehicles not follow the signal / some the driver not comply / you easy to follow the crowd",
+    "fix": "He was only 12 / some vehicles don't follow the warning lights / some drivers don't comply / it's easy to follow the crowd"
+   },
+   {
+    "group": "Hoà hợp chủ ngữ – động từ",
+    "n": 4,
+    "repeat": true,
+    "cat": "s3",
+    "ex": "he think (Preply) / many people was calling (Preply) / it's depend (Lorraine) / This have a video",
+    "fix": "he thinks / many people were calling / it depends on / This has a video"
+   },
+   {
+    "group": "Số nhiều & lượng từ",
+    "n": 3,
+    "repeat": true,
+    "cat": "plural",
+    "ex": "some English book (Preply, lặp lại) / for poor family / the picture of animal",
+    "fix": "some English books / for poor families / a picture book about animals"
+   },
+   {
+    "group": "Quá khứ đơn",
+    "n": 3,
+    "repeat": true,
+    "cat": "past",
+    "ex": "Yesterday we want to take my son / the sun makes him faint / he refill it (Preply)",
+    "fix": "we wanted to take / the sun made him dizzy / he refused it"
+   },
+   {
+    "group": "Mạo từ & giới từ",
+    "n": 3,
+    "repeat": true,
+    "cat": "article",
+    "ex": "for a weekend (Preply) / There is limit the information from the TV / the level of crossing barrier",
+    "fix": "for the weekend / There's a limit to the information available on TV / the level crossing barrier"
+   },
+   {
+    "group": "Tính từ – trạng từ",
+    "n": 3,
+    "repeat": true,
+    "cat": "wordform",
+    "ex": "his action is normally (Preply) / that action is very rarely / now it hasn't very rarely",
+    "fix": "his actions are normal / that kind of action is very rare / now it's very rare"
+   },
+   {
+    "group": "Câu hỏi",
+    "n": 3,
+    "repeat": true,
+    "cat": "question",
+    "ex": "And you have seen the whole video? / you have read the information this Friday? / And how do you think about that?",
+    "fix": "Have you seen the whole video? / Did you read about it on Friday? / What do you think about that?"
+   },
+   {
+    "group": "Cấu trúc câu",
+    "n": 4,
+    "repeat": false,
+    "cat": "structure",
+    "ex": "I think up to situation (Preply) / everyone on action like him / I don't think I will happen at that time / it's the difficulty to teach someone to feel enough",
+    "fix": "it depends on the situation / anyone would do the same / I'm not sure what I would do / it's difficult to teach children to be content"
+   },
+   {
+    "group": "Phát âm (Preply + Lorraine)",
+    "n": 4,
+    "repeat": true,
+    "cat": "pron",
+    "ex": "consciousness / think / newspaper / bravery",
+    "fix": "consciousness /ˈkɒn.ʃəs.nəs/ · think /θɪŋk/ · newspaper /ˈnjuːzˌpeɪ.pər/ · bravery /ˈbreɪ.vər.i/"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Đừng bỏ động từ: was / don't / it's",
+    "formula": "S + was/were + tuổi · S + don't/doesn't + V · It's + adj + to + V",
+    "rule": "Lỗi lặp lại nhiều buổi (Buổi 32: 5 lần, Buổi 33: 4 lần). Tiếng Việt nói 'nó mới 12 tuổi', 'xe không tuân thủ', 'dễ chạy theo đám đông' không cần động từ; tiếng Anh luôn cần.",
+    "right": [
+     "He was only 12, but he stayed calm.",
+     "Some vehicles don't follow the warning lights.",
+     "Some drivers don't comply with the signals.",
+     "It's easy to follow the crowd."
+    ],
+    "wrong": [
+     "He only 12",
+     "some vehicles not follow the signal of light",
+     "you easy to follow the crowd"
+    ]
+   },
+   {
+    "title": "Hoà hợp chủ ngữ – động từ: he thinks, people were, it depends",
+    "formula": "he/she/it + V-s · many people + were/are · it depends on + N",
+    "rule": "Preply và Lorraine cùng sửa: 'many' đi với số nhiều → were; 'it' luôn đi với depends (có -s); 'he' đi với thinks.",
+    "right": [
+     "I think he thinks his actions are normal.",
+     "Many people were calling the family to offer money.",
+     "It depends on the situation.",
+     "This article has a video in it."
+    ],
+    "wrong": [
+     "he think, his action is normally",
+     "many people was calling",
+     "it's depend",
+     "This have a video"
+    ]
+   },
+   {
+    "title": "Sau 'is' dùng tính từ, không dùng trạng từ",
+    "formula": "be + adj (rare, normal, brave) · V + adv (rarely, normally)",
+    "rule": "rarely/normally là trạng từ, bổ nghĩa cho động từ. Sau is/are cần tính từ: rare, normal. Tương tự: brave (tính từ) ≠ bravery (danh từ).",
+    "right": [
+     "Nowadays that kind of action is very rare.",
+     "He thinks his actions are normal.",
+     "It was very brave of him.",
+     "He was recognised for his bravery."
+    ],
+    "wrong": [
+     "that action is very rarely",
+     "his action is normally",
+     "now it hasn't very rarely"
+    ]
+   },
+   {
+    "title": "Câu hỏi: đảo trợ động từ lên đầu",
+    "formula": "Have you + V3? · Did you + V? · What do you think about…?",
+    "rule": "Câu hỏi không đảo ngữ chỉ hợp khi ngạc nhiên. Hỏi ý kiến dùng 'What do you think…?' (không 'How do you think').",
+    "right": [
+     "Have you seen the whole video?",
+     "Did you read about it on Friday?",
+     "What do you think about that?",
+     "What's your take on that?"
+    ],
+    "wrong": [
+     "And you have seen the whole video?",
+     "you have read the information this Friday?",
+     "And how do you think about that?"
+    ]
+   },
+   {
+    "title": "Trả lời Phần 3: A.R.E.A + câu cứu nguy khi chưa có ví dụ",
+    "formula": "Answer → Reason (because…) → Example (For example… / In general…) → Alternative (But… / So…)",
+    "rule": "Lorraine hỏi 'Can you give me an example?' anh trả lời 'I don't have information to reply'. Đừng dừng lại: dùng câu cứu nguy rồi đưa ví dụ chung hoặc ví dụ ở công trường.",
+    "right": [
+     "It depends on the situation. Most people help if it's safe, because they don't want to get into trouble.",
+     "Off the top of my head, I can't think of a specific case, but on construction sites workers often help each other after an accident.",
+     "For example, when a worker fainted from the heat last summer, his team carried him to the shade straight away.",
+     "So I'd say Vietnamese people are kind, but they need to feel safe first."
+    ],
+    "wrong": [
+     "I think up to situation.",
+     "I don't have information to reply."
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "id": "s1",
+    "title": "Bài 1 · Đừng bỏ động từ",
+    "items": [
+     {
+      "type": "choice",
+      "q": "The boy ___ only 12, but he stayed calm.",
+      "options": [
+       "—",
+       "was",
+       "is"
+      ],
+      "answer": [
+       "was"
+      ],
+      "explain": "Thiếu to be: He was only 12."
+     },
+     {
+      "type": "choice",
+      "q": "Some vehicles ___ follow the warning lights.",
+      "options": [
+       "not",
+       "don't",
+       "doesn't"
+      ],
+      "answer": [
+       "don't"
+      ],
+      "explain": "Phủ định động từ thường: don't + V."
+     },
+     {
+      "type": "choice",
+      "q": "Some drivers ___ comply with the signals.",
+      "options": [
+       "not",
+       "aren't",
+       "don't"
+      ],
+      "answer": [
+       "don't"
+      ],
+      "explain": "comply là động từ: don't comply."
+     },
+     {
+      "type": "choice",
+      "q": "___ easy to follow the crowd.",
+      "options": [
+       "You",
+       "It's",
+       "Is"
+      ],
+      "answer": [
+       "It's"
+      ],
+      "explain": "It's + adj + to + V."
+     },
+     {
+      "type": "choice",
+      "q": "I ___ think of an example right now.",
+      "options": [
+       "not",
+       "can't",
+       "don't can"
+      ],
+      "answer": [
+       "can't"
+      ],
+      "explain": "can't + V."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'He only 12 but he stayed calm.'",
+      "answer": [
+       "he was only 12, but he stayed calm.",
+       "he was only 12 but he stayed calm."
+      ],
+      "explain": "Thêm was."
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Bài 2 · Hoà hợp chủ ngữ – động từ",
+    "items": [
+     {
+      "type": "choice",
+      "q": "Many people ___ calling the family to offer money.",
+      "options": [
+       "was",
+       "were"
+      ],
+      "answer": [
+       "were"
+      ],
+      "explain": "Preply: many people + were."
+     },
+     {
+      "type": "choice",
+      "q": "I think he ___ his actions are normal.",
+      "options": [
+       "think",
+       "thinks"
+      ],
+      "answer": [
+       "thinks"
+      ],
+      "explain": "Preply: he + thinks."
+     },
+     {
+      "type": "choice",
+      "q": "It ___ on the situation.",
+      "options": [
+       "depend",
+       "depends",
+       "is depend"
+      ],
+      "answer": [
+       "depends"
+      ],
+      "explain": "Lorraine: it depends on (luôn có -s)."
+     },
+     {
+      "type": "choice",
+      "q": "This article ___ a video in it.",
+      "options": [
+       "have",
+       "has"
+      ],
+      "answer": [
+       "has"
+      ],
+      "explain": "this + has."
+     },
+     {
+      "type": "choice",
+      "q": "The four types of food ___ edible food, sense impressions, volition and consciousness.",
+      "options": [
+       "is",
+       "are"
+      ],
+      "answer": [
+       "are"
+      ],
+      "explain": "Chủ ngữ số nhiều → are."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'Many people was calling the family to offer the money, but he refill it.'",
+      "answer": [
+       "many people were calling the family to offer money, but he refused it.",
+       "many people were calling the family to offer the money, but he refused it."
+      ],
+      "explain": "were + refused (Preply)."
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Bài 3 · Tính từ hay trạng từ? brave hay bravery?",
+    "items": [
+     {
+      "type": "choice",
+      "q": "Nowadays that kind of action is very ___.",
+      "options": [
+       "rarely",
+       "rare"
+      ],
+      "answer": [
+       "rare"
+      ],
+      "explain": "Sau is → tính từ rare."
+     },
+     {
+      "type": "choice",
+      "q": "He thinks his actions are ___.",
+      "options": [
+       "normally",
+       "normal"
+      ],
+      "answer": [
+       "normal"
+      ],
+      "explain": "Sau are → tính từ normal (Preply)."
+     },
+     {
+      "type": "choice",
+      "q": "___, I just come home after work and relax.",
+      "options": [
+       "Normal",
+       "Normally"
+      ],
+      "answer": [
+       "Normally"
+      ],
+      "explain": "Đầu câu, bổ nghĩa cả câu → trạng từ."
+     },
+     {
+      "type": "choice",
+      "q": "He was recognised for his ___.",
+      "options": [
+       "brave",
+       "bravery"
+      ],
+      "answer": [
+       "bravery"
+      ],
+      "explain": "Sau his → danh từ bravery (Lorraine)."
+     },
+     {
+      "type": "choice",
+      "q": "That was very ___ of him.",
+      "options": [
+       "brave",
+       "bravery"
+      ],
+      "answer": [
+       "brave"
+      ],
+      "explain": "It was + adj + of sb."
+     },
+     {
+      "type": "choice",
+      "q": "He made a split-second decision. It was exactly ___.",
+      "options": [
+       "right",
+       "rightly"
+      ],
+      "answer": [
+       "right"
+      ],
+      "explain": "be + adj; 'very right' → 'exactly right'."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Bài 4 · Câu hỏi đúng cấu trúc",
+    "items": [
+     {
+      "type": "choice",
+      "q": "___ you seen the whole video?",
+      "options": [
+       "Have",
+       "Did",
+       "Are"
+      ],
+      "answer": [
+       "Have"
+      ],
+      "explain": "Present perfect: Have you + V3?"
+     },
+     {
+      "type": "choice",
+      "q": "___ you read about it on Friday?",
+      "options": [
+       "Have",
+       "Did"
+      ],
+      "answer": [
+       "Did"
+      ],
+      "explain": "Mốc quá khứ (on Friday) → Did."
+     },
+     {
+      "type": "choice",
+      "q": "___ do you think about that?",
+      "options": [
+       "How",
+       "What"
+      ],
+      "answer": [
+       "What"
+      ],
+      "explain": "Hỏi ý kiến: What do you think…?"
+     },
+     {
+      "type": "choice",
+      "q": "Did you go anywhere for ___ weekend?",
+      "options": [
+       "a",
+       "the"
+      ],
+      "answer": [
+       "the"
+      ],
+      "explain": "Preply: for the weekend."
+     },
+     {
+      "type": "choice",
+      "q": "___ anyone in the Philippines become famous overnight after saving someone?",
+      "options": [
+       "Has",
+       "Have",
+       "Did"
+      ],
+      "answer": [
+       "Has"
+      ],
+      "explain": "anyone + has (câu anh nói đúng)."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'And you have seen the whole video?'",
+      "answer": [
+       "have you seen the whole video?"
+      ],
+      "explain": "Đảo Have lên đầu."
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "title": "Bài 5 · Quá khứ, số nhiều, mạo từ",
+    "items": [
+     {
+      "type": "choice",
+      "q": "Yesterday we ___ to take my son to the zoo.",
+      "options": [
+       "want",
+       "wanted"
+      ],
+      "answer": [
+       "wanted"
+      ],
+      "explain": "Yesterday → quá khứ."
+     },
+     {
+      "type": "choice",
+      "q": "The sun ___ him dizzy and he crashed into the barrier.",
+      "options": [
+       "makes",
+       "made"
+      ],
+      "answer": [
+       "made"
+      ],
+      "explain": "Kể chuyện → made."
+     },
+     {
+      "type": "choice",
+      "q": "We bought some English ___ for him.",
+      "options": [
+       "book",
+       "books"
+      ],
+      "answer": [
+       "books"
+      ],
+      "explain": "Preply: lỗi lặp lại, some + books."
+     },
+     {
+      "type": "choice",
+      "q": "He wants to buy rice for poor ___ in his village.",
+      "options": [
+       "family",
+       "families"
+      ],
+      "answer": [
+       "families"
+      ],
+      "explain": "Nhiều gia đình → families."
+     },
+     {
+      "type": "choice",
+      "q": "There's ___ limit to the information available on TV.",
+      "options": [
+       "—",
+       "a"
+      ],
+      "answer": [
+       "a"
+      ],
+      "explain": "Preply: a limit to."
+     },
+     {
+      "type": "choice",
+      "q": "He hit the ___ barrier.",
+      "options": [
+       "level of crossing",
+       "level crossing"
+      ],
+      "answer": [
+       "level crossing"
+      ],
+      "explain": "Danh từ ghép level crossing (BrE)."
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "title": "Bài 6 · Từ nhận xét Preply và từ mới buổi học",
+    "items": [
+     {
+      "type": "choice",
+      "q": "He's a very special ___.",
+      "options": [
+       "guys",
+       "guy"
+      ],
+      "answer": [
+       "guy"
+      ],
+      "explain": "Preply: a very special guy (số ít)."
+     },
+     {
+      "type": "choice",
+      "q": "I think it ___ on the situation.",
+      "options": [
+       "up to",
+       "depends"
+      ],
+      "answer": [
+       "depends"
+      ],
+      "explain": "Preply: bỏ 'up to situation'."
+     },
+     {
+      "type": "choice",
+      "q": "He ___ the financial offer and went back to his normal life.",
+      "options": [
+       "declined",
+       "refilled"
+      ],
+      "answer": [
+       "declined"
+      ],
+      "explain": "decline/turn down/refuse an offer."
+     },
+     {
+      "type": "choice",
+      "q": "He plans to use most of the ___ money to buy rice.",
+      "options": [
+       "war",
+       "reward"
+      ],
+      "answer": [
+       "reward"
+      ],
+      "explain": "reward money = tiền thưởng (AI nghe nhầm war)."
+     },
+     {
+      "type": "choice",
+      "q": "He hits the level crossing barrier. → He ___ the level crossing barrier.",
+      "options": [
+       "strikes",
+       "strokes"
+      ],
+      "answer": [
+       "strikes"
+      ],
+      "explain": "Preply gợi ý từ đồng nghĩa: strike."
+     },
+     {
+      "type": "choice",
+      "q": "Stories like this are not often featured in the ___.",
+      "options": [
+       "limelight",
+       "headlight"
+      ],
+      "answer": [
+       "limelight"
+      ],
+      "explain": "in the limelight = được công chúng chú ý."
+     }
+    ]
+   }
+  ],
+  "rewrites": [
+   {
+    "orig": "Yeah, I think up to situation, it depends on the situation.",
+    "err": "'up to situation' thừa; câu trả lời quá ngắn",
+    "b2": "It depends on the situation. Most people help if they feel safe, but in a crowd many people just watch and wait.",
+    "c1": "It really depends. People are generally willing to help, but in a crowd they tend to assume someone else will step in.",
+    "work": "Whether we can accept the shorter programme depends on the site conditions, so let me explain the two main risks."
+   },
+   {
+    "orig": "I don't have information to reply.",
+    "err": "Dừng câu trả lời; cần câu cứu nguy",
+    "b2": "I can't think of a specific example right now, but I often see workers on site helping each other.",
+    "c1": "Off the top of my head, I can't think of one, but on our sites it's common for workers to look out for each other.",
+    "work": "I don't have the exact figure with me, but I'll confirm it in writing by Friday."
+   },
+   {
+    "orig": "I think when he said to the newspaper, he said, if someone gets the situation like that, everyone on action like him.",
+    "err": "Câu dài, thiếu động từ; Lorraine sửa 'would do the same'",
+    "b2": "He told the newspaper that anyone in that situation would do the same.",
+    "c1": "He told reporters that anyone in his shoes would have done the same.",
+    "work": "Any contractor in our position would have raised the same clarification."
+   },
+   {
+    "orig": "I don't know. I don't think I will happen at that time because it's very short time.",
+    "err": "Câu giả định cần would; it happens so fast",
+    "b2": "Honestly, I'm not sure what I would do, because everything happens so fast.",
+    "c1": "Honestly, I can't say how I'd react. It all happens in a split second.",
+    "work": "If the client changed the scope at that stage, we would need at least two extra weeks."
+   },
+   {
+    "orig": "Because you easy to follow the crowd and you include social society, character…",
+    "err": "Thiếu It's; ý chưa rõ",
+    "b2": "Because it's easy to follow the crowd. When nobody else moves, we wait too.",
+    "c1": "People tend to follow the crowd: when no one else steps in, we assume it isn't our job.",
+    "work": "On site, if no one reports a hazard, everyone assumes someone else will, so we make reporting everyone's job."
+   },
+   {
+    "orig": "So when you read the news on the social media, if the news relate to violence… sometimes you easy to take the action follow the instinct.",
+    "err": "relates to; it's easy to; câu chưa trọn",
+    "b2": "If we read violent news on social media every day, it affects our mind, and we may act on instinct in the wrong way.",
+    "c1": "A constant diet of violent news shapes our minds, so our instincts start to reflect what we consume.",
+    "work": "What the team sees every day becomes their standard, so we put good examples on the site noticeboard."
+   }
+  ],
+  "pron": [
+   {
+    "word": "consciousness",
+    "ipa": "/ˈkɒn.ʃəs.nəs/",
+    "tip": "Preply đánh dấu, Lorraine cho đọc lại nhiều lần: 3 âm tiết CON-scious-ness, nhấn âm đầu, 'sc' đọc /ʃ/.",
+    "example": "Consciousness is one of the four kinds of food."
+   },
+   {
+    "word": "bravery",
+    "ipa": "/ˈbreɪ.vər.i/",
+    "tip": "Lorraine luyện: gốc brave /breɪv/ (tính từ) + -ry → danh từ; nhấn BRA.",
+    "example": "He was recognised for his bravery."
+   },
+   {
+    "word": "think",
+    "ipa": "/θɪŋk/",
+    "tip": "Preply đánh dấu lần thứ 3 liên tiếp: /θ/ đặt lưỡi giữa hai răng, thổi hơi; không đọc /t/ hay /s/.",
+    "example": "I think because he was a soldier, he wasn't scared."
+   },
+   {
+    "word": "newspaper",
+    "ipa": "/ˈnjuːzˌpeɪ.pər/",
+    "tip": "Preply đánh dấu: news đọc /njuːz/ (có /z/), nhấn âm đầu.",
+    "example": "He told the newspaper that he refused the money."
+   },
+   {
+    "word": "veteran",
+    "ipa": "/ˈvet.ər.ən/",
+    "tip": "Nhấn âm đầu VET; không đọc ve-TE-ran.",
+    "example": "He is a veteran who fought in Cambodia."
+   }
+  ],
+  "prep": {
+   "upgrades": [
+    {
+     "b1": "Nowadays that action is very rarely.",
+     "c1": "Acts like that have become increasingly rare."
+    },
+    {
+     "b1": "I think up to situation.",
+     "c1": "It really depends on the situation."
+    },
+    {
+     "b1": "I don't have information to reply.",
+     "c1": "Off the top of my head, I can't think of one, but…"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "it depends on the situation",
+     "ipa": "/ɪt dɪˈpendz ɒn ðə ˌsɪtʃ.uˈeɪ.ʃən/",
+     "vi": "tuỳ tình huống",
+     "example": "Do people help strangers? It depends on the situation."
+    },
+    {
+     "term": "be recognised for",
+     "ipa": "/biː ˈrek.əɡ.naɪzd fɔː/",
+     "vi": "được ghi nhận vì",
+     "example": "He was recognised for his bravery."
+    },
+    {
+     "term": "decline an offer",
+     "ipa": "/dɪˈklaɪn ən ˈɒf.ər/",
+     "vi": "từ chối lời đề nghị",
+     "example": "He declined the financial offer."
+    },
+    {
+     "term": "reward money",
+     "ipa": "/rɪˈwɔːd ˈmʌn.i/",
+     "vi": "tiền thưởng",
+     "example": "He'll use the reward money to buy rice for poor families."
+    },
+    {
+     "term": "innate character",
+     "ipa": "/ɪˈneɪt ˈkær.ək.tər/",
+     "vi": "tính cách bẩm sinh",
+     "example": "Helping others is part of his innate character."
+    },
+    {
+     "term": "in the limelight",
+     "ipa": "/ɪn ðə ˈlaɪm.laɪt/",
+     "vi": "được công chúng chú ý",
+     "example": "Stories like this are rarely in the limelight."
+    },
+    {
+     "term": "a simple gesture of kindness",
+     "ipa": "/ə ˈsɪm.pəl ˈdʒes.tʃər əv ˈkaɪnd.nəs/",
+     "vi": "một cử chỉ tử tế nhỏ",
+     "example": "Buying a meal for a stranger is a simple gesture of kindness."
+    },
+    {
+     "term": "be a role model",
+     "ipa": "/biː ə rəʊl ˈmɒd.əl/",
+     "vi": "làm gương",
+     "example": "Parents have to be role models for their children."
+    }
+   ],
+   "compareTitle": "Giáo án Buổi 33 và thực tế",
+   "compareHead": [
+    "Phần",
+    "Giáo án (70')",
+    "Thực tế (53')"
+   ],
+   "compare": [
+    [
+     "Phần 1 · Chào hỏi, cuối tuần",
+     "6'",
+     "≈ 3': sở thú hoãn vì nóng, bụi → nhà sách, sách song ngữ (không nhắc đá banh)"
+    ],
+    [
+     "Phần 2 · El Niño",
+     "9'",
+     "Không nói"
+    ],
+    [
+     "Phần 3 · Bước 1–4: mở chủ đề, gửi link, kể lại",
+     "9'",
+     "≈ 8': hỏi mở đúng kịch bản, gửi link, kể barie, bất tỉnh, tàu 12 toa, 1 giây, bạn cũ, cháu 12 tuổi, từ chối tiền"
+    ],
+    [
+     "Phần 3 · Bước 5: Hỏi đáp Phần 3 (A.R.E.A)",
+     "20'",
+     "≈ 20': Lorraine tự hỏi 7 câu (phổ biến không, vì sao từ chối, anh có làm vậy không, bài học, nói gì với ông, vì sao hiếm, có hay giúp người lạ không); câu trả lời ngắn, chưa theo A.R.E.A"
+    ],
+    [
+     "Phần 3 · Bước 6: hỏi về Philippines",
+     "6'",
+     "≈ 2': 1 câu (người nổi tiếng sau khi cứu người); Lorraine: ít được chú ý, nhiều người sẽ nhận tiền"
+    ],
+    [
+     "Ngoài giáo án: mạng xã hội, 'You are what you eat', Phật giáo, Amish",
+     "—",
+     "≈ 8': anh tự dẫn dắt"
+    ],
+    [
+     "Phần 4 · Cách học mới + vòng câu hỏi ngẫu nhiên",
+     "12'",
+     "Không làm (chỉ còn 10 phút), dời sang Buổi 34"
+    ],
+    [
+     "Phần 4 · Phát âm + nhận xét",
+     "8'",
+     "≈ 7': lỗi Preply, bravery, consciousness (think/weather/right chưa luyện)"
+    ],
+    [
+     "Anh nói",
+     "≥ 70%",
+     "48% (22/46 phút theo Preply)"
+    ]
+   ]
+  },
+  "speaking": {
+   "task": "Nói 2 phút theo A.R.E.A: 'Do people in your country often help strangers?' Phải có 1 ví dụ (công trường, đường phố hoặc tin tức) và câu cứu nguy nếu chưa nghĩ ra. Ghi âm, đếm số lần thiếu động từ.",
+   "starter": "It depends on the situation, but in general I'd say yes, for two reasons."
+  },
+  "transcriptTab": "06_Lesson_Library",
+  "preplyLogId": "PLB33X2026127",
+  "newWords": [
+   {
+    "term": "unconscious",
+    "vi": "bất tỉnh",
+    "ipa": "/ʌnˈkɒn.ʃəs/"
+   },
+   {
+    "term": "consciousness",
+    "vi": "ý thức, tâm thức",
+    "ipa": "/ˈkɒn.ʃəs.nəs/"
+   },
+   {
+    "term": "bravery",
+    "vi": "lòng dũng cảm",
+    "ipa": "/ˈbreɪ.vər.i/"
+   },
+   {
+    "term": "veteran",
+    "vi": "cựu chiến binh",
+    "ipa": "/ˈvet.ər.ən/"
+   },
+   {
+    "term": "level crossing",
+    "vi": "đường ngang đường sắt",
+    "ipa": "/ˈlev.əl ˈkrɒs.ɪŋ/"
+   },
+   {
+    "term": "split second",
+    "vi": "tích tắc",
+    "ipa": "/ˌsplɪt ˈsek.ənd/"
+   },
+   {
+    "term": "viral sensation",
+    "vi": "hiện tượng lan truyền",
+    "ipa": "/ˈvaɪə.rəl senˈseɪ.ʃən/"
+   },
+   {
+    "term": "glimpse",
+    "vi": "cái nhìn thoáng qua",
+    "ipa": "/ɡlɪmps/"
+   },
+   {
+    "term": "reward money",
+    "vi": "tiền thưởng",
+    "ipa": "/rɪˈwɔːd ˈmʌn.i/"
+   },
+   {
+    "term": "declined",
+    "vi": "từ chối",
+    "ipa": "/dɪˈklaɪnd/"
+   },
+   {
+    "term": "limelight",
+    "vi": "sự chú ý của công chúng",
+    "ipa": "/ˈlaɪm.laɪt/"
+   },
+   {
+    "term": "innate",
+    "vi": "bẩm sinh",
+    "ipa": "/ɪˈneɪt/"
+   },
+   {
+    "term": "instinct",
+    "vi": "bản năng",
+    "ipa": "/ˈɪn.stɪŋkt/"
+   },
+   {
+    "term": "rekindled",
+    "vi": "hâm nóng lại",
+    "ipa": "/ˌriːˈkɪn.dəld/"
+   },
+   {
+    "term": "humanity",
+    "vi": "lòng nhân ái, nhân loại",
+    "ipa": "/hjuːˈmæn.ə.ti/"
+   },
+   {
+    "term": "role model",
+    "vi": "tấm gương",
+    "ipa": "/ˈrəʊl ˌmɒd.əl/"
+   },
+   {
+    "term": "edible",
+    "vi": "ăn được",
+    "ipa": "/ˈed.ə.bəl/"
+   },
+   {
+    "term": "volition",
+    "vi": "ý chí, ý muốn",
+    "ipa": "/vəˈlɪʃ.ən/"
+   },
+   {
+    "term": "pediatrician",
+    "vi": "bác sĩ nhi",
+    "ipa": "/ˌpiː.di.əˈtrɪʃ.ən/"
+   }
+  ],
+  "audio": {
+   "name": "HeroHub_L33.m4a",
+   "duration": 3182.6,
+   "mb": 20,
+   "start": 0
+  },
+  "insights": {
+   "source": "Preply Lesson Insights (AI tự tạo, có thể sai)",
+   "scores": [
+    [
+     "Ngữ pháp",
+     22,
+     "Ổn định"
+    ],
+    [
+     "Từ vựng",
+     39,
+     "Ổn định"
+    ],
+    [
+     "Nói",
+     37,
+     "-2 điểm"
+    ]
+   ],
+   "talk": {
+    "you": 22,
+    "teacher": 24,
+    "youPct": 48,
+    "target": 70
+   },
+   "topics": [
+    {
+     "t": "Cuối tuần và vụ cứu người lan truyền",
+     "b": [
+      "Kể cuối tuần, hoạt động gia đình, mua sách tiếng Anh cho con",
+      "Kể lại vụ một người Việt cứu người trên đường ray",
+      "Từ vựng: unconscious, bravery, veteran, refused, recognized"
+     ]
+    },
+    {
+     "t": "Lòng dũng cảm và giúp người",
+     "b": [
+      "Vì sao ông từ chối tiền và muốn sống bình thường",
+      "Anh có giúp người trong tình huống nguy hiểm không",
+      "Bài học về lòng tốt, bản năng, giúp người lạ"
+     ]
+    },
+    {
+     "t": "Mạng xã hội, ảnh hưởng và Phật giáo",
+     "b": [
+      "Mạng xã hội ảnh hưởng suy nghĩ, cảm xúc, hành động",
+      "Giải thích 'You are what you eat' qua bốn loại thức ăn trong Phật giáo",
+      "Giáo dục con bằng ảnh hưởng tích cực, sự rộng lượng, thói quen tốt"
+     ]
+    }
+   ],
+   "keyLearning": "Preply ghi nhận anh dùng đúng từ nhấn mạnh (very) và mệnh đề xác định (You are what you eat). Cần sửa: hoà hợp chủ ngữ – động từ (he thinks, many people were, it depends), mạo từ (the weekend) và số nhiều (some English books, lỗi lặp lại).",
+   "well": [
+    {
+     "said": "He's very special, guys.",
+     "type": "Nhấn mạnh",
+     "vi": "Preply khen 'very' nhấn mạnh tính từ; Lorraine sửa thêm: He's a very special guy (số ít)."
+    },
+    {
+     "said": "You are what you eat.",
+     "type": "Mệnh đề với what",
+     "vi": "Dùng 'what' tự nhiên để mở mệnh đề."
+    }
+   ],
+   "fixes": [
+    {
+     "said": "Did you go somewhere for a weekend?",
+     "fix": "Did you go somewhere for the weekend?",
+     "type": "Mạo từ",
+     "recurring": false,
+     "vi": "for the weekend (cuối tuần vừa rồi).",
+     "c1": "Did you get up to anything at the weekend?"
+    },
+    {
+     "said": "I think, he think, his action is normally.",
+     "fix": "I think he thinks his actions are normal.",
+     "type": "Hiện tại đơn",
+     "recurring": false,
+     "vi": "he thinks; actions are; normal là tính từ.",
+     "c1": "He sees what he did as nothing out of the ordinary."
+    },
+    {
+     "said": "Many people after that, many people was calling the family to offer the money, but he refill it.",
+     "fix": "Many people after that were calling the family to offer the money, but he refused it.",
+     "type": "Quá khứ tiếp diễn",
+     "recurring": false,
+     "vi": "many people + were; refused (quá khứ).",
+     "c1": "Offers of money poured in, but he turned them all down."
+    },
+    {
+     "said": "I think up to situation.",
+     "fix": "I think it depends on the situation.",
+     "type": "Giới từ",
+     "recurring": false,
+     "vi": "Dùng it depends on the situation.",
+     "c1": "It really depends on the circumstances."
+    },
+    {
+     "said": "So we just took him to the bookstore and bought some English book for him.",
+     "fix": "So we just took him to the bookstore and bought some English books for him.",
+     "type": "Lượng từ",
+     "recurring": true,
+     "vi": "Lỗi lặp lại: some + danh từ số nhiều.",
+     "c1": "So we took him to a bookshop instead and picked up some English books."
+    }
+   ],
+   "vocab": [
+    [
+     "unconscious",
+     "B1",
+     "tính từ",
+     "bất tỉnh"
+    ],
+    [
+     "bravery",
+     "B1",
+     "danh từ",
+     "lòng dũng cảm"
+    ],
+    [
+     "save",
+     "A2",
+     "động từ",
+     "cứu"
+    ],
+    [
+     "refuse",
+     "B1",
+     "động từ",
+     "từ chối"
+    ],
+    [
+     "it depends",
+     "A2",
+     "cụm",
+     "tuỳ"
+    ],
+    [
+     "take one's younger child out",
+     "A2",
+     "cụm",
+     "đưa con nhỏ đi chơi"
+    ],
+    [
+     "observe",
+     "B1",
+     "động từ",
+     "quan sát"
+    ],
+    [
+     "consciousness",
+     "C2",
+     "danh từ",
+     "ý thức, tâm thức"
+    ],
+    [
+     "instinct",
+     "B2",
+     "danh từ",
+     "bản năng"
+    ],
+    [
+     "pediatrician",
+     "B2",
+     "danh từ",
+     "bác sĩ nhi"
+    ],
+    [
+     "glimpse",
+     "B1",
+     "danh từ",
+     "cái nhìn thoáng qua"
+    ],
+    [
+     "comply",
+     "B2",
+     "động từ",
+     "tuân thủ"
+    ],
+    [
+     "veteran",
+     "B1",
+     "danh từ",
+     "cựu chiến binh"
+    ],
+    [
+     "volition",
+     "C1",
+     "danh từ",
+     "ý chí"
+    ],
+    [
+     "edible",
+     "B1",
+     "tính từ",
+     "ăn được"
+    ]
+   ],
+   "synonyms": [
+    [
+     "He hits the level crossing barrier.",
+     "He strikes the level crossing barrier."
+    ]
+   ],
+   "pron": [
+    {
+     "word": "consciousness",
+     "ctx": "... become consciousness.",
+     "ipa": "/ˈkɒn.ʃəs.nəs/",
+     "tip": "3 âm tiết, nhấn CON; Lorraine đã luyện trong buổi."
+    },
+    {
+     "word": "think",
+     "ctx": "I think because ...",
+     "ipa": "/θɪŋk/",
+     "tip": "Lần thứ 3 liên tiếp: /θ/ thổi hơi."
+    },
+    {
+     "word": "newspaper",
+     "ctx": "... the newspaper, his ...",
+     "ipa": "/ˈnjuːzˌpeɪ.pər/",
+     "tip": "news /njuːz/ có /z/."
+    }
+   ],
+   "pronNote": "Lorraine sửa thêm bravery (danh từ, gốc brave) và consciousness. think, weather, right vẫn chưa được luyện riêng: nhắc cô ở Buổi 34.",
+   "homework": [
+    "Present simple for facts and general truths (ngữ pháp, 3 phút)"
+   ],
+   "plan": [
+    {
+     "when": "Trước Buổi 34 (thứ Sáu 11/12, 22:00)",
+     "what": "Làm Bài 1, 2, 3. Luyện 3 câu hỏi Phần 3 trong giáo án Buổi 34 theo A.R.E.A, mỗi câu 1 phút, ghi âm."
+    },
+    {
+     "when": "Mỗi ngày",
+     "what": "Đọc to 10 phút; đọc 5 lần: consciousness, bravery, think, newspaper, veteran."
+    },
+    {
+     "when": "Trong buổi học",
+     "what": "Nhắc Lorraine bắt đầu cách học mới ngay từ đầu buổi: câu hỏi ngẫu nhiên, sửa ngay, nói lại."
+    },
+    {
+     "when": "Sau 1 tuần",
+     "what": "Làm lại toàn bộ. Đúng ≥ 85% thì chuyển M58–M67 sang Mastered."
+    }
+   ]
+  }
+ },
+ {
   "id": "L32",
   "no": 32,
   "date": "2026-12-04",

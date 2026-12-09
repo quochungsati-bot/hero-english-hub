@@ -1327,7 +1327,7 @@ function trView(l){const ps=libParts(l.id),q=LIBQ.trim().toLowerCase(),tab=esc(l
  const f=view.filter(v=>(!TRF||v.errs)&&(!q||[v.p.topic,v.p.transcript].join(' ').toLowerCase().includes(q)));
  TP.lines=[];let li=0;if(l.audio)setTimeout(()=>auCached(l));const aRdy=auReady(l);
  const body=f.map(v=>{const pk=v.p.id;return `<section class="tpart" id="tp-${esc(pk)}"><div class="row sp" style="margin:6px 0"><b>Part ${esc(String(v.p.part).padStart(2,'0'))} <span class="mute" style="font-weight:400">· ${esc(v.p.time)}</span></b>${v.errs?`<span class="tag new">${v.errs} câu cần sửa</span>`:''}</div><div class="mute" style="margin-bottom:6px">${esc(v.p.topic)}</div>`+
-  v.ls.map((x,j)=>{const i=li++;TP.lines.push({spk:x.spk,t:trT(v.p,j),text:x.text.replace(/\((laughs|cười)\)/gi,'').trim()});return `<div class="tl ${x.spk==='Hero'?'me':''}" data-li="${i}"><button class="spk" data-tplay="${i}" title="Nghe từ dòng này">▶ ${esc(x.spk||'…')}</button><span class="tx">${trLineHtml(x.text,x.spk,v.fx,words,esc(pk))}</span><button type="button" class="vib${TRV||TRO.has(i)?' on':''}" data-vi="${i}" title="Xem tiếng Việt" aria-label="Xem tiếng Việt">VI</button></div><div class="vil" data-vil="${i}"${TRV||TRO.has(i)?'':' hidden'}>${TRV||TRO.has(i)?vilHtml(i):''}</div><div class="fxbox" data-fxbox="${i}" hidden></div>`}).join('')+
+  v.ls.map((x,j)=>{const i=li++;TP.lines.push({spk:x.spk,t:trTimes(v.p,v.ls)[j],text:x.text.replace(/\((laughs|cười)\)/gi,'').trim()});return `<div class="tl ${x.spk==='Hero'?'me':''}" data-li="${i}"><button class="spk" data-tplay="${i}" title="Nghe từ dòng này">▶ ${esc(x.spk||'…')}</button><span class="tx">${trLineHtml(x.text,x.spk,v.fx,words,esc(pk))}</span><button type="button" class="vib${TRV||TRO.has(i)?' on':''}" data-vi="${i}" title="Xem tiếng Việt" aria-label="Xem tiếng Việt">VI</button></div><div class="vil" data-vil="${i}"${TRV||TRO.has(i)?'':' hidden'}>${TRV||TRO.has(i)?vilHtml(i):''}</div><div class="fxbox" data-fxbox="${i}" hidden></div>`}).join('')+
   `${v.p.corrections?`<details style="margin:6px 0 4px"><summary class="mute" style="cursor:pointer">Bản nâng cấp của báo cáo (C-level)</summary><div class="tr mute">${esc(v.p.corrections)}</div></details>`:''}</section>`}).join('');
  const aud=l.audio?`<div class="player au" id="aPlayer">${auBar(l)}</div>`:'';
  return (aRdy?aud:`${aud}${l.audio?`<details class="ttsalt"${TP.alt?' open':''}><summary class="mute">Hoặc nghe máy đọc tạm (giọng máy, không phải giọng thật)</summary>`:''}<div class="player${l.audio?' alt':''}" id="tPlayer"><div class="row" style="gap:8px"><button class="btn pri sm" id="tpPlay">${TP.on?'❚❚ Tạm dừng':'▶ Máy đọc cả buổi'}</button><button class="btn sm" id="tpPrev" aria-label="Dòng trước">⏮</button><button class="btn sm" id="tpNext" aria-label="Dòng sau">⏭</button>
@@ -1336,7 +1336,16 @@ function trView(l){const ps=libParts(l.id),q=LIBQ.trim().toLowerCase(),tab=esc(l
   <div class="mute" id="tpStat" style="margin-top:6px">🤖 Giọng máy đọc lại lời thoại, không phải bản ghi âm gốc. Chạm ▶ ở đầu dòng để nghe từ đó.</div></div>${l.audio?'</details>':''}`)+`
  <div class="row" style="margin:12px 0"><input id="libQ" placeholder="Tìm trong toàn văn…" value="${esc(LIBQ)}" style="max-width:280px"><button class="chip ${TRV?'on':''}" data-trv="1">${TRV?'Ẩn':'Hiện'} tiếng Việt cả buổi</button><button class="chip ${TRF?'on':''}" data-trf="1">Chỉ đoạn có câu sai (${nErr})</button>${aRdy?'<div class="mute" style="flex-basis:100%">Đang nghe audio gốc. Chạm ▶ ở đầu dòng để nghe từ câu đó. Mốc thời gian từng câu là ước lượng, có thể lệch; dùng −10s / +10s để chỉnh.</div>':''}<span class="mute"><mark class="err">câu sai</mark> chạm để xem bản sửa · <mark class="nw">từ mới</mark> chạm để xem nghĩa</span></div>
  <div class="card">${body||'<div class="empty">Không có phân đoạn khớp</div>'}</div>`}
-function trT(p,j){const v=String(p.line_times||'').split(',')[j];return v!=null&&v.trim()!==''&&isFinite(+v)?+v:null}
+function trSec(x){const m=String(x||'').trim().match(/^(\d+):(\d{2})(?::(\d{2}))?$/);if(!m)return null;return m[3]!=null?(+m[1])*3600+(+m[2])*60+(+m[3]):(+m[1])*60+(+m[2])}
+function trTimes(p,ls){if(p._tt&&p._tt.length===ls.length)return p._tt;
+ const rg=String(p.time||'').split(/[–-]/).map(trSec),a=rg[0],b=rg[1];
+ let v=String(p.line_times||'').split(',').map(x=>x.trim()===''?NaN:+x);
+ const ok=v.length>=ls.length&&v.slice(0,ls.length).every((x,i,r)=>isFinite(x)&&(!i||x>=r[i-1])&&(a==null||(x>=a-120&&(b==null||x<=b+120))));
+ if(ok)return p._tt=v.slice(0,ls.length);
+ if(a==null)return p._tt=ls.map(()=>null);
+ // Mốc thời gian hỏng hoặc thiếu: ước lượng theo độ dài từng câu trong khoảng thời gian của phần
+ const end=b!=null&&b>a?b:a+ls.length*8,tot=ls.reduce((s,x)=>s+Math.max(12,(x.text||'').length),0)||1;let acc=0;
+ return p._tt=ls.map(x=>{const t=Math.round(a+(end-a)*acc/tot);acc+=Math.max(12,(x.text||'').length);return t})}
 function auReady(l){return typeof AUD!=='undefined'&&AU.id===l.id&&!!AUD.src}
 function trVoices(){const v=(window.speechSynthesis?.getVoices?.()||[]).filter(x=>/^en/i.test(x.lang));
  const m=v.find(x=>/en-GB/i.test(x.lang)&&/Daniel|George|Ryan|Arthur|Oliver|Male|Thomas/i.test(x.name))||v.find(x=>/Daniel|George|Ryan|Male|Guy|Alex|Fred|David|Mark/i.test(x.name))||VOICE||v[0]||null;
