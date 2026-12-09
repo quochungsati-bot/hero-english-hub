@@ -1155,7 +1155,7 @@ $('#courseList').addEventListener('click',async e=>{const t=e.target.closest('[d
  if(t.dataset.cai){const out=$(`[data-caiout="${l.id}"]`);if(!C.ai)return needAI();out.innerHTML='<p class="mute">AI đang soạn…</p>';try{const o=await ai(COACH,[{role:'user',content:`Prepare me for this Preply lesson with my teacher ${C.teacher}: "${l.title}" (topic: ${l.topic}). Give: 1) a 60-second opening pitch I can say (English), 2) 8 key terms with IPA and Vietnamese meaning, 3) 2 grammar patterns with examples, 4) 5 questions the teacher-as-client may ask, with short hints, 5) one roleplay scenario. Plain text, no markdown symbols.`}],2000);out.innerHTML=`<pre>${esc(o)}</pre>`}catch(x){out.textContent=x.message}}});
 fetch('data/preply-lessons.json').then(r=>r.json()).then(j=>{COURSE=Array.isArray(j)?j:[];renderCourse();renderPreply()}).catch(()=>renderCourse());
 /* Giáo án buổi tới (data/lesson-plans.json, Claude soạn) + So sánh sau mỗi buổi (errors[].cat trong lesson-reviews.json) */
-let GA={cats:{},plans:[]},LPN=0,LP50=store.get('be_lp50',false),CMPO='';
+let GA={cats:{},plans:[],work:[]},LPN=0,LP50=store.get('be_lp50',false),CMPO='';
 const LPPART={Review:['Ôn lỗi cũ','doing'],New:['Bài mới','t'],'Wrap-up':['Tổng kết','done']};
 const lpMin=(s,m50)=>m50?(+s.min50||0):(+s.min||0);
 const mmss=m=>`${String(Math.floor(m/60)).padStart(2,'0')}:${String(m%60).padStart(2,'0')}`;
@@ -1424,7 +1424,7 @@ $('#pr-lib').addEventListener('input',e=>{if(e.target.id==='auSeek'){AUD.current
 function libAns(k,v){const l=LIB.find(x=>x.id===LIBO);if(!l)return;const [eid,i]=k.split('-');const q=l.exercises.find(x=>x.id===eid)?.items[+i];if(!q)return;
  const ok=q.answer.some(a=>normA(a)===normA(v));const r=libRev(l.id);r.a[k]={v,ok};r.last=todayISO();saveP();active();const y=window.scrollY;renderLib();window.scrollTo(0,y);renderHome()}
 fetch('data/lesson-reviews.json').then(r=>r.json()).then(j=>{LIB=Array.isArray(j)?j:[];renderLib();renderPreply();renderHome();renderLP();renderCmp()}).catch(()=>renderLib());
-fetch('data/lesson-plans.json').then(r=>r.json()).then(j=>{GA={cats:j.cats||{},plans:Array.isArray(j.plans)?j.plans:[]};renderLP();renderCmp();if(typeof IE!=='undefined')ieRender();if(LIBO&&LIBT==='cmp')renderLib()}).catch(()=>{});
+fetch('data/lesson-plans.json').then(r=>r.json()).then(j=>{GA={cats:j.cats||{},plans:Array.isArray(j.plans)?j.plans:[],work:Array.isArray(j.work)?j.work:[]};renderLP();renderCmp();if(typeof IE!=='undefined')ieRender();if(LIBO&&LIBT==='cmp')renderLib()}).catch(()=>{});
 
 function upcoming(){return [...D.wa].filter(w=>w.status!=='Done').sort((a,b)=>String(a.target_date).localeCompare(String(b.target_date)))}
 const VI_RX=/[ăâđêôơưạảãáàặẳẵắằậẩẫấầẹẻẽéèệểễếềịỉĩíìọỏõóòộổỗốồợởỡớờụủũúùựửữứừỵỷỹýỳ]/i;
@@ -1529,10 +1529,10 @@ let hiddenAt=0;document.addEventListener('visibilitychange',()=>{if(document.hid
 /* Đề IELTS đồng bộ với từng giáo án: data/lesson-plans.json → plans[].ielts (Claude soạn). Giáo án chưa có khối ielts thì tự dựng từ
    chính giáo án (từ vựng, bẫy, câu hỏi Part 3, câu mẫu) + lỗi thật của các buổi basedOn, và AI soạn thêm (lưu trên máy: be_ie_ai).
    Mức: b1 (có gợi ý) / b2 / c1. Tiến độ trên máy: be_ie {no:{sec:{s,lbl,at,c},sq:{id:1}}}. Không ghi gì mới lên Sheet ngoài 04_Knowledge_Base. */
-const IES={vocab:'Từ & cụm',gram:'Cấu trúc',listen:'Nghe',read:'Đọc',write:'Viết',speak:'Nói'},IEK=Object.keys(IES);
+const IES={vocab:'Từ & cụm',gram:'Cấu trúc',listen:'Nghe',read:'Đọc',write:'Viết',speak:'Nói'},IEK=Object.keys(IES),IEWS={read:'Đọc hiểu',vocab:'Cụm từ',speak:'Nói lại & hỏi vặn',write:'Viết email'};
 const IELV={b1:['B1+ có gợi ý','Gợi ý chữ cái đầu, khung câu A.R.E.A hiện sẵn, đọc chậm 0.8x, nghe lại thoải mái.'],b2:['B2 mục tiêu','Ít gợi ý, tốc độ 0.95x, viết đủ số từ IELTS.'],c1:['C1 thử sức','Không gợi ý, nghe 1 lần như thi thật, thêm cấu trúc C1.']};
 const IELO={b1:1,b2:2,c1:3},IERATE={b1:.8,b2:.95,c1:1.05};
-const IE={mode:store.get('be_st_mode','series'),no:0,tab:'vocab',lv:store.get('be_ie_lv',''),wk:'',sp:'p1',rd:0,lplays:0,rec:null,tm:0,quiz:null};
+const IE={mode:store.get('be_st_mode','series'),no:0,tab:'vocab',wid:'',wsub:'read',lv:store.get('be_ie_lv',''),wk:'',sp:'p1',rd:0,lplays:0,rec:null,tm:0,quiz:null};
 let IEP=store.get('be_ie',{}),IEA=store.get('be_ie_ai',{});const saveIEP=()=>store.set('be_ie',IEP);
 const ieNorm=s=>String(s??'').toLowerCase().replace(/\([^)]*\)/g,' ').replace(/[’‘]/g,"'").normalize('NFC').replace(/[^\p{L}0-9' -]/gu,' ').replace(/\s+/g,' ').trim();
 const ieBare=s=>ieNorm(s).replace(/^(a|an|the|to) /,'');
@@ -1540,7 +1540,8 @@ const ieSame=(a,b)=>{const x=ieNorm(a);return String(b).split(/\s\/\s|\|/).some(
 function ieLvDef(){const l=typeof curLevel==='function'?curLevel():null,c=String(l&&l.cefr||'B1');return /^C/.test(c)?'c1':/^B2/.test(c)?'b2':'b1'}
 const ieLv=()=>IE.lv||ieLvDef();
 function iePlan(){return GA.plans.find(x=>x.no===IE.no)||lpNext()}
-function ieMark(sec,s,lbl){const p=iePlan();if(!p)return;const o=IEP[p.no]||(IEP[p.no]={}),r=o[sec]||{};o[sec]={s:typeof s==='number'?Math.max(s,r.s??0):r.s??null,lbl:lbl||r.lbl||'',at:todayISO(),c:(r.c||0)+1};saveIEP();active();ieHead()}
+const ieKey=()=>IE.tab==='work'&&IE.wid?'w:'+IE.wid:(iePlan()||{}).no;
+function ieMark(sec,s,lbl){const p=iePlan();if(!p)return;const o=IEP[ieKey()]||(IEP[ieKey()]={}),r=o[sec]||{};o[sec]={s:typeof s==='number'?Math.max(s,r.s??0):r.s??null,lbl:lbl||r.lbl||'',at:todayISO(),c:(r.c||0)+1};saveIEP();const wc=IE.tab==='work'&&document.querySelector(`#ieBody [data-iews="${sec}"]`);if(wc&&!/^✓/.test(wc.textContent))wc.textContent='✓ '+wc.textContent;active();ieHead()}
 /* Gộp dữ liệu: khối ielts (Claude soạn hoặc AI) + toàn bộ giáo án + Kho tri thức + lỗi thật */
 function ieData(p){const x=p.ielts||IEA[p.no]||{},st=p.stages||[],kb=D.kb||[],seen=new Set(),vocab=[];
  const addV=(en,vi,ex)=>{const k=ieNorm(en);if(!k||seen.has(k))return;seen.add(k);const r=kb.find(z=>ieNorm(z.term_or_phrase)===k);vocab.push({en:String(en),vi:String(vi||(r&&r.b2_explanation)||''),ex:String(ex||(r&&r.sample_sentence)||''),kb:r||null})};
@@ -1560,7 +1561,7 @@ function ieMode(m){IE.mode=m==='ielts'?'ielts':'series';store.set('be_st_mode',I
 function ieStop(){if(IE.rec){try{IE.rec.stop()}catch(e){}IE.rec=null}clearInterval(IE.tm);IE.tm=0;IE.run=(IE.run||0)+1;window.speechSynthesis?.cancel()}
 function ieRender(){const box=$('#ieBox');if(!box||box.hidden)return;if(!GA.plans.length){box.innerHTML='<p class="mute">Đang tải giáo án…</p>';return}
  const p=iePlan();if(!p){box.innerHTML='<p class="mute">Chưa có giáo án.</p>';return}IE.no=p.no;
- box.innerHTML=`<div id="ieHead"></div><div class="tabs" id="ieTabs" style="margin-top:12px">${IEK.map(k=>`<button data-t="${k}" class="${k===IE.tab?'on':''}">${IES[k]}</button>`).join('')}</div><div id="ieBody"></div>`;
+ box.innerHTML=`<div id="ieHead"></div><div class="tabs" id="ieTabs" style="margin-top:12px">${IEK.map(k=>`<button data-t="${k}" class="${k===IE.tab?'on':''}">${IES[k]}</button>`).join('')}${GA.work.length?`<button data-t="work" class="${IE.tab==='work'?'on':''}">Việc thật · ${GA.work.length}</button>`:''}</div><div id="ieBody"></div>`;
  ieHead();ieBody();
  $('#ieTabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;ieStop();IE.tab=b.dataset.t;$$('#ieTabs button').forEach(x=>x.classList.toggle('on',x===b));ieBody()}}
 function ieHead(){const el=$('#ieHead');if(!el)return;const p=iePlan(),d=ieData(p),lv=ieLv(),pr=IEP[p.no]||{},ps=[...GA.plans].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
@@ -1574,9 +1575,9 @@ function ieHead(){const el=$('#ieHead');if(!el)return;const p=iePlan(),d=ieData(
  $$('#ieHead [data-ielv]').forEach(b=>b.onclick=()=>{IE.lv=b.dataset.ielv;store.set('be_ie_lv',IE.lv);ieStop();IE.quiz=null;ieRender()});
  $$('#ieHead [data-iego]').forEach(b=>b.onclick=()=>{const t=$(`#ieTabs button[data-t="${b.dataset.iego}"]`);if(t)t.click()});
  const g=$('#ieGen');if(g)g.onclick=()=>ieGen(p)}
-function ieBody(){const el=$('#ieBody');if(!el)return;const p=iePlan(),d=ieData(p);({vocab:ieVocab,gram:ieGram,listen:ieListen,read:ieRead,write:ieWrite,speak:ieSpeak})[IE.tab](el,d,p)}
+function ieBody(){const el=$('#ieBody');if(!el)return;const p=iePlan(),d=ieData(p);if(IE.tab==='work'&&!GA.work.length)IE.tab='vocab';({vocab:ieVocab,gram:ieGram,listen:ieListen,read:ieRead,write:ieWrite,speak:ieSpeak,work:ieWork})[IE.tab](el,d,p)}
 const ieSay=t=>`<button class="btn sm ghost" data-iesay="${esc(t)}" aria-label="Nghe">🔊</button>`;
-const ieBar=(sec,txt)=>{const r=(IEP[iePlan().no]||{})[sec];return `<div class="row sp skbar"><span class="mute">${r?`Đã luyện ${esc(fmtD(r.at))}${r.lbl?' · '+esc(r.lbl):''}${typeof r.s==='number'?' · cao nhất '+r.s+'%':''}${r.c>1?' · '+r.c+' lần':''}`:esc(txt||'Chấm xong sẽ tự đánh dấu.')}</span>${r?'':`<button class="btn sm" data-ieok="${sec}">Đánh dấu đã xong</button>`}</div>`};
+const ieBar=(sec,txt)=>{const r=(IEP[ieKey()]||{})[sec];return `<div class="row sp skbar"><span class="mute">${r?`Đã luyện ${esc(fmtD(r.at))}${r.lbl?' · '+esc(r.lbl):''}${typeof r.s==='number'?' · cao nhất '+r.s+'%':''}${r.c>1?' · '+r.c+' lần':''}`:esc(txt||'Chấm xong sẽ tự đánh dấu.')}</span>${r?'':`<button class="btn sm" data-ieok="${sec}">Đánh dấu đã xong</button>`}</div>`};
 function ieHint(en,lv){const a=ieNorm(en).split(' ');if(lv==='c1')return '';if(lv==='b2')return `${a.length} từ · bắt đầu bằng “${a[0][0]}”`;return a.map(w=>w[0]+'·'.repeat(Math.max(0,w.length-1))).join(' ')}
 /* ---- Từ & cụm ---- */
 function ieVocab(el,d){const lv=ieLv();
@@ -1696,6 +1697,27 @@ function ieSpeak(el,d,p){const lv=ieLv(),parts=[['p1','Part 1',d.p1.length],['p2
  $$('#ieBody [data-ieai]').forEach(b=>b.onclick=async()=>{if(!C.ai)return needAI();const i=+b.dataset.ieai,ta=$(`#ieBody [data-ieans="${i}"]`),q=qs[i],t=ta.value.trim(),o=$(`#ieBody [data-ieout="${i}"]`);if(words(t)<8)return toast('Trả lời (nói hoặc gõ) ít nhất 1–2 câu trước');o.innerHTML='<p class="mute">AI đang nghe lại…</p>';
   try{const r=await ai(COACH,[{role:'user',content:`IELTS Speaking ${IE.sp.toUpperCase()} practice. Question: "${q.q}". He spoke for ${ta.dataset.sec||'?'} seconds. Transcript (from speech recognition, so ignore missing punctuation and obvious recognition errors):\n"""${t}"""\nLevel: Preply CEFR ${(curLevel()||{}).cefr||'B1'}; practice level ${IELV[lv][0]}. Goal: fluent manager-level speaking, not an exam. ${IE.sp==='p3'?'He should use A.R.E.A (Answer, Reason, Example, Alternative/Result) and generalise to society.':''}\nLesson phrases: ${(q.kw&&q.kw.length?q.kw:d.vocab.map(v=>v.en)).join(', ')}.\n\nReply in Vietnamese (English examples), under 300 words:\n1) Band ước tính Fluency & Coherence, Lexical Resource, Grammar (ước lượng; phát âm không chấm được từ văn bản).\n2) Tối đa 4 lỗi: câu sai → câu đúng → lý do 1 dòng; ghi "LẶP LỖI CŨ" nếu là thiếu to be, ngôi 3, số nhiều, mạo từ, quá khứ, very + động từ.\n3) Bản B2 của chính câu trả lời (giữ ý anh, ${IE.sp==='p1'?'2–3 câu':'5–7 câu'}).\n4) 1 câu nâng C1.\n5) 2 cụm của bài anh nên chèn vào lần nói lại.`}],1400);
    o.innerHTML=`<pre style="white-space:pre-wrap">${esc(r)}</pre>`;done(i,'AI nhận xét')}catch(e){o.textContent=e.message}})}
+/* ---- Việc thật: đoạn văn thật của anh (HSMT, email, họp), đã ẩn danh, trong data/lesson-plans.json → work[] (Claude soạn).
+   Không gắn với buổi nào; tiến độ lưu theo từng đoạn (be_ie['w:<id>']). Dùng lại khung Đọc / Nói / Viết của IELTS. ---- */
+function ieWork(el){const ws=[...GA.work].sort((a,b)=>String(b.date).localeCompare(String(a.date)));const w=ws.find(x=>x.id===IE.wid)||ws[0];IE.wid=w.id;if(!IEWS[IE.wsub])IE.wsub='read';
+ const kb=D.kb||[],vocab=(w.vocab||[]).map(v=>{const r=kb.find(z=>ieNorm(z.term_or_phrase)===ieNorm(String(v[0]).split(' / ')[0]));return {en:String(v[0]),vi:String(v[1]||''),ex:String(v[2]||''),kb:r||null}});
+ const sp=w.speak||{},d={vocab,traps:(w.traps||[]).map(t=>({w:t[0],r:t[1],why:t[2]||'',src:'Việc thật'})),read:w.read||null,write:w.write||[],p1:[],p2:sp.p2||null,p3:(sp.p3||[]).map(q=>({q:q.q,kw:q.kw||[],m:q.m||'',c1:q.c1||''})),frames:w.frames||[]};
+ const pr=IEP['w:'+w.id]||{};
+ el.innerHTML=`<div class="card" style="margin-bottom:12px"><div class="row sp"><div style="flex:1 1 260px"><span class="lbl">Việc thật · ${esc(w.stage||'')} · ${esc(fmtD(w.date))} · không phụ thuộc buổi học</span><h3 class="en" style="margin:4px 0 0">${esc(w.t)}</h3><p class="mute" style="margin:4px 0 0">${esc(w.vi||'')}</p></div>
+  ${ws.length>1?`<select id="ieWsel" style="width:auto" aria-label="Chọn đoạn">${ws.map(x=>`<option value="${esc(x.id)}" ${x===w?'selected':''}>${esc(fmtD(x.date))} · ${esc(x.t)}</option>`).join('')}</select>`:''}</div>
+  ${w.better?`<details style="margin-top:8px"><summary style="cursor:pointer;font-weight:600">Bản chỉnh sửa C1 + ${(w.changes||[]).length} điểm sửa</summary><div class="ver c1" style="margin-top:6px"><p class="en" style="margin:0">${esc(w.better)}</p>${ieSay(w.better)}</div>
+   ${(w.changes||[]).map(c=>`<div style="margin-top:6px"><span class="en" style="text-decoration:line-through">${esc(c[0])}</span> → <b class="en">${esc(c[1])}</b><div class="mute">${esc(c[2]||'')}</div></div>`).join('')}</details>`:''}
+  <div class="row" style="gap:6px;margin-top:10px">${Object.entries(IEWS).map(([k,t])=>`<button class="chip ${k===IE.wsub?'on':''}" data-iews="${k}">${pr[k]?'✓ ':''}${t}</button>`).join('')}</div></div><div id="ieWb"></div>`;
+ const sel=$('#ieWsel');if(sel)sel.onchange=e=>{ieStop();IE.wid=e.target.value;IE.wk='';ieWork(el)};
+ $$('#ieBody [data-iews]').forEach(b=>b.onclick=()=>{ieStop();IE.wsub=b.dataset.iews;IE.wk='';ieWork(el)});
+ const box=$('#ieWb'),wp={no:'w:'+w.id};
+ if(IE.wsub==='read')return ieRead(box,d);if(IE.wsub==='speak')return ieSpeak(box,d,wp);if(IE.wsub==='write')return ieWrite(box,d,wp);
+ box.innerHTML=`<div class="card"><div class="row sp"><h3 style="margin:0">${vocab.length} cụm đáng học</h3><button class="btn sm ghost" id="ieWhide">Che tiếng Anh</button></div><p class="mute">Đọc to từng câu ví dụ 2 lần. Che tiếng Anh rồi tự nói lại từ nghĩa tiếng Việt.</p>
+  ${vocab.map((v,i)=>`<div class="lesson" style="align-items:flex-start"><div style="flex:1"><b class="en iewen" style="font-weight:600">${esc(v.en)}</b> ${ieSay(v.en.replace(/\([^)]*\)/g,''))}<div class="mute">${esc(v.vi)}</div>${v.ex?`<div class="en iewen" style="font-style:italic">${esc(v.ex)} ${ieSay(v.ex)}</div>`:''}</div>
+   ${v.kb?`<span class="tag">${v.kb.status==='Mastered'?'✓ Đã thuộc':'Có trong Kho'}</span>`:`<button class="btn sm ghost" data-iewadd="${i}">+ Lưu vào Kho</button>`}</div>`).join('')}
+  ${d.traps.length?`<h3 style="margin-top:14px">Lỗi cần tránh</h3>${d.traps.map(t=>`<div style="margin:6px 0"><span class="en" style="text-decoration:line-through">${esc(t.w)}</span><br><b class="en">${esc(t.r)}</b> ${ieSay(t.r)}<div class="mute">${esc(t.why)}</div></div>`).join('')}`:''}</div>${ieBar('vocab','Đọc xong danh sách thì bấm đánh dấu.')}`;
+ $('#ieWhide').onclick=e=>{const h=e.target.dataset.h!=='1';e.target.dataset.h=h?'1':'';e.target.textContent=h?'Hiện tiếng Anh':'Che tiếng Anh';$$('#ieWb .iewen').forEach(x=>x.style.filter=h?'blur(6px)':'')};
+ $$('#ieWb [data-iewadd]').forEach(b=>b.onclick=()=>{const v=vocab[+b.dataset.iewadd];addRow('kb',{id:uid('KB'),term_or_phrase:v.en.split(' / ')[0].trim(),category:'Tender',b2_explanation:v.vi,sample_sentence:v.ex||'',status:'Learning'});if(typeof renderHub==='function')renderHub();toast('Đã lưu vào 04_Knowledge_Base');ieWork(el)})}
 /* AI soạn đề IELTS cho giáo án chưa có khối ielts (lưu trên máy) */
 async function ieGen(p){if(!C.ai)return needAI();const msg=$('#ieGenMsg'),b=$('#ieGen');if(b)b.disabled=true;if(msg)msg.textContent='AI đang soạn đề… (30–90 giây)';
  const ex=(GA.plans.find(x=>x.ielts)||{}).ielts,d=ieData(p),shape=ex?JSON.stringify({topic:'',vi:'',vocab:ex.vocab.slice(0,2),grammar:ex.grammar.slice(0,1),listen:{...ex.listen,txt:'…'},read:{...ex.read,txt:'A …\n\nB …'},write:ex.write.slice(0,1),speak:{p1:ex.speak.p1.slice(0,1),p2:{...ex.speak.p2,m:'…'},p3:ex.speak.p3.slice(1,2)}}):'';
