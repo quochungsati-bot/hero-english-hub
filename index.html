@@ -175,6 +175,45 @@ mark.ph{background:var(--amberbg);background:color-mix(in srgb,var(--amber) 26%,
  #cards .face .foot{gap:6px}#cards .face .foot .btn{flex:1 1 0;min-height:34px;padding:0 6px;font-size:12px;white-space:nowrap}#cards .face .foot>.mute{display:none}
  .lesson{flex-wrap:wrap}.lesson>div[style*='text-align:right']{text-align:left!important;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}.score{grid-template-columns:repeat(2,minmax(0,1fr))}.msg{max-width:94%}
  table{font-size:14px}.stack thead{display:none}.stack .mlab{display:inline}.stack .dsk{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:3px 0;text-align:start}.stack td:empty{display:none}}
+.fj{display:grid;grid-template-columns:270px minmax(0,1fr);gap:20px;align-items:start}
+.fjside{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;scrollbar-width:thin}
+.fjch{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin:12px 0 4px}
+.fju{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:none;border:0;border-radius:8px;padding:7px 6px;font-size:14px;line-height:1.35;color:var(--ink)}
+.fju:hover{background:var(--soft)}.fju.on{background:var(--tealbg);color:var(--teal);font-weight:600}
+.fju .fjn{flex:0 0 24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;background:var(--soft);color:var(--mute)}
+.fju.dn .fjn{background:var(--teal);color:#fff}.fju .fjt small{display:block;font-size:12px;color:var(--mute);font-weight:400}
+.fjx,.fjtoc{display:none}
+.fjstrip{display:flex;gap:3px;margin:10px 0 14px}.fjstrip button{flex:1 1 0;height:10px;border:0;border-radius:3px;background:var(--soft);padding:0;min-width:0}
+.fjstrip button.pv{background:var(--amberbg)}.fjstrip button.dn{background:color-mix(in srgb,var(--teal) 55%,transparent)}.fjstrip button.on{background:var(--teal);height:14px;margin-top:-2px}
+.fjsteps{display:flex;gap:6px;overflow-x:auto;margin:0 0 12px;padding-bottom:2px;scrollbar-width:none}
+.fjsteps button{flex:0 0 auto;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);font-size:14px;font-weight:500;color:var(--mute)}
+.fjsteps button i{font-style:normal;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:700;background:var(--soft)}
+.fjsteps button.seen i{background:var(--tealbg);color:var(--teal)}.fjsteps button.on{border-color:var(--teal);background:var(--tealbg);color:var(--teal);font-weight:600}.fjsteps button.on i{background:var(--teal);color:#fff}
+.fjslide{min-height:320px}.fjnav{margin-top:14px}.fjdots{display:flex;gap:6px}.fjdots i{width:8px;height:8px;border-radius:50%;background:var(--line)}.fjdots i.on{background:var(--teal)}
+.fjsum{padding-left:20px;margin:0 0 14px}.fjsum li{margin:0 0 8px;line-height:1.55}
+.fjks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.fjk{background:var(--soft);border-radius:12px;padding:12px}.fjk b{display:block;font-size:24px;line-height:1.15;font-variant-numeric:tabular-nums;color:var(--teal)}.fjk span{font-size:13px;color:var(--mute);display:block;line-height:1.35;margin-top:2px}
+.fjwork{background:var(--amberbg);border-radius:10px;padding:10px 12px;font-size:15px}
+.fjread p,.fjsrc p{line-height:1.75;font-size:17px;margin:0 0 12px}.fjread p[data-fjp],.fjsrc p[data-fjsp]{cursor:pointer;border-radius:6px}.fjread p[data-fjp]:hover,.fjsrc p[data-fjsp]:hover{background:var(--soft)}
+.fjread mark.ph{background:var(--tealbg);color:var(--teal);font-weight:600;border-radius:3px;padding:0 2px}
+.fjvi{font-size:15px!important;color:var(--mute);border-left:3px solid var(--teal);padding:2px 0 2px 10px;margin-top:-6px!important;font-family:Inter,sans-serif}
+.fjsrc{font-family:Lora,Georgia,serif;max-height:62vh;overflow:auto;padding-right:6px;margin-top:10px}
+.fjnum{margin:0 0 10px;font-family:Inter,sans-serif}.fjnum summary{cursor:pointer;font-size:13px;color:var(--mute)}.fjnum pre{max-height:220px;font-size:12px}
+.fjpg{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}.fjpg input[type=range]{flex:1 1 180px;min-height:28px;padding:0;accent-color:var(--teal)}
+.fjvoc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}.fjw{border:1px solid var(--line);border-radius:12px;padding:12px}
+.fjchips{display:flex;gap:6px;flex-wrap:wrap}
+.fjstory{background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:4px}.fjstory p{margin:8px 0 0;line-height:1.7}
+.fjbar{display:block;position:relative;height:6px;background:var(--line);border-radius:4px;margin-top:8px}.fjbar i{position:absolute;left:0;top:0;bottom:0;background:var(--teal);border-radius:4px}.fjbar em{position:absolute;top:-3px;width:2px;height:12px;background:var(--ink)}
+.fjol{padding-left:20px;margin:0}.fjol li{margin:0 0 6px;line-height:1.4}.fjol small{display:block;color:var(--mute);font-size:12px}.fjol.sm li{font-size:14px;margin:0 0 3px}
+.fjrole{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 38px;gap:8px;align-items:center;font-size:14px;padding:4px 0;border-bottom:1px solid var(--line)}.fjrole b{text-align:right;font-variant-numeric:tabular-nums}
+.fjrb{position:relative;height:10px;background:var(--soft);border-radius:4px}.fjrb i{position:absolute;top:0;bottom:0;background:var(--teal);border-radius:3px}.fjrb i.neg{background:var(--amber)}.fjrb em{position:absolute;top:-3px;width:2px;height:16px;background:var(--ink)}
+.fjup{display:flex;height:30px;border-radius:8px;overflow:hidden;gap:2px}.fjup i{display:grid;place-items:center;font-style:normal;font-size:12px;font-weight:700;color:#fff;min-width:18px}
+.u-in{background:var(--teal)}.u-re{background:color-mix(in srgb,var(--teal) 60%,var(--amber))}.u-un{background:var(--amber)}.u-none{background:var(--mute)}
+.fjleg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--mute);margin-top:6px}.fjleg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.fjprep{padding-left:0;list-style:none;margin:0 0 10px}.fjprep li{background:var(--soft);border-radius:10px;padding:8px 12px;margin:0 0 6px;line-height:1.5}.fjprep b{color:var(--teal);margin-right:6px}
+.fjfb{white-space:pre-wrap;margin-top:12px;font-size:15px;line-height:1.6}
+@media (max-width:900px){.fj{grid-template-columns:minmax(0,1fr)}.fjside{display:none;position:fixed;inset:0 0 0 0;max-height:none;border-radius:0;z-index:45;padding:16px 16px 90px}.fj.open .fjside{display:block}.fjx,.fjtoc{display:inline-flex}
+ .fjstrip{gap:2px}.fjread p,.fjsrc p{font-size:16px}.fjrole{grid-template-columns:minmax(0,1fr) 90px 34px}.fjnav .btn{padding:0 10px;font-size:14px}.fjdots{display:none}}
 .qz{padding:12px 0;border-bottom:1px solid var(--line)}.qz:last-child{border:0}.qz .opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.qz .opt.ok{background:var(--greenbg);border-color:var(--green);color:var(--green);font-weight:600}.qz .opt.bad{background:var(--redbg);border-color:var(--red);color:var(--red)}.qz .fb{margin-top:6px;font-size:14px}.qz .fb.ok{color:var(--green)}.qz .fb.bad{color:var(--red)}.qz input.ok{border-color:var(--green)}.qz input.bad{border-color:var(--red)}
 .gf{font:600 14px/1.5 ui-monospace,Menlo,monospace;background:var(--soft);padding:6px 10px;border-radius:8px;margin:6px 0}.ok-t{color:var(--green)}.bad-t{color:var(--red);text-decoration:line-through;text-decoration-thickness:1px}
 .tr{white-space:pre-wrap;font-size:15px;line-height:1.6}.tr b{color:var(--teal)}details.part{border-bottom:1px solid var(--line);padding:10px 0}details.part>summary{cursor:pointer;font-weight:600;list-style:none}details.part>summary::-webkit-details-marker{display:none}
@@ -398,6 +437,11 @@ mark.err{background:var(--redbg);color:inherit;border-bottom:2px solid var(--red
  </div>
 </section>
 
+<!-- GIÁO TRÌNH WEF -->
+<section class="view" id="v-wef">
+ <div class="fj"><aside class="fjside" id="fjSide" aria-label="Mục lục giáo trình"></aside><div class="fjmain" id="fjMain"></div></div>
+</section>
+
 <!-- CONFIG -->
 <section class="view" id="v-config">
  <h1>Cài đặt & kết nối</h1>
@@ -615,12 +659,12 @@ function active(){const d=todayISO();if(!P.days.includes(d)){P.days.push(d);P.da
 function streak(){let n=0,d=new Date(todayISO());if(!P.days.includes(todayISO()))d.setDate(d.getDate()-1);while(P.days.includes(d.toISOString().slice(0,10))){n++;d.setDate(d.getDate()-1)}return n}
 
 /* ================= nav ================= */
-const ICON={news:'<path d="M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v10a2 2 0 0 1-2 2"/><path d="M7 9h7M7 13h7M7 17h4"/>',today:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M8 14h3v3H8z"/>',home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',roadmap:'<path d="M4 20V5l5 2 6-3 5 2v15l-5-2-6 3z"/><path d="M9 7v13M15 4v13"/>',lab:'<path d="M4 5h16v10H8l-4 4z"/>',studio:'<path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',hub:'<rect x="3" y="5" width="12" height="15" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v13"/>',preply:'<path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/>',config:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>'};
-const NAV=[['home','Trang chủ'],['news','Bản tin'],['today','Lịch học'],['roadmap','Lộ trình'],['lab','Mô phỏng'],['studio','4 Kỹ năng'],['hub','Tri thức'],['preply','Preply'],['config','Cài đặt']];
+const ICON={wef:'<path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2z"/><path d="M22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/>',news:'<path d="M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v10a2 2 0 0 1-2 2"/><path d="M7 9h7M7 13h7M7 17h4"/>',today:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M8 14h3v3H8z"/>',home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',roadmap:'<path d="M4 20V5l5 2 6-3 5 2v15l-5-2-6 3z"/><path d="M9 7v13M15 4v13"/>',lab:'<path d="M4 5h16v10H8l-4 4z"/>',studio:'<path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',hub:'<rect x="3" y="5" width="12" height="15" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v13"/>',preply:'<path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/>',config:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>'};
+const NAV=[['home','Trang chủ'],['news','Bản tin'],['today','Lịch học'],['roadmap','Lộ trình'],['wef','Giáo trình'],['lab','Mô phỏng'],['studio','4 Kỹ năng'],['hub','Tri thức'],['preply','Preply'],['config','Cài đặt']];
 const navA=([k,l])=>`<a href="#${k}" data-v="${k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg><span>${l}</span></a>`;
 $('#side').innerHTML=`<div class="brand">Hero English Hub<small id="brandSub">Executive · GC · FDI</small></div>${NAV.map(navA).join('')}<div class="sync" id="syncS"><i class="dot"></i><span>Dữ liệu trên máy</span></div>`;
 $('#bottom').innerHTML=NAV.map(navA).join('');
-function route(){const v=(location.hash||'#home').slice(1);const k=NAV.some(n=>n[0]===v)?v:'home';$$('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+k));$$('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===k));window.scrollTo(0,0);if(k==='today'&&typeof renderToday==='function'){SELD='';CALM='';renderToday()}if(k==='news'&&typeof renderNews==='function')renderNews();if('speechSynthesis' in window)speechSynthesis.cancel();if(typeof TP!=='undefined'){TP.run++;TP.on=false}if(typeof AUD!=='undefined')AUD.pause()}
+function route(){const v=(location.hash||'#home').slice(1);const k=NAV.some(n=>n[0]===v)?v:'home';$$('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+k));$$('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===k));window.scrollTo(0,0);if(k==='today'&&typeof renderToday==='function'){SELD='';CALM='';renderToday()}if(k==='news'&&typeof renderNews==='function')renderNews();if(k==='wef'&&typeof renderWef==='function')renderWef();if('speechSynthesis' in window)speechSynthesis.cancel();if(typeof TP!=='undefined'){TP.run++;TP.on=false}if(typeof AUD!=='undefined')AUD.pause()}
 window.addEventListener('hashchange',route);
 function applyTheme(){if(C.theme)document.documentElement.dataset.theme=C.theme;else delete document.documentElement.dataset.theme}
 
@@ -1931,6 +1975,195 @@ window.addEventListener('hashchange',dxHide);
 
 /* cài đặt tra từ */
 {const s=$('#cDict');if(s){s.value=dxMode();s.onchange=e=>{C.dictMode=e.target.value;saveC();dxHide();toast(e.target.value==='off'?'Đã tắt tra từ':'Đã lưu cách tra từ')}}}
+/* ================= GIÁO TRÌNH WEF · Future of Jobs Report 2027 =================
+   40 bài phủ đủ 345 trang. Nội dung bài (tóm tắt, bài đọc B2, từ vựng, câu hỏi, PREP) do Claude viết lại: data/foj27-course.json.
+   Số liệu 109 hồ sơ: data/foj27-profiles.json. Toàn văn gốc (bản quyền WEF) KHÔNG nằm trong repo công khai:
+   anh nạp file .txt một lần trên mỗi máy, app lưu trong IndexedDB (key foj27:txt) và chia đúng 345 trang. */
+var FJ={c:null,p:null,ids:{},u:'',s:0,pi:0,prof:'',pages:null,ready:null,side:false,vi:{},rec:null,mic:null};
+const FJP=store.get('be_foj',{v:{},q:{},sp:{},last:'U00',st:{}});const fjSave=()=>store.set('be_foj',FJP);
+const FJS=[['ov','Tổng quan'],['rd','Bài đọc B2'],['src','Bản gốc'],['voc','Từ vựng'],['qz','Kiểm tra'],['sp','Nói PREP']];
+const FJSP=[['ov','Tổng quan'],['pf','Hồ sơ số liệu'],['src','Bản gốc'],['voc','Từ vựng'],['qz','Kiểm tra'],['sp','Nói PREP']];
+const FJK={eco:'Nền kinh tế',reg:'Vùng',ind:'Ngành',clu:'Cụm ngành'};
+const fjSteps=u=>u&&u.prof?FJSP:FJS;
+const fjU=id=>FJ.c.units.find(u=>u.id===id);
+const fjIdx=id=>FJ.c.units.findIndex(u=>u.id===id);
+function fjLoad(){return FJ.ready||(FJ.ready=Promise.all([fetch('data/foj27-course.json').then(r=>r.json()),fetch('data/foj27-profiles.json').then(r=>r.json())]).then(([c,p])=>{FJ.c=c;FJ.p=p;p.profiles.forEach(x=>FJ.ids[x.k+':'+x.n]=x);FJ.u=FJ.u||(fjU(FJP.last)?FJP.last:'U00');FJ.s=FJP.st[FJ.u]||0;return fjText()}).catch(e=>{FJ.ready=null;throw e}))}
+async function fjText(){try{const t=await IDB.get('foj27:txt');if(typeof t==='string')FJ.pages=fjSplit(t)}catch(e){}}
+function fjSplit(t){const L=String(t).replace(/\r/g,'').split('\n'),pg=[[]];for(const l of L){if(l==='')pg.push([]);else pg[pg.length-1].push(l)}return pg}
+function fjPages(u){if(!u)return[];if(!u.prof){const a=[];for(let i=u.pg[0];i<=u.pg[1];i++)a.push(i);return a}
+ const a=[...(u.xp||[])];for(const id of u.prof){const p=FJ.ids[id];if(p)a.push(p.pg[0],p.pg[1])}return a}
+function fjVisit(u,s){const v=FJP.v[u.id]||(FJP.v[u.id]=[]);if(!v.includes(s)){v.push(s);fjSave()}}
+const fjDone=u=>(FJP.v[u.id]||[]).length>=6;
+const fjPct=()=>Math.round(FJ.c.units.filter(fjDone).length/FJ.c.units.length*100);
+
+/* ---- dàn trang bản gốc thành đoạn văn; cụm số liệu biểu đồ gom lại ---- */
+function fjParas(lines){const out=[];let cur='';const push=()=>{if(cur.trim())out.push(cur.trim());cur=''};
+ for(const l of lines){const s=l.trim();if(!s){push();continue}if(/^[–•]\s/.test(s)&&cur)push();cur=cur?cur+' '+s:s;if(!/\s$/.test(l))push()}push();
+ const res=[];let num=[];const flush=()=>{if(num.length){if(num.length<3)num.forEach(t=>res.push({t}));else res.push({num:num.slice()});num=[]}};
+ for(const t of out){const letters=(t.match(/[A-Za-zÀ-ỹ]/g)||[]).length;const noisy=t.length<40&&!/[.:]$/.test(t)||letters<t.length*.5;if(noisy)num.push(t);else{flush();res.push({t})}}flush();return res}
+
+function renderWef(){if(!FJ)return;const v=$("#v-wef");if(!v)return;if(!FJ.c){v.querySelector('#fjMain').innerHTML='<div class="card"><p class="mute">Đang tải giáo trình…</p></div>';fjLoad().then(renderWef).catch(()=>{v.querySelector('#fjMain').innerHTML='<div class="card"><p>Không tải được giáo trình. Kiểm tra mạng rồi mở lại.</p></div>'});return}
+ fjSide();fjMain()}
+function fjSide(){const el=$('#fjSide');const parts=[];let ch='';
+ for(const u of FJ.c.units){if(u.ch!==ch){ch=u.ch;parts.push(`<div class="fjch">${esc(ch)}</div>`)}
+  const n=fjIdx(u.id),on=u.id===FJ.u,d=fjDone(u),pv=(FJP.v[u.id]||[]).length;
+  parts.push(`<button class="fju${on?' on':''}${d?' dn':''}" data-fju="${esc(u.id)}"><span class="fjn">${d?'✓':n+1}</span><span class="fjt">${esc(u.vi)}<small>${u.prof?u.prof.length+' hồ sơ':'Tr. '+u.pg[0]+(u.pg[1]>u.pg[0]?'–'+u.pg[1]:'')}${pv&&!d?` · ${pv}/6`:''}</small></span></button>`)}
+ el.innerHTML=`<div class="row sp" style="margin-bottom:8px"><b>Mục lục · 40 bài</b><button class="btn ghost sm fjx" data-fjside aria-label="Đóng mục lục">✕</button></div><div class="bar" style="margin-bottom:4px"><i style="width:${fjPct()}%"></i></div><p class="mute" style="margin:0 0 8px">Hoàn thành ${FJ.c.units.filter(fjDone).length}/40 bài · ${fjPct()}%</p>${parts.join('')}`;
+ $('#v-wef .fj').classList.toggle('open',FJ.side);const on=el.querySelector('.fju.on');if(on&&(on.offsetTop<el.scrollTop||on.offsetTop>el.scrollTop+el.clientHeight-60))el.scrollTop=on.offsetTop-120}
+function fjMain(){const u=fjU(FJ.u),st=fjSteps(u),n=fjIdx(u.id),k=st[FJ.s][0];fjVisit(u,k);FJP.last=u.id;FJP.st[u.id]=FJ.s;fjSave();
+ const strip=FJ.c.units.map((x,i)=>`<button class="${x.id===u.id?'on':fjDone(x)?'dn':(FJP.v[x.id]||[]).length?'pv':''}" data-fju="${esc(x.id)}" title="Bài ${i+1}: ${esc(x.vi)}" aria-label="Bài ${i+1}"></button>`).join('');
+ const pgs=fjPages(u);
+ $('#fjMain').innerHTML=`<div class="row sp fjtop"><button class="btn sm fjtoc" data-fjside>☰ Mục lục</button><span class="mute" style="margin:0">${esc(FJ.c.title)} · ${esc(FJ.c.src)}</span></div>
+ <div class="fjstrip" role="navigation" aria-label="Thanh slide 40 bài">${strip}</div>
+ <div class="fjhead"><span class="tag t">Bài ${n+1}/40 · ${esc(u.ch)}</span> <span class="tag">${u.prof?pgs.length+' trang hồ sơ':'Trang '+u.pg[0]+(u.pg[1]>u.pg[0]?'–'+u.pg[1]:'')+' / 345'}</span>
+ <h1 style="margin:8px 0 2px">${esc(u.vi)}</h1><p class="mute" lang="en" style="margin:0 0 12px">${esc(u.t)}</p></div>
+ <div class="fjsteps" role="tablist">${st.map(([key,l],i)=>`<button role="tab" aria-selected="${i===FJ.s}" class="${i===FJ.s?'on':''}${(FJP.v[u.id]||[]).includes(key)?' seen':''}" data-fjs="${i}"><i>${i+1}</i>${esc(l)}</button>`).join('')}</div>
+ <div class="card fjslide" id="fjSlide">${fjBody(u,k)}</div>
+ <div class="row sp fjnav"><button class="btn" data-fjgo="-1" ${n===0&&FJ.s===0?'disabled':''}>← ${FJ.s>0?esc(st[FJ.s-1][1]):'Bài trước'}</button><span class="mute fjdots">${st.map((_,i)=>`<i class="${i===FJ.s?'on':''}"></i>`).join('')}</span><button class="btn pri" data-fjgo="1" ${n===FJ.c.units.length-1&&FJ.s===st.length-1?'disabled':''}>${FJ.s<st.length-1?esc(st[FJ.s+1][1]):'Bài tiếp'} →</button></div>`;
+ {const ac=$('.fjsteps .on');if(ac)ac.parentElement.scrollLeft=ac.offsetLeft-ac.parentElement.offsetLeft-24}if(k==='src'&&FJ.pages)fjSrcVi();active()}
+
+function fjBody(u,k){if(k==='ov')return fjOv(u);if(k==='rd')return fjRd(u);if(k==='pf')return fjPf(u);if(k==='src')return fjSrc(u);if(k==='voc')return fjVoc(u);if(k==='qz')return fjQz(u);return fjSp(u)}
+const fjTile=([a,b])=>`<div class="fjk"><b>${esc(a)}</b><span lang="en">${esc(b)}</span></div>`;
+function fjOv(u){const nums=u.prof?fjGroupNums(u):u.nums;
+ return `<h2>Tổng quan</h2><ul class="fjsum">${u.sum.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>${nums.length?`<div class="fjks">${nums.map(fjTile).join('')}</div>`:''}
+ ${u.work?`<div class="fjwork"><b>Dùng ngay trong việc thầu:</b> ${esc(u.work)}</div>`:''}
+ <p class="mute" style="margin-top:12px">Trình tự gợi ý (15–20 phút): đọc tóm tắt → bài đọc B2 (nghe + đọc đuổi) → bản gốc các trang ${u.prof?'hồ sơ':esc(u.pg[0]+'–'+u.pg[1])} → từ vựng → kiểm tra → nói 1 phút theo PREP.</p>`}
+function fjGroupNums(u){const ps=u.prof.map(id=>FJ.ids[id]).filter(Boolean);if(!ps.length)return[];const avg=k=>Math.round(ps.reduce((a,p)=>a+p[k][0],0)/ps.length);
+ const mx=ps.reduce((a,p)=>p.disr[0]>a.disr[0]?p:a);const mg=ps.reduce((a,p)=>p.grow[0]>a.grow[0]?p:a);
+ return [[String(ps.length),'profiles in this unit'],[avg('grow')+'%','avg. expect workforce growth (global 49%)'],[avg('disr')+'%','avg. skill disruption (global 40%)'],[mx.disr[0]+'%','highest disruption: '+mx.n],[mg.grow[0]+'%','most growth-minded: '+mg.n]]}
+function fjRd(u){const terms=u.voc.map(v=>v.t.replace(/\s*\(.*?\)\s*/g,'').split(/\s*\/\s*/)[0]);
+ return `<div class="row sp"><h2 style="margin:0">Bài đọc B2</h2><div class="row"><button class="btn sm" data-fjsay="rd">▶ Nghe cả bài</button><button class="btn sm" data-fjvi="rd">VI Dịch từng đoạn</button></div></div>
+ <p class="mute">Bài viết lại theo trình độ B2 từ nội dung các trang ${esc(u.prof?'hồ sơ':u.pg[0]+'–'+u.pg[1])}. Từ khoá được tô màu; rê chuột hoặc chạm giữ để tra từ.</p>
+ <div class="fjread" lang="en">${u.en.split('\n').map((p,i)=>`<p data-fjp="${i}">${nwHL(p,terms)}</p><p class="fjvi" data-fjv="rd${i}" hidden></p>`).join('')}</div>`}
+
+/* ---- Hồ sơ số liệu (Phần II) ---- */
+const fjCmp=(a,b,unit='%')=>{const d=a-b;return d>=10?'well above':d>=3?'above':d<=-10?'well below':d<=-3?'below':'in line with'};
+const fjCmpVi=(a,b)=>{const d=a-b;return d>=10?'cao hơn hẳn':d>=3?'cao hơn':d<=-10?'thấp hơn hẳn':d<=-3?'thấp hơn':'tương đương'};
+const fjTr=c=>FJ.p.trends[c]||[c,c];
+const fjSk=s=>FJ.p.skills[s]||'';
+const fjSg=n=>(n>0?'+':'')+n;
+const fjLc=t=>/^[A-Z][A-Z]/.test(t)?t:t.charAt(0).toLowerCase()+t.slice(1);
+const fjIn=p=>p.k==='eco'?'In '+p.n:p.k==='reg'?'Among employers headquartered in '+p.n:p.k==='ind'?'In the '+fjLc(p.n)+' industry':'In the '+fjLc(p.n)+' cluster';
+function fjStory(p){const t=p.tr.slice(0,3).map(x=>fjTr(x[0]));const r=[...p.roles].sort((a,b)=>b[1]-a[1]);const top=r[0],low=r[r.length-1];
+ const en=`${fjIn(p)}, ${p.grow[0]}% of employers expect their workforce to grow by 2032, ${fjCmp(p.grow[0],p.grow[1])} the global average of ${p.grow[1]}%. The leading trend is ${fjLc(t[0][0])}, followed by ${fjLc(t[1][0])} and ${fjLc(t[2][0])}. Employers expect ${p.churn[0]}% of roles to shift structurally (global ${p.churn[1]}%) and ${p.disr[0]}% of core skills to change (global ${p.disr[1]}%). The strongest net growth is expected for ${fjLc(top[0])} (${fjSg(top[1])}%), while ${fjLc(low[0])} ${low[1]<0?`are expected to decline (${low[1]}%)`:`grow least (${fjSg(low[1])}%)`}. ${p.core[0]} tops today's core skills, and ${fjLc(p.rise[0])} leads the skills on the rise. Out of 100 workers, ${p.up.in[0]} will be upskilled in their current role, ${p.up.re[0]} redeployed after training and ${p.up.un[0]} are unlikely to be upskilled. Finally, ${p.hc[0]}% of employers rate human-capital constraints as a high barrier (global ${p.hc[1]}%), and the top talent practice is ${fjLc(p.talent[0])}.`;
+ const vi=`Ở ${p.n}, ${p.grow[0]}% doanh nghiệp kỳ vọng lực lượng lao động tăng đến 2032, ${fjCmpVi(p.grow[0],p.grow[1])} mức toàn cầu ${p.grow[1]}%. Xu hướng dẫn đầu: ${t[0][1]}; tiếp theo là ${t[1][1]} và ${t[2][1]}. ${p.churn[0]}% vị trí sẽ chuyển dịch cơ cấu (toàn cầu ${p.churn[1]}%), ${p.disr[0]}% kỹ năng cốt lõi thay đổi (toàn cầu ${p.disr[1]}%). Tăng ròng mạnh nhất: ${top[0]} (${fjSg(top[1])}%); thấp nhất: ${low[0]} (${fjSg(low[1])}%). Kỹ năng cốt lõi số 1: ${fjSk(p.core[0])||p.core[0]}. Cứ 100 lao động: ${p.up.in[0]} nâng cấp tại chỗ, ${p.up.re[0]} đào tạo rồi điều chuyển, ${p.up.un[0]} khó được đào tạo. ${p.hc[0]}% coi hạn chế nhân lực là rào cản lớn (toàn cầu ${p.hc[1]}%).`;
+ return {en,vi}}
+const fjBar=(v,g,max=100)=>`<span class="fjbar"><i style="width:${Math.max(0,Math.min(100,v/max*100))}%"></i><em style="left:${Math.max(0,Math.min(100,g/max*100))}%" title="Toàn cầu ${g}%"></em></span>`;
+function fjPf(u){const ids=u.prof;if(!ids.includes(FJ.prof))FJ.prof=ids.find(id=>/Singapore|Engineering, construction|South-eastern Asia|Built environment|Japan/.test(id))||ids[0];
+ const p=FJ.ids[FJ.prof];if(!p)return'<p>Không có dữ liệu.</p>';const s=fjStory(p);
+ const kp=[['Kỳ vọng tăng lao động',p.grow],['Xáo trộn việc làm (churn)',p.churn],['Biến động kỹ năng',p.disr],['Hạn chế nhân lực cao',p.hc]];
+ const maxR=Math.max(40,...p.roles.map(r=>Math.abs(r[1])),...p.roles.map(r=>Math.abs(r[2])));
+ const UP=[['in','Nâng cấp tại chỗ'],['re','Đào tạo + điều chuyển'],['un','Khó được đào tạo'],['none','Không cần đào tạo']];
+ return `<div class="fjchips">${ids.map(id=>{const x=FJ.ids[id];return `<button class="chip${id===FJ.prof?' on':''}" data-fjpf="${esc(id)}">${esc(x?x.n:id)}</button>`}).join('')}</div>
+ <div class="row sp" style="margin-top:12px"><div><span class="tag">${esc(FJK[p.k])} · trang ${p.pg[0]}–${p.pg[1]}</span><h2 style="margin:6px 0 0" lang="en">${esc(p.n)}</h2></div><button class="btn sm" data-fjsrcpg="${p.pg[0]}">Xem 2 trang gốc →</button></div>
+ <div class="fjks">${kp.map(([l,[a,g]])=>`<div class="fjk"><b>${a}%</b><span>${esc(l)} · toàn cầu ${g}%</span>${fjBar(a,g)}</div>`).join('')}</div>
+ <div class="fjstory"><div class="row sp"><b>Data story (B2)</b><div class="row"><button class="btn sm" data-fjsay="pf">▶ Nghe</button><button class="btn sm" data-fjtg="pfvi">VI</button></div></div><p lang="en" id="fjStoryEn">${esc(s.en)}</p><p class="fjvi" id="pfvi" hidden>${esc(s.vi)}</p></div>
+ <div class="grid g2" style="margin-top:12px">
+ <div><h3>Xu hướng dẫn đầu</h3><ol class="fjol">${p.tr.slice(0,6).map(([c,net,glo])=>{const t=fjTr(c);return `<li><span lang="en">${esc(t[0])}</span><small>${esc(t[1])} · NET ${fjSg(net)} (GLO ${fjSg(glo)})</small></li>`}).join('')}</ol></div>
+ <div><h3>Vị trí chủ chốt (tăng ròng %)</h3>${p.roles.map(([t,net,glo])=>`<div class="fjrole"><span lang="en">${esc(t)}</span><span class="fjrb"><i class="${net<0?'neg':''}" style="width:${Math.abs(net)/maxR*50}%;${net<0?'right:50%':'left:50%'}"></i><em style="left:${50+glo/maxR*50}%" title="Toàn cầu ${glo}%"></em></span><b>${fjSg(net)}</b></div>`).join('')}<p class="mute" style="margin:4px 0 0">Vạch đứng = mức toàn cầu.</p></div>
+ <div><h3>Kỹ năng cốt lõi hôm nay</h3><ol class="fjol">${p.core.map(x=>`<li><span lang="en">${esc(x)}</span><small>${esc(fjSk(x))}</small></li>`).join('')}</ol></div>
+ <div><h3>Kỹ năng đang tăng</h3><ol class="fjol">${p.rise.map(x=>`<li><span lang="en">${esc(x)}</span><small>${esc(fjSk(x))}</small></li>`).join('')}</ol></div>
+ <div><h3>100 lao động đến 2032</h3><div class="fjup">${UP.map(([k2,l])=>`<i class="u-${k2}" style="flex:${p.up[k2][0]}" title="${esc(l)}">${p.up[k2][0]}</i>`).join('')}</div><div class="fjleg">${UP.map(([k2,l])=>`<span><i class="u-${k2}"></i>${esc(l)} ${p.up[k2][0]} (GLO ${p.up[k2][1]})</span>`).join('')}</div></div>
+ <div><h3>Ưu tiên của doanh nghiệp</h3><p class="mute" style="margin:0">Thực hành nhân tài</p><ol class="fjol sm">${p.talent.slice(0,3).map(x=>`<li lang="en">${esc(x)}</li>`).join('')}</ol><p class="mute" style="margin:6px 0 0">Chiến lược năng suất AI</p><ol class="fjol sm">${p.ais.map(x=>`<li lang="en">${esc(x)}</li>`).join('')}</ol></div></div>`}
+
+/* ---- Bản gốc ---- */
+function fjSrc(u){const pgs=fjPages(u);if(FJ.pi>=pgs.length)FJ.pi=0;
+ if(!FJ.pages)return `<h2>Bản gốc (${pgs.length} trang)</h2><p>Toàn văn báo cáo thuộc bản quyền World Economic Forum nên không đưa lên repo công khai. Anh chỉ cần <b>nạp file .txt của báo cáo một lần trên mỗi máy</b> (máy tính, điện thoại); app lưu ngay trong máy và chia đúng 345 trang để đọc song song với bài học.</p>
+ <label class="btn pri" style="width:max-content">Chọn file báo cáo (.txt)<input type="file" accept=".txt,text/plain" id="fjFile" hidden></label>
+ <p class="mute" style="margin-top:10px">Chưa có file trên máy này? Lấy bản đã gửi trong thread dự án (Library) hoặc tải PDF từ weforum.org rồi lưu dạng văn bản. Bài đọc B2, từ vựng, kiểm tra và PREP vẫn dùng được khi chưa nạp.</p>`;
+ const pno=pgs[FJ.pi],lines=FJ.pages[pno-1]||[],paras=fjParas(lines);const prof=u.prof?u.prof.map(id=>FJ.ids[id]).find(p=>p&&(pno===p.pg[0]||pno===p.pg[1])):null;
+ return `<div class="row sp"><h2 style="margin:0">Trang ${pno} <small class="mute">/ 345</small></h2><div class="row"><button class="btn sm" data-fjvi="src">VI Dịch cả trang</button><button class="btn sm" data-fjsay="src">▶ Nghe trang</button></div></div>
+ ${prof?`<p class="mute" style="margin:4px 0 0">Hồ sơ: <b>${esc(prof.n)}</b> (${esc(FJK[prof.k])})</p>`:''}
+ <div class="fjpg"><button class="btn sm" data-fjpi="-1" ${FJ.pi===0?'disabled':''} aria-label="Trang trước">‹</button><input type="range" min="0" max="${pgs.length-1}" value="${FJ.pi}" id="fjPgR" aria-label="Chọn trang trong bài"><button class="btn sm" data-fjpi="1" ${FJ.pi===pgs.length-1?'disabled':''} aria-label="Trang sau">›</button><span class="mute">${FJ.pi+1}/${pgs.length} trong bài</span>
+ <form class="row" id="fjJump" style="gap:6px;margin-left:auto"><input type="number" min="1" max="345" placeholder="Trang" style="width:90px;min-height:36px;padding:4px 8px" aria-label="Đi tới trang"><button class="btn sm">Đi</button></form></div>
+ <div class="fjsrc" lang="en">${paras.map((x,i)=>x.num?`<details class="fjnum"><summary>Số liệu biểu đồ / bảng · ${x.num.length} dòng</summary><pre class="nodx">${esc(x.num.join('\n'))}</pre></details>`:`<p data-fjsp="${i}">${esc(x.t)}</p><p class="fjvi" data-fjv="src${pno}_${i}" hidden></p>`).join('')||'<p class="mute">Trang trống.</p>'}</div>
+ <p class="mute" style="margin-top:8px">Chạm vào một đoạn để xem bản dịch tiếng Việt của đoạn đó. <button class="btn ghost sm" data-fjforget>Xoá bản gốc khỏi máy</button></p>`}
+function fjSrcVi(){const u=fjU(FJ.u),pno=fjPages(u)[FJ.pi];const m=FJ.vi['p'+pno];if(m)$$('#fjSlide [data-fjv^="src"]').forEach(el=>{const t=m[el.dataset.fjv];if(t){el.textContent=t;el.hidden=false}})}
+async function fjTranslate(scope){const u=fjU(FJ.u);let items;
+ if(scope==='rd')items=$$('#fjSlide [data-fjp]').map(p=>({el:p.nextElementSibling,t:p.textContent}));
+ else items=$$('#fjSlide [data-fjsp]').map(p=>({el:p.nextElementSibling,t:p.textContent}));
+ if(!items.length)return;const show=items.some(x=>x.el.hidden);if(!show){items.forEach(x=>x.el.hidden=true);return}
+ toast('Đang dịch…');try{await viBatch(items.map(x=>x.t));vicSave()}catch(e){}
+ let miss=0;items.forEach(x=>{const v=VIC[viKey(x.t)];if(v){x.el.textContent=v;x.el.hidden=false}else miss++});if(miss)toast('Một số đoạn chưa dịch được (mạng?)')}
+async function fjOnePara(p){const el=p.nextElementSibling;if(!el)return;if(!el.hidden){el.hidden=true;return}const t=p.textContent;if(VIC[viKey(t)]==null){el.textContent='Đang dịch…';el.hidden=false;try{await viBatch([t]);vicSave()}catch(e){}}el.textContent=VIC[viKey(t)]||'Chưa dịch được (kiểm tra mạng).';el.hidden=false}
+async function fjFile(f){if(!f)return;const t=await f.text();const pg=fjSplit(t);
+ if(!/Future of Jobs Report 2027/.test(t.slice(0,4000))||pg.length<330){toast('File không khớp bản Future of Jobs Report 2027 (.txt, 345 trang)');return}
+ try{await IDB.put('foj27:txt',t)}catch(e){toast('Không lưu được vào máy, chỉ đọc tạm trong phiên này')}FJ.pages=pg;toast(pg.length===345?'Đã nạp đủ 345 trang':'Đã nạp '+pg.length+' trang (bản khác, số trang có thể lệch)');fjMain()}
+
+/* ---- Từ vựng ---- */
+function fjVoc(u){return `<h2>Từ vựng ${u.prof?'mô tả số liệu':'trọng tâm'} (B2–C1)</h2><p class="mute">Nghe, đọc to câu mẫu gắn với việc thầu, rồi lưu vào 04_Knowledge_Base để ôn bằng flashcard.</p>
+ <div class="fjvoc">${u.voc.map((v,i)=>{const saved=typeof nwKB==='function'&&nwKB(v.t);return `<div class="fjw"><div class="row sp"><b lang="en">${esc(v.t)}</b><span class="row" style="gap:4px"><button class="btn sm" data-fjsayv="${i}" aria-label="Nghe">▶</button><button class="btn sm" data-fjkb="${i}" ${saved?'disabled':''}>${saved?'Đã lưu':'+ KB'}</button></span></div><div>${esc(v.vi)}</div><div class="mute" lang="en" style="font-size:15px;margin:4px 0 0">${esc(v.ex)}</div></div>`}).join('')}</div>`}
+
+/* ---- Kiểm tra ---- */
+function fjAutoQ(u){const ps=u.prof.map(id=>FJ.ids[id]).filter(Boolean);if(ps.length<3)return[];const rot=(i)=>ps[(i*3+fjIdx(u.id))%ps.length];const q=[];
+ const mx=ps.reduce((a,p)=>p.disr[0]>a.disr[0]?p:a),others=ps.filter(p=>p!==mx).slice(0,2);
+ q.push({q:'Which profile in this unit expects the highest skill disruption by 2032?',o:[mx,...others].map(p=>p.n),a:0,why:`${mx.n}: ${mx.disr[0]}% kỹ năng cốt lõi thay đổi (toàn cầu ${mx.disr[1]}%).`});
+ const A=rot(0),g=A.grow[0];q.push({q:`In ${A.n}, what share of employers expect their workforce to grow?`,o:[g+'%',(g+9)+'%',Math.max(1,g-8)+'%'],a:0,why:`${g}% so với toàn cầu ${A.grow[1]}%.`});
+ const B=rot(1),t0=fjTr(B.tr[0][0])[0],t1=fjTr(B.tr[6][0])[0],t2=fjTr(B.tr[12][0])[0];q.push({q:`Which trend ranks first in ${B.n}?`,o:[t0,t1,t2],a:0,why:`Xu hướng số 1: ${fjTr(B.tr[0][0])[1]}.`});
+ const C=rot(2),d=C.churn[0]-C.churn[1];q.push({q:`Is labour-market churn in ${C.n} above, in line with or below the global ${C.churn[1]}%?`,o:['Above','In line with','Below'],a:d>=2?0:d<=-2?2:1,why:`${C.churn[0]}% so với toàn cầu ${C.churn[1]}%.`});
+ const D=rot(3);const r=[...D.roles].sort((a,b)=>b[1]-a[1]);q.push({q:`Which key role in ${D.n} has the strongest net growth?`,o:[r[0][0],r[r.length-1][0],r[Math.floor(r.length/2)][0]],a:0,why:`${r[0][0]}: ${fjSg(r[0][1])}%.`});
+ return q.map((x,i)=>{const ord=[0,1,2].sort((a,b)=>((a*7+i*3+fjIdx(u.id))%5)-((b*7+i*3+fjIdx(u.id))%5));return {...x,o:ord.map(j=>x.o[j]),a:ord.indexOf(x.a)}})}
+const fjQs=u=>u.prof?fjAutoQ(u):u.q;
+function fjQz(u){const qs=fjQs(u),ans=(FJP.q[u.id]&&FJP.q[u.id].a)||{};const right=qs.filter((q,i)=>ans[i]===q.a).length,doneN=Object.keys(ans).length;
+ return `<div class="row sp"><h2 style="margin:0">Kiểm tra hiểu bài</h2><span class="tag ${doneN===qs.length?'done':''}">${right}/${qs.length} đúng</span></div>${u.prof?'<p class="mute">Câu hỏi sinh từ số liệu các hồ sơ trong bài; mở tab Hồ sơ số liệu để kiểm tra lại.</p>':''}
+ ${qs.map((q,i)=>{const c=ans[i];return `<div class="qz"><b lang="en">${i+1}. ${esc(q.q)}</b><div class="opts">${q.o.map((o,j)=>`<button class="btn sm opt${c!=null&&j===q.a?' ok':''}${c===j&&j!==q.a?' bad':''}" data-fjq="${i}:${j}" lang="en" ${c!=null?'disabled':''}>${esc(o)}</button>`).join('')}</div>${c!=null?`<p class="mute" style="margin:6px 0 0">${c===q.a?'✓ Đúng. ':'✗ Chưa đúng. '}${esc(q.why)}</p>`:''}</div>`}).join('')}
+ ${doneN?'<button class="btn ghost sm" data-fjqreset style="margin-top:8px">Làm lại</button>':''}`}
+
+/* ---- Nói PREP ---- */
+function fjSp(u){const s=u.sp,r=FJP.sp[u.id]||{};const L=['Point','Reason','Example','Point'];
+ return `<h2>Nói 60–90 giây theo PREP</h2><p lang="en" style="font-size:18px;font-family:Lora,serif;margin:0 0 4px">${esc(s.p)}</p><p class="mute">${esc(s.vi)}</p>
+ <div class="row" style="margin:10px 0"><button class="btn sm" data-fjtg="fjModel">Xem bài mẫu PREP</button><button class="btn sm" data-fjsay="sp">▶ Nghe mẫu</button><button class="btn sm" data-fjrec>${FJ.rec?'■ Dừng ghi âm':'● Ghi âm'}</button><button class="btn sm" data-fjmic>${FJ.mic?'■ Dừng chép':'🎙 Nói để chép lời'}</button></div>
+ <ol class="fjprep" id="fjModel" hidden>${s.prep.map((x,i)=>`<li lang="en"><b>${L[i]}</b> ${esc(x.replace(/^(Point|Reason|Example):\s*/,''))}</li>`).join('')}</ol>
+ <div id="fjAudio">${r.audio?'':''}</div>
+ <label for="fjAns">Câu trả lời của anh (gõ hoặc dùng “Nói để chép lời”)</label><textarea id="fjAns" lang="en" placeholder="Point… Reason… Example… Point…">${esc(r.t||'')}</textarea>
+ <div class="row" style="margin-top:10px"><button class="btn pri sm" data-fjai>AI nhận xét (B2 & C1)</button><button class="btn sm" data-fjspdone>${r.done?'✓ Đã luyện':'Đánh dấu đã luyện'}</button><span class="mute" id="fjWc">${words(r.t||'')} từ</span></div>
+ <div id="fjFb">${r.fb?`<div class="card fjfb">${esc(r.fb)}</div>`:''}</div>`}
+async function fjAI(){const u=fjU(FJ.u),t=$('#fjAns').value.trim();if(words(t)<15)return toast('Nói/viết ít nhất 15 từ trước');if(!C.ai)return needAI();
+ const box=$('#fjFb');box.innerHTML='<p class="mute">AI đang nhận xét…</p>';
+ const prompt=`Speaking task (WEF Future of Jobs Report 2027 course, unit "${u.t}"): ${u.sp.p}\n\nMy answer (transcribed):\n${t}\n\nGive feedback in Vietnamese, short: 1) PREP structure check; 2) up to 4 errors as "sai → sửa — lý do"; check my usual errors first (plurals/quantifiers, past simple, word forms, can + bare infinitive, missing "to be") and say if an old error repeats; 3) rewrite my answer twice in English: B2 (clear) and C1 (sharp, director level), each under 110 words.`;
+ try{const out=await ai(COACH,[{role:'user',content:prompt}],1400);if(!out){box.innerHTML='';return needAI()}FJP.sp[u.id]={...(FJP.sp[u.id]||{}),t,fb:out,done:true};fjSave();box.innerHTML=`<div class="card fjfb">${esc(out)}</div>`}catch(e){box.innerHTML=`<p class="mute">Lỗi AI: ${esc(e.message||e)}</p>`}}
+
+/* ---- điều hướng ---- */
+function fjGo(d){const u=fjU(FJ.u),st=fjSteps(u),n=fjIdx(u.id);let s=FJ.s+d;
+ if(s<0){if(n===0)return;const pu=FJ.c.units[n-1];FJ.u=pu.id;FJ.s=fjSteps(pu).length-1;FJ.pi=0}else if(s>=st.length){if(n===FJ.c.units.length-1)return;FJ.u=FJ.c.units[n+1].id;FJ.s=0;FJ.pi=0}else FJ.s=s;
+ fjStop();renderWef();$('#fjMain').scrollIntoView({block:'start'})}
+function fjOpen(id,s=null){if(!fjU(id))return;if(id!==FJ.u){FJ.pi=0;FJ.prof=''}FJ.u=id;FJ.s=s??(FJP.st[id]||0);FJ.side=false;fjStop();renderWef();$('#fjMain').scrollIntoView({block:'start'})}
+function fjStop(){if('speechSynthesis' in window)speechSynthesis.cancel()}
+function fjSayList(arr){let i=0;const nx=()=>{if(i<arr.length)say(arr[i++],.9,nx)};fjStop();nx()}
+function fjJumpPage(n){n=Math.max(1,Math.min(345,n|0));let best=null;for(const u of FJ.c.units){const pg=fjPages(u),i=pg.indexOf(n);if(i>=0){best={u,i};if(u.id===FJ.u)break}}if(!best)return toast('Không tìm thấy trang');
+ FJ.u=best.u.id;FJ.pi=best.i;FJ.s=fjSteps(best.u).findIndex(x=>x[0]==='src');renderWef()}
+
+$('#v-wef').addEventListener('click',async e=>{const t=e.target;const b=t.closest('button,[data-fjsp],[data-fjp]');if(!b)return;const u=FJ.c&&fjU(FJ.u);if(!u)return;const ds=b.dataset;
+ if(ds.fjside!=null){FJ.side=!FJ.side;$('#v-wef .fj').classList.toggle('open',FJ.side);return}
+ if(ds.fju){fjOpen(ds.fju);return}
+ if(ds.fjs!=null){FJ.s=+ds.fjs;if(fjSteps(u)[FJ.s][0]==='src'&&u.prof&&FJ.prof&&FJ.ids[FJ.prof]){const i=fjPages(u).indexOf(FJ.ids[FJ.prof].pg[0]);if(i>=0)FJ.pi=i}fjStop();fjMain();return}
+ if(ds.fjgo){fjGo(+ds.fjgo);return}
+ if(ds.fjpf){FJ.prof=ds.fjpf;fjMain();return}
+ if(ds.fjsrcpg){const pg=fjPages(u),i=pg.indexOf(+ds.fjsrcpg);FJ.pi=Math.max(0,i);FJ.s=fjSteps(u).findIndex(x=>x[0]==='src');fjMain();return}
+ if(ds.fjpi){FJ.pi+= +ds.fjpi;fjStop();fjMain();return}
+ if(ds.fjtg){const el=$('#'+ds.fjtg);if(el)el.hidden=!el.hidden;return}
+ if(ds.fjvi){fjTranslate(ds.fjvi);return}
+ if(ds.fjsp!=null||ds.fjp!=null){if(window.getSelection&&String(window.getSelection()).trim())return;fjOnePara(b);return}
+ if(ds.fjsay){if(ds.fjsay==='rd')fjSayList(u.en.split('\n'));else if(ds.fjsay==='pf')fjSayList([$('#fjStoryEn').textContent]);else if(ds.fjsay==='sp')fjSayList(u.sp.prep.map(x=>x.replace(/^(Point|Reason|Example):\s*/,'')));else fjSayList($$('#fjSlide [data-fjsp]').map(p=>p.textContent));return}
+ if(ds.fjsayv!=null){const v=u.voc[+ds.fjsayv];fjSayList([v.t.replace(/\(.*?\)/g,''),v.ex]);return}
+ if(ds.fjkb!=null){const v=u.voc[+ds.fjkb];addRow('kb',{id:uid('KB'),term_or_phrase:v.t,category:'WEF Future of Jobs 2027',b2_explanation:v.vi,sample_sentence:v.ex,status:'Learning'});b.disabled=true;b.textContent='Đã lưu';toast('Đã lưu vào 04_Knowledge_Base');return}
+ if(ds.fjq){const [i,j]=ds.fjq.split(':').map(Number);const r=FJP.q[u.id]||(FJP.q[u.id]={a:{}});r.a[i]=j;fjSave();fjMain();return}
+ if(ds.fjqreset!=null){delete FJP.q[u.id];fjSave();fjMain();return}
+ if(ds.fjforget!=null){try{await IDB.drop('foj27:txt')}catch(x){}FJ.pages=null;toast('Đã xoá bản gốc khỏi máy này');fjMain();return}
+ if(ds.fjrec!=null){if(FJ.rec){const url=await FJ.rec.stop();FJ.rec=null;fjMain();$('#fjAudio').innerHTML=`<audio controls src="${url}" style="width:100%;margin:6px 0"></audio>`}else{FJ.rec=await recorder();if(FJ.rec){b.textContent='■ Dừng ghi âm';toast('Đang ghi âm…')}}return}
+ if(ds.fjmic!=null){if(FJ.mic){FJ.mic.stop();FJ.mic=null;b.textContent='🎙 Nói để chép lời';return}const ta=$('#fjAns'),base=ta.value?ta.value.trim()+' ':'';FJ.mic=listen(txt=>{ta.value=base+txt;$('#fjWc').textContent=words(ta.value)+' từ'},()=>{FJ.mic=null;const r=FJP.sp[u.id]||{};FJP.sp[u.id]={...r,t:ta.value};fjSave();const bb=$('[data-fjmic]');if(bb)bb.textContent='🎙 Nói để chép lời'});if(FJ.mic)b.textContent='■ Dừng chép';return}
+ if(ds.fjai!=null){fjAI();return}
+ if(ds.fjspdone!=null){const r=FJP.sp[u.id]||{};FJP.sp[u.id]={...r,t:$('#fjAns').value,done:true};fjSave();b.textContent='✓ Đã luyện';toast('Đã lưu bài nói');return}
+});
+$('#v-wef').addEventListener('input',e=>{if(e.target.id==='fjPgR'){FJ.pi=+e.target.value;clearTimeout(fjSrc.t);fjSrc.t=setTimeout(()=>{fjMain();const r=$('#fjPgR');if(r)r.focus()},120)}
+ if(e.target.id==='fjAns'){const u=fjU(FJ.u);FJP.sp[u.id]={...(FJP.sp[u.id]||{}),t:e.target.value};clearTimeout(fjSp.t);fjSp.t=setTimeout(fjSave,500);$('#fjWc').textContent=words(e.target.value)+' từ'}});
+$('#v-wef').addEventListener('change',e=>{if(e.target.id==='fjFile')fjFile(e.target.files[0])});
+$('#v-wef').addEventListener('submit',e=>{if(e.target.id==='fjJump'){e.preventDefault();const v=+e.target.querySelector('input').value;if(v)fjJumpPage(v)}});
+document.addEventListener('keydown',e=>{if(location.hash!=='#wef'||!FJ.c||e.altKey||e.ctrlKey||e.metaKey)return;if(e.target.closest&&e.target.closest('input,textarea,select,[contenteditable]'))return;if(e.key==='ArrowRight'){fjGo(1);e.preventDefault()}else if(e.key==='ArrowLeft'){fjGo(-1);e.preventDefault()}});
+{let x0=null,y0=0;const sl=$('#v-wef');sl.addEventListener('touchstart',e=>{if(!e.target.closest('#fjSlide')||e.target.closest('input,textarea,.fjchips,.fjstrip,pre')){x0=null;return}x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+ sl.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>70&&Math.abs(dy)<45)fjGo(dx<0?1:-1)},{passive:true})}
+if(location.hash==='#wef')renderWef();
+
 }
 </script>
 </body>
