@@ -22,12 +22,12 @@ const strip = s => ent(ent(s)).replace(/<[^>]+>/g, ' ').replace(/The post .*? ap
 const tag = t => {
   const s = t.toLowerCase();
   if (/ground-?breaking|khởi công|commencement/.test(s)) return 'groundbreaking';
-  if (/topping[- ]out|cất nóc|top slab|roof/.test(s)) return 'topping-out';
+  if (/topping[- ]out|cất nóc|top slab|nắp hầm|roof/.test(s)) return 'topping-out';
   if (/hand(ed)?[- ]?over|bàn giao|inaugurat|khánh thành/.test(s)) return 'handover';
   if (/\bwins?\b|\bwon\b|trúng thầu|award(ed)? (the )?(bid|contract)|selected as|signing|ký kết|partnership|hợp tác/.test(s)) return 'contract';
+  if (/israel|saudi|taiwan|đài loan|tân bắc|new taipei|cambodia|ksa|overseas|quốc tế|international/.test(s)) return 'international';
   if (/top \d+|ranked|award|honou?r|giải thưởng|vinh danh|best place/.test(s)) return 'award';
   if (/safety|an toàn|esg|green|xanh/.test(s)) return 'hse';
-  if (/israel|saudi|taiwan|cambodia|ksa|overseas|quốc tế|international/.test(s)) return 'international';
   return 'news';
 };
 
@@ -54,6 +54,7 @@ for (const f of FEEDS) {
 if (!ok) { console.error('No feed could be read; keeping the old file.'); process.exit(0); }
 const by = new Map();
 for (const i of [...old.items, ...fresh]) by.set(i.url, { ...(by.get(i.url) || {}), ...i });
+for (const i of by.values()) i.tag = tag(i.t + ' ' + i.ex);
 const items = [...by.values()].sort((a, b) => (b.d || '').localeCompare(a.d || '')).slice(0, KEEP);
 const same = JSON.stringify(items) === JSON.stringify(old.items);
 if (same) { console.log('No change (' + items.length + ' items).'); process.exit(0); }
