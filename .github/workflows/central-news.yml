@@ -1,0 +1,42 @@
+name: Tin Central (RSS centralcons.vn)
+
+on:
+  schedule:
+    - cron: '0 23 * * *'   # 06:00 giờ Việt Nam
+    - cron: '30 10 * * *'  # 17:30 giờ Việt Nam
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: central-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Fetch Central news
+        run: node scripts/central-news.mjs
+      - name: Commit if changed
+        id: commit
+        run: |
+          if git diff --quiet -- data/central-news.json; then echo "changed=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/central-news.json
+          git commit -m "Tin Central: cập nhật từ centralcons.vn"
+          git push
+          echo "changed=1" >> "$GITHUB_OUTPUT"
+      - name: Rebuild GitHub Pages
+        if: steps.commit.outputs.changed == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request skipped"
