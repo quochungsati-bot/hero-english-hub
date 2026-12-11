@@ -538,14 +538,18 @@ function importPreply(){P.imported=P.imported||{};let n=0;const same=(r,d,t)=>no
  for(const s of PRG.snapshots){const k='S|'+s.date;if(!P.imported[k]&&!D.pl.some(r=>isProg(r)&&normDate(r.date)===s.date)){addRow('pl',{id:uid('PG'),date:s.date,topic:'Preply progress check',category:PG_CAT,teacher_note:progNote(s),rating:''});n++}P.imported[k]=1}
  saveP();if(n){renderAll();toast(`Đã thêm ${n} mục từ Preply vào Nhật ký`)}}
 /* Lịch học: mẫu cố định (thứ + giờ) + các buổi đã đặt cụ thể */
-function sched(){const s=Object.assign({days:[1,5],time:'22:00',duration:50},PRG.schedule||{},C.sched||{});s.booked=Array.isArray(C.booked)?C.booked:[];return s}
+/* moved: buổi dời lịch trên Preply {from: ngày theo lịch cố định bị bỏ, to: ngày học thật, time}; từ data/preply-progress.json và từ form (C.moved) */
+function sched(){const s=Object.assign({days:[1,5],time:'22:00',duration:50},PRG.schedule||{},C.sched||{});
+ s.moved=[...((PRG.schedule&&PRG.schedule.moved)||[]),...(Array.isArray(C.moved)?C.moved:[])].filter(x=>x&&x.from&&x.to);s.skip=new Set(s.moved.map(x=>x.from));
+ s.booked=[...s.moved.map(x=>({date:x.to,time:x.time||s.time,topic:'',from:x.from})),...(Array.isArray(C.booked)?C.booked:[])];return s}
+const dTxt=iso=>WD[new Date(iso+'T00:00').getDay()]+' '+fmtD(iso);
 const isoOf=d=>localISO(d);
 function lessonEnded(iso,time,dur){const [h,m]=String(time||'22:00').split(':').map(Number);const d=new Date(iso+'T00:00');d.setHours(h||0,(m||0)+(+dur||50));return d<new Date()}
 function nextLessons(n=4){const s=sched(),today=todayISO(),done=new Set(lessonsPL().map(r=>normDate(r.date)));
- const booked=s.booked.filter(b=>b.date>=today&&!(b.date===today&&lessonEnded(b.date,b.time||s.time,s.duration))).map(b=>({date:b.date,time:b.time||s.time,topic:b.topic||'',src:'booked'})).sort((a,b)=>a.date.localeCompare(b.date)||a.time.localeCompare(b.time));
- const last=booked.length?booked[booked.length-1].date:'';const out=[...booked];const d=new Date(today+'T00:00');
- for(let i=0;i<42&&out.length<n+booked.length;i++,d.setDate(d.getDate()+1)){const iso=isoOf(d);if(iso<=last||!s.days.includes(d.getDay()))continue;if(iso===today&&(done.has(iso)||lessonEnded(iso,s.time,s.duration)))continue;out.push({date:iso,time:s.time,topic:'',src:'pattern'})}
- return out.slice(0,n)}
+ const booked=s.booked.filter(b=>b.date>=today&&!(b.date===today&&lessonEnded(b.date,b.time||s.time,s.duration))).map(b=>({date:b.date,time:b.time||s.time,topic:b.topic||'',src:'booked',from:b.from||''})).sort((a,b)=>a.date.localeCompare(b.date)||a.time.localeCompare(b.time));
+ const bd=new Set(booked.map(b=>b.date)),out=[...booked];const d=new Date(today+'T00:00');
+ for(let i=0;i<42&&out.length<n+booked.length;i++,d.setDate(d.getDate()+1)){const iso=isoOf(d);if(bd.has(iso)||s.skip.has(iso)||!s.days.includes(d.getDay()))continue;if(iso===today&&(done.has(iso)||lessonEnded(iso,s.time,s.duration)))continue;out.push({date:iso,time:s.time,topic:'',src:'pattern'})}
+ return out.sort((a,b)=>a.date.localeCompare(b.date)||a.time.localeCompare(b.time)).slice(0,n)}
 const JOIN_DEF='https://preply.com/en/home';
 const joinURL=()=>{const u=String(C.join||'').trim();return /^https:\/\/[^\s"'<>]+$/i.test(u)?u:JOIN_DEF};
 /* Trạng thái buổi học: live = từ 15 phút trước giờ học đến hết buổi; soon = trong 2 giờ tới */
@@ -589,11 +593,12 @@ function renderSched(){const el=$('#pr-sched');if(!el)return;const s=sched(),nx=
  const recent=[...lessonsPL()].sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,5);
  el.innerHTML=`<div id="schedJoin"></div><div class="grid g2">
  <div class="card"><div class="row sp"><h3>Buổi học sắp tới</h3><span class="tag ${wk>=per?'done':'doing'}">Tuần này ${wk}/${per} buổi</span></div>
-  ${nx.length?nx.map((l,j)=>`<div class="lesson"><div><b style="font-weight:600">${esc(whenTxt(l.date))} · ${esc(l.time)}</b><div class="mute">${esc(l.topic||('Preply với '+(C.teacher||'giáo viên')+' · '+s.duration+' phút'))}${l.src==='pattern'?' · theo lịch cố định':' · đã đặt'}</div></div><div class="row" style="flex-wrap:nowrap">${j===0?`<a class="btn sm pri" style="white-space:nowrap" href="${esc(joinURL())}" target="_blank" rel="noopener">Vào buổi học ↗</a><button class="btn sm" data-prt="plan">Soạn giáo án</button>`:''}${l.src==='booked'?`<button class="btn sm ghost" data-unbook="${esc(l.date)}|${esc(l.time)}" aria-label="Xoá buổi đã đặt">Xoá</button>`:''}</div></div>`).join(''):'<div class="empty">Chưa có lịch. Chọn ngày học cố định bên dưới.</div>'}
+  ${nx.length?nx.map((l,j)=>`<div class="lesson"><div><b style="font-weight:600">${esc(whenTxt(l.date))} · ${esc(l.time)}</b><div class="mute">${esc(l.topic||('Preply với '+(C.teacher||'giáo viên')+' · '+s.duration+' phút'))}${l.src==='pattern'?' · theo lịch cố định':l.from?' · dời từ '+dTxt(l.from):' · đã đặt'}</div></div><div class="row" style="flex-wrap:nowrap">${j===0?`<a class="btn sm pri" style="white-space:nowrap" href="${esc(joinURL())}" target="_blank" rel="noopener">Vào buổi học ↗</a><button class="btn sm" data-prt="plan">Soạn giáo án</button>`:''}${l.src==='booked'&&!l.from?`<button class="btn sm ghost" data-unbook="${esc(l.date)}|${esc(l.time)}" aria-label="Xoá buổi đã đặt">Xoá</button>`:''}</div></div>`).join(''):'<div class="empty">Chưa có lịch. Chọn ngày học cố định bên dưới.</div>'}
   <div class="row" style="margin-top:10px"><a class="btn pri sm" href="${esc(joinURL())}" target="_blank" rel="noopener">Mở Preply (buổi học của tôi) ↗</a>${C.preply?`<a class="btn sm" href="${esc(C.preply)}" target="_blank" rel="noopener">Lớp học (classroom) ↗</a>`:''}</div>
   <details style="margin-top:12px"><summary style="cursor:pointer;font-weight:600">+ Thêm buổi đã đặt (đổi lịch, học bù)</summary><form id="fBk" class="grid g2" style="margin-top:6px">
    <div><label for="bkD">Ngày</label><input id="bkD" type="date" required min="${todayISO()}"></div><div><label for="bkT">Giờ</label><input id="bkT" type="time" value="${esc(s.time)}" required></div>
-   <div><label for="bkN">Chủ đề (nếu biết)</label><input id="bkN" placeholder="VD: Tender interview practice"></div><div style="align-self:end"><button class="btn pri sm">Thêm buổi</button></div></form></details></div>
+   <div><label for="bkN">Chủ đề (nếu biết)</label><input id="bkN" placeholder="VD: Tender interview practice"></div><div><label for="bkF">Dời từ buổi ngày (nếu là đổi lịch)</label><input id="bkF" type="date" min="${todayISO()}"></div><div style="align-self:end"><button class="btn pri sm">Thêm buổi</button></div></form></details>
+  ${PRG.schedule&&PRG.schedule.synced?`<p class="mute" style="margin:10px 0 0">Đã khớp với preply.com/en/lessons ngày ${esc(fmtD(PRG.schedule.synced))}${s.moved.length?': '+esc(s.moved.filter(x=>x.to>=todayISO()).map(x=>dTxt(x.from)+' dời sang '+dTxt(x.to)+' '+(x.time||s.time)).join('; ')):''}.</p>`:''}</div>
  <div class="card"><h3>Lịch cố định</h3><p class="mute" style="margin-top:0">${per} buổi/tuần × ${s.duration} phút với ${esc(C.teacher||'giáo viên')}. Chọn đúng ngày anh đặt trên Preply.</p>
   <form id="fSc"><div class="row" style="gap:6px">${[1,2,3,4,5,6,0].map(d=>`<label class="chip ${s.days.includes(d)?'on':''}" style="margin:0"><input type="checkbox" value="${d}" ${s.days.includes(d)?'checked':''} style="position:absolute;opacity:0;width:1px;height:1px">${WD[d]}</label>`).join('')}</div>
   <div class="grid g2" style="margin-top:8px"><div><label for="scT">Giờ học</label><input id="scT" type="time" value="${esc(s.time)}"></div><div><label for="scM">Thời lượng (phút)</label><input id="scM" type="number" min="25" max="120" step="5" value="${+s.duration||50}"></div></div>
@@ -603,7 +608,7 @@ function renderSched(){const el=$('#pr-sched');if(!el)return;const s=sched(),nx=
  updJoin();
  $('#fSc').onchange=e=>{const c=e.target.closest('label.chip');if(c)c.classList.toggle('on',c.querySelector('input').checked)};
  $('#fSc').onsubmit=e=>{e.preventDefault();const days=$$('#fSc input[type=checkbox]:checked').map(x=>+x.value);if(!days.length)return toast('Chọn ít nhất 1 ngày');C.sched={days,time:$('#scT').value||'22:00',duration:+$('#scM').value||50};saveC();renderHome();renderSched();if(typeof renderToday==='function'){renderPlan();renderToday();renderIcsBox()}toast('Đã lưu lịch học')};
- $('#fBk').onsubmit=e=>{e.preventDefault();C.booked=[...(C.booked||[]).filter(b=>b.date>=todayISO()),{date:$('#bkD').value,time:$('#bkT').value,topic:$('#bkN').value.trim()}];saveC();renderHome();renderSched();toast('Đã thêm buổi học')}}
+ $('#fBk').onsubmit=e=>{e.preventDefault();const f=$('#bkF').value;if(f)C.moved=[...(C.moved||[]).filter(x=>x.to>=todayISO()&&x.from!==f),{from:f,to:$('#bkD').value,time:$('#bkT').value}];else C.booked=[...(C.booked||[]).filter(b=>b.date>=todayISO()),{date:$('#bkD').value,time:$('#bkT').value,topic:$('#bkN').value.trim()}];saveC();renderHome();renderSched();toast('Đã thêm buổi học')}}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-prt]');if(t){if(t.dataset.lib){LIBO=t.dataset.lib;LIBT='sum';renderLib()}const b=$(`#prTabs button[data-t="${t.dataset.prt}"]`);if(b){if(location.hash!=='#preply')location.hash='#preply';setTimeout(()=>b.click(),0)}if(t.tagName==='A')e.preventDefault();return}
  const u=e.target.closest('[data-unbook]');if(u){const [d,tm]=u.dataset.unbook.split('|');C.booked=(C.booked||[]).filter(b=>!(b.date===d&&b.time===tm));saveC();renderHome();renderSched()}});
 
@@ -897,7 +902,15 @@ function dayInfo(iso){if(!PLAN)return null;const t=planTier(),ms=PLAN.months,ym=
   review:`Tổng kết tuần: cập nhật Mistake Bank, tick lịch, chọn tình huống cho tuần sau.${lastWk?' Cuối tháng: nhập điểm Preply mới (tab Lộ trình).':''}`};
  const bl=t.blocks.filter(b=>bDay(b)===dowOf(iso)),ss=[];for(const b of bl){let s=ss.find(x=>x.at===b.at&&x.s===b.s);if(!s){s={s:b.s||'Buổi học',at:b.at||'21:00',blocks:[],min:0};ss.push(s)}s.blocks.push({...b,t:PLAN.kinds[b.k].t,what:W[b.k]||PLAN.kinds[b.k].d,link:PLAN.kinds[b.k].link});s.min+=b.min}
  {const tm=sched().time||'22:00';ss.forEach(s=>{if(s.blocks.some(b=>b.k==='preply'))s.at=s.blocks[0].k==='prep'?addMin(tm,-s.blocks[0].min):tm})}
- ss.forEach(s=>s.end=addMin(s.at,s.min));return{iso,m,mi,wim,term,cp:PLAN.checkpoints.find(c=>c.date===iso),sessions:ss,min:bl.reduce((a,b)=>a+b.min,0)}}
+ {const S=sched(),mo=S.moved.find(x=>x.from===iso),mt=S.moved.find(x=>x.to===iso),k=PLAN.kinds.preply,dur=+S.duration||50;
+  if(mo)ss.forEach(s=>s.blocks.forEach(b=>{if(b.k==='preply'){b.t='Không có Preply (dời lịch)';b.what=`Buổi Preply hôm nay đã dời sang ${dTxt(mo.to)} lúc ${mo.time||S.time}. Dùng giờ này đọc giáo án buổi tới và nói lại 5 lỗi trong Mistake Bank.`}}));
+  if(mt&&!ss.some(s=>s.blocks.some(b=>b.k==='preply'&&!mo))){const at=mt.time||S.time;ss.push({s:'Preply (dời lịch)',at,min:dur,blocks:[{id:'mv'+iso.replace(/-/g,''),k:'preply',min:dur,t:k.t,what:`Buổi dời từ ${dTxt(mt.from)}. `+W.preply.replace(/^\S+/,at),link:k.link}]});
+   /* tránh chồng giờ: buổi tự học bắt đầu sau giờ Preply dời ra sau, bắt đầu trước thì dời lên trước */
+   const mm=t=>{const [h,m]=t.split(':').map(Number);return h*60+m},P0=mm(at),P1=P0+dur;let lo=P0,hi=P1;
+   ss.filter(x=>x.s!=='Preply (dời lịch)').sort((a,b)=>mm(b.at)-mm(a.at)).forEach(x=>{const a0=mm(x.at);if(a0<P0&&a0+x.min>lo){x.at=addMin(at,lo-P0-x.min);lo=lo-x.min}else if(a0<P0)lo=Math.min(lo,a0)});
+   ss.filter(x=>x.s!=='Preply (dời lịch)').sort((a,b)=>mm(a.at)-mm(b.at)).forEach(x=>{const a0=mm(x.at);if(a0>=P0&&a0<hi){x.at=addMin(at,hi-P0);hi+=x.min}else if(a0>=P0)hi=Math.max(hi,a0+x.min)});
+   ss.sort((a,b)=>mm(a.at)-mm(b.at))}}
+ ss.forEach(s=>s.end=addMin(s.at,s.min));return{iso,m,mi,wim,term,cp:PLAN.checkpoints.find(c=>c.date===iso),sessions:ss,min:ss.reduce((a,s)=>a+s.min,0)}}
 var CALM='',SELD='';
 function dayPct(iso){const t=planTier(),bl=t.blocks.filter(b=>bDay(b)===dowOf(iso)),lg=PS.log[monOf(iso)]||{};const tot=bl.reduce((a,b)=>a+b.min,0);return tot?bl.reduce((a,b)=>a+(lg[b.id]?b.min:0),0)/tot:0}
 function renderToday(){const el=$('#tdDay');if(!el||!PLAN)return;const today=todayISO(),iso=SELD||today,I=dayInfo(iso),lg=PS.log[monOf(iso)]||{},isT=iso===today,canTick=iso<=today;
@@ -911,11 +924,11 @@ function renderToday(){const el=$('#tdDay');if(!el||!PLAN)return;const today=tod
  renderCal()}
 function renderCal(){const el=$('#cal');if(!el||!PLAN)return;const today=todayISO();if(!CALM)CALM=today.slice(0,7);const [y,mo]=CALM.split('-').map(Number),first=new Date(y,mo-1,1),off=(first.getDay()+6)%7,n=new Date(y,mo,0).getDate(),end=PLAN.months[PLAN.months.length-1].ym+'-31',sel=SELD||today;
  $('#calT').textContent=`Tháng ${mo}/${y}`;const cells=['T2','T3','T4','T5','T6','T7','CN'].map(d=>`<div class="hd">${d}</div>`);for(let i=0;i<off;i++)cells.push('<div></div>');
- for(let d=1;d<=n;d++){const iso=`${CALM}-${String(d).padStart(2,'0')}`,inP=iso>=PLAN.start&&iso<=end||iso>=today&&iso<PLAN.start,bl=planTier().blocks.filter(b=>bDay(b)===dowOf(iso)),pre=bl.some(b=>b.k==='preply'),cp=PLAN.checkpoints.some(c=>c.date===iso),ok=iso<=today&&dayPct(iso)>=.8;
+ const S=sched();for(let d=1;d<=n;d++){const iso=`${CALM}-${String(d).padStart(2,'0')}`,inP=iso>=PLAN.start&&iso<=end||iso>=today&&iso<PLAN.start,bl=planTier().blocks.filter(b=>bDay(b)===dowOf(iso)),pre=bl.some(b=>b.k==='preply')&&!S.skip.has(iso)||S.moved.some(x=>x.to===iso),cp=PLAN.checkpoints.some(c=>c.date===iso),ok=iso<=today&&dayPct(iso)>=.8;
   cells.push(`<button data-seld="${iso}" class="${iso===today?'td':''} ${iso===sel?'sel':''} ${ok?'ok':''}" ${inP?'':'disabled'} aria-label="${esc(fmtD(iso))}"><b>${d}</b><span class="tg">${pre?'<i class="cpp">P</i>':''}${cp?'<i class="cpm">M</i>':''}</span></button>`)}
  el.innerHTML=cells.join('');$('#calP').disabled=CALM<=PLAN.start.slice(0,7)&&CALM<=today.slice(0,7);$('#calN').disabled=CALM>=PLAN.months[PLAN.months.length-1].ym}
 function renderIcsBox(){const el=$('#icsBox');if(!el||!PLAN)return;el.innerHTML=`<h2 style="margin:0">Nhắc hẹn hằng ngày</h2><p class="mute" style="margin:4px 0 10px">Đưa lịch học vào Lịch của iPhone và laptop. Mỗi buổi có báo thức trước 5 phút, phần ghi chú ghi rõ hôm đó học gì.</p>
- <p style="margin:0 0 10px">Ngày Preply đang dùng: <b>${esc(sched().days.map(d=>WD[d%7]).join(' và '))} lúc ${esc(sched().time)}</b> (khớp trang preply.com/en/lessons ngày 27/11: mỗi T2 và T6, 22:00). Khi lịch trên Preply đổi, sửa ở <a href="#preply" data-prt="sched">Preply → Lịch học</a>, kế hoạch và nút tải bên dưới tự đổi theo.</p>
+ <p style="margin:0 0 10px">Ngày Preply đang dùng: <b>${esc(sched().days.map(d=>WD[d%7]).join(' và '))} lúc ${esc(sched().time)}</b> (khớp trang preply.com/en/lessons ngày ${esc(fmtD((PRG.schedule&&PRG.schedule.synced)||'2026-11-27'))}${sched().moved.some(x=>x.to>=todayISO())?'; buổi dời lịch: '+esc(sched().moved.filter(x=>x.to>=todayISO()).map(x=>dTxt(x.from)+' → '+dTxt(x.to)+' '+(x.time||sched().time)).join('; ')):''}). Khi lịch trên Preply đổi, sửa ở <a href="#preply" data-prt="sched">Preply → Lịch học</a>, kế hoạch và nút tải bên dưới tự đổi theo.</p>
  <div class="row"><a class="btn pri sm" href="calendar/hero-plan-12m.ics">Thêm cả 12 tháng (T2, T6 Preply)</a><button class="btn sm" data-ics="364">Tải 12 tháng theo lịch hiện tại</button><button class="btn sm" data-ics="28">Tải 4 tuần tới</button></div>
  <ol style="margin:12px 0 0;padding-left:20px"><li><b style="font-weight:600">iPhone:</b> mở trang này bằng Safari, bấm “Thêm cả 12 tháng”, chọn <i>Thêm tất cả</i>. Nên tạo riêng một lịch tên “Hero English” để dễ xoá hoặc thay sau này.</li>
  <li><b style="font-weight:600">Laptop:</b> tải cùng file rồi mở bằng Lịch (Calendar) hoặc Outlook. Nếu anh dùng Google Calendar: Cài đặt → Nhập và xuất → chọn file, lịch sẽ tự đồng bộ sang điện thoại. Chỉ nhập ở một nơi để không bị nhắc hai lần.</li>
