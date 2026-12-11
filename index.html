@@ -224,6 +224,33 @@ mark.ph{background:var(--amberbg);background:color-mix(in srgb,var(--amber) 26%,
 .fjrtuse{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .fjrtclock{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:6px}.fjrtclock b{font-size:34px;font-variant-numeric:tabular-nums;color:var(--teal);font-family:Inter,sans-serif}.fjrtclock b.low{color:var(--red)}
 .fjrtfb{margin-top:12px}
+/* giáo trình Central */
+.fj[hidden]{display:none!important}
+.crsw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 14px;max-width:720px}
+.crsw button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:10px 14px;color:var(--ink);cursor:pointer;min-height:56px}
+.crsw button small{color:var(--mute);font-size:12px}.crsw button.on{border-color:var(--teal);background:var(--tealbg)}.crsw button.on b{color:var(--teal)}
+.ctgrid{display:grid;gap:4px;margin-top:10px}.ctgrid div{display:flex;gap:4px;align-items:center}.ctgrid span{width:26px;font-size:12px;color:var(--mute)}.ctgrid i{flex:1;height:12px;border-radius:3px;background:var(--soft);border:1px solid var(--line)}.ctgrid i.on{background:var(--teal);border-color:var(--teal)}
+.ctrt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}.ctrt div{background:var(--soft);border-radius:10px;padding:8px 10px;display:grid;gap:2px}.ctrt i{font-style:normal;font-weight:700;color:var(--teal);font-size:13px}.ctrt small{color:var(--mute);font-size:12px}
+.ctmbf{margin-top:10px}.ctmbf label{font-size:14px;color:var(--mute)}.ctmbf input{flex:1 1 200px;min-height:38px}
+.ctls{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.ctlc{display:grid;gap:2px;text-align:left;border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:10px 12px;color:var(--ink);cursor:pointer}.ctlc:hover{border-color:var(--teal)}.ctlc span{font-size:12px;margin:0}.ctlc small{color:var(--mute);font-size:13px}.ctlc.dn{background:var(--tealbg)}
+.ctnews{padding:10px 0;border-bottom:1px solid var(--line)}.ctnews:last-child{border-bottom:0}.ctnews b{display:block;font-size:15px;line-height:1.4;margin-top:2px}.ctnews.sm b{font-size:14px}.ctnews span{font-size:12px}
+.ctdays{display:grid;gap:8px}.ctd{border:1px solid var(--line);border-radius:12px;padding:10px 12px}.ctd.on{background:var(--tealbg)}.ctd.cur{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal)}
+.cttbl{overflow-x:auto;margin:6px 0 12px}.cttbl table{min-width:520px;font-size:14px}.cttbl td,.cttbl th{vertical-align:top}
+.ctmodel{font-family:Lora,Georgia,serif;font-size:17px;line-height:1.7}
+.ctdlg{display:grid;gap:6px}.ctline{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 10px;padding:6px 10px;border-radius:10px}.ctline.me{background:var(--tealbg)}.ctline p{margin:0;cursor:pointer;line-height:1.55}.ctline .fjvi{grid-column:2;margin-top:0!important}.ctsp{font-size:13px;font-weight:700;color:var(--mute);padding-top:2px}
+.ctchat{max-height:52vh;overflow:auto;display:flex;flex-direction:column;gap:8px;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}
+.ctmsg{max-width:85%;border-radius:12px;padding:8px 12px;background:var(--panel);border:1px solid var(--line)}.ctmsg p{margin:0;line-height:1.5}.ctmsg.me{align-self:flex-end;background:var(--tealbg);border-color:var(--teal)}
+.ctrpf{margin-top:8px}.ctrpf textarea{min-height:64px}
+.ctsc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ctsc div{background:var(--soft);border-radius:10px;padding:10px 12px;display:grid;gap:2px}.ctsc b{font-size:13px;color:var(--mute)}
+.ctfacts li{margin-bottom:4px}.ctph{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+.ctb2,.ctc1{display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:1px 5px;margin-right:4px;background:var(--soft);color:var(--mute)}.ctc1{background:var(--tealbg);color:var(--teal)}
+.ctwrm{white-space:pre-wrap;background:var(--soft);border-radius:10px;padding:10px 12px;font-family:Lora,Georgia,serif;font-size:15px;line-height:1.6}
+.ctck{display:grid;gap:8px}.ctck label{display:flex;gap:10px;align-items:flex-start;font-size:16px;color:var(--ink)}.ctck input{width:20px;height:20px;min-height:0;margin-top:2px}
+#ct.open .fjside{display:block}
+.ctday .tag{white-space:normal;display:inline-block;line-height:1.4}
+.ctrpf label input{width:18px;height:18px;min-height:0;margin:0}.ctrpf label{white-space:nowrap}
+@media(max-width:640px){.ctrt{grid-template-columns:repeat(2,minmax(0,1fr))}.ctline{grid-template-columns:minmax(0,1fr)}.ctline .fjvi{grid-column:1}.ctsc{grid-template-columns:minmax(0,1fr)}.crsw button{padding:8px 10px}.crsw button small{display:none}.ctmsg{max-width:92%}#ct .fjtop>.mute{display:none}}
 @media(max-width:640px){.fjrtn{grid-template-columns:repeat(2,minmax(0,1fr))}.fjrtread{max-height:260px}}
 
 @media (max-width:900px){.fj{grid-template-columns:minmax(0,1fr)}.fjside{display:none;position:fixed;inset:0 0 0 0;max-height:none;border-radius:0;z-index:45;padding:16px 16px 90px}.fj.open .fjside{display:block}.fjx,.fjtoc{display:inline-flex}
@@ -453,6 +480,8 @@ mark.err{background:var(--redbg);color:inherit;border-bottom:2px solid var(--red
 
 <!-- GIÁO TRÌNH WEF -->
 <section class="view" id="v-wef">
+ <div class="crsw" id="crsw" role="tablist" aria-label="Chọn giáo trình"></div>
+ <div class="fj" id="ct" hidden><aside class="fjside" id="ctSide" aria-label="Mục lục giáo trình Central"></aside><div class="fjmain" id="ctMain"></div></div>
  <div class="fj"><aside class="fjside" id="fjSide" aria-label="Mục lục giáo trình"></aside><div class="fjmain" id="fjMain"></div></div>
 </section>
 
@@ -710,7 +739,7 @@ const NAV=[['home','Trang chủ'],['news','Bản tin'],['today','Lịch học'],
 const navA=([k,l])=>`<a href="#${k}" data-v="${k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg><span>${l}</span></a>`;
 $('#side').innerHTML=`<div class="brand">Hero English Hub<small id="brandSub">Executive · GC · FDI</small></div>${NAV.map(navA).join('')}<div class="sync" id="syncS"><i class="dot"></i><span>Dữ liệu trên máy</span></div>`;
 $('#bottom').innerHTML=NAV.map(navA).join('');
-function route(){const v=(location.hash||'#home').slice(1);const k=NAV.some(n=>n[0]===v)?v:'home';$$('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+k));$$('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===k));window.scrollTo(0,0);if(k==='today'&&typeof renderToday==='function'){SELD='';CALM='';renderToday()}if(k==='news'&&typeof renderNews==='function')renderNews();if(k==='wef'&&typeof renderWef==='function')renderWef();if('speechSynthesis' in window)speechSynthesis.cancel();if(typeof TP!=='undefined'){TP.run++;TP.on=false}if(typeof AUD!=='undefined')AUD.pause()}
+function route(){const v=(location.hash||'#home').slice(1);const k=v==='central'?'wef':NAV.some(n=>n[0]===v)?v:'home';$$('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+k));$$('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===k));window.scrollTo(0,0);if(k==='today'&&typeof renderToday==='function'){SELD='';CALM='';renderToday()}if(k==='news'&&typeof renderNews==='function')renderNews();if(k==='wef'&&typeof crsApply==='function'){if(v==='central'){CRS='ct';store.set('be_crs','ct')}crsApply()}if('speechSynthesis' in window)speechSynthesis.cancel();if(typeof TP!=='undefined'){TP.run++;TP.on=false}if(typeof AUD!=='undefined')AUD.pause()}
 window.addEventListener('hashchange',route);
 function applyTheme(){if(C.theme)document.documentElement.dataset.theme=C.theme;else delete document.documentElement.dataset.theme}
 
@@ -750,6 +779,7 @@ function renderHome(){{const n=C.learner||'Hùng';$('#pfName').textContent=n;$('
  const nl=nextLesson();if(nl)todo.push([`Bài lộ trình: ${nl.t}`,'#roadmap']);
  {const pt=planToday();if(pt&&pt.all.length)todo.unshift([pt.left.length?`Hôm nay học gì: còn ${pt.left.length}/${pt.all.length} khối (${pt.left.reduce((a,b)=>a+b.min,0)} phút)`:'Kế hoạch 12 tháng: đã xong các khối hôm nay ✓','#today'])}
  {const nl=newsAll().filter(n=>!nwIsDone(n)).length;if(nl)todo.splice(1,0,[`Đọc bản tin tổng hợp bằng tiếng Anh (${nl} tin chưa học)`,'#news'])}
+ {const ct=typeof ctTodayTodo==='function'&&ctTodayTodo();if(ct)todo.splice(1,0,[ct,'#central'])}
  todo.push(['Lật 5 thẻ thuật ngữ','#hub']);
  $('#todo').innerHTML=todo.map(t=>`<a href="${t[1]}"${t[2]?` data-prt="${t[2]}"`:''} class="lesson" style="text-decoration:none;color:inherit"><span>${esc(t[0])}</span><span class="mute">→</span></a>`).join('');
  const ag=[...D.wa].filter(w=>w.status!=='Done'||daysTo(w.target_date)>=0).sort((a,b)=>String(a.target_date).localeCompare(String(b.target_date)));
@@ -2327,10 +2357,262 @@ $('#v-wef').addEventListener('input',e=>{if(e.target.id==='fjPgR'){FJ.pi=+e.targ
  if(e.target.id==='fjAns'){const u=fjU(FJ.u);FJP.sp[u.id]={...(FJP.sp[u.id]||{}),t:e.target.value};clearTimeout(fjSp.t);fjSp.t=setTimeout(fjSave,500);$('#fjWc').textContent=words(e.target.value)+' từ'}});
 $('#v-wef').addEventListener('change',e=>{if(e.target.id==='fjFile')fjFile(e.target.files[0])});
 $('#v-wef').addEventListener('submit',e=>{if(e.target.id==='fjRtAdd'){e.preventDefault();const inp=e.target.querySelector('input'),v=inp.value.trim(),u=fjU(FJ.u),r=fjR(u);if(v&&r.ph.length<3&&!r.ph.includes(v)){r.ph.push(v);fjSave();fjMain()}return}if(e.target.id==='fjJump'){e.preventDefault();const v=+e.target.querySelector('input').value;if(v)fjJumpPage(v)}});
-document.addEventListener('keydown',e=>{if(location.hash!=='#wef'||!FJ.c||e.altKey||e.ctrlKey||e.metaKey)return;if(e.target.closest&&e.target.closest('input,textarea,select,[contenteditable]'))return;if(e.key==='ArrowRight'){fjGo(1);e.preventDefault()}else if(e.key==='ArrowLeft'){fjGo(-1);e.preventDefault()}});
+document.addEventListener('keydown',e=>{if(location.hash!=='#wef'||CRS==='ct'||!FJ.c||e.altKey||e.ctrlKey||e.metaKey)return;if(e.target.closest&&e.target.closest('input,textarea,select,[contenteditable]'))return;if(e.key==='ArrowRight'){fjGo(1);e.preventDefault()}else if(e.key==='ArrowLeft'){fjGo(-1);e.preventDefault()}});
 {let x0=null,y0=0;const sl=$('#v-wef');sl.addEventListener('touchstart',e=>{if(!e.target.closest('#fjSlide')||e.target.closest('input,textarea,.fjchips,.fjstrip,pre,.fjrtread')){x0=null;return}x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
  sl.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>70&&Math.abs(dy)<45)fjGo(dx<0?1:-1)},{passive:true})}
-if(location.hash==='#wef')renderWef();
+/* ================= GIÁO TRÌNH CENTRAL · Giám đốc Đấu thầu & Thương mại =================
+   Xương sống: giáo trình 8 tuần "Central Commercial English" (15 phút/ngày, bắt đầu 14/12/2026, nghỉ tuần Tết).
+   Mỗi tuần gắn 3–7 bài kịch bản (30 bài, data/central-course.json) viết từ thông tin công khai trên centralcons.vn và brochure 09/2026.
+   Tin Central: data/central-news.json do GitHub Action đọc RSS centralcons.vn 2 lần/ngày.
+   Tiến độ lưu trên máy: localStorage be_ct. Repo công khai: không có giá trị hợp đồng, đơn giá, dữ liệu thầu thật. */
+var CRS=store.get('be_crs','wef');
+var CT_RP={};var CT={c:null,news:null,ready:null,v:'home',w:1,l:'C01',s:0,side:false,tab:'day',nf:'',tm:null,rec:null,mic:null,busy:false,nd:null};
+var CTP=store.get('be_ct',{d:{},v:{},q:{},ck:{},sp:{},wr:{},rp:{},nd:{},last:null,auto:true});
+const ctSave=()=>store.set('be_ct',CTP);
+const CT_START='2026-12-14',CT_SKIP=[['2027-02-01','2027-02-07']];
+const CTS=[['sc','Kịch bản'],['ph','Cụm từ B2→C1'],['dl','Hội thoại mẫu'],['rp','Nhập vai AI'],['sp','Nói PREP'],['wr','Viết + AI sửa'],['qz','Kiểm tra']];
+const CTW=[['day','5 ngày'],['fact','Dữ kiện & bài mẫu'],['voc','Từ vựng'],['dlg','Hội thoại'],['ck','Tự kiểm tra'],['ls','Bài kịch bản']];
+const CTTAG={groundbreaking:'Khởi công','topping-out':'Cất nóc',handover:'Bàn giao',contract:'Hợp đồng/đối tác',award:'Giải thưởng',hse:'An toàn/ESG',international:'Quốc tế',news:'Tin'};
+const ctD=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(Date.UTC(y,m-1,d))};
+const ctIso=d=>d.toISOString().slice(0,10);
+const ctAdd=(s,n)=>{const d=ctD(s);d.setUTCDate(d.getUTCDate()+n);return ctIso(d)};
+const ctFmt=s=>{const d=ctD(s);return String(d.getUTCDate()).padStart(2,'0')+'/'+String(d.getUTCMonth()+1).padStart(2,'0')};
+/* ngày bắt đầu tuần n (bỏ qua tuần Tết) */
+function ctWeekStart(n){let s=ctAdd(CT_START,(n-1)*7);for(const [a,b] of CT_SKIP)if(s>=a)s=ctAdd(s,Math.round((ctD(b)-ctD(a))/864e5)+1);return s}
+/* hôm nay là tuần/ngày nào của khoá */
+function ctNow(iso=todayISO()){if(iso<CT_START)return{st:'before',days:Math.round((ctD(CT_START)-ctD(iso))/864e5)};
+ for(const [a,b] of CT_SKIP)if(iso>=a&&iso<=b)return{st:'tet',back:ctAdd(b,1)};
+ for(let n=1;n<=8;n++){const s=ctWeekStart(n),e=ctAdd(s,6);if(iso>=s&&iso<=e){const k=Math.round((ctD(iso)-ctD(s))/864e5);return k<5?{st:'in',w:n,d:k+1}:{st:'wkend',w:n}}}
+ return{st:'after'}}
+function ctTodayTodo(){try{const p=store.get('be_ct',{d:{}}),t=ctNow();if(t.st==='in'&&!(p.d||{})['W'+t.w+'D'+t.d])return`Central 15′: Tuần ${t.w} · Ngày ${t.d}`;if(t.st==='before'&&t.days<=3)return`Giáo trình Central bắt đầu ${ctFmt(CT_START)}: xem trước Tuần 1`;if(t.st==='wkend')return`Central: tự kiểm tra cuối Tuần ${t.w}`}catch(e){}return''}
+const ctL=id=>CT.c.lessons.find(x=>x.id===id);
+const ctLi=id=>CT.c.lessons.findIndex(x=>x.id===id);
+const ctWk=n=>CT.c.weeks.find(w=>w.n===n);
+const ctWkOf=id=>CT.c.weeks.find(w=>w.ls.includes(id));
+const ctSeen=id=>(CTP.v[id]||[]).length;
+const ctDone=id=>ctSeen(id)>=6;
+const ctDaysDone=n=>[1,2,3,4,5].filter(d=>CTP.d['W'+n+'D'+d]).length;
+const ctMd=s=>esc(s).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');
+const ctNew=()=>{if(!CT.news)return 0;const seen=CTP.ns||'';return CT.news.items.filter(i=>i.d>seen).length};
+function ctLoad(){return CT.ready||(CT.ready=Promise.all([fetch('data/central-course.json').then(r=>r.json()),fetch('data/central-news.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({items:[]}))]).then(([c,n])=>{CT.c=c;CT.news=n;if(CTP.last){CT.v=CTP.last.v||'home';CT.w=CTP.last.w||1;CT.l=CTP.last.l||'C01';CT.s=CTP.last.s||0}else{const t=ctNow();if(t.w)CT.w=t.w}}).catch(e=>{CT.ready=null;throw e}))}
+
+/* ---------- khung: chuyển giáo trình WEF ⇄ Central ---------- */
+function crsApply(){if(!CT)return;const sw=$('#crsw');if(sw)sw.innerHTML=`<button class="${CRS==='wef'?'on':''}" data-crs="wef"><b>WEF Future of Jobs 2027</b><small>40 bài · đọc hiểu số liệu</small></button><button class="${CRS==='ct'?'on':''}" data-crs="ct"><b>Central · Đấu thầu & Thương mại</b><small>8 tuần · 30 kịch bản · tin mới</small></button>`;
+ const wf=$('#v-wef .fj:not(#ct)'),ct=$('#ct');if(wf)wf.hidden=CRS!=='wef';if(ct)ct.hidden=CRS!=='ct';
+ if(CRS==='ct')renderCt();else if(typeof renderWef==='function')renderWef()}
+function renderCt(){const m=$('#ctMain');if(!m)return;if(!CT.c){m.innerHTML='<div class="card"><p class="mute">Đang tải giáo trình Central…</p></div>';ctLoad().then(renderCt).catch(()=>{m.innerHTML='<div class="card"><p>Không tải được giáo trình. Kiểm tra mạng rồi mở lại.</p></div>'});return}
+ ctSide();ctMain()}
+function ctGo(v,o={}){ctStop();CT.v=v;Object.assign(CT,o);CT.side=false;CTP.last={v:CT.v,w:CT.w,l:CT.l,s:CT.s};ctSave();renderCt();const m=$('#ctMain');if(m)m.scrollIntoView({block:'start'})}
+function ctStop(){if('speechSynthesis' in window)speechSynthesis.cancel();if(CT.tm){clearInterval(CT.tm.iv);CT.tm=null}if(CT.mic){try{CT.mic.stop()}catch(e){}CT.mic=null}}
+function ctSide(){const c=CT.c,t=ctNow(),nn=ctNew();const mods=[];let md='';
+ const L=c.lessons.map(x=>{let h='';if(x.mod!==md){md=x.mod;h=`<div class="fjch">${esc(md)}</div>`}const on=CT.v==='lesson'&&CT.l===x.id,d=ctDone(x.id),pv=ctSeen(x.id);
+  return h+`<button class="fju${on?' on':''}${d?' dn':''}" data-ctl="${x.id}"><span class="fjn">${d?'✓':ctLi(x.id)+1}</span><span class="fjt">${esc(x.vi)}<small lang="en">${esc(x.t)}${pv&&!d?` · ${pv}/7`:''}</small></span></button>`}).join('');
+ const W=c.weeks.map(w=>{const on=CT.v==='week'&&CT.w===w.n,dn=ctDaysDone(w.n),cur=t.w===w.n;return `<button class="fju${on?' on':''}${dn===5?' dn':''}" data-ctw="${w.n}"><span class="fjn">${dn===5?'✓':w.n}</span><span class="fjt">${esc(w.t)}<small>${ctFmt(ctWeekStart(w.n))}–${ctFmt(ctAdd(ctWeekStart(w.n),4))}${dn?` · ${dn}/5 ngày`:''}${cur?' · tuần này':''}</small></span></button>`}).join('');
+ $('#ctSide').innerHTML=`<div class="row sp" style="margin-bottom:8px"><b>Central</b><button class="btn ghost sm fjx" data-ctside aria-label="Đóng mục lục">✕</button></div>
+ <button class="fju${CT.v==='home'?' on':''}" data-ctv="home"><span class="fjn">★</span><span class="fjt">Hôm nay học gì<small>${t.st==='in'?`Tuần ${t.w} · Ngày ${t.d}`:t.st==='before'?`Bắt đầu ${ctFmt(CT_START)}`:t.st==='tet'?'Nghỉ Tết':t.st==='wkend'?`Cuối tuần ${t.w}: tự kiểm tra`:'Đã xong 8 tuần · ôn tự do'}</small></span></button>
+ <button class="fju${CT.v==='news'?' on':''}" data-ctv="news"><span class="fjn">✦</span><span class="fjt">Tin Central mới${nn?` <span class="tag new">${nn}</span>`:''}<small>${CT.news&&CT.news.items[0]?'Mới nhất '+ctFmt(CT.news.items[0].d):'Tự cập nhật từ centralcons.vn'}</small></span></button>
+ <button class="fju${CT.v==='about'?' on':''}" data-ctv="about"><span class="fjn">i</span><span class="fjt">Cách học & mục cần kiểm tra<small>12 lỗi xuyên suốt · nguồn số liệu</small></span></button>
+ <div class="fjch">Lộ trình 8 tuần · 15 phút/ngày</div>${W}
+ <div class="fjch" style="margin-top:16px">30 bài kịch bản</div><p class="mute" style="margin:0 0 4px;font-size:13px">Hoàn thành ${c.lessons.filter(x=>ctDone(x.id)).length}/30</p>${L}`;
+ $('#ct').classList.toggle('open',CT.side)}
+function ctTop(){return `<div class="row sp fjtop"><button class="btn sm fjtoc" data-ctside>☰ Mục lục Central</button><span class="mute" style="margin:0">Nguồn: ${esc(CT.c.src)}</span></div>`}
+function ctMain(){const m=$('#ctMain');let h='';
+ if(CT.v==='week')h=ctWeek();else if(CT.v==='lesson')h=ctLesson();else if(CT.v==='news')h=ctNewsV();else if(CT.v==='about')h=ctAbout();else h=ctHome();
+ m.innerHTML=ctTop()+h;{const ac=m.querySelector('.fjsteps .on');if(ac)ac.parentElement.scrollLeft=ac.offsetLeft-ac.parentElement.offsetLeft-24}
+ if(CT.v==='lesson'&&CTS[CT.s][0]==='rp'||CT.v==='week'&&CT.tab==='dlg'){const ch=m.querySelector('.ctchat');if(ch)ch.scrollTop=ch.scrollHeight}active()}
+
+/* ---------- Hôm nay ---------- */
+function ctGrid(){return `<div class="ctgrid" aria-label="Tiến độ 8 tuần × 5 ngày">${CT.c.weeks.map(w=>`<div><span>T${w.n}</span>${[1,2,3,4,5].map(d=>`<i class="${CTP.d['W'+w.n+'D'+d]?'on':''}" title="Tuần ${w.n} · Ngày ${d}"></i>`).join('')}</div>`).join('')}</div>`}
+function ctHome(){const t=ctNow();let w=null,d=0,head='';
+ if(t.st==='in'){w=ctWk(t.w);d=t.d;head=`Hôm nay · Tuần ${t.w} · Ngày ${t.d}`}
+ else if(t.st==='wkend'){w=ctWk(t.w);head=`Cuối tuần ${t.w}: tự kiểm tra và ôn`}
+ else if(t.st==='before'){w=ctWk(1);d=1;head=`Còn ${t.days} ngày nữa bắt đầu (thứ Hai ${ctFmt(CT_START)}). Có thể làm thử Ngày 1.`}
+ else if(t.st==='tet'){head=`Nghỉ Tết. Học lại từ ${ctFmt(t.back)} (Tuần 8).`}
+ else{const nx=CT.c.weeks.find(x=>ctDaysDone(x.n)<5);w=nx||ctWk(8);d=nx?[1,2,3,4,5].find(k=>!CTP.d['W'+nx.n+'D'+k]):5;head=nx?`Ôn bù: Tuần ${nx.n} · Ngày ${d}`:'Đã xong 8 tuần. Ôn tự do bằng 30 bài kịch bản.'}
+ const news=(CT.news&&CT.news.items||[]).slice(0,4);
+ return `<div class="ctday card"><span class="tag t">${esc(head)}</span>
+ ${w?`<h1 style="margin:8px 0 4px">Tuần ${w.n}: ${esc(w.t)}</h1><p class="mute" style="margin:0 0 10px">${esc(w.goal)}</p>`:''}
+ ${w&&d?ctDayCard(w,d):w&&t.st==='wkend'?`<div class="fjwork"><b>Tự kiểm tra cuối tuần ${w.n}:</b><ul style="margin:6px 0 0">${w.check.map(x=>`<li>${ctMd(x)}</li>`).join('')}</ul><button class="btn sm" data-ctw="${w.n}" data-cttab="ck" style="margin-top:8px">Mở bảng tự kiểm tra →</button></div>`:''}
+ </div>
+ <div class="grid g2" style="margin-top:14px">
+ <div class="card"><div class="row sp"><h3 style="margin:0">Tiến độ 8 tuần</h3><span class="mute" style="margin:0">${CT.c.weeks.reduce((a,x)=>a+ctDaysDone(x.n),0)}/40 ngày</span></div>${ctGrid()}
+  <p class="mute" style="margin:8px 0 0">Tuần 8 học sau Tết (${ctFmt(ctWeekStart(8))}–${ctFmt(ctAdd(ctWeekStart(8),4))}). Thứ Hai và thứ Sáu có Preply 22:00: làm 15 phút Central lúc 21:00 rồi nghỉ.</p></div>
+ <div class="card"><div class="row sp"><h3 style="margin:0">Tin Central mới</h3><button class="btn ghost sm" data-ctv="news">Tất cả →</button></div>
+  ${news.length?news.map(n=>`<div class="ctnews sm"><span class="mute">${ctFmt(n.d)} · ${esc(CTTAG[n.tag]||'Tin')}</span><b lang="en">${esc(n.t)}</b></div>`).join(''):'<p class="mute">Chưa có tin.</p>'}
+  ${news.length?'<button class="btn sm" data-ctv="news" style="margin-top:8px">Luyện nói 45 giây về 1 tin →</button>':''}</div></div>
+ ${w?`<div class="card" style="margin-top:14px"><h3 style="margin:0 0 8px">Bài kịch bản của tuần ${w.n}</h3><div class="ctls">${w.ls.map(ctLCard).join('')}</div></div>`:''}`}
+function ctLCard(id){const x=ctL(id);if(!x)return'';const d=ctDone(id),pv=ctSeen(id);return `<button class="ctlc${d?' dn':''}" data-ctl="${id}"><span class="mute">${esc(id)} · ${esc(x.stage)}${d?' · ✓':pv?` · ${pv}/7`:''}</span><b>${esc(x.vi)}</b><small lang="en">${esc(x.t)}</small></button>`}
+const CTR=[['3′','Đọc to cụm từ','Âm cuối, trọng âm, /θ/'],['7′','Bài của ngày','Theo nhiệm vụ bên trên'],['3′','Ghi âm 1 lần','Nghe lại, đánh dấu lỗi'],['2′','Ghi 1 câu đã sửa','Vào 02_Mistake_Bank']];
+function ctDayCard(w,d){const k='W'+w.n+'D'+d,done=CTP.d[k],task=w.days[d-1]||'',dl=/nhập vai|small talk|Claude đóng vai|Claude hỏi|Claude chọn|Claude đặt/i.test(task);
+ return `<div class="fjwork" style="background:var(--tealbg)"><b>Ngày ${d}:</b> ${ctMd(task)}</div>
+ <p style="margin:8px 0 0"><b>Lỗi trọng tâm tuần:</b> ${ctMd(w.focus||'Ôn cả 12 lỗi xuyên suốt khi nói dài.')}</p>
+ <div class="ctrt">${CTR.map(([m,a,b],i)=>`<div><i>${i+1}</i><b>${a}</b><small>${m} · ${b}</small></div>`).join('')}</div>
+ <div class="row" style="gap:6px;margin-top:10px"><button class="btn sm" data-ctsayv="${w.n}">▶ ① Nghe & đọc theo ${w.vocab.length} cụm</button>
+ <button class="btn sm" data-ctw="${w.n}" data-cttab="${dl?'dlg':'fact'}">② ${dl?'Nhập vai (AI đóng khách)':'Mở bài mẫu của tuần'} →</button>
+ <button class="btn sm" data-ctrec="day">${CT.rec?'■ Dừng ghi âm':'● ③ Ghi âm'}</button></div><div id="ctRecBox"></div>
+ <form class="ctmbf" data-ctmbf="${k}"><label>④ Câu đã sửa hôm nay (câu sai → câu đúng)</label><div class="row" style="gap:6px"><input lang="en" name="w" placeholder="Câu anh nói sai" required><input lang="en" name="r" placeholder="Câu đúng (để trống để AI sửa)"><button class="btn sm">+ Mistake Bank</button></div></form>
+ <div class="row sp" style="margin-top:12px"><span class="mute" style="margin:0">Cách nhanh: “Week ${w.n}, Day ${d}. Be the client and ask me the questions.” ở tab Hội thoại.</span><button class="btn ${done?'':'pri'} sm" data-ctday="${k}">${done?'✓ Đã xong ngày '+d+' · bỏ đánh dấu':'Xong 15 phút hôm nay ✓'}</button></div>`}
+
+/* ---------- Tuần ---------- */
+function ctWeek(){const w=ctWk(CT.w);const t=ctNow();
+ const tabs=`<div class="fjsteps" role="tablist">${CTW.map(([k,l],i)=>`<button role="tab" aria-selected="${CT.tab===k}" class="${CT.tab===k?'on':''}" data-cttab="${k}"><i>${i+1}</i>${esc(l)}</button>`).join('')}</div>`;
+ let b='';
+ if(CT.tab==='day')b=`<h2>5 ngày · 15 phút mỗi ngày</h2><div class="ctdays">${w.days.map((x,i)=>{const k='W'+w.n+'D'+(i+1),cur=t.w===w.n&&t.d===i+1;return `<div class="ctd${CTP.d[k]?' on':''}${cur?' cur':''}"><div class="row sp"><b>Ngày ${i+1} · ${ctFmt(ctAdd(ctWeekStart(w.n),i))}${cur?' · hôm nay':''}</b><button class="btn sm ${CTP.d[k]?'':'pri'}" data-ctday="${k}">${CTP.d[k]?'✓ Xong':'Đánh dấu xong'}</button></div><p style="margin:6px 0 0">${ctMd(x)}</p></div>`}).join('')}</div>
+  <p style="margin:12px 0 0"><b>Lỗi trọng tâm:</b> ${ctMd(w.focus||'Ôn cả 12 lỗi.')}</p>${t.w===w.n&&t.d?`<div style="margin-top:12px">${ctDayCard(w,t.d)}</div>`:''}`;
+ else if(CT.tab==='fact')b=w.secs.filter(s=>s.k!=='dlg').map(s=>`<h3>${esc(s.h)}</h3>${s.k==='model'?`<div class="row" style="gap:6px;margin:-4px 0 8px"><button class="btn sm" data-ctsaym="${esc(s.h)}">▶ Nghe bài mẫu</button><button class="btn sm" data-ctrec="model">${CT.rec?'■ Dừng ghi âm':'● Ghi âm bài nói của anh'}</button></div><div id="ctRecBox"></div>`:''}${ctBlocks(s.b,s.k==='model')}`).join('')||'<p class="mute">Không có mục.</p>';
+ else if(CT.tab==='voc')b=`<h2>Từ vựng & cụm từ (${w.vocab.length})</h2><p class="mute">Bấm ▶ để nghe, đọc to theo; “+ KB” lưu vào 04_Knowledge_Base để ôn bằng flashcard.</p><div class="row" style="gap:6px;margin-bottom:10px"><button class="btn sm" data-ctsayv="${w.n}">▶ Nghe cả ${w.vocab.length} cụm</button></div>
+  <div class="fjvoc">${w.vocab.map(([en,vi],i)=>{const sv=typeof nwKB==='function'&&nwKB(en);return `<div class="fjw"><div class="row sp"><b lang="en">${esc(en)}</b><span class="row" style="gap:4px"><button class="btn sm" data-ctsay1="${esc(en)}" aria-label="Nghe">▶</button><button class="btn sm" data-ctkbw="${w.n}:${i}" ${sv?'disabled':''}>${sv?'Đã lưu':'+ KB'}</button></span></div><div>${esc(vi)}</div></div>`}).join('')}</div>`;
+ else if(CT.tab==='dlg'){const s=w.secs.find(x=>x.k==='dlg');b=s?`<h2>${esc(s.h)}</h2>${ctDlg(s.dlg,'w'+w.n)}<h3 style="margin-top:18px">Nhập vai với AI</h3>${ctRp('w'+w.n,ctWRole(w,s))}`:'<p class="mute">Tuần này không có hội thoại.</p>'}
+ else if(CT.tab==='ck'){const c=CTP.ck['W'+w.n]||[];b=`<h2>Tự kiểm tra cuối tuần ${w.n}</h2><div class="ctck">${w.check.map((x,i)=>`<label><input type="checkbox" data-ctck="${w.n}:${i}" ${c[i]?'checked':''}> <span>${ctMd(x)}</span></label>`).join('')}</div>${w.n===8?'<p class="mute">Bài kiểm tra tổng cuối khóa nằm ở tab Dữ kiện & bài mẫu.</p>':''}`}
+ else b=`<h2>Bài kịch bản gắn với tuần ${w.n}</h2><p class="mute">Làm sau 15 phút chính, hoặc vào cuối tuần. Mỗi bài: kịch bản → cụm từ → hội thoại mẫu → nhập vai AI → nói PREP → viết + AI sửa → kiểm tra.</p><div class="ctls">${w.ls.map(ctLCard).join('')}</div>`;
+ const n=w.n;return `<div class="fjhead"><span class="tag t">Tuần ${n}/8 · ${ctFmt(ctWeekStart(n))}–${ctFmt(ctAdd(ctWeekStart(n),4))}</span> <span class="tag">${ctDaysDone(n)}/5 ngày</span><h1 style="margin:8px 0 2px">${esc(w.t)}</h1><p class="mute" style="margin:0 0 12px">${esc(w.goal)}</p></div>${tabs}<div class="card fjslide">${b}</div>
+ <div class="row sp fjnav"><button class="btn" data-ctw="${n-1}" ${n===1?'disabled':''}>← Tuần ${n-1||''}</button><button class="btn pri" data-ctw="${n+1}" ${n===8?'disabled':''}>Tuần ${n+1>8?'':n+1} →</button></div>`}
+function ctBlocks(bl,en){return bl.map(b=>{if(b.t==='p')return `<p${en&&!/[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i.test(b.x)?' lang="en" class="ctmodel"':''}>${ctMd(b.x)}</p>`;
+ if(b.t==='ul'||b.t==='ol')return `<${b.t}>${b.x.map(i=>`<li>${ctMd(i)}</li>`).join('')}</${b.t}>`;
+ if(b.t==='tbl')return `<div class="cttbl"><table><thead><tr>${b.x[0].map(c=>`<th>${ctMd(c)}</th>`).join('')}</tr></thead><tbody>${b.x.slice(1).map(r=>`<tr>${r.map(c=>`<td>${ctMd(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;return''}).join('')}
+const ctMe=s=>/^(Hung|You|Hùng|Email 1|Email 2|Post|Call|Letter|RFI \d+)$/i.test(s);
+function ctDlg(lines,key){return `<div class="row" style="gap:6px;margin-bottom:8px"><button class="btn sm" data-ctsayd="${key}">▶ Nghe cả hội thoại</button><button class="btn sm" data-ctsayd="${key}" data-ctme="1">▶ Chỉ nghe khách (anh nói phần mình)</button><button class="btn sm" data-ctvid="${key}">VI Dịch</button></div>
+ <div class="ctdlg">${lines.map((l,i)=>`<div class="ctline${ctMe(l.s)?' me':''}"><span class="ctsp">${esc(l.s)}</span><p lang="en" data-ctdl="${key}:${i}">${esc(l.en)}</p><p class="fjvi" hidden></p></div>`).join('')}</div>`}
+const ctWRole=(w,s)=>{const o=s.dlg.find(l=>!ctMe(l.s));return {role:`the ${o?o.s.toLowerCase():'client'} in this scene: ${s.h.replace(/^Hội thoại nhập vai:?\s*/,'')} (week ${w.n} of an 8-week commercial English course about Central Construction JSC; week goal: ${w.goal})`,open:o?o.en:'Hello, nice to meet you.',ctx:s.dlg.map(l=>l.s+': '+l.en).join('\n')}};
+
+/* ---------- Bài kịch bản ---------- */
+function ctLesson(){const x=ctL(CT.l),i=ctLi(x.id),k=CTS[CT.s][0];const v=CTP.v[x.id]||(CTP.v[x.id]=[]);if(!v.includes(k)){v.push(k);ctSave()}
+ const wk=ctWkOf(x.id);
+ return `<div class="fjhead"><span class="tag t">Bài ${i+1}/30 · ${esc(x.mod)}</span> <span class="tag">${esc(x.stage)}</span>${wk?` <button class="tag" data-ctw="${wk.n}" style="border:0;cursor:pointer">Tuần ${wk.n}</button>`:''}<h1 style="margin:8px 0 2px">${esc(x.vi)}</h1><p class="mute" lang="en" style="margin:0 0 12px">${esc(x.t)}</p></div>
+ <div class="fjsteps" role="tablist">${CTS.map(([kk,l],j)=>`<button role="tab" aria-selected="${j===CT.s}" class="${j===CT.s?'on':''}${v.includes(kk)?' seen':''}" data-cts="${j}"><i>${j+1}</i>${esc(l)}</button>`).join('')}</div>
+ <div class="card fjslide">${ctBody(x,k)}</div>
+ <div class="row sp fjnav"><button class="btn" data-ctgo="-1" ${i===0&&CT.s===0?'disabled':''}>← ${CT.s>0?esc(CTS[CT.s-1][1]):'Bài trước'}</button><button class="btn pri" data-ctgo="1" ${i===29&&CT.s===CTS.length-1?'disabled':''}>${CT.s<CTS.length-1?esc(CTS[CT.s+1][1]):'Bài tiếp'} →</button></div>`}
+function ctBody(x,k){const sc=x.sc;
+ if(k==='sc')return `<h2>Kịch bản</h2><div class="ctsc"><div><b>Vai của anh</b><span>${esc(sc.you)}</span></div><div><b>Người đối diện</b><span>${esc(sc.them)}</span></div></div>
+  <p style="margin-top:12px"><b>Bối cảnh:</b> ${esc(sc.set)}</p><p><b>Mục tiêu:</b> ${esc(sc.goal)}</p>
+  <h3>Tiêu chí thành công</h3><ul>${sc.win.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>
+  <h3>Dữ kiện Central dùng được (công khai)</h3><ul class="ctfacts">${sc.facts.map(f=>`<li lang="${/[ạảấầẩẫậắằẳẵặẹẻẽếềểễệịọỏốồổỗộớờởỡợụủứừửữựđ]/i.test(f)?'vi':'en'}">${esc(f)}</li>`).join('')}</ul>
+  <div class="fjwork" style="margin-top:10px"><b>Lỗi cần tránh:</b> <span lang="en" style="text-decoration:line-through;color:var(--red)">${esc(x.trap[0])}</span> → <b lang="en">${esc(x.trap[1])}</b> <span class="mute">(${esc(x.trap[2])})</span></div>
+  <p class="mute" style="margin-top:10px">Khi luyện với việc thật: thay tên dự án, chủ đầu tư, giá trị bằng [PROJECT], [CLIENT], [AMOUNT].</p>`;
+ if(k==='ph')return `<h2>Cụm từ: B2 → C1</h2><p class="mute">Đọc bản B2 cho chắc, rồi nói bản C1 như một giám đốc. ▶ nghe bản C1; “+ KB” lưu vào 04_Knowledge_Base.</p>
+  <div class="ctph">${x.ph.map((p,i)=>{const sv=typeof nwKB==='function'&&nwKB(p.c1);return `<div class="fjw"><div class="mute" style="font-size:13px">${esc(p.vi)}</div><div lang="en"><span class="ctb2">B2</span> ${esc(p.b2)}</div><div lang="en" style="margin-top:4px"><span class="ctc1">C1</span> <b>${esc(p.c1)}</b></div><div class="row" style="gap:4px;margin-top:6px"><button class="btn sm" data-ctsay1="${esc(p.c1)}">▶ C1</button><button class="btn sm" data-ctkbp="${i}" ${sv?'disabled':''}>${sv?'Đã lưu':'+ KB'}</button></div></div>`}).join('')}</div>
+  <button class="btn sm" data-ctsayph style="margin-top:10px">▶ Nghe cả 6 câu C1</button>`;
+ if(k==='dl')return `<h2>Hội thoại / bài mẫu</h2><p class="mute">Nghe cả bài, rồi bấm “Chỉ nghe khách” để tự nói phần của anh. Chạm vào câu để nghe từng câu.</p>${ctDlg(x.dlg,'l'+x.id)}`;
+ if(k==='rp')return `<h2>Nhập vai với AI</h2><p class="mute">AI đóng vai <b>${esc(x.sc.them)}</b>. Trả lời bằng giọng nói (🎙) hoặc gõ. Khi xong, bấm “Chấm & sửa” để nhận lỗi, bản B2 và C1.</p>${ctRp('l'+x.id,{role:x.rp.role,open:x.rp.open,ctx:x.sc.set+' Goal of Hung: '+x.sc.goal})}`;
+ if(k==='sp'){const r=CTP.sp[x.id]||{};const sec=CT.tm?Math.max(0,(CT.tm.end-Date.now())/1e3):120;
+  return `<h2>Nói 2 phút theo PREP</h2><p lang="en" style="font-size:18px;font-family:Lora,serif;margin:0 0 4px">${esc(x.sp.p)}</p><p class="mute">${esc(x.sp.vi)}</p>
+  <div class="fjrtclock"><b id="ctClk">${fjClk(sec)}</b><span class="mute">Point → Reason → Example → Point · dùng ít nhất 2 cụm C1 của bài</span></div>
+  <div class="row" style="margin:8px 0;gap:6px"><button class="btn pri sm" data-ctgoT>${CT.tm?'■ Dừng':'▶ Bắt đầu 2 phút'}</button><button class="btn sm" data-ctrec="sp">${CT.rec?'■ Dừng ghi âm':'● Ghi âm'}</button><button class="btn sm" data-ctmic="ctSp">${CT.mic?'■ Dừng chép':'🎙 Nói để chép lời'}</button><button class="btn sm" data-cttg="ctModel">Xem bài mẫu</button><button class="btn sm" data-ctsayprep>▶ Nghe mẫu</button></div>
+  <ol class="fjprep" id="ctModel" hidden>${x.sp.prep.map((p,j)=>`<li lang="en"><b>${['Point','Reason','Example','Point'][j]}</b> ${esc(p.replace(/^(Point|Reason|Example):\s*/,''))}</li>`).join('')}</ol><div id="ctRecBox"></div>
+  <label for="ctSp">Lời anh vừa nói</label><textarea id="ctSp" lang="en" placeholder="Point… Reason… Example… Point…">${esc(r.t||'')}</textarea>
+  <div class="row sp" style="margin-top:8px"><span class="mute" id="ctSpWc">${words(r.t||'')} từ</span><button class="btn pri sm" data-ctfix="sp">✦ AI sửa (B2 & C1)</button></div><div id="ctFb-sp">${r.fb?ctFbH('sp:'+x.id,r):''}</div>`}
+ if(k==='wr'){const r=CTP.wr[x.id]||{};return `<h2>Viết</h2><p lang="en" style="margin:0 0 4px"><b>${esc(x.wr.task)}</b></p><p class="mute">${esc(x.wr.vi)}</p>
+  <textarea id="ctWr" lang="en" style="min-height:160px" placeholder="Write here… (dùng [PROJECT], [CLIENT], [AMOUNT] thay cho thông tin thật)">${esc(r.t||'')}</textarea>
+  <div class="row sp" style="margin-top:8px"><button class="btn sm" data-cttg="ctWrM">Xem bài mẫu</button><button class="btn pri sm" data-ctfix="wr">✦ AI sửa (B2 & C1)</button></div>
+  <pre class="ctwrm nodx" id="ctWrM" lang="en" hidden>${esc(x.wr.model)}</pre><div id="ctFb-wr">${r.fb?ctFbH('wr:'+x.id,r):''}</div>`}
+ const ans=(CTP.q[x.id]||{});const right=x.q.filter((q,i)=>ans[i]===q.a).length;
+ return `<div class="row sp"><h2 style="margin:0">Kiểm tra nhanh</h2><span class="tag ${Object.keys(ans).length===x.q.length?'done':''}">${right}/${x.q.length} đúng</span></div>
+  ${x.q.map((q,i)=>{const c=ans[i];return `<div class="qz"><b lang="en">${i+1}. ${esc(q.q)}</b><div class="opts">${q.o.map((o,j)=>`<button class="btn sm opt${c!=null&&j===q.a?' ok':''}${c===j&&j!==q.a?' bad':''}" data-ctq="${i}:${j}" lang="en" ${c!=null?'disabled':''}>${esc(o)}</button>`).join('')}</div>${c!=null?`<p class="mute" style="margin:6px 0 0">${c===q.a?'✓ Đúng. ':'✗ Chưa đúng. '}${esc(q.why)}</p>`:''}</div>`}).join('')}
+  ${Object.keys(ans).length?'<button class="btn ghost sm" data-ctqreset style="margin-top:8px">Làm lại</button>':''}`}
+
+/* ---------- Nhập vai AI (dùng chung cho tuần và bài) ---------- */
+function ctRp(key,cfg){CT_RP[key]=cfg;const r=CTP.rp[key]||{m:[]};const m=r.m.length?r.m:[{r:'ai',t:cfg.open}];
+ return `<div class="ctchat" data-ctrpk="${key}">${m.map(x=>`<div class="ctmsg ${x.r}"><p lang="en">${esc(x.t)}</p></div>`).join('')}${CT.busy?'<div class="ctmsg ai"><p class="mute">…</p></div>':''}</div>
+ <form class="ctrpf" data-ctrpf="${key}"><textarea lang="en" id="ctRpIn" placeholder="Your answer… (🎙 để nói)" rows="2"></textarea><div class="row sp" style="margin-top:6px"><div class="row" style="gap:6px"><button type="button" class="btn sm" data-ctmic="ctRpIn">${CT.mic?'■ Dừng':'🎙 Nói'}</button><button type="button" class="btn sm" data-ctsaylast="${key}">▶ Nghe lại</button><label class="mute" style="display:flex;gap:4px;align-items:center;margin:0"><input type="checkbox" data-ctauto ${CTP.auto?'checked':''}> Tự đọc lời AI</label></div><div class="row" style="gap:6px"><button type="button" class="btn ghost sm" data-ctrpreset="${key}">Làm lại</button><button type="button" class="btn sm" data-ctrpfb="${key}">✦ Chấm & sửa</button><button class="btn pri sm">Gửi</button></div></div></form>
+ <div id="ctFb-rp">${r.fb?ctFbH('rp:'+key,r):''}</div>`}
+async function ctRpSend(key,text){const cfg=CT_RP[key];if(!cfg)return;if(!C.ai)return needAI();text=await nda(text);if(text==null)return;
+ const r=CTP.rp[key]||(CTP.rp[key]={m:[{r:'ai',t:cfg.open}]});if(!r.m.length)r.m.push({r:'ai',t:cfg.open});r.m.push({r:'me',t:text});ctSave();CT.busy=true;ctMain();
+ const sys=COACH+`\n\nROLE-PLAY MODE. You are ${cfg.role}. Context: ${cfg.ctx||''}\nThe user is Hung, from the tendering team of Central Construction JSC (a Vietnamese general contractor for construction and MEP). Stay in character. Reply in English only, 1–3 short spoken sentences (B2–C1), one question at a time, push back realistically, and never correct his English during the role-play. Never invent confidential figures; say [AMOUNT] if needed. If he types END, step out of the role and thank him.`;
+ const msgs=[{role:'user',content:'(Start the role-play now.)'}];for(const x of r.m)msgs.push({role:x.r==='ai'?'assistant':'user',content:x.t});
+ try{const out=await ai(sys,msgs,300);CT.busy=false;if(!out){ctMain();return needAI()}r.m.push({r:'ai',t:out.trim()});ctSave();ctMain();if(CTP.auto)say(out.trim())}catch(e){CT.busy=false;r.m.pop();ctSave();ctMain();toast('Lỗi AI: '+(e.message||e))}}
+async function ctFix(kind,key,text,ctxTxt){if(!C.ai)return needAI();text=await nda(text);if(text==null)return null;
+ const box=$('#ctFb-'+kind);if(box)box.innerHTML='<p class="mute">AI đang sửa…</p>';
+ const prompt=`Course: Central Construction commercial English for a bidding director. ${ctxTxt}\n\nMy text:\n${text}\n\nCorrect my English. Check my 12 usual errors first: /θ/ and final sounds (only if obvious from spelling), missing "to be", missing third-person -s, missing plural -s (many projects, some of our clients), present tense for past stories, questions without auxiliary (What does the client need?), "very" before verbs, word forms (comply/compliance, prioritise/priority, present, negotiate), "even though/despite ... but", confused pairs (bear the risk, ceiling price, staff, corporation). Return JSON only: {"errors":[{"wrong":"exact wrong fragment from my text","fix":"corrected","type":"Grammar|Vocabulary|Tone|Structure","why_vi":"one-line reason in Vietnamese"}],"repeat_vi":"which usual error groups repeated, in Vietnamese, or empty","b2":"my text rewritten clearly at B2","c1":"my text rewritten sharply at C1 director level","next_vi":"one concrete next step in Vietnamese"}. Max 6 errors; do not invent errors; keep facts, use [AMOUNT] for any money value.`;
+ try{const f=parseJSON(await ai(COACH,[{role:'user',content:prompt}],1800));if(!f||!f.b2)throw new Error('AI trả về sai định dạng');return {t:text,fb:f,sv:[]}}catch(e){if(box)box.innerHTML=`<p class="mute">Lỗi AI: ${esc(e.message||e)}</p>`;return null}}
+function ctFbH(key,r){const f=r.fb,er=f.errors||[];
+ return `<div class="card fjrtfb">${f.repeat_vi?`<p style="margin:0 0 8px"><b>Lỗi cũ lặp lại:</b> ${esc(f.repeat_vi)}</p>`:''}
+ ${er.length?er.map((x,k)=>`<div class="lesson"><div><span style="color:var(--red)" lang="en">${esc(x.wrong)}</span> → <b lang="en">${esc(x.fix)}</b> <span class="tag">${esc(x.type||'Grammar')}</span><div class="mute">${esc(x.why_vi)}</div></div><button class="btn sm" data-ctmb="${esc(key)}|${k}" ${r.sv.includes(k)?'disabled':''}>${r.sv.includes(k)?'Đã lưu ✓':'+ Mistake Bank'}</button></div>`).join(''):'<p style="margin:0">Không thấy lỗi ngữ pháp. Xem bản C1 để nâng cách diễn đạt.</p>'}
+ <div class="grid g2" style="margin-top:12px"><div class="ver"><b>B2 · Rõ ràng</b><p lang="en" style="white-space:pre-wrap;margin:4px 0 0">${esc(f.b2)}</p></div><div class="ver c1"><b>C1 · Sắc bén chuẩn Giám đốc</b><p lang="en" style="white-space:pre-wrap;margin:4px 0 0">${esc(f.c1)}</p></div></div>
+ ${f.next_vi?`<p style="margin:10px 0 0"><b>Bước tiếp theo:</b> ${esc(f.next_vi)}</p>`:''}<div class="row" style="margin-top:8px"><button class="btn sm" data-ctsay1="${esc(f.c1)}">▶ Nghe bản C1</button></div></div>`}
+function ctRec(kind){const k=kind.split(':')[0];if(k==='sp')return CTP.sp[kind.slice(3)];if(k==='wr')return CTP.wr[kind.slice(3)];if(k==='rp')return CTP.rp[kind.slice(3)];if(k==='nd')return CTP.nd[kind.slice(3)];return null}
+function ctMB(key,k,ctx){const r=ctRec(key);if(!r||!r.fb)return;const x=(r.fb.errors||[])[k];if(!x||r.sv.includes(k))return;
+ addRow('mb',{id:uid('MB'),date:todayISO(),wrong_sentence:x.wrong,correct_b2:x.fix,error_type:['Grammar','Vocabulary','Tone','Pronunciation','Structure'].includes(x.type)?x.type:'Grammar',context:ctx,status:'Learning'});r.sv.push(k);ctSave()}
+
+/* ---------- Tin Central ---------- */
+function ctNewsV(){const it=(CT.news&&CT.news.items)||[];if(it[0]&&CTP.ns!==it[0].d){CTP.ns=it[0].d;ctSave()}
+ const tags=[...new Set(it.map(i=>i.tag))];const show=it.filter(i=>!CT.nf||i.tag===CT.nf);const nd=CT.nd&&it.find(i=>i.url===CT.nd);
+ return `<div class="fjhead"><span class="tag t">Tin Central</span> <span class="tag">${CT.news&&CT.news.updated?'Cập nhật '+esc(CT.news.updated.slice(0,10).split('-').reverse().join('/')):''}</span><h1 style="margin:8px 0 2px">Tin mới từ centralcons.vn</h1><p class="mute" style="margin:0 0 12px">Tự cập nhật 2 lần/ngày (06:00 và 17:30). Mỗi tin là một câu chuyện để mở đầu cuộc gọi với khách hoặc viết bài LinkedIn (bài C20).</p></div>
+ ${nd?ctNewsDrill(nd):''}
+ <div class="fjchips" style="margin-bottom:10px"><button class="chip${!CT.nf?' on':''}" data-ctnf="">Tất cả (${it.length})</button>${tags.map(t=>`<button class="chip${CT.nf===t?' on':''}" data-ctnf="${esc(t)}">${esc(CTTAG[t]||t)} (${it.filter(i=>i.tag===t).length})</button>`).join('')}</div>
+ <div class="card">${show.map(n=>`<div class="ctnews"><div class="row sp"><span class="mute" style="margin:0">${ctFmt(n.d)}/${n.d.slice(0,4)} · <span class="tag">${esc(CTTAG[n.tag]||'Tin')}</span>${n.lang==='vi'?' · VI':''}</span><a class="mute" href="${esc(n.url)}" target="_blank" rel="noopener" style="margin:0">Mở bài gốc ↗</a></div><b lang="${n.lang||'en'}">${esc(n.t)}</b>${n.ex?`<p lang="${n.lang||'en'}" style="margin:4px 0 0">${esc(n.ex)}</p>`:''}
+  <div class="row" style="gap:6px;margin-top:6px"><button class="btn sm" data-ctsay1="${esc(n.t.charAt(0)+n.t.slice(1).toLowerCase()+'. '+(n.ex||''))}">▶ Nghe</button><button class="btn sm pri" data-ctnd="${esc(n.url)}">Luyện nói 45″ về tin này</button></div></div>`).join('')||'<p class="mute">Chưa có tin.</p>'}</div>`}
+function ctNewsDrill(n){const r=CTP.nd[n.url]||{};return `<div class="card" style="margin-bottom:14px;border-color:var(--teal)"><div class="row sp"><h3 style="margin:0">Luyện nói về tin</h3><button class="btn ghost sm" data-ctnd="">✕ Đóng</button></div><p lang="en" style="margin:6px 0"><b>${esc(n.t)}</b></p>
+ <p class="mute">Nói 45 giây với một khách hàng: (1) tin gì, (2) vì sao đáng chú ý, (3) nó liên quan gì đến dự án của khách. Mẫu câu: “Before we start, a quick piece of news: we've just…” · “Why it matters: …” · “The same approach would apply to your project.”</p>
+ <div class="row" style="gap:6px;margin-bottom:6px"><button class="btn sm" data-ctmic="ctNd">${CT.mic?'■ Dừng chép':'🎙 Nói để chép lời'}</button><button class="btn sm" data-ctrec="nd">${CT.rec?'■ Dừng ghi âm':'● Ghi âm'}</button></div><div id="ctRecBox"></div>
+ <textarea id="ctNd" lang="en" placeholder="Before we start, a quick piece of news…">${esc(r.t||'')}</textarea><div class="row" style="justify-content:flex-end;margin-top:6px"><button class="btn pri sm" data-ctfix="nd">✦ AI sửa (B2 & C1)</button></div><div id="ctFb-nd">${r.fb?ctFbH('nd:'+n.url,r):''}</div></div>`}
+
+/* ---------- Giới thiệu & mục cần kiểm tra ---------- */
+function ctAbout(){const c=CT.c;return `<div class="fjhead"><span class="tag t">Central Commercial English</span><h1 style="margin:8px 0 12px">Cách học & nguồn số liệu</h1></div>
+ <div class="card">${c.intro.s.map(s=>`${s.h?`<h3>${esc(s.h)}</h3>`:''}${ctBlocks(s.b)}`).join('')}
+ <h3>Lịch 8 tuần</h3><div class="cttbl"><table><thead><tr><th>Tuần</th><th>Ngày học (T2–T6)</th><th>Chủ đề</th><th>Bài kịch bản</th></tr></thead><tbody>${c.weeks.map(w=>`<tr><td>${w.n}</td><td>${ctFmt(ctWeekStart(w.n))}–${ctFmt(ctAdd(ctWeekStart(w.n),4))}</td><td>${esc(w.t)}</td><td>${w.ls.join(', ')}</td></tr>`).join('')}</tbody></table></div>
+ <p class="mute">Nghỉ Tết 01–07/02/2027. Bài kịch bản là phần mở rộng: làm cuối tuần hoặc khi chuẩn bị việc thật.</p></div>
+ <div class="card" style="margin-top:14px"><h2>${esc(c.appx.t)}</h2>${c.appx.s.map(s=>`${s.h?`<h3>${esc(s.h)}</h3>`:''}${ctBlocks(s.b)}`).join('')}</div>`}
+
+/* ---------- sự kiện ---------- */
+function ctTick(){if(!CT.tm)return;const s=(CT.tm.end-Date.now())/1e3,el=$('#ctClk');if(el){el.textContent=fjClk(s);el.classList.toggle('low',s<=20)}if(s<=0){clearInterval(CT.tm.iv);CT.tm=null;toast('Hết 2 phút.');const b=$('[data-ctgoT]');if(b)b.textContent='▶ Nói lại 2 phút'}}
+function ctSayList(arr,rate=.9){let i=0;const nx=()=>{if(i<arr.length)say(arr[i++],rate,nx)};if('speechSynthesis' in window)speechSynthesis.cancel();nx()}
+function ctDlgLines(key){if(key[0]==='w'){const w=ctWk(+key.slice(1));const s=w&&w.secs.find(x=>x.k==='dlg');return s?s.dlg:[]}const x=ctL(key.slice(1));return x?x.dlg:[]}
+$('#v-wef').addEventListener('click',async e=>{const b=e.target.closest('button,[data-ctdl]');if(!b)return;const ds=b.dataset;
+ if(ds.crs){CRS=ds.crs;store.set('be_crs',CRS);ctStop();if(location.hash==='#central'&&CRS==='wef')history.replaceState(null,'','#wef');crsApply();return}
+ if(!CT.c||CRS!=='ct')return;
+ if(ds.ctside!=null){CT.side=!CT.side;$('#ct').classList.toggle('open',CT.side);return}
+ if(ds.ctv){ctGo(ds.ctv);return}
+ if(ds.ctw){const n=+ds.ctw;if(n<1||n>8)return;ctGo('week',{w:n,tab:ds.cttab||(CT.v==='week'?CT.tab:'day')});return}
+ if(ds.ctl){ctGo('lesson',{l:ds.ctl,s:0});return}
+ if(ds.cttab){CT.tab=ds.cttab;ctStop();ctMain();return}
+ if(ds.cts!=null){CT.s=+ds.cts;ctStop();CTP.last={v:'lesson',w:CT.w,l:CT.l,s:CT.s};ctSave();ctMain();ctSide();return}
+ if(ds.ctgo){const i=ctLi(CT.l);let s=CT.s+ +ds.ctgo;if(s<0){if(i===0)return;CT.l=CT.c.lessons[i-1].id;s=CTS.length-1}else if(s>=CTS.length){if(i===29)return;CT.l=CT.c.lessons[i+1].id;s=0}ctGo('lesson',{s});return}
+ if(ds.ctday){CTP.d[ds.ctday]=CTP.d[ds.ctday]?0:todayISO();ctSave();if(CTP.d[ds.ctday])toast('Xong 15 phút hôm nay 👏');renderCt();return}
+ if(ds.cttg){const el=$('#'+ds.cttg);if(el)el.hidden=!el.hidden;return}
+ if(ds.ctsay1!=null){ctSayList([ds.ctsay1]);return}
+ if(ds.ctsayv){const w=ctWk(+ds.ctsayv);ctSayList(w.vocab.map(v=>v[0]),.85);return}
+ if(ds.ctsaym){const w=ctWk(CT.w),s=w.secs.find(x=>x.h===ds.ctsaym);if(s)ctSayList(s.b.filter(x=>x.t==='p'&&!/[ạảấầẩẫậắằẳẵặẹẻẽếềểễệịọỏốồổỗộớờởỡợụủứừửữựđ]/i.test(x.x)).map(x=>x.x.replace(/\*\*/g,'')));return}
+ if(ds.ctsayd){const L=ctDlgLines(ds.ctsayd);if(ds.ctme){let i=0;const nx=()=>{while(i<L.length&&ctMe(L[i].s)){i++;if(i<L.length&&!ctMe(L[i].s)){setTimeout(nx,Math.min(9000,1500+L[i-1].en.split(' ').length*380));return}}if(i<L.length)say(L[i++].en,.9,nx)};if('speechSynthesis' in window)speechSynthesis.cancel();nx()}else ctSayList(L.map(l=>l.en));return}
+ if(ds.ctdl){const [k,i]=ds.ctdl.split(':');const l=ctDlgLines(k)[+i];if(l)ctSayList([l.en]);return}
+ if(ds.ctvid){const items=$$(`[data-ctdl^="${ds.ctvid}:"]`).map(p=>({el:p.nextElementSibling,t:p.textContent}));if(!items.length)return;if(!items.some(x=>x.el.hidden)){items.forEach(x=>x.el.hidden=true);return}toast('Đang dịch…');try{await viBatch(items.map(x=>x.t));vicSave()}catch(x){}items.forEach(x=>{const v=VIC[viKey(x.t)];if(v){x.el.textContent=v;x.el.hidden=false}});return}
+ if(ds.ctsayph!=null){ctSayList(ctL(CT.l).ph.map(p=>p.c1));return}
+ if(ds.ctsayprep!=null){ctSayList(ctL(CT.l).sp.prep.map(p=>p.replace(/^(Point|Reason|Example):\s*/,'')));return}
+ if(ds.ctkbp!=null){const x=ctL(CT.l),p=x.ph[+ds.ctkbp];addRow('kb',{id:uid('KB'),term_or_phrase:p.c1,category:'Central – Đấu thầu & Thương mại',b2_explanation:p.vi+' · B2: '+p.b2,sample_sentence:p.c1,status:'Learning'});b.disabled=true;b.textContent='Đã lưu';toast('Đã lưu vào 04_Knowledge_Base');return}
+ if(ds.ctkbw){const [n,i]=ds.ctkbw.split(':').map(Number),v=ctWk(n).vocab[i];addRow('kb',{id:uid('KB'),term_or_phrase:v[0],category:'Central Commercial English · Tuần '+n,b2_explanation:v[1],sample_sentence:'',status:'Learning'});b.disabled=true;b.textContent='Đã lưu';toast('Đã lưu vào 04_Knowledge_Base');return}
+ if(ds.ctq){const [i,j]=ds.ctq.split(':').map(Number);(CTP.q[CT.l]||(CTP.q[CT.l]={}))[i]=j;ctSave();ctMain();return}
+ if(ds.ctqreset!=null){delete CTP.q[CT.l];ctSave();ctMain();return}
+ if(ds.ctgot!=null){if(CT.tm){clearInterval(CT.tm.iv);CT.tm=null;b.textContent='▶ Bắt đầu 2 phút';return}CT.tm={end:Date.now()+120e3,iv:setInterval(ctTick,250)};b.textContent='■ Dừng';ctTick();return}
+ if(ds.ctrec){if(CT.rec){const url=await CT.rec.stop();CT.rec=null;b.textContent='● Ghi âm';const a=$('#ctRecBox');if(a)a.innerHTML=`<audio controls src="${url}" style="width:100%;margin:6px 0"></audio>`}else{CT.rec=await recorder();if(CT.rec){b.textContent='■ Dừng ghi âm';toast('Đang ghi âm…')}}return}
+ if(ds.ctmic){if(CT.mic){CT.mic.stop();CT.mic=null;b.textContent=ds.ctmic==='ctRpIn'?'🎙 Nói':'🎙 Nói để chép lời';return}const ta=$('#'+ds.ctmic);if(!ta)return;const base=ta.value?ta.value.trim()+' ':'';
+  CT.mic=listen(t=>{ta.value=base+t;ta.dispatchEvent(new Event('input',{bubbles:true}))},()=>{CT.mic=null;const bb=$(`[data-ctmic="${ds.ctmic}"]`);if(bb)bb.textContent=ds.ctmic==='ctRpIn'?'🎙 Nói':'🎙 Nói để chép lời'});if(CT.mic)b.textContent='■ Dừng';return}
+ if(ds.ctsaylast){const r=CTP.rp[ds.ctsaylast];const m=r&&r.m.filter(x=>x.r==='ai').pop();ctSayList([m?m.t:(CT_RP[ds.ctsaylast]||{}).open||'']);return}
+ if(ds.ctrpreset){delete CTP.rp[ds.ctrpreset];ctSave();ctMain();return}
+ if(ds.ctrpfb){const key=ds.ctrpfb,r=CTP.rp[key];const mine=r&&r.m.filter(x=>x.r==='me').map(x=>x.t);if(!mine||!mine.length)return toast('Trả lời ít nhất 1 lượt trước');
+  const tr=r.m.map(x=>(x.r==='me'?'ME':'THEM')+': '+x.t).join('\n');const out=await ctFix('rp',key,mine.join('\n'),`Role-play transcript (THEM = counterpart, ME = me):\n${tr}\n\nCorrect only MY lines. In b2 and c1, rewrite my two weakest lines (label each with the line it replaces).`);
+  if(out){r.fb=out.fb;r.sv=[];ctSave();$('#ctFb-rp').innerHTML=ctFbH('rp:'+key,r)}return}
+ if(ds.ctfix){const k=ds.ctfix;let key,ta,ctx,store_;
+  if(k==='sp'){const x=ctL(CT.l);ta=$('#ctSp');key=x.id;store_=CTP.sp;ctx=`Lesson "${x.t}". Speaking task (PREP, 2 minutes): ${x.sp.p}`}
+  else if(k==='wr'){const x=ctL(CT.l);ta=$('#ctWr');key=x.id;store_=CTP.wr;ctx=`Lesson "${x.t}". Writing task: ${x.wr.task}`}
+  else{ta=$('#ctNd');key=CT.nd;store_=CTP.nd;const n=CT.news.items.find(i=>i.url===key);ctx=`Task: share this public company news with a client in 45 seconds and link it to their project. News: ${n?n.t+' – '+n.ex:''}`}
+  const t=(ta.value||'').trim();if(words(t)<12)return toast('Nói/viết ít nhất 12 từ trước');const out=await ctFix(k,key,t,ctx);if(out){store_[key]=out;ctSave();$('#ctFb-'+k).innerHTML=ctFbH(k+':'+key,out)}return}
+ if(ds.ctmb){const [key,k]=ds.ctmb.split('|');const kind=key.slice(0,2),id=key.slice(3);const ctx=kind==='rp'?'Central nhập vai '+id:kind==='nd'?'Central: kể tin công ty':'Central '+id+': '+(ctL(id)||{}).t;ctMB(key,+k,ctx);b.disabled=true;b.textContent='Đã lưu ✓';toast('Đã lưu vào 02_Mistake_Bank');return}
+ if(ds.ctnf!=null){CT.nf=ds.ctnf;ctMain();return}
+ if(ds.ctnd!=null){CT.nd=ds.ctnd||null;ctMain();if(CT.nd)$('#ctMain').scrollIntoView({block:'start'});return}
+});
+$('#v-wef').addEventListener('submit',async e=>{const f=e.target;if(f.dataset.ctrpf){e.preventDefault();const ta=f.querySelector('textarea'),v=ta.value.trim();if(!v||CT.busy)return;if(CT.mic){CT.mic.stop();CT.mic=null}ta.value='';ctRpSend(f.dataset.ctrpf,v);return}
+ if(f.dataset.ctmbf){e.preventDefault();const w=f.w.value.trim(),r=f.r.value.trim();if(!w)return;let fix=r;
+  if(!fix&&C.ai){toast('AI đang sửa…');try{const o=await ai(COACH,[{role:'user',content:`Correct this sentence to natural B2 English. Return only the corrected sentence.\n${w}`}],200);fix=(o||'').trim().replace(/^"|"$/g,'')}catch(x){}}
+  addRow('mb',{id:uid('MB'),date:todayISO(),wrong_sentence:w,correct_b2:fix||'',error_type:'Grammar',context:'Central 15′ '+f.dataset.ctmbf,status:'Learning'});f.reset();toast('Đã lưu vào 02_Mistake_Bank'+(fix&&!r?': '+fix:''))}});
+$('#v-wef').addEventListener('input',e=>{const t=e.target;if(!CT.c)return;
+ if(t.id==='ctSp'){const id=CT.l;CTP.sp[id]={...(CTP.sp[id]||{sv:[]}),t:t.value};const wc=$('#ctSpWc');if(wc)wc.textContent=words(t.value)+' từ';clearTimeout(ctSave.t);ctSave.t=setTimeout(ctSave,400)}
+ else if(t.id==='ctWr'){const id=CT.l;CTP.wr[id]={...(CTP.wr[id]||{sv:[]}),t:t.value};clearTimeout(ctSave.t);ctSave.t=setTimeout(ctSave,400)}
+ else if(t.id==='ctNd'&&CT.nd){CTP.nd[CT.nd]={...(CTP.nd[CT.nd]||{sv:[]}),t:t.value};clearTimeout(ctSave.t);ctSave.t=setTimeout(ctSave,400)}});
+$('#v-wef').addEventListener('change',e=>{const t=e.target;if(t.dataset.ctck){const [n,i]=t.dataset.ctck.split(':').map(Number);const a=CTP.ck['W'+n]||(CTP.ck['W'+n]=[]);a[i]=t.checked?1:0;ctSave()}if(t.dataset.ctauto!=null){CTP.auto=t.checked;ctSave()}});
+$('#v-wef').addEventListener('keydown',e=>{if(e.target.id==='ctRpIn'&&e.key==='Enter'&&!e.shiftKey){e.preventDefault();e.target.form.requestSubmit()}});
+/* đăng ký cấu hình nhập vai khi vẽ (ctRp được gọi trong lúc render) */
+if(location.hash==='#central'){CRS='ct';store.set('be_crs','ct')}
+if(location.hash==='#wef'||location.hash==='#central')crsApply();
+
 
 }
 </script>
