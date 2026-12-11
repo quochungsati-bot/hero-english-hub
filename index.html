@@ -212,6 +212,20 @@ mark.ph{background:var(--amberbg);background:color-mix(in srgb,var(--amber) 26%,
 .fjleg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--mute);margin-top:6px}.fjleg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
 .fjprep{padding-left:0;list-style:none;margin:0 0 10px}.fjprep li{background:var(--soft);border-radius:10px;padding:8px 12px;margin:0 0 6px;line-height:1.5}.fjprep b{color:var(--teal);margin-right:6px}
 .fjfb{white-space:pre-wrap;margin-top:12px;font-size:15px;line-height:1.6}
+.fjrtn{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0 0 12px}
+.fjrtn button{display:flex;gap:8px;align-items:center;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--panel);font-size:14px;font-weight:500;color:var(--ink);min-height:48px}
+.fjrtn button i{flex:0 0 auto;font-style:normal;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;background:var(--soft)}
+.fjrtn button small{display:block;color:var(--mute);font-size:12px;font-weight:400}.fjrtn button.on{border-color:var(--teal);background:var(--tealbg)}.fjrtn button.on i{background:var(--teal);color:#fff}.fjrtn button.ok i{background:var(--greenbg);color:var(--green)}
+.fjrtread{max-height:320px;overflow:auto;border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--soft)}
+.fjrtph{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.fjrtph .chip{white-space:normal;min-height:36px}.fjrtempty{color:var(--mute);border-style:dashed}
+.fjrtx{border:0;background:none;color:inherit;font-size:13px;padding:0 0 0 4px;cursor:pointer;min-height:auto}
+.fjsent{cursor:pointer;border-radius:4px;transition:background .15s}.fjsent:hover{background:var(--tealbg)}.fjsent.on{background:var(--amberbg);text-decoration:underline;text-decoration-color:var(--amber);text-underline-offset:3px}
+.fjarg{display:grid;gap:8px;margin-top:10px}.fjarg label{display:grid;gap:4px;font-size:14px;color:var(--mute)}.fjarg input{min-height:40px}
+.fjrtuse{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.fjrtclock{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:6px}.fjrtclock b{font-size:34px;font-variant-numeric:tabular-nums;color:var(--teal);font-family:Inter,sans-serif}.fjrtclock b.low{color:var(--red)}
+.fjrtfb{margin-top:12px}
+@media(max-width:640px){.fjrtn{grid-template-columns:repeat(2,minmax(0,1fr))}.fjrtread{max-height:260px}}
+
 @media (max-width:900px){.fj{grid-template-columns:minmax(0,1fr)}.fjside{display:none;position:fixed;inset:0 0 0 0;max-height:none;border-radius:0;z-index:45;padding:16px 16px 90px}.fj.open .fjside{display:block}.fjx,.fjtoc{display:inline-flex}
  .fjstrip{gap:2px}.fjread p,.fjsrc p{font-size:16px}.fjrole{grid-template-columns:minmax(0,1fr) 90px 34px}.fjnav .btn{padding:0 10px;font-size:14px}.fjdots{display:none}}
 .qz{padding:12px 0;border-bottom:1px solid var(--line)}.qz:last-child{border:0}.qz .opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.qz .opt.ok{background:var(--greenbg);border-color:var(--green);color:var(--green);font-weight:600}.qz .opt.bad{background:var(--redbg);border-color:var(--red);color:var(--red)}.qz .fb{margin-top:6px;font-size:14px}.qz .fb.ok{color:var(--green)}.qz .fb.bad{color:var(--red)}.qz input.ok{border-color:var(--green)}.qz input.bad{border-color:var(--red)}
@@ -1994,8 +2008,8 @@ window.addEventListener('hashchange',dxHide);
    anh nạp file .txt một lần trên mỗi máy, app lưu trong IndexedDB (key foj27:txt) và chia đúng 345 trang. */
 var FJ={c:null,p:null,ids:{},u:'',s:0,pi:0,prof:'',pages:null,ready:null,side:false,vi:{},rec:null,mic:null};
 const FJP=store.get('be_foj',{v:{},q:{},sp:{},last:'U00',st:{}});const fjSave=()=>store.set('be_foj',FJP);
-const FJS=[['ov','Tổng quan'],['rd','Bài đọc B2'],['src','Bản gốc'],['voc','Từ vựng'],['qz','Kiểm tra'],['sp','Nói PREP']];
-const FJSP=[['ov','Tổng quan'],['pf','Hồ sơ số liệu'],['src','Bản gốc'],['voc','Từ vựng'],['qz','Kiểm tra'],['sp','Nói PREP']];
+const FJS=[['ov','Tổng quan'],['rd','Bài đọc B2'],['src','Bản gốc'],['voc','Từ vựng'],['qz','Kiểm tra'],['sp','Nói PREP'],['rt','Luyện 4 bước']];
+const FJSP=[['ov','Tổng quan'],['pf','Hồ sơ số liệu'],['src','Bản gốc'],['voc','Từ vựng'],['qz','Kiểm tra'],['sp','Nói PREP'],['rt','Luyện 4 bước']];
 const FJK={eco:'Nền kinh tế',reg:'Vùng',ind:'Ngành',clu:'Cụm ngành'};
 const fjSteps=u=>u&&u.prof?FJSP:FJS;
 const fjU=id=>FJ.c.units.find(u=>u.id===id);
@@ -2006,7 +2020,8 @@ function fjSplit(t){const L=String(t).replace(/\r/g,'').split('\n'),pg=[[]];for(
 function fjPages(u){if(!u)return[];if(!u.prof){const a=[];for(let i=u.pg[0];i<=u.pg[1];i++)a.push(i);return a}
  const a=[...(u.xp||[])];for(const id of u.prof){const p=FJ.ids[id];if(p)a.push(p.pg[0],p.pg[1])}return a}
 function fjVisit(u,s){const v=FJP.v[u.id]||(FJP.v[u.id]=[]);if(!v.includes(s)){v.push(s);fjSave()}}
-const fjDone=u=>(FJP.v[u.id]||[]).length>=6;
+const fjSeen=u=>(FJP.v[u.id]||[]).filter(k=>k!=='rt').length;
+const fjDone=u=>fjSeen(u)>=6;
 const fjPct=()=>Math.round(FJ.c.units.filter(fjDone).length/FJ.c.units.length*100);
 
 /* ---- dàn trang bản gốc thành đoạn văn; cụm số liệu biểu đồ gom lại ---- */
@@ -2019,8 +2034,8 @@ function renderWef(){if(!FJ)return;const v=$("#v-wef");if(!v)return;if(!FJ.c){v.
  fjSide();fjMain()}
 function fjSide(){const el=$('#fjSide');const parts=[];let ch='';
  for(const u of FJ.c.units){if(u.ch!==ch){ch=u.ch;parts.push(`<div class="fjch">${esc(ch)}</div>`)}
-  const n=fjIdx(u.id),on=u.id===FJ.u,d=fjDone(u),pv=(FJP.v[u.id]||[]).length;
-  parts.push(`<button class="fju${on?' on':''}${d?' dn':''}" data-fju="${esc(u.id)}"><span class="fjn">${d?'✓':n+1}</span><span class="fjt">${esc(u.vi)}<small>${u.prof?u.prof.length+' hồ sơ':'Tr. '+u.pg[0]+(u.pg[1]>u.pg[0]?'–'+u.pg[1]:'')}${pv&&!d?` · ${pv}/6`:''}</small></span></button>`)}
+  const n=fjIdx(u.id),on=u.id===FJ.u,d=fjDone(u),pv=fjSeen(u),rn=fjRtN(u);
+  parts.push(`<button class="fju${on?' on':''}${d?' dn':''}" data-fju="${esc(u.id)}"><span class="fjn">${d?'✓':n+1}</span><span class="fjt">${esc(u.vi)}<small>${u.prof?u.prof.length+' hồ sơ':'Tr. '+u.pg[0]+(u.pg[1]>u.pg[0]?'–'+u.pg[1]:'')}${pv&&!d?` · ${pv}/6`:''}${rn?` · ${rn===4?'✓ ':''}4 bước ${rn<4?rn+'/4':''}`:''}</small></span></button>`)}
  el.innerHTML=`<div class="row sp" style="margin-bottom:8px"><b>Mục lục · 40 bài</b><button class="btn ghost sm fjx" data-fjside aria-label="Đóng mục lục">✕</button></div><div class="bar" style="margin-bottom:4px"><i style="width:${fjPct()}%"></i></div><p class="mute" style="margin:0 0 8px">Hoàn thành ${FJ.c.units.filter(fjDone).length}/40 bài · ${fjPct()}%</p>${parts.join('')}`;
  $('#v-wef .fj').classList.toggle('open',FJ.side);const on=el.querySelector('.fju.on');if(on&&(on.offsetTop<el.scrollTop||on.offsetTop>el.scrollTop+el.clientHeight-60))el.scrollTop=on.offsetTop-120}
 function fjMain(){const u=fjU(FJ.u),st=fjSteps(u),n=fjIdx(u.id),k=st[FJ.s][0];fjVisit(u,k);FJP.last=u.id;FJP.st[u.id]=FJ.s;fjSave();
@@ -2035,12 +2050,13 @@ function fjMain(){const u=fjU(FJ.u),st=fjSteps(u),n=fjIdx(u.id),k=st[FJ.s][0];fj
  <div class="row sp fjnav"><button class="btn" data-fjgo="-1" ${n===0&&FJ.s===0?'disabled':''}>← ${FJ.s>0?esc(st[FJ.s-1][1]):'Bài trước'}</button><span class="mute fjdots">${st.map((_,i)=>`<i class="${i===FJ.s?'on':''}"></i>`).join('')}</span><button class="btn pri" data-fjgo="1" ${n===FJ.c.units.length-1&&FJ.s===st.length-1?'disabled':''}>${FJ.s<st.length-1?esc(st[FJ.s+1][1]):'Bài tiếp'} →</button></div>`;
  {const ac=$('.fjsteps .on');if(ac)ac.parentElement.scrollLeft=ac.offsetLeft-ac.parentElement.offsetLeft-24}if(k==='src'&&FJ.pages)fjSrcVi();active()}
 
-function fjBody(u,k){if(k==='ov')return fjOv(u);if(k==='rd')return fjRd(u);if(k==='pf')return fjPf(u);if(k==='src')return fjSrc(u);if(k==='voc')return fjVoc(u);if(k==='qz')return fjQz(u);return fjSp(u)}
+function fjBody(u,k){if(k==='ov')return fjOv(u);if(k==='rd')return fjRd(u);if(k==='pf')return fjPf(u);if(k==='src')return fjSrc(u);if(k==='voc')return fjVoc(u);if(k==='qz')return fjQz(u);if(k==='rt')return fjRt(u);return fjSp(u)}
 const fjTile=([a,b])=>`<div class="fjk"><b>${esc(a)}</b><span lang="en">${esc(b)}</span></div>`;
 function fjOv(u){const nums=u.prof?fjGroupNums(u):u.nums;
  return `<h2>Tổng quan</h2><ul class="fjsum">${u.sum.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>${nums.length?`<div class="fjks">${nums.map(fjTile).join('')}</div>`:''}
  ${u.work?`<div class="fjwork"><b>Dùng ngay trong việc thầu:</b> ${esc(u.work)}</div>`:''}
- <p class="mute" style="margin-top:12px">Trình tự gợi ý (15–20 phút): đọc tóm tắt → bài đọc B2 (nghe + đọc đuổi) → bản gốc các trang ${u.prof?'hồ sơ':esc(u.pg[0]+'–'+u.pg[1])} → từ vựng → kiểm tra → nói 1 phút theo PREP.</p>`}
+ <p class="mute" style="margin-top:12px">Trình tự gợi ý (15–20 phút): đọc tóm tắt → bài đọc B2 (nghe + đọc đuổi) → bản gốc các trang ${u.prof?'hồ sơ':esc(u.pg[0]+'–'+u.pg[1])} → từ vựng → kiểm tra → nói 1 phút theo PREP.</p>
+ <div class="fjwork" style="margin-top:10px;background:var(--tealbg)"><b>Luyện 4 bước mỗi tối (15 phút):</b> chép 3 cụm → gạch 1 câu lập luận (claim → evidence → so what) → nói 2 phút PREP dùng 3 cụm → viết 3–5 câu cho AI sửa và lưu lỗi vào Mistake Bank. <button class="btn sm" data-fjs="6" style="margin-left:4px">Bắt đầu →</button></div>`}
 function fjGroupNums(u){const ps=u.prof.map(id=>FJ.ids[id]).filter(Boolean);if(!ps.length)return[];const avg=k=>Math.round(ps.reduce((a,p)=>a+p[k][0],0)/ps.length);
  const mx=ps.reduce((a,p)=>p.disr[0]>a.disr[0]?p:a);const mg=ps.reduce((a,p)=>p.grow[0]>a.grow[0]?p:a);
  return [[String(ps.length),'profiles in this unit'],[avg('grow')+'%','avg. expect workforce growth (global 49%)'],[avg('disr')+'%','avg. skill disruption (global 40%)'],[mx.disr[0]+'%','highest disruption: '+mx.n],[mg.grow[0]+'%','most growth-minded: '+mg.n]]}
@@ -2136,17 +2152,105 @@ async function fjAI(){const u=fjU(FJ.u),t=$('#fjAns').value.trim();if(words(t)<1
  const prompt=`Speaking task (WEF Future of Jobs Report 2027 course, unit "${u.t}"): ${u.sp.p}\n\nMy answer (transcribed):\n${t}\n\nGive feedback in Vietnamese, short: 1) PREP structure check; 2) up to 4 errors as "sai → sửa — lý do"; check my usual errors first (plurals/quantifiers, past simple, word forms, can + bare infinitive, missing "to be") and say if an old error repeats; 3) rewrite my answer twice in English: B2 (clear) and C1 (sharp, director level), each under 110 words.`;
  try{const out=await ai(COACH,[{role:'user',content:prompt}],1400);if(!out){box.innerHTML='';return needAI()}FJP.sp[u.id]={...(FJP.sp[u.id]||{}),t,fb:out,done:true};fjSave();box.innerHTML=`<div class="card fjfb">${esc(out)}</div>`}catch(e){box.innerHTML=`<p class="mute">Lỗi AI: ${esc(e.message||e)}</p>`}}
 
+/* ---- Luyện 4 bước (đọc → lập luận → nói PREP 2' → viết + AI sửa), 15 phút/tối · lưu theo bài trong be_foj.rt ---- */
+const FJRT=[['Đọc & chép 3 cụm','3′'],['Câu lập luận mẫu','2′'],['Nói 2 phút PREP','5′'],['Viết 3–5 câu + AI sửa','5′']];
+const fjR=u=>{FJP.rt=FJP.rt||{};return FJP.rt[u.id]||(FJP.rt[u.id]={i:0,ph:[],arg:{s:'',c:'',e:'',w:''},sp:{t:'',done:false},wr:{t:'',fb:null,sv:[]},d:[0,0,0,0]})};
+const fjRtN=u=>{const r=FJP.rt&&FJP.rt[u.id];return r?r.d.filter(Boolean).length:0};
+function fjRtSrc(u){if(!u.prof)return u.en.split('\n').filter(Boolean);
+ if(!u.prof.includes(FJ.prof))FJ.prof=u.prof.find(id=>/Singapore|Engineering, construction|South-eastern Asia|Built environment|Japan/.test(id))||u.prof[0];
+ const p=FJ.ids[FJ.prof];return p?[fjStory(p).en]:[]}
+const fjSents=t=>(t.match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)/g)||[t]).map(s=>s.trim()).filter(s=>s.length>2);
+const fjHas=(t,ph)=>{const a=String(t).toLowerCase(),k=String(ph).toLowerCase().replace(/[^a-z0-9’' -]/g,' ').split(/\s+/).filter(w=>w.length>2);return k.length?k.every(w=>a.includes(w)):a.includes(String(ph).toLowerCase())};
+const fjClk=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+function fjRt(u){const r=fjR(u),i=r.i,src=fjRtSrc(u);
+ const head=`<div class="row sp"><h2 style="margin:0">Luyện 4 bước · 15 phút</h2><span class="tag ${r.d.every(Boolean)?'done':r.d.some(Boolean)?'doing':''}">${fjRtN(u)}/4 bước</span></div>
+ <p class="mute" style="margin:4px 0 10px">Đọc → hiểu cách lập luận → nói → viết rồi sửa lỗi. Mỗi bước lưu trên máy này; làm xong bước nào đánh dấu bước đó.</p>
+ <div class="fjrtn">${FJRT.map(([l,m],k)=>`<button class="${k===i?'on':''}${r.d[k]?' ok':''}" data-fjrti="${k}"><i>${r.d[k]?'✓':k+1}</i><span>${esc(l)}<small>${m}</small></span></button>`).join('')}</div>`;
+ let body='';
+ if(i===0){const sug=u.voc.map(v=>v.t.replace(/\s*\(.*?\)\s*/g,'').split(/\s*\/\s*/)[0].trim()).filter(Boolean);
+  body=`<h3>1 · Đọc và chép lại 3 cụm hay</h3><p class="mute">${u.prof?'Đọc data story của hồ sơ đang chọn (đổi hồ sơ ở bước Hồ sơ số liệu).':'Đọc lại bài B2.'} Bôi đen một cụm rồi bấm “+ Cụm đang chọn”, chạm gợi ý bên dưới, hoặc gõ tay. Ưu tiên cụm dùng được khi nói về dự án.</p>
+  <div class="fjread fjrtread" lang="en" id="fjRtRead">${src.map(p=>`<p>${nwHL(p,sug)}</p>`).join('')}</div>
+  <div class="fjrtph">${[0,1,2].map(k=>r.ph[k]?`<span class="chip on" lang="en">${k+1}. ${esc(r.ph[k])} <button class="fjrtx" data-fjrtdel="${k}" aria-label="Bỏ cụm ${k+1}">✕</button></span>`:`<span class="chip fjrtempty">${k+1}. …</span>`).join('')}</div>
+  <div class="row" style="margin-top:8px;gap:6px"><button class="btn sm" data-fjrtsel ${r.ph.length>=3?'disabled':''}>+ Cụm đang chọn</button><form class="row" id="fjRtAdd" style="gap:6px;flex:1;min-width:220px"><input lang="en" placeholder="Hoặc gõ cụm…" style="flex:1;min-height:36px;padding:4px 10px" ${r.ph.length>=3?'disabled':''} aria-label="Gõ cụm"><button class="btn sm" ${r.ph.length>=3?'disabled':''}>Thêm</button></form></div>
+  <p class="mute" style="margin:10px 0 4px">Gợi ý từ bài:</p><div class="row" style="gap:6px">${sug.map(s=>`<button class="chip${r.ph.includes(s)?' on':''}" data-fjrtph="${esc(s)}" lang="en" ${r.ph.length>=3&&!r.ph.includes(s)?'disabled':''}>${esc(s)}</button>`).join('')}</div>
+  ${r.ph.length?`<div class="row" style="margin-top:10px;gap:6px"><button class="btn sm" data-fjrtsayph>▶ Nghe 3 cụm</button><button class="btn sm" data-fjrtkb>+ Lưu cụm vào Knowledge Base</button></div>`:''}`}
+ else if(i===1){const ss=src.flatMap(fjSents);const a=r.arg;
+  body=`<h3>2 · Gạch chân 1 câu lập luận mẫu</h3><p class="mute">Chạm vào câu có lập luận rõ nhất (có ý chính kèm số liệu hoặc lý do). Sau đó tách nó thành 3 phần: <b>Claim</b> (khẳng định gì) → <b>Evidence</b> (dựa vào đâu) → <b>So what</b> (vậy thì sao với việc thầu của anh).</p>
+  <div class="fjread fjrtread" lang="en">${ss.map((s,k)=>`<span class="fjsent${a.s===s?' on':''}" data-fjrts="${k}" role="button" tabindex="0">${esc(s)}</span> `).join('')}</div>
+  ${a.s?`<div class="ver" lang="en" style="margin-top:10px"><b>Câu đã chọn:</b> ${esc(a.s)}</div>
+  <div class="fjarg"><label>Claim · khẳng định<input lang="en" data-fjrtf="c" value="${esc(a.c)}" placeholder="The report claims that…"></label><label>Evidence · dẫn chứng<input lang="en" data-fjrtf="e" value="${esc(a.e)}" placeholder="This is based on…"></label><label>So what · ý nghĩa cho việc thầu<input lang="en" data-fjrtf="w" value="${esc(a.w)}" placeholder="For our bids, this means…"></label></div>
+  <div class="row" style="margin-top:8px"><button class="btn sm" data-fjrtarg>✦ AI tách giúp</button><span class="mute" style="margin:0">Tự làm trước, rồi mới so với AI.</span></div><div id="fjRtArgAI"></div>`:''}`}
+ else if(i===2){const s=u.sp,ph=r.ph,t=r.sp.t||'';const sec=FJ.tm?Math.max(0,(FJ.tm.end-Date.now())/1e3):120;
+  body=`<h3>3 · Nói 2 phút theo PREP, bắt buộc dùng 3 cụm</h3><p lang="en" style="font-size:18px;font-family:Lora,serif;margin:0 0 4px">${esc(s.p)}</p><p class="mute">${esc(s.vi)}</p>
+  <div class="fjrtuse" id="fjRtUse">${ph.length?ph.map(p=>`<span class="chip${fjHas(t,p)?' on':''}" lang="en">${fjHas(t,p)?'✓ ':''}${esc(p)}</span>`).join(''):'<span class="mute">Chưa có cụm nào. Quay lại bước 1 để chép 3 cụm.</span>'}</div>
+  <div class="fjrtclock"><b id="fjRtClk">${fjClk(sec)}</b><span class="mute">Point → Reason → Example → Point · nói liền, không dừng lại sửa</span></div>
+  <div class="row" style="margin:8px 0;gap:6px"><button class="btn pri sm" data-fjrtgo>${FJ.tm?'■ Dừng':'▶ Bắt đầu 2 phút'}</button><button class="btn sm" data-fjrtrec>${FJ.rec?'■ Dừng ghi âm':'● Ghi âm'}</button><button class="btn sm" data-fjrtmic>${FJ.mic?'■ Dừng chép':'🎙 Nói để chép lời'}</button><button class="btn sm" data-fjtg="fjModel">Xem bài mẫu</button></div>
+  <ol class="fjprep" id="fjModel" hidden>${s.prep.map((x,k)=>`<li lang="en"><b>${['Point','Reason','Example','Point'][k]}</b> ${esc(x.replace(/^(Point|Reason|Example):\s*/,''))}</li>`).join('')}</ol>
+  <div id="fjRtAudio"></div>
+  <label for="fjRtSp">Lời anh vừa nói (tự chép hoặc gõ lại ý chính)</label><textarea id="fjRtSp" lang="en" placeholder="Point… Reason… Example… Point…">${esc(t)}</textarea>
+  <p class="mute" id="fjRtSpWc" style="margin:6px 0 0">${words(t)} từ${t?` · khoảng ${Math.round(words(t)/1.1)} giây nếu nói ~110 từ/phút`:''}</p>`}
+ else{const w=r.wr,n=fjSents(w.t||'').length;
+  body=`<h3>4 · Viết 3–5 câu, AI sửa ra bản B2 và C1</h3><p class="mute">Viết lại ý vừa nói thành 3–5 câu (dùng 3 cụm). AI chỉ ra lỗi, kiểm tra trước nhóm lỗi quen thuộc của anh, rồi viết lại 2 bản. Lỗi mới bấm 1 lần để vào 02_Mistake_Bank.</p>
+  ${r.ph.length?`<div class="row" style="gap:6px;margin-bottom:8px">${r.ph.map(p=>`<span class="chip${fjHas(w.t||'',p)?' on':''}" lang="en">${esc(p)}</span>`).join('')}</div>`:''}
+  <textarea id="fjRtWr" lang="en" style="min-height:140px" placeholder="Write 3–5 sentences…">${esc(w.t||'')}</textarea>
+  <div class="row sp" style="margin-top:8px"><span class="mute" id="fjRtWrN">${n} câu · ${words(w.t||'')} từ <span class="tag ${n>=3&&n<=5?'done':'doing'}">${n<3?'cần 3–5 câu':n>5?'hơi dài':'đạt'}</span></span><div class="row" style="gap:6px">${r.sp.t&&!w.t?'<button class="btn sm" data-fjrtcopy>Lấy lời nói làm nháp</button>':''}<button class="btn pri sm" data-fjrtai>✦ AI sửa (B2 & C1)</button></div></div>
+  <div id="fjRtFb">${w.fb?fjRtFb(u,w):''}</div>`}
+ return head+`<div class="fjrtbody">${body}</div><div class="row sp" style="margin-top:14px"><button class="btn sm" data-fjrti="${Math.max(0,i-1)}" ${i===0?'disabled':''}>← Bước ${i}</button><button class="btn ${r.d[i]?'':'pri'} sm" data-fjrtdone>${r.d[i]?'✓ Đã xong · bỏ đánh dấu':i<3?'Xong bước '+(i+1)+' →':'Hoàn thành 4 bước ✓'}</button></div>`}
+function fjRtFb(u,w){const f=w.fb,er=f.errors||[];
+ return `<div class="card fjrtfb">${f.repeat_vi?`<p style="margin:0 0 8px"><b>Lỗi cũ lặp lại:</b> ${esc(f.repeat_vi)}</p>`:''}
+ ${er.length?er.map((x,k)=>`<div class="lesson"><div><span style="color:var(--red)" lang="en">${esc(x.wrong)}</span> → <b lang="en">${esc(x.fix)}</b> <span class="tag">${esc(x.type||'Grammar')}</span><div class="mute">${esc(x.why_vi)}</div></div><button class="btn sm" data-fjrtmb="${k}" ${w.sv.includes(k)?'disabled':''}>${w.sv.includes(k)?'Đã lưu ✓':'+ Mistake Bank'}</button></div>`).join('')+(er.length>1&&er.some((_,k)=>!w.sv.includes(k))?'<button class="btn ghost sm" data-fjrtmball style="margin-top:6px">Lưu tất cả lỗi</button>':''):'<p style="margin:0">Không thấy lỗi ngữ pháp. Xem bản C1 để nâng cách diễn đạt.</p>'}
+ <div class="grid g2" style="margin-top:12px"><div class="ver"><b>B2 · Rõ ràng</b><p lang="en" style="white-space:pre-wrap;margin:4px 0 0">${esc(f.b2)}</p></div><div class="ver c1"><b>C1 · Sắc bén chuẩn Giám đốc</b><p lang="en" style="white-space:pre-wrap;margin:4px 0 0">${esc(f.c1)}</p></div></div>
+ ${f.next_vi?`<p style="margin:10px 0 0"><b>Bước tiếp theo:</b> ${esc(f.next_vi)}</p>`:''}<div class="row" style="margin-top:8px"><button class="btn sm" data-fjrtsayc1>▶ Nghe bản C1</button></div></div>`}
+const FJMT=['Grammar','Vocabulary','Tone','Pronunciation','Structure'];
+function fjRtMB(u,k){const r=fjR(u),x=(r.wr.fb.errors||[])[k];if(!x||r.wr.sv.includes(k))return;
+ addRow('mb',{id:uid('MB'),date:todayISO(),wrong_sentence:x.wrong,correct_b2:x.fix,error_type:FJMT.includes(x.type)?x.type:'Grammar',context:'WEF '+(fjIdx(u.id)+1)+': '+u.t,status:'Learning'});r.wr.sv.push(k);fjSave()}
+async function fjRtAI(u){const r=fjR(u);let t=($('#fjRtWr').value||'').trim();if(fjSents(t).length<2||words(t)<15)return toast('Viết ít nhất 3 câu (≥15 từ) trước');if(!C.ai)return needAI();
+ t=await nda(t);if(t==null)return;r.wr.t=t;fjSave();const box=$('#fjRtFb');box.innerHTML='<p class="mute">AI đang sửa…</p>';
+ const prompt=`Course: WEF Future of Jobs Report 2027, unit "${u.t}". Speaking/writing prompt: ${u.sp.p}\nPhrases I must use: ${r.ph.join(' | ')||'(none)'}\n\nMy 3–5 sentences:\n${t}\n\nCorrect my writing. Check my usual errors first: plurals/quantifiers (many projects, every family has), past simple and time phrases (last Friday), word forms (prioritise, comply), can + bare infinitive, "It is mandatory for sb to V", despite/even though without "but", missing "to be" before adjectives. Return JSON only: {"errors":[{"wrong":"exact wrong fragment from my text","fix":"corrected B2 version","type":"Grammar|Vocabulary|Tone|Structure","why_vi":"one-line reason in Vietnamese"}],"repeat_vi":"which of my usual error groups repeated, in Vietnamese, or empty","b2":"my text rewritten clearly at B2, keep my ideas and the phrases","c1":"my text rewritten sharply at C1 director level","next_vi":"one concrete next step in Vietnamese"}. Max 6 errors; do not invent errors.`;
+ try{const f=parseJSON(await ai(COACH,[{role:'user',content:prompt}],1800));if(!f||!f.b2)throw new Error('AI trả về sai định dạng');r.wr.fb=f;r.wr.sv=[];fjSave();box.innerHTML=fjRtFb(u,r.wr)}catch(e){box.innerHTML=`<p class="mute">Lỗi AI: ${esc(e.message||e)}</p>`}}
+async function fjRtArg(u){const r=fjR(u);if(!C.ai)return needAI();const box=$('#fjRtArgAI');box.innerHTML='<p class="mute">AI đang tách…</p>';
+ try{const f=parseJSON(await ai(COACH,[{role:'user',content:`Break this sentence from the WEF Future of Jobs Report 2027 into an argument. Sentence: "${r.arg.s}"\nMy attempt: claim="${r.arg.c}" evidence="${r.arg.e}" so what="${r.arg.w}"\nReturn JSON only: {"claim":"short English","evidence":"short English","so_what":"one English sentence linking it to a Vietnamese general contractor bidding for FDI projects","tip_vi":"one-line Vietnamese comment on my attempt, or how to reuse this pattern when speaking"}`}],700));if(!f)throw new Error('AI trả về sai định dạng');
+  box.innerHTML=`<div class="ver" style="margin-top:10px"><p lang="en" style="margin:0"><b>Claim:</b> ${esc(f.claim)}<br><b>Evidence:</b> ${esc(f.evidence)}<br><b>So what:</b> ${esc(f.so_what)}</p>${f.tip_vi?`<p class="mute" style="margin:6px 0 0">${esc(f.tip_vi)}</p>`:''}</div>`}catch(e){box.innerHTML=`<p class="mute">Lỗi AI: ${esc(e.message||e)}</p>`}}
+function fjRtTick(){if(!FJ.tm)return;const s=(FJ.tm.end-Date.now())/1e3,el=$('#fjRtClk');if(el){el.textContent=fjClk(s);el.classList.toggle('low',s<=20)}
+ if(s<=0){fjRtStopT();toast('Hết 2 phút. Kiểm tra đã dùng đủ 3 cụm chưa.');try{navigator.vibrate&&navigator.vibrate(200)}catch(e){}const b=$('[data-fjrtgo]');if(b)b.textContent='▶ Nói lại 2 phút'}}
+function fjRtStopT(){if(FJ.tm){clearInterval(FJ.tm.iv);FJ.tm=null}}
+function fjRtUse(u,t){const r=fjR(u),el=$('#fjRtUse');if(el&&r.ph.length)el.innerHTML=r.ph.map(p=>`<span class="chip${fjHas(t,p)?' on':''}" lang="en">${fjHas(t,p)?'✓ ':''}${esc(p)}</span>`).join('')}
+function fjRtClick(u,b,ds){const r=fjR(u);
+ if(ds.fjrti!=null){r.i=+ds.fjrti;fjSave();fjMain();return true}
+ if(ds.fjrtdone!=null){r.d[r.i]=r.d[r.i]?0:1;if(r.d[r.i]&&r.i<3)r.i++;fjSave();if(r.d.every(Boolean))toast('Xong 4 bước cho bài này 👏');fjMain();fjSide();return true}
+ if(ds.fjrtph!=null){const s=ds.fjrtph,k=r.ph.indexOf(s);if(k>=0)r.ph.splice(k,1);else if(r.ph.length<3)r.ph.push(s);fjSave();fjMain();return true}
+ if(ds.fjrtdel!=null){r.ph.splice(+ds.fjrtdel,1);fjSave();fjMain();return true}
+ if(ds.fjrtsel!=null){const s=(FJ.sel||'').replace(/\s+/g,' ').trim().replace(/^[^\w]+|[^\w]+$/g,'');if(!s)return toast('Bôi đen một cụm trong bài trước'),true;if(s.split(' ').length>8)return toast('Cụm hơi dài, chọn tối đa 8 từ'),true;if(r.ph.length<3&&!r.ph.includes(s))r.ph.push(s);FJ.sel='';fjSave();fjMain();return true}
+ if(ds.fjrtsayph!=null){fjSayList(r.ph);return true}
+ if(ds.fjrtkb!=null){let n=0;for(const p of r.ph){if(typeof nwKB==='function'&&nwKB(p))continue;const v=u.voc.find(x=>x.t.toLowerCase().includes(p.toLowerCase()));const sent=fjRtSrc(u).flatMap(fjSents).find(x=>x.toLowerCase().includes(p.toLowerCase()));
+  addRow('kb',{id:uid('KB'),term_or_phrase:p,category:'WEF Future of Jobs 2027',b2_explanation:v?v.vi:'Cụm chép từ bài '+(fjIdx(u.id)+1),sample_sentence:v?v.ex:(sent||''),status:'Learning'});n++}
+  b.disabled=true;b.textContent='Đã lưu';toast(n?`Đã lưu ${n} cụm vào 04_Knowledge_Base`:'Các cụm đã có trong Knowledge Base');return true}
+ if(ds.fjrts!=null){const ss=fjRtSrc(u).flatMap(fjSents);r.arg={s:ss[+ds.fjrts]||'',c:'',e:'',w:''};fjSave();fjMain();return true}
+ if(ds.fjrtarg!=null){fjRtArg(u);return true}
+ if(ds.fjrtgo!=null){if(FJ.tm){fjRtStopT();b.textContent='▶ Bắt đầu 2 phút';return true}FJ.tm={end:Date.now()+120e3,iv:setInterval(fjRtTick,250)};b.textContent='■ Dừng';fjRtTick();return true}
+ if(ds.fjrtrec!=null){(async()=>{if(FJ.rec){const url=await FJ.rec.stop();FJ.rec=null;b.textContent='● Ghi âm';const a=$('#fjRtAudio');if(a)a.innerHTML=`<audio controls src="${url}" style="width:100%;margin:6px 0"></audio>`}else{FJ.rec=await recorder();if(FJ.rec){b.textContent='■ Dừng ghi âm';toast('Đang ghi âm…')}}})();return true}
+ if(ds.fjrtmic!=null){if(FJ.mic){FJ.mic.stop();FJ.mic=null;b.textContent='🎙 Nói để chép lời';return true}const ta=$('#fjRtSp'),base=ta.value?ta.value.trim()+' ':'';
+  FJ.mic=listen(txt=>{ta.value=base+txt;r.sp.t=ta.value;fjRtUse(u,ta.value);$('#fjRtSpWc').textContent=words(ta.value)+' từ'},()=>{FJ.mic=null;r.sp.t=ta.value;fjSave();const bb=$('[data-fjrtmic]');if(bb)bb.textContent='🎙 Nói để chép lời'});if(FJ.mic)b.textContent='■ Dừng chép';return true}
+ if(ds.fjrtcopy!=null){r.wr.t=r.sp.t;fjSave();fjMain();return true}
+ if(ds.fjrtai!=null){fjRtAI(u);return true}
+ if(ds.fjrtmb!=null){fjRtMB(u,+ds.fjrtmb);b.disabled=true;b.textContent='Đã lưu ✓';toast('Đã lưu vào 02_Mistake_Bank');return true}
+ if(ds.fjrtmball!=null){(r.wr.fb.errors||[]).forEach((_,k)=>fjRtMB(u,k));$('#fjRtFb').innerHTML=fjRtFb(u,r.wr);toast('Đã lưu các lỗi vào 02_Mistake_Bank');return true}
+ if(ds.fjrtsayc1!=null){fjSayList([r.wr.fb.c1]);return true}
+ return false}
+document.addEventListener('selectionchange',()=>{const s=window.getSelection&&window.getSelection();if(!s||!s.rangeCount)return;const a=s.anchorNode&&(s.anchorNode.nodeType===1?s.anchorNode:s.anchorNode.parentElement);if(a&&a.closest&&a.closest('#fjRtRead')){const t=String(s).trim();if(t)FJ.sel=t}});
+
 /* ---- điều hướng ---- */
 function fjGo(d){const u=fjU(FJ.u),st=fjSteps(u),n=fjIdx(u.id);let s=FJ.s+d;
  if(s<0){if(n===0)return;const pu=FJ.c.units[n-1];FJ.u=pu.id;FJ.s=fjSteps(pu).length-1;FJ.pi=0}else if(s>=st.length){if(n===FJ.c.units.length-1)return;FJ.u=FJ.c.units[n+1].id;FJ.s=0;FJ.pi=0}else FJ.s=s;
  fjStop();renderWef();$('#fjMain').scrollIntoView({block:'start'})}
 function fjOpen(id,s=null){if(!fjU(id))return;if(id!==FJ.u){FJ.pi=0;FJ.prof=''}FJ.u=id;FJ.s=s??(FJP.st[id]||0);FJ.side=false;fjStop();renderWef();$('#fjMain').scrollIntoView({block:'start'})}
-function fjStop(){if('speechSynthesis' in window)speechSynthesis.cancel()}
+function fjStop(){if('speechSynthesis' in window)speechSynthesis.cancel();fjRtStopT()}
 function fjSayList(arr){let i=0;const nx=()=>{if(i<arr.length)say(arr[i++],.9,nx)};fjStop();nx()}
 function fjJumpPage(n){n=Math.max(1,Math.min(345,n|0));let best=null;for(const u of FJ.c.units){const pg=fjPages(u),i=pg.indexOf(n);if(i>=0){best={u,i};if(u.id===FJ.u)break}}if(!best)return toast('Không tìm thấy trang');
  FJ.u=best.u.id;FJ.pi=best.i;FJ.s=fjSteps(best.u).findIndex(x=>x[0]==='src');renderWef()}
 
-$('#v-wef').addEventListener('click',async e=>{const t=e.target;const b=t.closest('button,[data-fjsp],[data-fjp]');if(!b)return;const u=FJ.c&&fjU(FJ.u);if(!u)return;const ds=b.dataset;
+$('#v-wef').addEventListener('click',async e=>{const t=e.target;const b=t.closest('button,[data-fjsp],[data-fjp],[data-fjrts]');if(!b)return;const u=FJ.c&&fjU(FJ.u);if(!u)return;const ds=b.dataset;
+ if(ds.fjrtsel!=null||Object.keys(ds).some(x=>x.startsWith('fjrt'))){if(fjRtClick(u,b,ds))return}
  if(ds.fjside!=null){FJ.side=!FJ.side;$('#v-wef .fj').classList.toggle('open',FJ.side);return}
  if(ds.fju){fjOpen(ds.fju);return}
  if(ds.fjs!=null){FJ.s=+ds.fjs;if(fjSteps(u)[FJ.s][0]==='src'&&u.prof&&FJ.prof&&FJ.ids[FJ.prof]){const i=fjPages(u).indexOf(FJ.ids[FJ.prof].pg[0]);if(i>=0)FJ.pi=i}fjStop();fjMain();return}
@@ -2169,11 +2273,12 @@ $('#v-wef').addEventListener('click',async e=>{const t=e.target;const b=t.closes
  if(ds.fjspdone!=null){const r=FJP.sp[u.id]||{};FJP.sp[u.id]={...r,t:$('#fjAns').value,done:true};fjSave();b.textContent='✓ Đã luyện';toast('Đã lưu bài nói');return}
 });
 $('#v-wef').addEventListener('input',e=>{if(e.target.id==='fjPgR'){FJ.pi=+e.target.value;clearTimeout(fjSrc.t);fjSrc.t=setTimeout(()=>{fjMain();const r=$('#fjPgR');if(r)r.focus()},120)}
+ if(e.target.id==='fjRtSp'||e.target.id==='fjRtWr'||e.target.dataset.fjrtf){const u=fjU(FJ.u),r=fjR(u),v=e.target.value;if(e.target.id==='fjRtSp'){r.sp.t=v;fjRtUse(u,v);$('#fjRtSpWc').textContent=words(v)+' từ'}else if(e.target.id==='fjRtWr'){r.wr.t=v;const n=fjSents(v).length;$('#fjRtWrN').innerHTML=`${n} câu · ${words(v)} từ <span class="tag ${n>=3&&n<=5?'done':'doing'}">${n<3?'cần 3–5 câu':n>5?'hơi dài':'đạt'}</span>`}else r.arg[e.target.dataset.fjrtf]=v;clearTimeout(fjRt.t);fjRt.t=setTimeout(fjSave,400)}
  if(e.target.id==='fjAns'){const u=fjU(FJ.u);FJP.sp[u.id]={...(FJP.sp[u.id]||{}),t:e.target.value};clearTimeout(fjSp.t);fjSp.t=setTimeout(fjSave,500);$('#fjWc').textContent=words(e.target.value)+' từ'}});
 $('#v-wef').addEventListener('change',e=>{if(e.target.id==='fjFile')fjFile(e.target.files[0])});
-$('#v-wef').addEventListener('submit',e=>{if(e.target.id==='fjJump'){e.preventDefault();const v=+e.target.querySelector('input').value;if(v)fjJumpPage(v)}});
+$('#v-wef').addEventListener('submit',e=>{if(e.target.id==='fjRtAdd'){e.preventDefault();const inp=e.target.querySelector('input'),v=inp.value.trim(),u=fjU(FJ.u),r=fjR(u);if(v&&r.ph.length<3&&!r.ph.includes(v)){r.ph.push(v);fjSave();fjMain()}return}if(e.target.id==='fjJump'){e.preventDefault();const v=+e.target.querySelector('input').value;if(v)fjJumpPage(v)}});
 document.addEventListener('keydown',e=>{if(location.hash!=='#wef'||!FJ.c||e.altKey||e.ctrlKey||e.metaKey)return;if(e.target.closest&&e.target.closest('input,textarea,select,[contenteditable]'))return;if(e.key==='ArrowRight'){fjGo(1);e.preventDefault()}else if(e.key==='ArrowLeft'){fjGo(-1);e.preventDefault()}});
-{let x0=null,y0=0;const sl=$('#v-wef');sl.addEventListener('touchstart',e=>{if(!e.target.closest('#fjSlide')||e.target.closest('input,textarea,.fjchips,.fjstrip,pre')){x0=null;return}x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+{let x0=null,y0=0;const sl=$('#v-wef');sl.addEventListener('touchstart',e=>{if(!e.target.closest('#fjSlide')||e.target.closest('input,textarea,.fjchips,.fjstrip,pre,.fjrtread')){x0=null;return}x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
  sl.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>70&&Math.abs(dy)<45)fjGo(dx<0?1:-1)},{passive:true})}
 if(location.hash==='#wef')renderWef();
 
