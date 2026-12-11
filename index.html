@@ -473,6 +473,13 @@ mark.err{background:var(--redbg);color:inherit;border-bottom:2px solid var(--red
    <label for="cDict">Tra từ điển tiếng Anh</label><select id="cDict"><option value="hover">Rê chuột lên từ (giữ ½ giây), bôi đen hoặc chạm giữ</option><option value="select">Chỉ khi bôi đen, nhấp đúp hoặc chạm giữ</option><option value="off">Tắt</option></select>
    <div class="row" style="margin-top:12px"><button class="btn sm" id="cPin">Đổi mã PIN</button><button class="btn sm" id="cLock">Khoá ngay</button></div>
    <p class="mute" style="margin-top:10px">PIN chặn người khác mở app trên máy anh. Dữ liệu trên Sheet được bảo vệ bằng SECRET_TOKEN; API key AI chỉ nằm trong Script Properties.</p></div>
+  <div class="card" id="cVoiceCard"><h3>Giọng đọc tiếng Anh</h3>
+   <div class="grid g2"><div><label for="cAcc">Giọng</label><select id="cAcc"><option value="GB">Anh-Anh (British)</option><option value="US">Anh-Mỹ (American)</option></select></div>
+   <div><label for="cVRate">Tốc độ</label><select id="cVRate"><option value="0.8">Chậm (0.8×)</option><option value="0.9">Hơi chậm (0.9×)</option><option value="1">Bình thường</option><option value="1.1">Nhanh (1.1×)</option><option value="1.2">Rất nhanh (1.2×)</option></select></div></div>
+   <label for="cVoice">Người đọc trên máy này</label><select id="cVoice"></select>
+   <div class="row" style="margin-top:12px"><button class="btn pri sm" id="cVTry">▶ Nghe thử</button><button class="btn sm" id="cVAuto">Tự chọn giọng tốt nhất</button></div>
+   <p class="mute" id="cVStat" style="margin-top:10px"></p><details style="margin-top:6px"><summary class="mute" style="cursor:pointer">Cách có giọng tự nhiên hơn (miễn phí)</summary><div class="mute" id="cVTip" style="margin-top:6px;line-height:1.55"></div></details>
+   <p class="mute" style="margin-top:8px">Áp dụng cho mọi nút đọc: Nghe mẫu, tra từ, Giáo trình, Bản tin, 4 Kỹ năng, IELTS, máy đọc buổi học. Ghi âm buổi Preply thật không bị đổi.</p></div>
   <div class="card"><h3>Dữ liệu cục bộ</h3><p class="mute">App lưu bản sao trên trình duyệt và hàng chờ khi mất mạng.</p>
    <div class="row"><button class="btn sm" id="cExport">Copy toàn bộ dữ liệu (JSON)</button><button class="btn sm" id="cReset">Xoá dữ liệu trên máy này</button></div><p class="mute" id="qInfo"></p></div>
   <div class="card"><h3>Cài lên điện thoại (PWA)</h3><p class="mute">Android/Chrome: menu ⋮ → “Cài đặt ứng dụng”. iPhone/Safari: Chia sẻ → “Thêm vào MH chính”. Cần mở từ bản tự host (GitHub Pages/Vercel) để ghi âm, đồng bộ Sheet và chạy offline.</p></div>
@@ -666,9 +673,29 @@ function nda(text){return new Promise(res=>{
  $('#ndaGo').onclick=()=>{ndaOkSession=true;$('#ndaM').classList.remove('on');res(cur)}})}
 
 /* ================= speech ================= */
-let VOICE=null;function pickVoice(){const v=window.speechSynthesis?.getVoices?.()||[];VOICE=v.find(x=>/en-GB/i.test(x.lang)&&/Google|Natural|Daniel|Serena/i.test(x.name))||v.find(x=>/en-GB/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null}
-if('speechSynthesis' in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
-function say(text,rate=.9,onend){if(!('speechSynthesis' in window)){toast('Trình duyệt không hỗ trợ đọc');return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-GB';if(VOICE)u.voice=VOICE;u.rate=rate;if(onend)u.onend=onend;speechSynthesis.speak(u);return u}
+/* ================= GIỌNG ĐỌC · Anh-Anh / Anh-Mỹ =================
+   Dùng Web Speech API (miễn phí, giọng có sẵn trên máy). Xếp hạng để tự chọn giọng tự nhiên nhất:
+   Microsoft … Online (Natural) trên Edge > Premium/Enhanced (iPhone/Mac) > Google (Chrome) > giọng mặc định.
+   Cài đặt lưu trên từng máy trong be_cfg: C.accent ('GB'|'US'), C.voiceGB / C.voiceUS (voiceURI), C.vRate (hệ số tốc độ). */
+const VJUNK=/\b(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Wobble|Zarvox|Trinoids|Whisper|Good News|Jester|Organ|Superstar|Grandma|Grandpa|Rocko|Shelley|Flo|Eddy|Reed|Sandy|Hysterical|Junior|Ralph|Kathy|Fred|Princess|Deranged|Pipe Organ)\b/i;
+const vLang=v=>String(v.lang||'').replace('_','-').toLowerCase();
+const vAcc=()=>C.accent==='US'?'US':'GB';
+function vScore(v){const n=v.name||'';let s=0;
+ if(/Natural/i.test(n))s+=100;else if(/Neural/i.test(n))s+=95;else if(/Online/i.test(n))s+=80;
+ if(/Premium/i.test(n))s+=75;else if(/Enhanced|Siri/i.test(n))s+=65;
+ if(/^Google/i.test(n))s+=50;
+ if(/Sonia|Libby|Ryan|Thomas|Maisie|Jenny|Aria|Guy|Ava|Andrew|Emma|Brian|Michelle|Christopher|Eric|Steffan|Roger|Serena|Daniel|Kate|Arthur|Martha|Samantha|Zoe|Evan|Nathan|Allison|Susan/i.test(n))s+=8;
+ if(/Microsoft (Hazel|George|Susan|Zira|David|Mark)\b/i.test(n)&&!/Online|Natural/i.test(n))s+=3;
+ if(VJUNK.test(n))s-=300;if(/Compact/i.test(n))s-=10;
+ return s}
+function vList(acc){const all=window.speechSynthesis?.getVoices?.()||[];const tag='en-'+(acc||vAcc()).toLowerCase();
+ const l=all.filter(v=>vLang(v).startsWith(tag)),ok=l.filter(v=>!VJUNK.test(v.name));return (ok.length?ok:l).sort((a,b)=>vScore(b)-vScore(a)||a.name.localeCompare(b.name))}
+function vBest(acc){acc=acc||vAcc();const l=vList(acc),uri=C['voice'+acc];
+ return (uri&&l.find(v=>v.voiceURI===uri))||l[0]||(window.speechSynthesis?.getVoices?.()||[]).filter(v=>/^en/i.test(v.lang)&&!VJUNK.test(v.name)).sort((a,b)=>vScore(b)-vScore(a))[0]||null}
+let VOICE=null;function pickVoice(){VOICE=vBest();if(typeof vSetUI==='function')vSetUI()}
+if('speechSynthesis' in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice;setTimeout(pickVoice,800)}
+function vUtter(text,rate,acc){const u=new SpeechSynthesisUtterance(text);acc=acc||vAcc();const v=acc===vAcc()?(VOICE||vBest(acc)):vBest(acc);u.lang=v?v.lang.replace('_','-'):'en-'+acc;if(v)u.voice=v;u.rate=Math.min(2,Math.max(.5,(rate||.9)*(+C.vRate||1)));return u}
+function say(text,rate=.9,onend){if(!('speechSynthesis' in window)){toast('Trình duyệt không hỗ trợ đọc');return}speechSynthesis.cancel();const u=vUtter(text,rate);if(onend)u.onend=onend;speechSynthesis.speak(u);return u}
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 function listen(onText,onEnd){if(!SR){toast('Nhận giọng nói cần Chrome/Edge');return null}const r=new SR();r.lang='en-US';r.continuous=true;r.interimResults=true;let fin='';r.onresult=e=>{let it='';for(let i=e.resultIndex;i<e.results.length;i++){const t=e.results[i][0].transcript;if(e.results[i].isFinal)fin+=t+' ';else it+=t}onText(fin+it,fin)};r.onerror=e=>{toast('Micro: '+e.error)};r.onend=()=>onEnd&&onEnd(fin.trim());try{r.start()}catch(e){toast('Không bật được micro');return null}return r}
 async function recorder(){try{const s=await navigator.mediaDevices.getUserMedia({audio:true});const mr=new MediaRecorder(s);const ch=[];mr.ondataavailable=e=>ch.push(e.data);const done=new Promise(r=>mr.onstop=()=>{s.getTracks().forEach(t=>t.stop());r(URL.createObjectURL(new Blob(ch,{type:mr.mimeType})))});mr.start();return{stop:()=>{mr.stop();return done}}}catch(e){toast('Micro bị chặn. Mở bản tự host (https) để ghi âm.');return null}}
@@ -1418,15 +1445,17 @@ function trTimes(p,ls){if(p._tt&&p._tt.length===ls.length)return p._tt;
  const end=b!=null&&b>a?b:a+ls.length*8,tot=ls.reduce((s,x)=>s+Math.max(12,(x.text||'').length),0)||1;let acc=0;
  return p._tt=ls.map(x=>{const t=Math.round(a+(end-a)*acc/tot);acc+=Math.max(12,(x.text||'').length);return t})}
 function auReady(l){return typeof AUD!=='undefined'&&AU.id===l.id&&!!AUD.src}
-function trVoices(){const v=(window.speechSynthesis?.getVoices?.()||[]).filter(x=>/^en/i.test(x.lang));
- const m=v.find(x=>/en-GB/i.test(x.lang)&&/Daniel|George|Ryan|Arthur|Oliver|Male|Thomas/i.test(x.name))||v.find(x=>/Daniel|George|Ryan|Male|Guy|Alex|Fred|David|Mark/i.test(x.name))||VOICE||v[0]||null;
- const f=v.find(x=>/Samantha|Zira|Jenny|Aria|Female|Karen|Moira|Serena|Libby|Sonia|Susan|Victoria|Tessa|Google US English/i.test(x.name)&&x!==m)||v.find(x=>x!==m)||m;return{m,f,same:!m||!f||m===f}}
+function trVoices(){const MALE=/Daniel|George|Ryan|Arthur|Oliver|Thomas|Male|Guy|Alex|Fred|David|Mark|Andrew|Brian|Christopher|Eric|Roger|Steffan|Aaron|Evan|Nathan|Tom|Rishi|Gordon|Lee/i,FEM=/Samantha|Zira|Jenny|Aria|Female|Karen|Moira|Serena|Libby|Sonia|Susan|Victoria|Tessa|Hazel|Kate|Martha|Maisie|Ava|Emma|Michelle|Allison|Zoe|Nicky|Stephanie|Google US English|Google UK English Female/i;
+ const acc=vList(),all=(window.speechSynthesis?.getVoices?.()||[]).filter(x=>/^en/i.test(x.lang)&&!VJUNK.test(x.name)).sort((a,b)=>vScore(b)-vScore(a)),pool=acc.concat(all.filter(x=>!acc.includes(x)));
+ const me=VOICE||pool[0]||null,meM=me&&MALE.test(me.name)&&!FEM.test(me.name);
+ const m=meM?me:pool.find(x=>MALE.test(x.name)&&!FEM.test(x.name))||me;
+ const f=(!meM&&me&&me!==m)?me:pool.find(x=>FEM.test(x.name)&&x!==m)||pool.find(x=>x!==m)||m;return{m,f,same:!m||!f||m===f}}
 function tpMark(){$$('#pr-lib .tl.now').forEach(x=>x.classList.remove('now'));const el=$(`#pr-lib .tl[data-li="${TP.i}"]`);if(el&&TP.on){el.classList.add('now');el.scrollIntoView({block:'center',behavior:'smooth'})}
  const b=$('#tpPlay');if(b)b.textContent=TP.on?'❚❚ Tạm dừng':'▶ Máy đọc cả buổi';const s=$('#tpStat');if(s&&TP.on)s.textContent=`Đang đọc dòng ${TP.i+1}/${TP.lines.length} · ${TP.lines[TP.i]?.spk||''}`}
 function tpNextIdx(i){while(i<TP.lines.length&&TP.heroOnly&&TP.lines[i].spk!=='Hero')i++;return i}
 function tpGo(i){if(!('speechSynthesis' in window))return toast('Trình duyệt không hỗ trợ đọc');speechSynthesis.cancel();const run=++TP.run;i=tpNextIdx(Math.max(0,i));if(i>=TP.lines.length){TP.on=false;TP.i=0;tpMark();toast('Đã nghe hết buổi học');return}
  TP.on=true;TP.i=i;if(typeof AUD!=='undefined')AUD.pause();tpMark();const L=TP.lines[i],V=trVoices(),hero=L.spk==='Hero';const parts=L.text.match(/[^.!?]+[.!?…]*/g)||[L.text];let k=0;
- const next=()=>{if(run!==TP.run)return;if(k>=parts.length){tpGo(i+1);return}const u=new SpeechSynthesisUtterance(parts[k++].trim());u.lang='en-GB';const vo=hero?V.m:V.f;if(vo){u.voice=vo;u.lang=vo.lang}u.rate=TP.rate*(hero?.95:1);u.pitch=V.same?(hero?.8:1.25):1;u.onend=()=>{if(run===TP.run)setTimeout(next,hero?220:150)};u.onerror=()=>{if(run===TP.run)setTimeout(next,100)};speechSynthesis.speak(u)};next()}
+ const next=()=>{if(run!==TP.run)return;if(k>=parts.length){tpGo(i+1);return}const u=new SpeechSynthesisUtterance(parts[k++].trim());u.lang='en-'+vAcc();const vo=hero?V.m:V.f;if(vo){u.voice=vo;u.lang=vo.lang.replace('_','-')}u.rate=TP.rate*(hero?.95:1)*(+C.vRate||1);u.pitch=V.same?(hero?.8:1.25):1;u.onend=()=>{if(run===TP.run)setTimeout(next,hero?220:150)};u.onerror=()=>{if(run===TP.run)setTimeout(next,100)};speechSynthesis.speak(u)};next()}
 function tpStop(){TP.run++;TP.on=false;window.speechSynthesis?.cancel();tpMark()}
 function trBox(i,html){const b=$(`#pr-lib [data-fxbox="${i}"]`);if(!b)return;if(!b.hidden&&b.dataset.k===html.k){b.hidden=true;return}b.dataset.k=html.k;b.innerHTML=html.h;b.hidden=false}
 $('#pr-lib').addEventListener('click',e=>{if(LIBT!=='tr')return;const t=e.target;
@@ -1935,7 +1964,7 @@ async function dxAsk(run=DX.run){const c=dxGet(DX.key);if(c.a||c.busy)return dxR
 function dxHide(){if(!DX.el)return;DX.el.classList.remove('on');DX.key='';DX.pinned=false;DX.run++;dxMark(null)}
 function dxHideSoon(){clearTimeout(DX.hideT);DX.hideT=setTimeout(dxHide,450)}
 function dxSay(t,us,url){if(url){const a=new Audio(url);a.play().catch(()=>dxTTS(t,us));return}dxTTS(t,us)}
-function dxTTS(t,us){if(!('speechSynthesis' in window))return toast('Trình duyệt không hỗ trợ đọc');speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=us?'en-US':'en-GB';const v=speechSynthesis.getVoices().find(x=>x.lang===(us?'en-US':'en-GB'));if(v)u.voice=v;else if(!us&&VOICE)u.voice=VOICE;u.rate=.9;speechSynthesis.speak(u)}
+function dxTTS(t,us){if(!('speechSynthesis' in window))return toast('Trình duyệt không hỗ trợ đọc');speechSynthesis.cancel();speechSynthesis.speak(vUtter(t,.9,us==null?vAcc():us?'US':'GB'))}
 function dxRender(){
  const d=DX.el,c=dxGet(DX.key),dd=c.d,a=c.a,loc=dxLocal(DX.word),v=c.v;const head=(dd&&dd.word)||(a&&a.headword)||DX.word;
  const ipaUK=(dd&&dd.ipa.uk)||(a&&a.ipa_uk)||(loc&&loc.ipa)||'',ipaUS=(dd&&dd.ipa.us)||(a&&a.ipa_us)||'';
@@ -1971,7 +2000,7 @@ function dxRender(){
 function dxClick(e){const t=e.target;
  if(t.closest('[data-dxclose]'))return dxHide();
  const s=t.closest('[data-dxs]');if(s){const c=dxGet(DX.key),dd=c.d,us=s.dataset.dxs==='us';dxSay((dd&&dd.word)||DX.word,us,dd&&(us?dd.ipa.usA:dd.ipa.ukA));return}
- const sy=t.closest('[data-dxsay]');if(sy)return dxTTS(sy.dataset.dxsay,false);
+ const sy=t.closest('[data-dxsay]');if(sy)return dxTTS(sy.dataset.dxsay,null);
  const w=t.closest('[data-dxw]');if(w){const r=DX.rect;DX.key='';dxOpen(w.dataset.dxw,'',r,'syn');return}
  if(t.closest('[data-dxai]'))return dxAsk();
  if(t.closest('[data-dxsent]'))return dxSentAsk();
@@ -2002,6 +2031,27 @@ window.addEventListener('hashchange',dxHide);
 
 /* cài đặt tra từ */
 {const s=$('#cDict');if(s){s.value=dxMode();s.onchange=e=>{C.dictMode=e.target.value;saveC();dxHide();toast(e.target.value==='off'?'Đã tắt tra từ':'Đã lưu cách tra từ')}}}
+/* cài đặt giọng đọc */
+const VSAMPLE={GB:"Good morning, everyone. Thank you for inviting us to the pre-tender meeting. We've reviewed the drawings, and we'd like to raise three clarifications on the schedule and the car park levels.",US:"Good morning, everyone. Thank you for inviting us to the pre-tender meeting. We've reviewed the drawings, and we'd like to raise three clarifications on the schedule and the parking garage levels."};
+function vQual(v){const s=v?vScore(v):-1;return s>=80?'rất tự nhiên (neural)':s>=50?'khá tự nhiên':s>=0?'cơ bản (giọng máy)':'—'}
+function vTip(){const ua=navigator.userAgent||'',acc=vAcc()==='US'?'English (United States)':'English (United Kingdom)';
+ if(/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1))return `<b>iPhone/iPad:</b> Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Anh → chọn <i>${acc}</i> → tải giọng có chữ <b>Nâng cao (Enhanced)</b> hoặc <b>Cao cấp (Premium)</b>, ví dụ Anh-Anh: Serena, Daniel, Kate; Anh-Mỹ: Ava, Evan, Zoe, Nathan. Tải xong đóng hẳn Safari/app rồi mở lại, giọng mới sẽ hiện trong danh sách. Giọng Siri không cho trang web dùng.`;
+ if(/Android/i.test(ua))return `<b>Android:</b> Cài đặt → Hệ thống → Ngôn ngữ → Đầu ra chuyển văn bản thành giọng nói → công cụ <b>Dịch vụ lời nói của Google</b> → ⚙ → Cài đặt dữ liệu giọng nói → Tiếng Anh (Vương quốc Anh) và Tiếng Anh (Hoa Kỳ) → chọn giọng anh thích (bấm nghe thử) và tải bản chất lượng cao. Chrome Android thường chỉ cho chọn 1 giọng mỗi giọng vùng, nên đổi người đọc ở đây là chính.`;
+ if(/Edg\//.test(ua))return `<b>Edge:</b> anh đang dùng trình duyệt tốt nhất cho giọng đọc. Chọn các giọng có chữ <b>Online (Natural)</b>: Anh-Anh Sonia, Ryan, Libby, Maisie, Thomas; Anh-Mỹ Jenny, Aria, Guy, Andrew, Ava, Emma, Brian. Cần có mạng.`;
+ if(/Windows/i.test(ua))return `<b>Máy tính Windows:</b> mở app bằng <b>Microsoft Edge</b> sẽ có thêm hàng chục giọng neural miễn phí “Microsoft … Online (Natural)” (Sonia, Ryan, Libby / Jenny, Aria, Guy, Andrew…), tự nhiên hơn hẳn. Trên Chrome chỉ có Google UK/US English và giọng Windows cũ (Hazel, George, Zira, David).`;
+ if(/Macintosh/i.test(ua))return `<b>Mac:</b> Cài đặt hệ thống → Trợ năng → Nội dung được đọc → Giọng hệ thống → Quản lý giọng… → tải giọng Premium/Enhanced tiếng Anh (UK/US), rồi mở lại trình duyệt.`;
+ return 'Dùng Edge (Windows) hoặc tải giọng Enhanced/Premium trong cài đặt hệ điều hành để có giọng tự nhiên hơn.'}
+function vSetUI(){const a=$('#cAcc'),vs=$('#cVoice');if(!a||!vs)return;const acc=vAcc();a.value=acc;$('#cVRate').value=String(+C.vRate||1);
+ const l=vList(acc);vs.innerHTML=l.length?l.map(v=>`<option value="${esc(v.voiceURI)}">${vScore(v)>=80?'★ ':vScore(v)>=50?'☆ ':''}${esc(v.name)}${v.localService===false?' · online':''}</option>`).join(''):'<option value="">(máy này chưa có giọng '+(acc==='US'?'Anh-Mỹ':'Anh-Anh')+')</option>';
+ if(VOICE&&l.includes(VOICE))vs.value=VOICE.voiceURI;
+ const st=$('#cVStat');if(st)st.innerHTML=window.speechSynthesis?`Đang dùng: <b>${esc(VOICE?VOICE.name:'mặc định của máy')}</b> · ${vQual(VOICE)} · máy này có ${l.length} giọng ${acc==='US'?'Anh-Mỹ':'Anh-Anh'}${l.filter(v=>vScore(v)>=80).length?` (${l.filter(v=>vScore(v)>=80).length} giọng ★ neural)`:''}.`:'Trình duyệt này không hỗ trợ đọc.';
+ const tp=$('#cVTip');if(tp)tp.innerHTML=vTip()}
+{const a=$('#cAcc');if(a){a.onchange=e=>{C.accent=e.target.value;saveC();pickVoice();say(VSAMPLE[vAcc()]);toast(vAcc()==='US'?'Đã chuyển sang giọng Anh-Mỹ':'Đã chuyển sang giọng Anh-Anh')};
+ $('#cVoice').onchange=e=>{C['voice'+vAcc()]=e.target.value;saveC();pickVoice();say(VSAMPLE[vAcc()])};
+ $('#cVRate').onchange=e=>{C.vRate=+e.target.value;saveC();say(VSAMPLE[vAcc()])};
+ $('#cVTry').onclick=()=>{if(window.speechSynthesis?.speaking){speechSynthesis.cancel();return}say(VSAMPLE[vAcc()])};
+ $('#cVAuto').onclick=()=>{delete C['voice'+vAcc()];saveC();pickVoice();toast('Đã chọn: '+(VOICE?VOICE.name:'giọng mặc định'));say(VSAMPLE[vAcc()])};
+ vSetUI()}}
 /* ================= GIÁO TRÌNH WEF · Future of Jobs Report 2027 =================
    40 bài phủ đủ 345 trang. Nội dung bài (tóm tắt, bài đọc B2, từ vựng, câu hỏi, PREP) do Claude viết lại: data/foj27-course.json.
    Số liệu 109 hồ sơ: data/foj27-profiles.json. Toàn văn gốc (bản quyền WEF) KHÔNG nằm trong repo công khai:
