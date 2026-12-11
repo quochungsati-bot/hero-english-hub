@@ -1,6 +1,8 @@
 {
  "_note": "Ảnh chụp tiến độ Preply (nhập tay, Preply không có API). App tự ghi các mục chưa có vào tab 01_Preply_Log. Thêm điểm/buổi mới ngay trong app: Lộ trình → Cập nhật điểm, Preply → Lịch học.",
- "schedule": {"perWeek": 2, "days": [1, 5], "time": "22:00", "duration": 50},
+ "schedule": {"perWeek": 2, "days": [1, 5], "time": "22:00", "duration": 50, "synced": "2026-12-11",
+  "moved": [{"from": "2026-12-11", "to": "2026-12-12", "time": "22:00"}, {"from": "2026-12-14", "to": "2026-12-15", "time": "21:30"}],
+  "note": "Theo preply.com/en/lessons ngày 11/12: buổi T6 11/12 dời sang T7 12/12 22:00, buổi T2 14/12 dời sang T3 15/12 21:30. Các buổi 28/12, 01/01, 04/01 Preply đang giữ chỗ, tự đặt khi nạp lại tiền ngày 25/12."},
  "snapshots": [
   {"date": "2026-11-23", "cefr": "B1.1", "range": ["A2.3", "B1.2"], "grammar": 22, "vocabulary": 38, "speaking": 38, "trend": {"grammar": "Steady", "vocabulary": "Steady", "speaking": "+2"}}
  ],
