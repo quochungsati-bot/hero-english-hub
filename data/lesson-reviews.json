@@ -1,5 +1,771 @@
 [
  {
+  "id": "L34",
+  "no": 34,
+  "date": "2026-12-12",
+  "duration": 59,
+  "title": "Buổi 34 · Christmas in Saigon and Manila: lights, a cathedral, food and transport",
+  "topic": "Con trai và phô mai Đan Mạch, thực phẩm hữu cơ; phố đông dịp Giáng sinh; Nhà thờ Đức Bà Sài Gòn trùng tu (gạch nhập từ Pháp, dự kiến xong 2027); TP.HCM đẩy nhanh hạ tầng; món Giáng sinh Philippines (lechon, chicken stroganoff, lasagna, pesto pasta); uống bia và lái xe ở Philippines; jeepney, xích lô, xe limousine giường nằm; Lorraine chữa phần Lesson Insights cuối buổi",
+  "summary": "Buổi học thứ Bảy 12/12 (Preply: \"Christmas culture and travel\"), khoảng 59 phút. Mở đầu con trai anh xuất hiện, ăn phô mai Đan Mạch; hai bên nói về thực phẩm hữu cơ đắt và con không uống sữa bò. Anh kể tối nay đưa con đi xem đèn Giáng sinh, phố rất đông, và hẹn ngày mai đi triển lãm đồ chơi. Phần dài nhất: anh gửi ảnh Nhà thờ Đức Bà, giải thích nhà thờ đang trùng tu từ 2017, vật liệu nhập từ Pháp, dự kiến xong 2027, khoảng 80% người đến chụp ảnh là người Việt, người không theo Công giáo cũng tụ họp ăn Giáng sinh; TP.HCM đầu tư nhiều hạ tầng để đón dòng vốn nước ngoài. Lorraine chia sẻ món Giáng sinh nhà cô (lechon, chicken stroganoff, lasagna, pesto pasta). Anh hỏi chuyện uống bia và lái xe ở Philippines, rồi so sánh jeepney với xe điện du lịch, xích lô và xe limousine giường nằm ở Việt Nam (đi 8–10 tiếng khoảng 15 USD, máy bay khoảng 100 USD). 6 phút cuối Lorraine chữa các câu trong Lesson Insights. Cách học mới (câu hỏi IELTS ngẫu nhiên) lại chưa diễn ra.",
+  "review": {
+   "vi": "Giáo án Buổi 34 là bộ công cụ cho cách học mới (Phần 1–3 IELTS ngẫu nhiên, nghe + thảo luận), nhưng thực tế buổi học là trò chuyện tự do theo ảnh anh gửi: Giáng sinh, nhà thờ, ẩm thực, phương tiện. Điểm tốt: anh chủ động dẫn dắt nhiều chủ đề, gửi ảnh, hỏi Lorraine nhiều câu (lechon, bia, jeepney), giải thích được chuyện trùng tu và hạ tầng bằng từ của mình. Điểm chưa đạt: anh nói khoảng 46% (ước lượng từ audio; mục tiêu 60%); câu hỏi còn sai cấu trúc (And which one inside?, does the law can allow…?); hoà hợp chủ ngữ – động từ (someone don't, the government push/want); số nhiều (many family, 15 dollar); nhiều từ phát âm làm cô không hiểu (drink → 'ring', plane → 'plan', needs → 'knees', potato/tomato). Bước tiếp: Buổi 35 nói theo dàn ý có sẵn và nhờ cô dừng lại ngay ở 3 lỗi ưu tiên; luyện phát âm /dr/ trong drink và /eɪ/ trong plane."
+  },
+  "strengths": [
+   "Chủ động dẫn dắt: gửi ảnh Nhà thờ Đức Bà, hỏi lại Lorraine nhiều câu về lechon, bia, jeepney, giữ cuộc trò chuyện suốt gần 1 giờ.",
+   "Giải thích được một chủ đề kỹ thuật bằng tiếng Anh: trùng tu, vật liệu nhập từ Pháp, giữ thiết kế gốc, hạ tầng để đón vốn đầu tư.",
+   "Dùng đúng: 'Now they combine the three provinces' (Lorraine: that's good), so sánh giá xe limousine với máy bay có số liệu.",
+   "Preply khen dùng đúng động từ nguyên mẫu sau want/try (to + V)."
+  ],
+  "focus": [
+   "Câu hỏi: trợ động từ + S + V: What's inside? · Does the law allow you to…? · Is it the same as in Vietnam?",
+   "Hoà hợp chủ ngữ – động từ: someone doesn't · the government wants / is pushing · the size doesn't",
+   "Số nhiều: many families · Western countries · 15 dollars",
+   "Bị động khi nói về công trình: it's still being renovated · they need to be renovated",
+   "Phát âm cụm phụ âm đầu: drink /drɪŋk/ (không 'ring'), plane /pleɪn/ (khác plan), needs /niːdz/ (khác knees)"
+  ],
+  "errors": [
+   {
+    "group": "Câu hỏi sai cấu trúc",
+    "n": 4,
+    "repeat": true,
+    "cat": "question",
+    "ex": "And which one inside? / and do the law can allow you…? / And this is the national food? / But in the Philippines, the same Vietnamese?",
+    "fix": "What's inside? / Does the law allow you to drive after drinking? / Is this the national dish? / Is it the same as in Vietnam?"
+   },
+   {
+    "group": "Hoà hợp chủ ngữ – động từ",
+    "n": 4,
+    "repeat": true,
+    "cat": "s3",
+    "ex": "if someone don't follow… / because the government push the project (Preply) / the government want to keep… / the size don't…",
+    "fix": "if someone doesn't follow… / the government is pushing the project forward / the government wants to keep… / the size doesn't…"
+   },
+   {
+    "group": "Số nhiều & lượng từ",
+    "n": 4,
+    "repeat": true,
+    "cat": "plural",
+    "ex": "many family have organized the party / tourists from Western country / 15 dollar / many food have the ways like Chinese",
+    "fix": "many families held small parties / tourists from Western countries / 15 dollars / a lot of our food is similar to Chinese food"
+   },
+   {
+    "group": "Quá khứ đơn",
+    "n": 3,
+    "repeat": true,
+    "cat": "past",
+    "ex": "Yeah, I tell you. / they start renovating in 2017 / yesterday many family have organized",
+    "fix": "Yes, I told you. / they started renovating in 2017 / yesterday many families organised"
+   },
+   {
+    "group": "Câu thiếu to be / động từ",
+    "n": 2,
+    "repeat": true,
+    "cat": "core",
+    "ex": "so on the streets very crowded / everything will crowded (Preply)",
+    "fix": "so the streets are very crowded / everything will be crowded"
+   },
+   {
+    "group": "Bị động",
+    "n": 2,
+    "repeat": true,
+    "cat": "passive",
+    "ex": "Because this one is still repairing. / some items are not of the quality, so there is renovation (Preply)",
+    "fix": "It's still being renovated. / some items don't meet the quality standards, so they need to be renovated"
+   },
+   {
+    "group": "Cấu trúc because … so",
+    "n": 2,
+    "repeat": true,
+    "cat": "structure",
+    "ex": "because we are influenced by Chinese, so many food… / because some items…, so there is renovation",
+    "fix": "Because we're influenced by China, a lot of our food… (bỏ so) / Some items don't meet the standards, so…"
+   },
+   {
+    "group": "Chọn từ",
+    "n": 4,
+    "repeat": false,
+    "cat": "word",
+    "ex": "very weight / waste their time (going out) / keep the rise normally / receive the ways of investment",
+    "fix": "heavy / spend their time / keep prices reasonable / attract a wave of investment"
+   },
+   {
+    "group": "Phát âm làm người nghe hiểu nhầm",
+    "n": 4,
+    "repeat": true,
+    "cat": "pron",
+    "ex": "drink → 'ring' / plane → 'plan' / needs → 'knees' / potato → 'tomato'",
+    "fix": "drink /drɪŋk/ · plane /pleɪn/ · needs /niːdz/ · potato /pəˈteɪtəʊ/"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Câu hỏi: trợ động từ đứng trước chủ ngữ",
+    "formula": "Do/Does/Is/Are + S + V/adj…? · What/How + do/does/is + S…?",
+    "rule": "Buổi 34 có 4 câu hỏi chỉ lên giọng mà không đảo trợ động từ, và một câu dùng 2 trợ động từ (do … can). Mỗi câu hỏi chỉ có MỘT trợ động từ.",
+    "right": [
+     "What's inside?",
+     "Does the law allow you to drive after drinking?",
+     "Is this the national dish?",
+     "Is it the same as in Vietnam?"
+    ],
+    "wrong": [
+     "And which one inside?",
+     "do the law can allow you…?",
+     "But in the Philippines, the same Vietnamese?"
+    ]
+   },
+   {
+    "title": "Hoà hợp chủ ngữ – động từ: someone/the government + V-s",
+    "formula": "someone / the government / the size + doesn't / wants / is pushing",
+    "rule": "someone, the government, the size đều là số ít → V-s / doesn't / is. Lỗi lặp lại Buổi 33 (he think, it depend).",
+    "right": [
+     "If someone doesn't follow the Catholic faith, they still celebrate.",
+     "The government wants to keep the tradition.",
+     "The government is pushing the project forward as quickly as possible."
+    ],
+    "wrong": [
+     "if someone don't follow",
+     "the government push the project",
+     "the government want to keep"
+    ]
+   },
+   {
+    "title": "Bị động với công trình: is being renovated",
+    "formula": "S (công trình) + is being + V3 · need to be + V3",
+    "rule": "Nhà thờ không tự sửa mình: dùng bị động. 'is still repairing' nghĩa là nhà thờ đang đi sửa thứ khác.",
+    "right": [
+     "The cathedral is still being renovated.",
+     "Some parts don't meet the quality standards, so they need to be replaced.",
+     "It's expected to be completed in 2027."
+    ],
+    "wrong": [
+     "this one is still repairing",
+     "so there is renovation"
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "id": "s1",
+    "title": "Bài 1 · Câu hỏi đúng cấu trúc",
+    "items": [
+     {
+      "type": "choice",
+      "q": "___ inside the lechon?",
+      "options": [
+       "Which one",
+       "What's",
+       "What"
+      ],
+      "answer": [
+       "What's"
+      ],
+      "explain": "What + is + S."
+     },
+     {
+      "type": "choice",
+      "q": "___ the law allow you to drive after drinking?",
+      "options": [
+       "Do",
+       "Does",
+       "Does … can"
+      ],
+      "answer": [
+       "Does"
+      ],
+      "explain": "the law = số ít; chỉ 1 trợ động từ."
+     },
+     {
+      "type": "choice",
+      "q": "___ this the national dish?",
+      "options": [
+       "—",
+       "Is",
+       "Does"
+      ],
+      "answer": [
+       "Is"
+      ],
+      "explain": "Câu hỏi với be: đảo Is lên đầu."
+     },
+     {
+      "type": "choice",
+      "q": "Is it the same ___ in Vietnam?",
+      "options": [
+       "—",
+       "as",
+       "like as"
+      ],
+      "answer": [
+       "as"
+      ],
+      "explain": "the same as."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'And in the main meal, you often use the rice with the meat?'",
+      "answer": [
+       "do you usually eat rice with meat?",
+       "do you usually have rice with meat?",
+       "do you often eat rice with meat?"
+      ],
+      "explain": "Do + you + V…?"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Bài 2 · Hoà hợp chủ ngữ – động từ",
+    "items": [
+     {
+      "type": "choice",
+      "q": "If someone ___ follow the Catholic faith, they can still celebrate.",
+      "options": [
+       "don't",
+       "doesn't"
+      ],
+      "answer": [
+       "doesn't"
+      ],
+      "explain": "someone + doesn't."
+     },
+     {
+      "type": "choice",
+      "q": "The government ___ the project forward as quickly as possible.",
+      "options": [
+       "push",
+       "is pushing"
+      ],
+      "answer": [
+       "is pushing"
+      ],
+      "explain": "Preply: the government is pushing."
+     },
+     {
+      "type": "choice",
+      "q": "The government ___ to keep some signatures from history.",
+      "options": [
+       "want",
+       "wants"
+      ],
+      "answer": [
+       "wants"
+      ],
+      "explain": "the government + wants."
+     },
+     {
+      "type": "choice",
+      "q": "The size of our tourist carts ___ match the jeepney.",
+      "options": [
+       "don't",
+       "doesn't"
+      ],
+      "answer": [
+       "doesn't"
+      ],
+      "explain": "the size (số ít)."
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Bài 3 · Bị động và 'to be'",
+    "items": [
+     {
+      "type": "choice",
+      "q": "The cathedral is still ___.",
+      "options": [
+       "repairing",
+       "being repaired"
+      ],
+      "answer": [
+       "being repaired"
+      ],
+      "explain": "Công trình được sửa → bị động."
+     },
+     {
+      "type": "choice",
+      "q": "Some parts don't meet the quality standards, so they need to ___.",
+      "options": [
+       "renovate",
+       "be renovated"
+      ],
+      "answer": [
+       "be renovated"
+      ],
+      "explain": "need to be + V3."
+     },
+     {
+      "type": "choice",
+      "q": "On the last day, everything will ___ crowded.",
+      "options": [
+       "—",
+       "be"
+      ],
+      "answer": [
+       "be"
+      ],
+      "explain": "Preply: will be crowded."
+     },
+     {
+      "type": "choice",
+      "q": "On Saturday night the streets ___ very crowded.",
+      "options": [
+       "—",
+       "were"
+      ],
+      "answer": [
+       "were"
+      ],
+      "explain": "Thiếu to be."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'They start renovating in 2017.'",
+      "answer": [
+       "they started renovating in 2017.",
+       "they started renovating it in 2017.",
+       "they started the renovation in 2017."
+      ],
+      "explain": "Quá khứ đơn: started."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Bài 4 · Số nhiều, quá khứ và chọn từ",
+    "items": [
+     {
+      "type": "choice",
+      "q": "Yesterday many ___ held small parties.",
+      "options": [
+       "family",
+       "families"
+      ],
+      "answer": [
+       "families"
+      ],
+      "explain": "many + số nhiều."
+     },
+     {
+      "type": "choice",
+      "q": "Some tourists from Western ___ are quite heavy.",
+      "options": [
+       "country",
+       "countries"
+      ],
+      "answer": [
+       "countries"
+      ],
+      "explain": "Số nhiều."
+     },
+     {
+      "type": "choice",
+      "q": "The bus ticket costs about 15 ___.",
+      "options": [
+       "dollar",
+       "dollars"
+      ],
+      "answer": [
+       "dollars"
+      ],
+      "explain": "15 dollars."
+     },
+     {
+      "type": "choice",
+      "q": "Some tourists are very ___, so the cyclo driver has to work hard.",
+      "options": [
+       "weight",
+       "heavy"
+      ],
+      "answer": [
+       "heavy"
+      ],
+      "explain": "weight là danh từ; heavy là tính từ."
+     },
+     {
+      "type": "choice",
+      "q": "There's a lot of competition between suppliers, so they keep prices ___.",
+      "options": [
+       "normally",
+       "reasonable"
+      ],
+      "answer": [
+       "reasonable"
+      ],
+      "explain": "keep prices reasonable."
+     },
+     {
+      "type": "choice",
+      "q": "Yes, I ___ you about the merger last time.",
+      "options": [
+       "tell",
+       "told"
+      ],
+      "answer": [
+       "told"
+      ],
+      "explain": "Quá khứ đơn."
+     }
+    ]
+   }
+  ],
+  "rewrites": [
+   {
+    "orig": "Because this one is still repairing. It takes maybe, I think over five years of repair.",
+    "err": "Thiếu bị động; thời gian chưa rõ",
+    "b2": "It's still being renovated. The work started in 2017, so it has taken almost ten years.",
+    "c1": "It's still under renovation; work began in 2017 and isn't due to finish until 2027.",
+    "work": "The façade works are still being carried out, and completion is expected by the end of Q2."
+   },
+   {
+    "orig": "Now in Ho Chi Minh City they invest so much. For me it's very busy, because the government push the project as soon as possible.",
+    "err": "the government push → is pushing; câu rời rạc",
+    "b2": "Ho Chi Minh City is investing heavily in infrastructure at the moment. It keeps my team very busy, because the government is pushing projects forward as quickly as possible.",
+    "c1": "The city is pouring money into infrastructure, and with the government fast-tracking projects, our tender pipeline has never been busier.",
+    "work": "Given the government's push to fast-track public projects, we expect several tenders to be released before Tet."
+   },
+   {
+    "orig": "Maybe they have the plan to receive the ways of investment in Vietnam from foreign investors. So they have to level up the infrastructure.",
+    "err": "receive the ways of → attract a wave of",
+    "b2": "I think they want to attract a new wave of foreign investment, so they need to upgrade the infrastructure first.",
+    "c1": "The aim is to attract the next wave of FDI, and that starts with upgrading infrastructure.",
+    "work": "Upgraded infrastructure is a key factor for FDI clients when they choose a site."
+   },
+   {
+    "orig": "If you take the plan maybe you take the $100. But you use the vehicle, maybe take you 8 hours… But the price maybe less than 6 or 5 times.",
+    "err": "plane/plan; thiếu động từ; so sánh chưa rõ",
+    "b2": "A flight costs about 100 dollars. The sleeper bus takes about eight hours, but it's five or six times cheaper.",
+    "c1": "Flying costs around a hundred dollars; the sleeper bus takes eight hours but costs a fraction of that.",
+    "work": "Option B takes longer to deliver but costs roughly a fifth of Option A."
+   },
+   {
+    "orig": "And which one inside?",
+    "err": "Câu hỏi thiếu động từ",
+    "b2": "What's inside?",
+    "c1": "What goes into it?",
+    "work": "What's included in the lump sum?"
+   }
+  ],
+  "pron": [
+   {
+    "word": "drink",
+    "ipa": "/drɪŋk/",
+    "tip": "Lorraine nghe thành 'ring' 4 lần: bật /d/ rồi lướt /r/, không bỏ /d/.",
+    "example": "How much do people drink at Christmas?"
+   },
+   {
+    "word": "plane",
+    "ipa": "/pleɪn/",
+    "tip": "Nguyên âm đôi /eɪ/ (plane) khác /æ/ (plan). Anh nói 'take the plan'.",
+    "example": "If you take a plane, it costs about 100 dollars."
+   },
+   {
+    "word": "needs",
+    "ipa": "/niːdz/",
+    "tip": "Lorraine nghe thành 'knees': giữ /d/ trước /z/ cuối.",
+    "example": "Tourists' needs have changed."
+   },
+   {
+    "word": "potato",
+    "ipa": "/pəˈteɪ.təʊ/",
+    "tip": "Anh nói tomato trong khi định nói potato; nhấn âm giữa -TAY-.",
+    "example": "Some families eat mashed potato instead of rice."
+   },
+   {
+    "word": "cathedral",
+    "ipa": "/kəˈθiː.drəl/",
+    "tip": "Âm /θ/ giữa từ, nhấn -THEE-.",
+    "example": "Notre-Dame Cathedral is still being renovated."
+   }
+  ],
+  "prep": {
+   "upgrades": [
+    {
+     "b1": "Because this one is still repairing.",
+     "c1": "It's still under renovation."
+    },
+    {
+     "b1": "the government push the project as soon as possible",
+     "c1": "the government is fast-tracking the project"
+    },
+    {
+     "b1": "they keep the rise normally",
+     "c1": "competition keeps prices reasonable"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "be under renovation",
+     "ipa": "/biː ˈʌn.dər ˌren.əˈveɪ.ʃən/",
+     "vi": "đang trùng tu",
+     "example": "The cathedral has been under renovation since 2017."
+    },
+    {
+     "term": "meet the quality standards",
+     "ipa": "/miːt ðə ˈkwɒl.ə.ti ˈstæn.dədz/",
+     "vi": "đạt tiêu chuẩn chất lượng",
+     "example": "Some tiles didn't meet the quality standards."
+    },
+    {
+     "term": "push a project forward",
+     "ipa": "/pʊʃ ə ˈprɒdʒ.ekt ˈfɔː.wəd/",
+     "vi": "đẩy nhanh dự án",
+     "example": "The government is pushing the project forward."
+    },
+    {
+     "term": "attract a wave of investment",
+     "ipa": "/əˈtrækt ə weɪv əv ɪnˈvest.mənt/",
+     "vi": "thu hút làn sóng đầu tư",
+     "example": "The city wants to attract a new wave of investment."
+    },
+    {
+     "term": "drink-driving",
+     "ipa": "/ˌdrɪŋk ˈdraɪ.vɪŋ/",
+     "vi": "lái xe sau khi uống rượu bia",
+     "example": "Drink-driving checks are common at Christmas."
+    },
+    {
+     "term": "breathalyser",
+     "ipa": "/ˈbreθ.ə.laɪ.zər/",
+     "vi": "máy đo nồng độ cồn",
+     "example": "Police use a breathalyser at checkpoints."
+    },
+    {
+     "term": "sleeper bus",
+     "ipa": "/ˈsliː.pə bʌs/",
+     "vi": "xe giường nằm",
+     "example": "The sleeper bus takes eight hours but it's much cheaper."
+    },
+    {
+     "term": "staple food",
+     "ipa": "/ˈsteɪ.pəl fuːd/",
+     "vi": "lương thực chính",
+     "example": "Rice is a staple food in Vietnam and the Philippines."
+    }
+   ],
+   "compareTitle": "Giáo án Buổi 34 và thực tế",
+   "compareHead": [
+    "Phần",
+    "Giáo án (70')",
+    "Thực tế (59')"
+   ],
+   "compare": [
+    [
+     "Phần 1 · Chào + bắt đầu cách học mới",
+     "5'",
+     "≈ 7': con trai, phô mai Đan Mạch, thực phẩm hữu cơ, sữa; chưa mời cô bắt đầu cách học mới"
+    ],
+    [
+     "Phần 2 · Sửa lỗi Buổi 33 + kể lại 60 giây",
+     "7'",
+     "Không làm"
+    ],
+    [
+     "Phần 3–5 · IELTS Phần 1/2/3 + nghe",
+     "46'",
+     "Không làm; thay bằng trò chuyện tự do theo ảnh"
+    ],
+    [
+     "Ngoài giáo án: Giáng sinh, Nhà thờ Đức Bà, hạ tầng TP.HCM",
+     "—",
+     "≈ 15': phố đông, đèn Giáng sinh, trùng tu từ 2017 đến 2027, vật liệu từ Pháp, đầu tư hạ tầng"
+    ],
+    [
+     "Ngoài giáo án: ẩm thực Giáng sinh Philippines",
+     "—",
+     "≈ 10': lechon, chicken stroganoff, lasagna, pesto pasta; cơm là lương thực chính"
+    ],
+    [
+     "Ngoài giáo án: bia và lái xe, jeepney, xích lô, limousine",
+     "—",
+     "≈ 20': kiểm tra nồng độ cồn, jeepney 18–20 chỗ, xe điện du lịch, xích lô, xe limousine 9 chỗ, giá so với máy bay"
+    ],
+    [
+     "Phần 6 · Phát âm + nhận xét",
+     "12'",
+     "≈ 6': Lorraine chữa 4–5 câu trong Lesson Insights"
+    ]
+   ]
+  },
+  "speaking": {
+   "task": "Nói 2 phút: 'Describe a famous building in your city.' (Nhà thờ Đức Bà): ở đâu · vì sao nổi tiếng · đang được trùng tu thế nào (bị động) · cảm nghĩ. Ghi âm, đếm lỗi bị động và -s.",
+   "starter": "I'd like to talk about Notre-Dame Cathedral in Ho Chi Minh City, which has been under renovation since 2017."
+  },
+  "transcriptTab": "06_Lesson_Library",
+  "preplyLogId": "PLB34X2026129",
+  "newWords": [
+   {
+    "term": "lechon",
+    "vi": "heo quay nguyên con (Philippines)",
+    "ipa": "/leɪˈtʃɒn/"
+   },
+   {
+    "term": "stroganoff",
+    "vi": "món thịt sốt kem chua (gốc Nga)",
+    "ipa": "/ˈstrɒɡ.ə.nɒf/"
+   },
+   {
+    "term": "renovation",
+    "vi": "trùng tu, cải tạo",
+    "ipa": "/ˌren.əˈveɪ.ʃən/"
+   },
+   {
+    "term": "deteriorate",
+    "vi": "xuống cấp",
+    "ipa": "/dɪˈtɪə.ri.ə.reɪt/"
+   },
+   {
+    "term": "meticulously",
+    "vi": "tỉ mỉ",
+    "ipa": "/məˈtɪk.jə.ləs.li/"
+   },
+   {
+    "term": "jeepney",
+    "vi": "xe jeepney (xe khách Philippines)",
+    "ipa": "/ˈdʒiːp.ni/"
+   },
+   {
+    "term": "breathalyser",
+    "vi": "máy đo nồng độ cồn",
+    "ipa": "/ˈbreθ.ə.laɪ.zər/"
+   },
+   {
+    "term": "staple food",
+    "vi": "lương thực chính",
+    "ipa": "/ˈsteɪ.pəl fuːd/"
+   },
+   {
+    "term": "panoramic view",
+    "vi": "toàn cảnh",
+    "ipa": "/ˌpæn.əˈræm.ɪk vjuː/"
+   },
+   {
+    "term": "vibrant",
+    "vi": "rực rỡ",
+    "ipa": "/ˈvaɪ.brənt/"
+   }
+  ],
+  "audio": {
+   "name": "HeroHub_L34.m4a",
+   "duration": 3523.2,
+   "mb": 21,
+   "start": 0
+  },
+  "insights": {
+   "source": "Claude ước lượng từ audio + các câu Lorraine đọc từ Lesson Insights cuối buổi (chưa mở được trang Preply Insights của buổi này: Preply bắt xác minh người máy). Điểm số chưa có.",
+   "scores": [],
+   "talk": {
+    "you": 27,
+    "teacher": 32,
+    "youPct": 46,
+    "target": 60
+   },
+   "topics": [
+    {
+     "t": "Chào hỏi, con trai, thực phẩm hữu cơ",
+     "b": [
+      "Con ăn phô mai Đan Mạch, không uống sữa bò",
+      "Thực phẩm hữu cơ đắt ở cả Việt Nam và Philippines"
+     ]
+    },
+    {
+     "t": "Giáng sinh ở TP.HCM và Nhà thờ Đức Bà",
+     "b": [
+      "Phố đông, đèn trang trí; người không theo Công giáo cũng tụ họp",
+      "Trùng tu từ 2017, vật liệu từ Pháp, dự kiến xong 2027",
+      "TP.HCM đẩy nhanh hạ tầng để đón đầu tư"
+     ]
+    },
+    {
+     "t": "Ẩm thực Giáng sinh Philippines",
+     "b": [
+      "Lechon, chicken stroganoff, lasagna, pesto pasta",
+      "Cơm là lương thực chính ở cả hai nước"
+     ]
+    },
+    {
+     "t": "Bia, lái xe và phương tiện",
+     "b": [
+      "Kiểm tra nồng độ cồn vào mùa lễ",
+      "Jeepney, xích lô, xe điện du lịch, limousine giường nằm"
+     ]
+    }
+   ],
+   "keyLearning": [],
+   "well": [
+    {
+     "said": "Now they combine the three provinces.",
+     "type": "Lorraine",
+     "vi": "Cô xác nhận câu đúng."
+    },
+    {
+     "said": "want / try + to V",
+     "type": "Động từ nguyên mẫu",
+     "vi": "Preply khen dùng đúng to-infinitive."
+    }
+   ],
+   "fixes": [
+    {
+     "type": "Động từ / to be",
+     "recurring": true,
+     "said": "Because on the last day, everything will crowded.",
+     "fix": "People don't want to wait until the last day, because everything will be crowded.",
+     "c1": "People go early to avoid the last-minute rush.",
+     "vi": "Thiếu be sau will. Preply hiểu nhầm thành 'leave', Lorraine bảo bỏ qua phần đó."
+    },
+    {
+     "type": "Số ít/số nhiều, động từ, từ loại",
+     "recurring": true,
+     "said": "Because some items are not of the quality, so there is renovation.",
+     "fix": "Some items don't meet the quality standards, so they need to be renovated.",
+     "c1": "Some elements fell short of the required standards and had to be renovated.",
+     "vi": "Lorraine: đây là bản sửa đúng."
+    },
+    {
+     "type": "Động từ, trật tự từ",
+     "recurring": false,
+     "said": "Tomorrow I will take him to … toys for children.",
+     "fix": "Tomorrow I'll take him to an exhibition of toys for children.",
+     "c1": "Tomorrow I'm taking him to a children's toy exhibition.",
+     "vi": "Preply ghi sai thành 'topic'; ý anh là exhibition."
+    },
+    {
+     "type": "Động từ (ngôi 3)",
+     "recurring": true,
+     "said": "because the government push the project as soon as possible",
+     "fix": "because the government is pushing the project forward as quickly as possible",
+     "c1": "because the government is fast-tracking the project",
+     "vi": "Lorraine: 'as soon as possible' vẫn dùng được, cùng nghĩa; lỗi chính là 'push' → 'is pushing'."
+    },
+    {
+     "type": "Từ / trật tự từ",
+     "recurring": false,
+     "said": "How do people ring … so ring?",
+     "fix": "How much do people drink?",
+     "c1": "Do people tend to drink a lot over Christmas?",
+     "vi": "drink bị nghe thành 'ring'; câu hỏi lượng dùng How much."
+    }
+   ],
+   "vocab": [],
+   "synonyms": [
+    [
+     "as soon as possible",
+     "as quickly as possible (cùng nghĩa, Lorraine nói ASAP thân mật hơn)"
+    ]
+   ],
+   "pron": [],
+   "pronNote": "Lorraine đọc trang Insights: 'pronunciation wise, all good, all clear'. Nhưng trong buổi cô không hiểu một số từ (drink, plane, needs): xem tab Phát âm.",
+   "homework": [],
+   "plan": [
+    {
+     "when": "Buổi 35 (15/12)",
+     "what": "Nói theo dàn ý có sẵn; nhờ cô dừng ngay ở 3 lỗi: thì quá khứ, -s ngôi 3, thiếu to be."
+    }
+   ]
+  }
+ },
+ {
   "id": "L33",
   "no": 33,
   "date": "2026-12-07",
