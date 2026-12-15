@@ -4004,6 +4004,947 @@
      ]
     }
    }
+  },
+  {
+   "no": 35,
+   "date": "2026-12-15",
+   "time": "21:30",
+   "duration": 70,
+   "teacher": "Ms. Lorraine",
+   "title": "Buổi 35 · A toy exhibition, the world right now and the WEF Future of Jobs Report 2027",
+   "vi": "Buổi học thứ Ba 15/12, 21:30 (dời từ thứ Hai). Anh chọn 3 phần: (1) kể chuyện đi triển lãm đồ chơi IBTE 2026 với con sáng Chủ nhật, (2) tình hình thế giới: G20 Miami, hiệp định thương mại Mỹ–Việt vừa ký, Philippines, (3) phần chính: giáo án WEF Future of Jobs 2027 anh soạn bên Claude 14/12 (giữ nguyên nội dung, chia 3 bước A đại học ngày xưa · B báo cáo 2027 so với 2025 · C giáo dục cho con). Mỗi phần: anh nói trước, cô hỏi tối đa 2 câu, sửa ngay rồi anh nói lại. Mục tiêu: anh nói ≥ 70%. Ba lỗi ưu tiên nhờ cô sửa: thì quá khứ khi kể chuyện, -s ngôi thứ ba, thiếu to be. Bản 50 phút: bấm 'Bản 50 phút'.",
+   "skills": null,
+   "basedOn": [
+    "L33",
+    "L34"
+   ],
+   "aims": [
+    "Tell a two-minute personal story (the toy exhibition) in the past simple, using the 5-box Part 2 structure.",
+    "Summarise the G20 summit and the US–Vietnam trade deal in plain English and explain what they mean for construction (so what?).",
+    "Summarise five key numbers of the 2027 WEF report in one minute and compare three changes with the 2025 report.",
+    "Give my own view on how to prepare our children for 2031–2032, using 'If…, I would…'.",
+    "Speak at least 70% of the lesson; Lorraine stops me for past tense, -s and missing to be."
+   ],
+   "prep": [
+    "Đọc to dàn ý 3 phần 1 lần (10 phút). Không học thuộc câu: chỉ nhớ 5 ô ghi chú mỗi phần.",
+    "Ghi âm bài tóm tắt 1 phút WEF (Phần 4B bước A), nghe lại: đếm số lần thiếu -s, số đọc đúng chưa (two hundred and seventeen million).",
+    "Dán đoạn mở đầu (note) vào chat Preply ngay khi vào lớp.",
+    "Chuẩn bị 2–3 ảnh triển lãm đồ chơi để gửi cô trong Zoom/Preply chat.",
+    "Đọc 6 câu sửa lỗi Buổi 34 (Phần 2) mỗi câu 3 lần; luyện drink /drɪŋk/, plane /pleɪn/."
+   ],
+   "stages": [
+    {
+     "min": "8",
+     "min50": "6",
+     "part": "New",
+     "talk": "6",
+     "t": "Phần 1 · Greeting + my story: a toy exhibition with my son",
+     "aim": "Tell the story of the weekend toy exhibition for about two minutes, past simple, with one feeling and one lesson at the end.",
+     "teacher": "Ask one warm-up question, then let Hero tell the story without interrupting. Correct one or two points after he finishes. At most two follow-up questions.",
+     "student": "Chào cô, hỏi cô 1 câu (Christmas ở Philippines tuần này). Mời cô xem ảnh, rồi kể 2 phút theo 5 ô: Khi nào/ở đâu · Với ai · Thấy gì · Con thích gì/khoảnh khắc đáng nhớ · Cảm nghĩ/bài học. Điền chi tiết thật vào chỗ […].",
+     "lines": [
+      "Opening (B2): Hi Lorraine! How was your weekend? Is the Christmas rush in the Philippines getting crazy yet?",
+      "Bridge (B2): Last time I told you I was going to take my son to a toy exhibition. Well, we went on Sunday, and I'd love to tell you about it. Let me send you a few photos.",
+      "When/where (B2): On Sunday morning, I took my son to IBTE 2026, the Vietnam International Baby Products and Toys Expo, at SECC in District 7. It was the last day of the show, so it closed early, at 3 pm.",
+      "Size (B2): It was huge: about six hundred booths and more than three hundred companies from Vietnam, China, Korea, Japan and Taiwan.",
+      "Who (B2): It was just the two of us, so it was a nice father-and-son day.",
+      "What we saw (B2): There were all kinds of toys: building blocks, remote-control cars, wooden toys, dinosaur models and robots. There was even a speed-cubing competition, with kids solving Rubik's Cubes in a few seconds.",
+      "Business side (C1): Interestingly, it was mainly a trade fair: a lot of Chinese manufacturers were there looking for distributors in Vietnam, so it felt a bit like a tender, with buyers and suppliers everywhere.",
+      "Best moment (B2): What I remember most is when my son saw […]. His face lit up, and he didn't want to leave.",
+      "Did we buy anything? (B2): In the end, we bought […]. I tried to choose something educational, not just something with a screen.",
+      "Feeling (B2): It was crowded and noisy, but it was worth it, because I don't often have a whole day with him.",
+      "Lesson (C1): It reminded me that children don't need expensive gadgets; what they really want is our time and attention.",
+      "Transition (B2): Anyway, that was my weekend. Now, could we talk about what's happening in the world?"
+     ],
+     "facts": [
+      "IBTE 2026 (Vietnam International Baby Products & Toys Expo): 10–13/12/2026, SECC, 799 Nguyễn Văn Linh, Q7/Tân Mỹ, TP.HCM; 9:00–17:00, last day closes 15:00. ~15,000 m², 600 booths, 300+ companies from Vietnam, China, Korea, Japan, Taiwan. Zones: toys (building blocks, RC vehicles, wooden/engineering toys, dinosaurs), trendy toys (plush, blind boxes, robots, licensed IP), stationery, baby products. Speed Cubing Open with Stellar Cube, mini-games, B2B matchmaking. Organisers Chaoyu Expo + VINEXAD (VIR; Tạp chí Công Thương). IBTE 2025: 35,269 visitors from 25 countries (organiser figure).",
+      "Chỗ […] = chi tiết thật của anh: con thích gì, có mua gì không."
+     ],
+     "vocab": [
+      [
+       "toy exhibition / toy fair",
+       "triển lãm / hội chợ đồ chơi"
+      ],
+      [
+       "play area",
+       "khu vui chơi"
+      ],
+      [
+       "educational toys",
+       "đồ chơi giáo dục"
+      ],
+      [
+       "building blocks",
+       "đồ chơi xếp hình"
+      ],
+      [
+       "remote-control cars",
+       "xe điều khiển"
+      ],
+      [
+       "blind boxes",
+       "hộp mù"
+      ],
+      [
+       "trade fair / booth / exhibitor",
+       "hội chợ thương mại / gian hàng / đơn vị trưng bày"
+      ],
+      [
+       "his face lit up",
+       "mặt con sáng bừng"
+      ],
+      [
+       "it was worth it",
+       "đáng công"
+      ],
+      [
+       "father-and-son day",
+       "một ngày của hai bố con"
+      ],
+      [
+       "screen-free",
+       "không màn hình"
+      ]
+     ],
+     "traps": [
+      [
+       "I take my son to … last Sunday",
+       "I took my son to … last Sunday",
+       "Quá khứ đơn."
+      ],
+      [
+       "the last Sunday",
+       "last Sunday / on Sunday",
+       "Không 'the' trước last + thời gian."
+      ],
+      [
+       "many toy",
+       "many toys",
+       "many + số nhiều."
+      ],
+      [
+       "My son very like it",
+       "My son really liked it",
+       "Không 'very like'."
+      ],
+      [
+       "It was crowd",
+       "It was crowded",
+       "Tính từ -ed."
+      ]
+     ],
+     "cut50": "00:00–06:00. Chào 1 phút, gửi ảnh, kể 2 phút (bỏ Size và Business side), cô sửa 1 điểm + 1 câu hỏi."
+    },
+    {
+     "min": "3",
+     "min50": "2",
+     "part": "Review",
+     "talk": "2",
+     "t": "Phần 2 · 3-minute error drill from Lesson 34 (questions, -s, passive)",
+     "aim": "Say the corrected Lesson 34 sentences without reading, then use two of them in the toy story or the news part.",
+     "teacher": "Listen to the six sentences. Only stop Hero for question word order, -s, passive and the sounds in drink / plane.",
+     "student": "Nói to 6 câu đã sửa từ Buổi 34 (không nhìn nếu được). Chú ý /dr/ trong drink và /eɪ/ trong plane.",
+     "lines": [
+      "1. What's inside? · Does the law allow you to drive after drinking?",
+      "2. If someone doesn't follow the Catholic faith, they still get together for Christmas.",
+      "3. The government is pushing the project forward as quickly as possible.",
+      "4. The cathedral is still being renovated. It's expected to be completed in 2027.",
+      "5. Yesterday many families held small parties.",
+      "6. A flight costs about a hundred dollars, but the sleeper bus is five times cheaper."
+     ],
+     "traps": [
+      [
+       "And which one inside?",
+       "What's inside?",
+       "Câu hỏi cần động từ."
+      ],
+      [
+       "do the law can allow",
+       "does the law allow",
+       "1 trợ động từ."
+      ],
+      [
+       "the government push",
+       "the government is pushing",
+       "-s / is + V-ing."
+      ],
+      [
+       "is still repairing",
+       "is still being renovated",
+       "Bị động."
+      ],
+      [
+       "many family",
+       "many families",
+       "Số nhiều."
+      ],
+      [
+       "take the plan",
+       "take a plane /pleɪn/",
+       "Phát âm."
+      ]
+     ],
+     "cut50": "06:00–08:00. Câu 1, 3, 4; cô sửa nhanh."
+    },
+    {
+     "min": "10",
+     "min50": "8",
+     "part": "New",
+     "talk": "7",
+     "t": "Phần 3 · The world right now: the G20 in Miami and the new US–Vietnam trade deal",
+     "aim": "Summarise the G20 summit and the US–Vietnam trade deal in plain English, say what it means for construction, then ask about the Philippines.",
+     "teacher": "Let Hero give the two headlines first. Then ask at most two questions, e.g. 'Is this deal good for ordinary Vietnamese people?' and 'Are you optimistic about 2027?'.",
+     "student": "2 tin chính, mỗi tin 3–4 câu: Chuyện gì · Số liệu · So what (ảnh hưởng tới Việt Nam/xây dựng). 1 câu quan điểm. Hỏi cô 1 câu về Philippines. Tin dự phòng (Ukraine, dầu, tăng trưởng VN) chỉ dùng nếu cô hỏi.",
+     "lines": [
+      "Opener (B2): Have you been following the G20 summit this week? It's happening right now in Miami.",
+      "G20 · what (B2): The G20 leaders are meeting on the fourteenth and fifteenth of December at a Trump golf resort near Miami. Xi Jinping is there in person, but Putin is only joining by video, and South Africa wasn't invited at all.",
+      "G20 · Vietnam (B2): Vietnam isn't a G20 member, but it was invited as a guest, which shows how important Vietnam has become.",
+      "Deal · what (B2): The big news for us is that on Monday, President To Lam and President Trump signed a joint statement on a new trade agreement. The talks started in April 2025, so it took about twenty months.",
+      "Deal · numbers (B2): Under the deal, Vietnam will remove tariffs on almost all American industrial and farm goods. There were also deals worth more than nineteen billion dollars, including up to twenty Boeing 777-9 planes for Sun PhuQuoc Airways.",
+      "Deal · context (B2): The US is Vietnam's largest export market. Two-way trade is about two hundred billion dollars a year, but the US has a huge trade deficit with Vietnam, which is why the deal matters so much to Washington.",
+      "Deal · so what (B2): For my industry, this is good news. If the tariff risk goes down, more FDI factories will come to Vietnam, and that means more tenders for factories, warehouses and data centres.",
+      "Caution (C1): That said, the details on US tariffs on Vietnamese goods haven't been announced yet, so I'd call it cautious optimism.",
+      "Ask Lorraine (B2): How about the Philippines? I read that the Philippines wasn't invited to the G20, and its trade deal with the US hasn't been signed yet. How do people there feel about the tariffs?",
+      "Transition (B2): Actually, trade and AI are exactly what the World Economic Forum looks at in its Future of Jobs Report, which I've been reading. Can I tell you about it?"
+     ],
+     "facts": [
+      "G20 Miami summit: 14–15/12/2026, Trump National Doral, Miami (US presidency 2026). South Africa not invited (Trump, 27/11/2025). Putin joins by video; Russia represented by FM Lavrov. Xi Jinping in person. Guests include Vietnam and Singapore; the Philippines is NOT on the guest list. (Wikipedia 2026 G20 Miami summit; Fox News live 14/12.)",
+      "US–Vietnam: joint statement signed 14/12/2026 by General Secretary–State President Tô Lâm and President Trump on the Agreement on Reciprocal, Fair and Balanced Trade (ART); talks since 04/2025, 7 in-person rounds; both sides start domestic procedures to sign/implement. Vietnam to eliminate tariffs on substantially all US industrial and agricultural goods; US tariff rate on Vietnam NOT announced yet. Covers tariffs, non-tariff measures, digital trade, economic security, enforcement. (TNGlobal 15/12; AP via Yahoo 14/12.)",
+      "Deals listed by the White House (>US$19bn): Boeing up to 20 777-9 for Sun PhuQuoc Airways $13.2bn; CFM–Vietnam Airlines $2.1bn; Pratt & Whitney engine repairs ~$0.5bn; Vietnam Airlines lease of 737-8 $3.3bn; ~$1bn US defence equipment (C-130J, S-92). Also >$2.6bn US farm products, civil nuclear/SMR cooperation (AP).",
+      "Trade: US = Vietnam's 2nd-largest trading partner, largest export market; two-way trade ~US$200.4bn (+28.7%). US FDI in Vietnam: 11th of 154 investors, 1,622 projects, ~US$12.6bn (end-10/2026). US trade deficit with Vietnam $178bn (2025) (AP).",
+      "Philippines: not invited to the G20 Miami. Trump touted 'the biggest trade deal' with Marcos at the ASEAN Summit (Nov 2026), but the PH ambassador said nothing was signed yet; PH reportedly faces an extra 12.5% US tariff from 24/07/2026 (Daily Tribune 18/11/2026). Earlier 2025 deal: 19% US tariff on PH goods.",
+      "Dự phòng · Ukraine: weekly talks Ukraine–US–Europe–NATO; coalition meeting in Paris 16/12 (Al Jazeera 10/12). Middle East: US–Iran war in its 10th month; tankers hit mines in Hormuz; Brent ~US$95 (02/12). Vietnam GDP 2026: World Bank 9.2%, ADB 9% (09/12)."
+     ],
+     "vocab": [
+      [
+       "the G20 summit",
+       "hội nghị thượng đỉnh G20"
+      ],
+      [
+       "on the sidelines of",
+       "bên lề (hội nghị)"
+      ],
+      [
+       "a joint statement",
+       "tuyên bố chung"
+      ],
+      [
+       "reciprocal trade agreement",
+       "hiệp định thương mại đối ứng"
+      ],
+      [
+       "remove / eliminate tariffs",
+       "xoá bỏ thuế quan"
+      ],
+      [
+       "trade deficit",
+       "thâm hụt thương mại"
+      ],
+      [
+       "two-way trade",
+       "kim ngạch hai chiều"
+      ],
+      [
+       "cautious optimism",
+       "lạc quan thận trọng"
+      ],
+      [
+       "the details haven't been announced yet",
+       "chi tiết chưa được công bố"
+      ]
+     ],
+     "traps": [
+      [
+       "Vietnam and US signed a agreement",
+       "Vietnam and the US signed an agreement",
+       "the US; an trước nguyên âm."
+      ],
+      [
+       "19 billions dollars",
+       "19 billion dollars",
+       "billion sau số không -s."
+      ],
+      [
+       "The talks start in April 2025",
+       "The talks started in April 2025",
+       "Quá khứ đơn."
+      ],
+      [
+       "Philippines was not invited",
+       "The Philippines wasn't invited",
+       "the Philippines."
+      ]
+     ],
+     "cut50": "08:00–16:00. G20 2 câu, hiệp định 4 câu (bỏ 'Deal · context' và 'Caution'), 1 câu hỏi Philippines, cô hỏi 1 câu."
+    },
+    {
+     "min": "7",
+     "min50": "4",
+     "part": "New",
+     "talk": "6",
+     "t": "Phần 4 (chính, WEF) · A: University in the past and the speed of change today",
+     "aim": "Tell my own university story in the past tense, then switch to the present to compare (practise: no present tense for past stories).",
+     "teacher": "Listen to Hero's one-minute story, correct past-tense errors, then answer at most two questions.",
+     "student": "Kể chuyện của mình bằng thì quá khứ, rồi chuyển sang hiện tại để so sánh. Dùng bài nói mẫu (~1 phút) + 3 câu mẫu điền ý riêng. Hỏi cô tối đa 2 câu.",
+     "lines": [
+      "Model (B2): When I was young in Vietnam, people studied at university for four or five years. When they graduated, the job market was almost the same as when they started. What you learned in the first year was still useful in the last year, and often for the next twenty years.",
+      "Model (B2): Today, the situation is very different. With AI, a job can change in a few months. A student can start a four-year course, and before graduation, companies may hire fewer people for that job, or AI may already do part of it.",
+      "Model (B2): So my question is: if the world changes faster than our education, how should we prepare ourselves and our children?",
+      "My own (B2): When I was at university, I studied ___. After I graduated, I worked as ___.",
+      "My own (B2): At that time, nobody talked about ___.",
+      "My own (B2): The biggest change I have seen in my career is ___.",
+      "Ask Lorraine 1: When you were at university, did you feel that the world was changing fast?",
+      "Ask Lorraine 2: Is there a job that you studied for, or planned to do, that doesn't exist in the same way today?"
+     ],
+     "traps": [
+      [
+       "When I am at university, we study five years",
+       "When I was at university, we studied for five years.",
+       "Kể chuyện đã qua bằng thì hiện tại (gặp ở 5 buổi)."
+      ]
+     ],
+     "cut50": "20:00–24:00. Bài nói mẫu 1 phút + 1 câu của mình + 1 câu hỏi cô."
+    },
+    {
+     "min": "22",
+     "min50": "15",
+     "part": "New",
+     "talk": "16",
+     "t": "Phần 4 (chính, WEF) · B: Jobs and skills 2027–2032 (2027 vs 2025 report)",
+     "aim": "Summarise the 2027 report in one minute, compare three changes with 2025, link it to construction and bidding, then ask two questions.",
+     "teacher": "Hero presents; Lorraine listens, corrects after step A, and asks back. At most two questions at the end.",
+     "student": "Bước A 5': tóm tắt 1 phút, nói lại lần 2 sau khi cô sửa. Bước B 10': so sánh 3 thay đổi 2025–2027 bằng mẫu câu so sánh. Bước C 10': ngành xây dựng và đấu thầu (bỏ nếu buổi 50 phút). Bước D 3': hỏi cô 2 câu. Số liệu ở mục 'Dữ liệu nền' (facts).",
+     "flow": [
+      "A · Tóm tắt 1 phút → cô sửa → nói lại",
+      "B · So sánh 3 thay đổi 2025 vs 2027",
+      "C · Liên hệ xây dựng & đấu thầu (bỏ nếu 50')",
+      "D · Hỏi cô 2 câu"
+     ],
+     "lines": [
+      "A (B2): The World Economic Forum surveyed more than 1,500 large employers. They expect 217 million jobs to be created and 128 million to disappear by 2032, so the net growth is 89 million jobs.",
+      "A (B2): AI is the biggest driver of change. It creates many jobs and destroys many jobs, but the net effect is very small. The fastest-growing jobs are in technology, such as AI specialists and security specialists. The jobs that are declining the most are clerical jobs, like cashiers and administrative assistants.",
+      "A (B2): For the first time, AI literacy is the number one core skill. But seven of the top ten skills are human skills, such as resilience, creative thinking and curiosity.",
+      "B (B2): Compared with the 2025 report, the 2027 report expects more jobs to be created: 217 million instead of 170 million.",
+      "B (B2): In 2025, analytical thinking was the top skill. Now, AI literacy is the top skill.",
+      "B (B2): The number of workers who need training has gone up from 59 to 64 out of 100.",
+      "B (B2): One thing that hasn't changed is the speed of skill change: about 40% in five years.",
+      "B (B2): What surprised me most is that only 23% of employers still see a university degree as a good way to assess skills.",
+      "C (B2, ý kiến riêng, sửa theo thực tế): The good news for my industry is that construction trades are among the jobs that will grow the most. Robots and AI cannot easily replace work on a real construction site.",
+      "C (B2): But in my bidding team, a lot of work is paperwork: collecting documents, checking forms and preparing tables. AI can already do part of this work. So I think my team will not disappear, but our tasks will change. We will spend less time on paperwork and more time on analysis, pricing strategy and talking to clients.",
+      "D · Ask Lorraine 1: Which of these changes surprises you the most, and why?",
+      "D · Ask Lorraine 2: Where you live, do employers still care a lot about university degrees?"
+     ],
+     "facts": [
+      "So sánh WEF Future of Jobs 2025 (2025–2030) với 2027 (2027–2032). Cột 2025 lấy từ trang tóm tắt chính thức của WEF; cột 2027 từ bản đầy đủ (tháng 12/2026) trong tệp của project.",
+      "Khảo sát: 2025 hơn 1.000 doanh nghiệp, 55 nền kinh tế, hơn 14 triệu lao động · 2027 hơn 1.500 doanh nghiệp, 28 ngành, 55 nền kinh tế, hơn 24 triệu lao động.",
+      "Việc làm tạo mới / mất đi: 2025 170 triệu / 92 triệu · 2027 217 triệu / 128 triệu.",
+      "Tăng ròng: 2025 78 triệu (7% việc làm hiện nay) · 2027 89 triệu (6%).",
+      "Kỹ năng cốt lõi sẽ thay đổi trong 5 năm: 2025 39% · 2027 40%.",
+      "100 lao động: cần đào tạo / khó được đào tạo: 2025 59 / 11 · 2027 64 / 14.",
+      "Kỹ năng cốt lõi số 1: 2025 tư duy phân tích (7/10 doanh nghiệp) · 2027 hiểu biết về AI (53%), sát sau là ứng dụng AI, tự động hóa và dữ liệu (52%).",
+      "Nghề tăng nhanh nhất: 2025 chuyên gia dữ liệu lớn, kỹ sư fintech, chuyên gia AI · 2027 chuyên gia quản lý an ninh, chuyên gia tự động hóa quy trình, chuyên gia AI, chuyên gia IoT.",
+      "Nghề tăng nhiều nhất về số lượng: 2025 nông nghiệp, tài xế giao hàng, công nhân xây dựng · 2027 nông nghiệp, thợ xây dựng, điều dưỡng, phục vụ ăn uống.",
+      "Nghề giảm nhanh nhất: 2025 nhân viên bưu điện, giao dịch viên ngân hàng, nhập liệu · 2027 thu ngân, thủ kho, trợ lý hành chính; thêm lập trình viên web, kiểm thử phần mềm.",
+      "5 điểm mới 2027: (1) AI tạo và xóa việc cùng lúc: yếu tố tạo/xóa việc lớn nhất nhưng tăng ròng chỉ ~0,4 triệu; mức xáo trộn gắn cho AI gần gấp đôi bản 2025. (2) Bằng đại học giảm vai trò: chỉ 23% doanh nghiệp còn coi bằng đại học là cách đánh giá kỹ năng phù hợp (~một nửa mức 2023); apprenticeship quay lại. (3) Hơn một nửa nghề đang tăng kết hợp ≥3 nhóm kỹ năng, so với 14% ở nghề đang giảm. (4) 24% doanh nghiệp cho rằng kỹ năng lập trình sẽ ít được dùng hơn vào 2032. (5) Mai một kỹ năng vì dựa vào AI: 53% thấy rủi ro, chỉ 29% đang xử lý.",
+      "Top 10 kỹ năng cốt lõi 2027: AI literacy; AI, automation and data application; agility, flexibility and resilience; analytical and systems thinking; creative thinking; leadership and social influence; curiosity and lifelong learning; collaboration; technological literacy; customer service. 7/10 không thuộc về kỹ thuật.",
+      "Lưu ý khi nói: đây là kỳ vọng của doanh nghiệp lớn (từ 500 nhân viên), không phải dự báo chắc chắn. Đến giữa 2026, bằng chứng AI làm mất việc diện rộng còn hạn chế, chủ yếu ở việc làm mới ra trường trong các nghề dễ bị AI thay thế.",
+      "Nguồn: WEF Future of Jobs Report 2027 (12/2026), bản văn bản trong tệp project (Lời nói đầu, Key findings, chương 2, đầu chương 3); WEF Future of Jobs Report 2025, trang tóm tắt: https://www.weforum.org/publications/the-future-of-jobs-report-2025/digest/"
+     ],
+     "vocab": [
+      [
+       "job displacement",
+       "việc làm bị mất đi · JOB dis-PLACE-ment"
+      ],
+      [
+       "net growth",
+       "tăng ròng · NET GROWTH (/θ/ cuối)"
+      ],
+      [
+       "core skills",
+       "kỹ năng cốt lõi · CORE SKILLS"
+      ],
+      [
+       "AI literacy",
+       "hiểu biết và dùng được AI · A-I LIT-er-a-cy"
+      ],
+      [
+       "automate / automation",
+       "tự động hóa · AU-to-mate / au-to-MA-tion"
+      ],
+      [
+       "replace / be replaced by",
+       "thay thế / bị thay thế bởi · re-PLACE"
+      ],
+      [
+       "reskill / upskill",
+       "đào tạo lại / nâng cấp kỹ năng · re-SKILL / up-SKILL"
+      ],
+      [
+       "lifelong learning",
+       "học suốt đời · LIFE-long LEARN-ing"
+      ],
+      [
+       "resilience",
+       "sức bền, khả năng phục hồi · re-ZIL-i-ence"
+      ],
+      [
+       "curiosity",
+       "sự tò mò · cu-ri-OS-i-ty"
+      ],
+      [
+       "analytical thinking",
+       "tư duy phân tích · an-a-LYT-i-cal THINK-ing"
+      ],
+      [
+       "entry-level job",
+       "việc cho người mới ra trường · EN-try LEV-el"
+      ],
+      [
+       "apprenticeship",
+       "học nghề vừa học vừa làm · ap-PREN-tice-ship"
+      ],
+      [
+       "keep up with",
+       "theo kịp · keep UP with"
+      ],
+      [
+       "fall behind",
+       "bị tụt lại · fall be-HIND"
+      ],
+      [
+       "in the long run",
+       "về lâu dài · in the LONG RUN"
+      ]
+     ],
+     "traps": [
+      [
+       "The report say / AI change",
+       "The report says… AI changes many jobs.",
+       "Quên -s ngôi thứ ba (gặp ở 6 buổi)."
+      ],
+      [
+       "The world changing fast / AI literacy the top skill",
+       "The world is changing fast. AI literacy is the top skill.",
+       "Thiếu to be (gặp ở 6 buổi)."
+      ],
+      [
+       "217 millions jobs",
+       "217 million jobs",
+       "million sau số không thêm -s."
+      ]
+     ],
+     "cut50": "24:00–39:00. Bước A (tóm tắt + nói lại) 5', Bước B 7', bỏ Bước C, Bước D 2'."
+    },
+    {
+     "min": "15",
+     "min50": "10",
+     "part": "New",
+     "talk": "10",
+     "t": "Phần 4 (chính, WEF) · C: Our children's education and how to adapt",
+     "aim": "A two-way talk as parents: what our children need by 2031–2032, and what I would do if AI replaced part of my job ('If…, I would…').",
+     "teacher": "Hero gives his view first; Lorraine responds as a parent and teacher. At most two questions.",
+     "student": "Bước A 7': con mình cần gì năm 2031–2032 (đoạn mẫu + 3 ý, mỗi ý 2–3 câu). Bước B 8': nếu nghề mình bị AI thay một phần trong vài tháng (4 bước, 'If…, I would…'). Bước C 5': cô phản hồi, anh tóm lại 2–3 câu: 'So, what you are saying is that…'.",
+     "lines": [
+      "A (B2): In five years, my son will be about seven or eight, in grade two or three, and your third child will be about ten or eleven. They will grow up in a world where AI is part of almost every job. The report says that AI will be used in 79% of job roles by 2032.",
+      "A (B2): I think school is still important, but it is not enough. I want my son to learn three things: how to use AI well, how to think independently, and how to learn new things quickly.",
+      "A · 1 Hiểu và dùng AI, không phụ thuộc: Children should use AI as a tool, not as a replacement for thinking. The report warns that relying on AI can weaken our skills.",
+      "A · 2 Kỹ năng con người: Seven of the top ten skills are human skills: resilience, creativity, curiosity, collaboration and leadership. These come from sports, music, projects and real problems, not only from textbooks.",
+      "A · 3 Học suốt đời, nhiều kỹ năng: More than half of growing jobs need three or more skill groups. So I don't want my son to choose one narrow job too early.",
+      "B · 1 Nhìn nhiệm vụ, không nhìn chức danh: If AI replaced part of my job, I would list my tasks and see which ones AI can't do well.",
+      "B · 2 Dùng AI sớm hơn người khác: I would learn to use AI in my own work before other people do.",
+      "B · 3 Chuyển sang nghề gần kề: I would look for a nearby role that uses my experience, for example moving from paperwork to data analysis or client work.",
+      "B · 4 Giữ sức bền và mạng lưới: I would stay calm, keep learning, and talk to people in my network.",
+      "C (B2): So, what you are saying is that…",
+      "Ask Lorraine 1: As a parent and a teacher, what skills do you want your third child to have by 2032?",
+      "Ask Lorraine 2: If AI could do half of your job in six months, what would you do first?"
+     ],
+     "traps": [
+      [
+       "If AI replace my job, I will…",
+       "If AI replaced part of my job, I would…",
+       "Câu điều kiện loại 2: If + V2, would + V."
+      ]
+     ],
+     "cut50": "39:00–45:00. Bước A (đoạn mẫu + 1 ý) 3', Bước B 2 bước 2', 1 câu hỏi cô + tóm lại 1'."
+    },
+    {
+     "min": "5",
+     "min50": "5",
+     "part": "Wrap-up",
+     "talk": "3",
+     "t": "Phần 5 · Pronunciation + feedback and take-aways",
+     "aim": "Get three corrections to practise at home and say one take-away in English.",
+     "teacher": "Give the three most important corrections from tonight and one pronunciation point.",
+     "student": "Nhờ cô chốt 3 lỗi chính + 1 từ phát âm. Nói lại 1 câu take-away. Chào và hẹn buổi sau (thứ Sáu 18/12, 22:00).",
+     "lines": [
+      "Ask (B2): Before we finish, could you give me the three most important corrections from tonight?",
+      "Numbers (B2): Could you also check how I say big numbers, like two hundred and seventeen million?",
+      "Take-away (B2): My take-away tonight is that I need to slow down when I give numbers.",
+      "Close (B2): Thank you, Lorraine. See you on Friday!"
+     ],
+     "cut50": "45:00–50:00. 3 lỗi + 1 từ phát âm, chào."
+    }
+   ],
+   "targets": [
+    {
+     "k": "talk",
+     "op": ">=",
+     "v": 70,
+     "vi": "Anh nói ≥ 70% thời lượng (Buổi 34: ~46%, ước lượng)"
+    },
+    {
+     "k": "cat:past",
+     "op": "<=",
+     "v": 2,
+     "vi": "Quá khứ đơn ≤ 2 lỗi (Buổi 34: 3; kể chuyện triển lãm, đại học ngày xưa)"
+    },
+    {
+     "k": "cat:plural",
+     "op": "<=",
+     "v": 2,
+     "vi": "Số nhiều ≤ 2 lỗi (Buổi 34: 4; jobs, toys, million không -s)"
+    },
+    {
+     "k": "cat:question",
+     "op": "<=",
+     "v": 2,
+     "vi": "Câu hỏi sai cấu trúc ≤ 2 (Buổi 34: 4)"
+    },
+    {
+     "k": "cat:core",
+     "op": "<=",
+     "v": 3,
+     "vi": "Thiếu to be / động từ ≤ 3 lần"
+    },
+    {
+     "k": "cat:s3",
+     "op": "<=",
+     "v": 2,
+     "vi": "Hoà hợp chủ ngữ – động từ ≤ 2 lần (Buổi 34: 4; the report says)"
+    },
+    {
+     "k": "score:Nói",
+     "op": ">=",
+     "v": 39,
+     "vi": "Điểm Nói Preply ≥ 39"
+    }
+   ],
+   "note": "Hi Lorraine,\n\nThank you for Saturday's lesson and for moving tonight's lesson to Tuesday. I've prepared three topics, and I'd like to do most of the talking.\n\n1. A quick story: on Sunday I took my son to a big toy expo in Ho Chi Minh City (I'll send you some photos).\n2. The world right now: the G20 summit in Miami and the new US–Vietnam trade deal. I'd also love to hear about the Philippines.\n3. Main part: I've been reading the World Economic Forum's Future of Jobs Report 2027, and I want to compare it with the 2025 report. First, I'll tell you a short story about how university worked in Vietnam when I was young. Then I'll explain the main changes in the report. At the end, I'd like to discuss with you, as a parent and a teacher, how we should prepare our children for a world that changes so fast.\n\nPlease focus on three mistakes: missing \"is\" or \"are\", the \"-s\" after he, she, it or \"the report\", and using the present tense when I tell a story about the past. Please stop me when I make them.\n\nSee you at 9:30 tonight!\nHung",
+   "ielts": {
+    "topic": "The future of work: AI, skills and a changing world",
+    "vi": "Đề IELTS đồng bộ Buổi 35: báo cáo WEF Future of Jobs 2027 (phần chính) + tin thế giới + câu chuyện triển lãm đồ chơi. Học từ/cụm/cấu trúc trước, rồi Nghe → Đọc → Viết → Nói. Số liệu lấy từ Giáo trình WEF trong app.",
+    "kb": [],
+    "vocab": [
+     [
+      "net gain",
+      "tăng ròng",
+      "Employers expect a net gain of about 89 million jobs by 2032."
+     ],
+     [
+      "be displaced",
+      "bị thay thế, mất việc",
+      "Around 128 million jobs could be displaced."
+     ],
+     [
+      "AI literacy",
+      "hiểu biết và dùng được AI",
+      "AI literacy is now the number-one core skill."
+     ],
+     [
+      "reskilling / upskilling",
+      "đào tạo lại / nâng cao kỹ năng",
+      "Most workers will need some reskilling or upskilling."
+     ],
+     [
+      "skill erosion",
+      "bào mòn kỹ năng",
+      "Some employers worry about skill erosion if staff rely too much on AI."
+     ],
+     [
+      "augment rather than replace",
+      "tăng cường chứ không thay thế",
+      "Good AI tools augment people rather than replace them."
+     ],
+     [
+      "in absolute numbers",
+      "về số tuyệt đối",
+      "In absolute numbers, construction trades add about 10 million jobs."
+     ],
+     [
+      "lifelong learning",
+      "học tập suốt đời",
+      "Lifelong learning is no longer optional."
+     ],
+     [
+      "entry-level job",
+      "việc cho người mới ra trường",
+      "AI is hitting entry-level jobs first."
+     ],
+     [
+      "apprenticeship",
+      "học nghề vừa học vừa làm",
+      "Apprenticeships are becoming important again."
+     ],
+     [
+      "keep up with / fall behind",
+      "theo kịp / bị tụt lại",
+      "If we don't keep up with AI, we will fall behind."
+     ],
+     [
+      "price escalation",
+      "trượt giá",
+      "Higher oil prices increase the risk of price escalation in tenders."
+     ],
+     [
+      "the picture is mixed",
+      "bức tranh đan xen",
+      "The global picture is mixed, but Vietnam is growing fast."
+     ]
+    ],
+    "grammar": [
+     {
+      "t": "Nói về dự báo: be expected to / is likely to / will",
+      "vi": "Báo cáo dự báo → dùng be expected to + V, is likely to + V. Không dùng 'will' cho mọi câu.",
+      "pattern": "S + is/are expected to + V · S + is/are likely to + V",
+      "ex": [
+       "Employers expect 217 million jobs to be created by 2032.",
+       "About 40% of core skills are expected to change.",
+       "Clerical jobs are likely to decline."
+      ],
+      "drill": [
+       [
+        "40% of skills / expect / change",
+        "40% of skills are expected to change."
+       ],
+       [
+        "Construction jobs / likely / grow",
+        "Construction jobs are likely to grow."
+       ],
+       [
+        "Vietnam's economy / expect / grow 9.2% this year",
+        "Vietnam's economy is expected to grow by 9.2% this year."
+       ]
+      ]
+     },
+     {
+      "t": "Số lớn và phần trăm: million, percent, out of",
+      "vi": "Sau số: million, percent không thêm -s. '64 out of every 100 workers'. Đọc 217 million = two hundred and seventeen million.",
+      "pattern": "number + million + N(s) · number + percent · X out of every Y + N(s)",
+      "ex": [
+       "217 million new jobs",
+       "53 percent of employers",
+       "64 out of every 100 workers"
+      ],
+      "drill": [
+       [
+        "(câu sai) 128 millions jobs",
+        "128 million jobs"
+       ],
+       [
+        "(câu sai) 9.2 percents growth",
+        "9.2 percent growth"
+       ],
+       [
+        "(câu sai) 64 of 100 worker",
+        "64 out of every 100 workers"
+       ]
+      ]
+     },
+     {
+      "t": "Quá khứ đơn khi kể chuyện (lỗi lặp lại)",
+      "vi": "Chuyện cuối tuần → quá khứ đơn: took, saw, bought, was. Không 'the' trước last Sunday.",
+      "pattern": "Last Sunday / On Sunday morning + S + V2",
+      "ex": [
+       "On Sunday morning, I took my son to a toy fair.",
+       "We saw hundreds of toys.",
+       "It was crowded, but it was worth it."
+      ],
+      "drill": [
+       [
+        "Last Sunday / I / take / my son / to SECC",
+        "Last Sunday I took my son to SECC."
+       ],
+       [
+        "We / see / a Rubik's Cube competition",
+        "We saw a Rubik's Cube competition."
+       ],
+       [
+        "He / not want / leave",
+        "He didn't want to leave."
+       ]
+      ]
+     }
+    ],
+    "listen": {
+     "t": "Section 4-style: a short talk on the future of jobs",
+     "vi": "Bài nói ~200 từ (giọng máy đọc), số liệu từ báo cáo WEF Future of Jobs 2027. Ở mức C1 chỉ nghe 1 lần.",
+     "txt": "Good afternoon. Today I'd like to summarise the main findings of the Future of Jobs Report. The report is based on a survey of more than one thousand five hundred employers in fifty-five economies, and it looks ahead to 2032. The first finding is that the job market is not shrinking. Employers expect about two hundred and seventeen million jobs to be created and one hundred and twenty-eight million to be displaced, which means a net gain of eighty-nine million jobs. The fastest-growing roles in percentage terms are in technology, such as security and AI specialists. However, in absolute numbers, the biggest gains are for agricultural workers, construction trades workers and nurses. The second finding is about skills. For the first time, AI literacy is at the top of the list of core skills. Even so, seven of the top ten skills are still human skills, such as resilience, creativity and leadership. Finally, the report gives a warning. More than half of employers see a risk that AI will erode their workers' skills, but fewer than a third are taking action. The message is clear: technology should augment people, not simply replace them.",
+     "gaps": [
+      [
+       "The survey covered employers in ____ economies.",
+       [
+        "55",
+        "fifty-five"
+       ]
+      ],
+      [
+       "Employers expect a net gain of ____ million jobs.",
+       [
+        "89",
+        "eighty-nine"
+       ]
+      ],
+      [
+       "The biggest gains in absolute numbers include agricultural workers, construction trades workers and ____.",
+       [
+        "nurses"
+       ]
+      ],
+      [
+       "For the first time, AI ____ is the top core skill.",
+       [
+        "literacy"
+       ]
+      ],
+      [
+       "Technology should ____ people, not simply replace them.",
+       [
+        "augment"
+       ]
+      ]
+     ],
+     "mcq": [
+      [
+       "What is the speaker's first main point?",
+       [
+        "The job market is shrinking",
+        "The job market is not shrinking",
+        "Only technology jobs will grow"
+       ],
+       1
+      ],
+      [
+       "How many of the top ten skills are human skills?",
+       [
+        "Three",
+        "Five",
+        "Seven"
+       ],
+       2
+      ],
+      [
+       "What is the warning in the report?",
+       [
+        "Few employers are acting on skill erosion",
+        "AI will create no new jobs",
+        "Nurses will lose their jobs"
+       ],
+       0
+      ]
+     ]
+    },
+    "read": {
+     "t": "Jobs in 2032: change, not collapse",
+     "vi": "Bài đọc kiểu IELTS Academic ~300 từ, 20 phút. Dạng: True/False/Not Given, điền từ, trắc nghiệm. Số liệu theo Giáo trình WEF.",
+     "txt": "A Every few years, a new technology is said to be about to destroy millions of jobs. The World Economic Forum's Future of Jobs Report 2027 takes a calmer view. Based on a survey of more than 1,500 employers in 55 economies, it expects 217 million jobs to be created and 128 million to be displaced by 2032, a net gain of 89 million.\n\nB The report identifies five groups of trends: technology, geopolitics, the economy, demographics, and climate and energy. Artificial intelligence is the single most important driver, cited by 60% of employers. Yet the net effect of AI on its own is surprisingly small, because it creates and destroys jobs in roughly equal numbers.\n\nC The winners are not only engineers in technology hubs. Measured in absolute numbers, the largest gains come from large, in-person occupations such as farm work, construction trades and nursing. Construction trades workers alone may gain around ten million jobs. The biggest losers are clerical roles, led by cashiers.\n\nD Skills are changing faster than jobs. Employers expect 40% of core skills to change, and 64 out of every 100 workers to need training. AI literacy now tops the list of core skills, but seven of the top ten are human skills such as resilience, creativity and leadership. The report also warns of 'skill erosion': 53% of employers see the risk, but only 29% are doing anything about it.",
+     "tfng": [
+      [
+       "The report expects more jobs to be created than displaced.",
+       "T"
+      ],
+      [
+       "AI is expected to cause a large net loss of jobs.",
+       "F"
+      ],
+      [
+       "Construction trades workers may gain around ten million jobs.",
+       "T"
+      ],
+      [
+       "The report ranks Vietnam among the fastest-growing job markets.",
+       "NG"
+      ],
+      [
+       "Most employers are already acting to prevent skill erosion.",
+       "F"
+      ]
+     ],
+     "complete": [
+      [
+       "The survey covered more than ____ employers.",
+       [
+        "1,500",
+        "1500"
+       ]
+      ],
+      [
+       "AI was cited by ____% of employers as a driver.",
+       [
+        "60"
+       ]
+      ],
+      [
+       "The biggest losers are clerical roles, led by ____.",
+       [
+        "cashiers"
+       ]
+      ],
+      [
+       "Employers expect ____% of core skills to change.",
+       [
+        "40"
+       ]
+      ]
+     ],
+     "mcq": [
+      [
+       "What is the main idea of paragraph A?",
+       [
+        "Technology will destroy most jobs",
+        "The report expects change rather than collapse",
+        "Employers do not trust surveys"
+       ],
+       1
+      ],
+      [
+       "What does paragraph C say about growing jobs?",
+       [
+        "Only technology jobs grow",
+        "Large in-person jobs add the most jobs",
+        "Nursing jobs are declining"
+       ],
+       1
+      ]
+     ]
+    },
+    "write": [
+     {
+      "k": "t2",
+      "t": "Task 2 · Opinion essay",
+      "p": "Some people believe that artificial intelligence will lead to mass unemployment. Others think it will create more jobs than it destroys. Discuss both views and give your own opinion.",
+      "min": 250,
+      "min_b1": 180,
+      "time": 40,
+      "outline": [
+       "Mở bài: paraphrase + quan điểm (AI will change jobs more than it destroys them).",
+       "Thân 1: lo ngại mất việc (clerical jobs, cashiers, admin) + ví dụ.",
+       "Thân 2: tạo việc mới (217m vs 128m, construction, nursing, AI specialists) + kỹ năng con người.",
+       "Kết bài: nhắc quan điểm + điều kiện: reskilling, shared responsibility."
+      ],
+      "phrases": [
+       "It is widely feared that…",
+       "On the other hand, there is evidence that…",
+       "According to a recent survey of employers,…",
+       "A case in point is…",
+       "On balance, I believe that…",
+       "Provided that…"
+      ]
+     },
+     {
+      "k": "t1",
+      "t": "Task 1 (General) · Email đề xuất đào tạo AI",
+      "p": "Your company is planning training for next year. Write an email to the HR manager. In your email: explain how your team uses AI now; describe one skill your team needs; suggest a training format.",
+      "min": 150,
+      "min_b1": 120,
+      "time": 20,
+      "outline": [
+       "Dear Ms …, + lý do viết.",
+       "Đoạn 1: hiện dùng AI làm gì (draft clarifications, check BOQ).",
+       "Đoạn 2: kỹ năng cần (AI literacy + checking AI output).",
+       "Đoạn 3: hình thức (short workshops, 7 hours for basics) + cảm ơn."
+      ],
+      "phrases": [
+       "I am writing regarding…",
+       "At the moment, our team uses…",
+       "What we really need is…",
+       "I would like to suggest…",
+       "I look forward to hearing from you."
+      ]
+     }
+    ],
+    "speak": {
+     "p1": [
+      {
+       "q": "Do you use any technology to help you at work?",
+       "m": "Yes, a lot. I use Excel and our tender software every day, and recently I've started using AI to draft emails and check documents. But I always check the result myself.",
+       "c1": "Constantly: spreadsheets and tender software, and increasingly AI for first drafts, which I always double-check."
+      },
+      {
+       "q": "Did you enjoy studying when you were a child?",
+       "m": "Yes, mostly. I liked maths because it was logical, but I didn't enjoy learning by heart. We studied for exams, not really for life.",
+       "c1": "On the whole, yes, though the system rewarded memorising rather than thinking."
+      },
+      {
+       "q": "What would you like to learn in the future?",
+       "m": "I'd like to learn how to use AI properly in my work, and of course I want to speak English fluently enough to present to clients.",
+       "c1": "Two things: using AI well in tendering, and presenting in English with real confidence."
+      },
+      {
+       "q": "Do you like going to exhibitions?",
+       "m": "Yes, I do, especially with my son. Last Sunday we went to a big toy expo at SECC. It was crowded, but he loved the building blocks and the Rubik's Cube competition.",
+       "c1": "I do, particularly ones I can share with my son, like the toy expo we went to last weekend."
+      },
+      {
+       "q": "What toys did you play with as a child?",
+       "m": "We didn't have many toys when I was young. I mostly played outside with friends, and we made our own toys from wood and paper. That's why I find modern toy fairs amazing.",
+       "c1": "Very few, to be honest: we mostly made our own, which makes today's toy fairs feel like another world."
+      },
+      {
+       "q": "Do you follow international news?",
+       "m": "Yes, every morning. I read the headlines in English, mainly about the economy, because oil prices and FDI affect my work in construction.",
+       "c1": "Religiously, mainly for the economic side, since oil prices and FDI feed straight into our tender prices."
+      },
+      {
+       "q": "Do you use AI at work?",
+       "m": "Yes, more and more. I use it to draft emails and check documents, but I always check the result myself, because it can make mistakes.",
+       "c1": "Increasingly, for drafting and checking, though I treat it as a first draft, never the final word."
+      }
+     ],
+     "p2": {
+      "q": "Describe a skill that you think will be important in the future.",
+      "bul": [
+       "what the skill is",
+       "how you can learn it",
+       "who needs it",
+       "and explain why you think it will be important."
+      ],
+      "notes": [
+       "What: AI literacy (+ human skills)",
+       "How: practise at work, short courses, ~7 hours for basics",
+       "Who: everyone, my team, my son",
+       "Why: WEF 2027 #1 core skill (53%); 64/100 need training",
+       "End: AI won't take jobs; people who use AI will"
+      ],
+      "m": "I'd like to talk about AI literacy, which means understanding AI and using it well. According to the World Economic Forum's Future of Jobs Report 2027, it is now the number-one core skill: 53% of employers chose it. You can learn the basics quite quickly, in about seven hours, but the real learning happens when you use it at work every day and check its mistakes. I think everyone needs it, from my bidding team to my son, who will grow up with AI in almost every job. Why is it important? Because about 40% of core skills will change by 2032, and 64 out of every 100 workers will need training. But the same report says seven of the top ten skills are still human skills, like resilience and curiosity. So for me, AI literacy only works together with thinking for yourself. In a nutshell, AI won't take our jobs, but people who use AI well will take the jobs of people who don't."
+     },
+     "p3": [
+      {
+       "q": "Will AI create more jobs than it destroys?",
+       "m": "Answer: I think it will, but not for the same people. Reason: New jobs appear in technology and data, while clerical jobs disappear. Example: The WEF report expects 217 million new jobs and 128 million lost by 2032. Alternative: So the real challenge is helping cashiers or assistants move into new roles."
+      },
+      {
+       "q": "Should schools teach children how to use AI? Why or why not?",
+       "m": "Answer: Yes, but carefully. Reason: Children will use AI in almost every job, so they need to learn it as a tool. Example: The WEF report warns that relying on AI can weaken our skills, so schools should teach children to check AI, not just copy it. Alternative: For young children, though, I think real play, sports and books come first."
+      },
+      {
+       "q": "Is a university degree still as valuable as it was twenty years ago?",
+       "m": "Answer: Less than before. Reason: Jobs change so fast that what you learn in year one may be out of date by graduation. Example: The 2027 report says only 23% of employers still see a degree as a good way to assess skills, about half the level of 2023. Alternative: But a degree still teaches you how to learn, and in engineering it's still essential."
+      },
+      {
+       "q": "Who should pay for retraining workers?",
+       "m": "Answer: It should be shared. Reason: Companies benefit directly, but governments must protect people who lose their jobs. Example: In my company, we pay for software courses for engineers. Alternative: But in the end, workers also have to take responsibility for their own learning."
+      },
+      {
+       "q": "How do world events affect ordinary people's lives?",
+       "m": "Answer: More than people think. Reason: A war far away can push up fuel and food prices. Example: When tankers were hit near Hormuz this month, oil jumped to about 95 dollars, and that affects transport and building costs in Vietnam. Alternative: Of course, some events bring opportunities too, like factories moving to Vietnam."
+      },
+      {
+       "q": "Are toys today better than in the past?",
+       "m": "Answer: In some ways, yes. Reason: There are many educational toys, like building blocks and robots. Example: At the toy expo last Sunday, I saw kids solving Rubik's Cubes in seconds. Alternative: But many toys now have screens, and I think simple toys are still better for imagination."
+      }
+     ]
+    }
+   }
   }
  ],
  "work": [
