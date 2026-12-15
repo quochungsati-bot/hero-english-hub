@@ -4009,10 +4009,10 @@
    "no": 35,
    "date": "2026-12-15",
    "time": "21:30",
-   "duration": 70,
+   "duration": 60,
    "teacher": "Ms. Lorraine",
    "title": "Buổi 35 · A toy exhibition, the world right now and the WEF Future of Jobs Report 2027",
-   "vi": "Buổi học thứ Ba 15/12, 21:30 (dời từ thứ Hai). Anh chọn 3 phần: (1) kể chuyện đi triển lãm đồ chơi IBTE 2026 với con sáng Chủ nhật, (2) tình hình thế giới: G20 Miami, hiệp định thương mại Mỹ–Việt vừa ký, Philippines, (3) phần chính: giáo án WEF Future of Jobs 2027 anh soạn bên Claude 14/12 (giữ nguyên nội dung, chia 3 bước A đại học ngày xưa · B báo cáo 2027 so với 2025 · C giáo dục cho con). Mỗi phần: anh nói trước, cô hỏi tối đa 2 câu, sửa ngay rồi anh nói lại. Mục tiêu: anh nói ≥ 70%. Ba lỗi ưu tiên nhờ cô sửa: thì quá khứ khi kể chuyện, -s ngôi thứ ba, thiếu to be. Bản 50 phút: bấm 'Bản 50 phút'.",
+   "vi": "Buổi học thứ Ba 15/12, 21:30, khoảng 60 phút. Anh chốt 3 phần: (1) triển lãm đồ chơi IBTE 2026 (con chỉ thích robot, đa số gian hàng Trung Quốc) + hỏi cô có hay dắt con út đi triển lãm không; (2) thế giới: G20 Miami, hiệp định Mỹ–Việt và những gì Việt Nam 'đối ứng' (tháp Trump 86 tầng ở Hà Nội, nông sản Mỹ, Boeing) → kết luận ông Trump làm kinh doanh giỏi; (3) phần chính: giáo án WEF anh soạn bên Claude ngày 14/12, giữ ý nhưng rút gọn (A đại học ngày xưa · B 2027 so với 2025 · C giáo dục cho con). Bỏ phần sửa lỗi Buổi 34. Mỗi phần cô hỏi tối đa 2 câu, sửa ngay rồi anh nói lại. Ba lỗi ưu tiên: thì quá khứ, -s ngôi 3, thiếu to be.",
    "skills": null,
    "basedOn": [
     "L33",
@@ -4030,35 +4030,33 @@
     "Ghi âm bài tóm tắt 1 phút WEF (Phần 4B bước A), nghe lại: đếm số lần thiếu -s, số đọc đúng chưa (two hundred and seventeen million).",
     "Dán đoạn mở đầu (note) vào chat Preply ngay khi vào lớp.",
     "Chuẩn bị 2–3 ảnh triển lãm đồ chơi để gửi cô trong Zoom/Preply chat.",
-    "Đọc 6 câu sửa lỗi Buổi 34 (Phần 2) mỗi câu 3 lần; luyện drink /drɪŋk/, plane /pleɪn/."
+    "Đọc to 2 câu kết luận phần thế giới (B2 + C1) 3 lần: 'You have to hand it to him: he's a shrewd dealmaker.'"
    ],
    "stages": [
     {
-     "min": "8",
-     "min50": "6",
+     "min": "9",
+     "min50": "7",
      "part": "New",
-     "talk": "6",
+     "talk": "7",
      "t": "Phần 1 · Greeting + my story: a toy exhibition with my son",
      "aim": "Tell the story of the weekend toy exhibition for about two minutes, past simple, with one feeling and one lesson at the end.",
      "teacher": "Ask one warm-up question, then let Hero tell the story without interrupting. Correct one or two points after he finishes. At most two follow-up questions.",
-     "student": "Chào cô, hỏi cô 1 câu (Christmas ở Philippines tuần này). Mời cô xem ảnh, rồi kể 2 phút theo 5 ô: Khi nào/ở đâu · Với ai · Thấy gì · Con thích gì/khoảnh khắc đáng nhớ · Cảm nghĩ/bài học. Điền chi tiết thật vào chỗ […].",
+     "student": "Chào cô, hỏi 1 câu về Giáng sinh ở Philippines. Gửi ảnh, kể 2 phút theo 5 ô: Khi nào/ở đâu · Quy mô · Con chỉ thích robot · Cảm nghĩ · Hỏi cô có hay dắt con út đi triển lãm không.",
      "lines": [
       "Opening (B2): Hi Lorraine! How was your weekend? Is the Christmas rush in the Philippines getting crazy yet?",
-      "Bridge (B2): Last time I told you I was going to take my son to a toy exhibition. Well, we went on Sunday, and I'd love to tell you about it. Let me send you a few photos.",
-      "When/where (B2): On Sunday morning, I took my son to IBTE 2026, the Vietnam International Baby Products and Toys Expo, at SECC in District 7. It was the last day of the show, so it closed early, at 3 pm.",
-      "Size (B2): It was huge: about six hundred booths and more than three hundred companies from Vietnam, China, Korea, Japan and Taiwan.",
-      "Who (B2): It was just the two of us, so it was a nice father-and-son day.",
-      "What we saw (B2): There were all kinds of toys: building blocks, remote-control cars, wooden toys, dinosaur models and robots. There was even a speed-cubing competition, with kids solving Rubik's Cubes in a few seconds.",
-      "Business side (C1): Interestingly, it was mainly a trade fair: a lot of Chinese manufacturers were there looking for distributors in Vietnam, so it felt a bit like a tender, with buyers and suppliers everywhere.",
-      "Best moment (B2): What I remember most is when my son saw […]. His face lit up, and he didn't want to leave.",
-      "Did we buy anything? (B2): In the end, we bought […]. I tried to choose something educational, not just something with a screen.",
-      "Feeling (B2): It was crowded and noisy, but it was worth it, because I don't often have a whole day with him.",
-      "Lesson (C1): It reminded me that children don't need expensive gadgets; what they really want is our time and attention.",
-      "Transition (B2): Anyway, that was my weekend. Now, could we talk about what's happening in the world?"
+      "Bridge (B2): Last time I told you I was going to take my son to a toy exhibition. Well, we went on Sunday morning. Let me send you a few photos.",
+      "When/where (B2): It was IBTE 2026, the Vietnam International Baby Products and Toys Expo, at SECC in District 7. It was the last day, so it was really crowded.",
+      "Size (B2): It was huge: about six hundred booths and more than three hundred companies. Most of the booths were from China, and they sold products for every age group, from babies to teenagers.",
+      "What we saw (B2): There were building blocks, remote-control cars, dinosaurs, dolls and even a Rubik's Cube competition.",
+      "My son (B2): But my son was only interested in one thing: robots. He walked past everything else and stopped at every robot booth. He didn't want to leave.",
+      "Feeling (B2): It was noisy and tiring, but it was worth it, because I don't often have a whole morning with him.",
+      "Lesson (C1): It reminded me that children don't need many toys; they need one thing that sparks their curiosity, and our time.",
+      "Ask Lorraine (B2): Do you sometimes take your youngest son to exhibitions like this? What does he like?",
+      "Transition (B2): Anyway, could we talk about what's happening in the world?"
      ],
      "facts": [
       "IBTE 2026 (Vietnam International Baby Products & Toys Expo): 10–13/12/2026, SECC, 799 Nguyễn Văn Linh, Q7/Tân Mỹ, TP.HCM; 9:00–17:00, last day closes 15:00. ~15,000 m², 600 booths, 300+ companies from Vietnam, China, Korea, Japan, Taiwan. Zones: toys (building blocks, RC vehicles, wooden/engineering toys, dinosaurs), trendy toys (plush, blind boxes, robots, licensed IP), stationery, baby products. Speed Cubing Open with Stellar Cube, mini-games, B2B matchmaking. Organisers Chaoyu Expo + VINEXAD (VIR; Tạp chí Công Thương). IBTE 2025: 35,269 visitors from 25 countries (organiser figure).",
-      "Chỗ […] = chi tiết thật của anh: con thích gì, có mua gì không."
+      "Chi tiết của anh (15/12): con chỉ thích xem robot; đa số gian hàng đến từ Trung Quốc; ngày cuối nên rất đông; bán sản phẩm cho mọi lứa tuổi."
      ],
      "vocab": [
       [
@@ -4115,102 +4113,58 @@
       [
        "the last Sunday",
        "last Sunday / on Sunday",
-       "Không 'the' trước last + thời gian."
+       "Không 'the'."
       ],
       [
-       "many toy",
-       "many toys",
-       "many + số nhiều."
+       "most of booth",
+       "most of the booths",
+       "most of the + số nhiều."
       ],
       [
-       "My son very like it",
-       "My son really liked it",
-       "Không 'very like'."
+       "He only like robot",
+       "He only liked robots",
+       "Quá khứ + số nhiều."
       ],
       [
        "It was crowd",
        "It was crowded",
        "Tính từ -ed."
+      ],
+      [
+       "Do you sometimes bring your third son go to…",
+       "Do you sometimes take your youngest son to…?",
+       "take sb to + nơi."
       ]
      ],
-     "cut50": "00:00–06:00. Chào 1 phút, gửi ảnh, kể 2 phút (bỏ Size và Business side), cô sửa 1 điểm + 1 câu hỏi."
+     "cut50": "00:00–07:00. Chào 1 phút, gửi ảnh, kể 2 phút (bỏ 'What we saw'), hỏi cô 1 câu về con út."
     },
     {
-     "min": "3",
-     "min50": "2",
-     "part": "Review",
-     "talk": "2",
-     "t": "Phần 2 · 3-minute error drill from Lesson 34 (questions, -s, passive)",
-     "aim": "Say the corrected Lesson 34 sentences without reading, then use two of them in the toy story or the news part.",
-     "teacher": "Listen to the six sentences. Only stop Hero for question word order, -s, passive and the sounds in drink / plane.",
-     "student": "Nói to 6 câu đã sửa từ Buổi 34 (không nhìn nếu được). Chú ý /dr/ trong drink và /eɪ/ trong plane.",
-     "lines": [
-      "1. What's inside? · Does the law allow you to drive after drinking?",
-      "2. If someone doesn't follow the Catholic faith, they still get together for Christmas.",
-      "3. The government is pushing the project forward as quickly as possible.",
-      "4. The cathedral is still being renovated. It's expected to be completed in 2027.",
-      "5. Yesterday many families held small parties.",
-      "6. A flight costs about a hundred dollars, but the sleeper bus is five times cheaper."
-     ],
-     "traps": [
-      [
-       "And which one inside?",
-       "What's inside?",
-       "Câu hỏi cần động từ."
-      ],
-      [
-       "do the law can allow",
-       "does the law allow",
-       "1 trợ động từ."
-      ],
-      [
-       "the government push",
-       "the government is pushing",
-       "-s / is + V-ing."
-      ],
-      [
-       "is still repairing",
-       "is still being renovated",
-       "Bị động."
-      ],
-      [
-       "many family",
-       "many families",
-       "Số nhiều."
-      ],
-      [
-       "take the plan",
-       "take a plane /pleɪn/",
-       "Phát âm."
-      ]
-     ],
-     "cut50": "06:00–08:00. Câu 1, 3, 4; cô sửa nhanh."
-    },
-    {
-     "min": "10",
-     "min50": "8",
+     "min": "12",
+     "min50": "10",
      "part": "New",
-     "talk": "7",
-     "t": "Phần 3 · The world right now: the G20 in Miami and the new US–Vietnam trade deal",
+     "talk": "9",
+     "t": "Phần 2 · The world right now: the G20 in Miami and the new US–Vietnam trade deal",
      "aim": "Summarise the G20 summit and the US–Vietnam trade deal in plain English, say what it means for construction, then ask about the Philippines.",
      "teacher": "Let Hero give the two headlines first. Then ask at most two questions, e.g. 'Is this deal good for ordinary Vietnamese people?' and 'Are you optimistic about 2027?'.",
-     "student": "2 tin chính, mỗi tin 3–4 câu: Chuyện gì · Số liệu · So what (ảnh hưởng tới Việt Nam/xây dựng). 1 câu quan điểm. Hỏi cô 1 câu về Philippines. Tin dự phòng (Ukraine, dầu, tăng trưởng VN) chỉ dùng nếu cô hỏi.",
+     "student": "G20 2 câu → hiệp định Mỹ–Việt (số liệu) → 'Việt Nam đối ứng': tháp Trump 86 tầng ở Hà Nội, nông sản Mỹ, Boeing → kết luận: ông Trump làm kinh doanh giỏi thật. Hỏi cô 1 câu về Philippines.",
      "lines": [
       "Opener (B2): Have you been following the G20 summit this week? It's happening right now in Miami.",
-      "G20 · what (B2): The G20 leaders are meeting on the fourteenth and fifteenth of December at a Trump golf resort near Miami. Xi Jinping is there in person, but Putin is only joining by video, and South Africa wasn't invited at all.",
-      "G20 · Vietnam (B2): Vietnam isn't a G20 member, but it was invited as a guest, which shows how important Vietnam has become.",
-      "Deal · what (B2): The big news for us is that on Monday, President To Lam and President Trump signed a joint statement on a new trade agreement. The talks started in April 2025, so it took about twenty months.",
-      "Deal · numbers (B2): Under the deal, Vietnam will remove tariffs on almost all American industrial and farm goods. There were also deals worth more than nineteen billion dollars, including up to twenty Boeing 777-9 planes for Sun PhuQuoc Airways.",
-      "Deal · context (B2): The US is Vietnam's largest export market. Two-way trade is about two hundred billion dollars a year, but the US has a huge trade deficit with Vietnam, which is why the deal matters so much to Washington.",
-      "Deal · so what (B2): For my industry, this is good news. If the tariff risk goes down, more FDI factories will come to Vietnam, and that means more tenders for factories, warehouses and data centres.",
-      "Caution (C1): That said, the details on US tariffs on Vietnamese goods haven't been announced yet, so I'd call it cautious optimism.",
-      "Ask Lorraine (B2): How about the Philippines? I read that the Philippines wasn't invited to the G20, and its trade deal with the US hasn't been signed yet. How do people there feel about the tariffs?",
-      "Transition (B2): Actually, trade and AI are exactly what the World Economic Forum looks at in its Future of Jobs Report, which I've been reading. Can I tell you about it?"
+      "G20 (B2): The leaders are meeting on the fourteenth and fifteenth of December at a Trump golf resort near Miami. Putin is only joining by video, South Africa wasn't invited, and Vietnam was invited as a guest.",
+      "Deal (B2): On Monday, President To Lam and President Trump signed a joint statement on a reciprocal trade agreement. Vietnam will remove tariffs on almost all American industrial and farm goods.",
+      "What Vietnam gives 1 · Boeing (B2): Vietnam is also buying a lot from America: up to twenty Boeing 777-9 planes for Sun PhuQuoc Airways, worth about thirteen billion dollars, plus engines and leased Boeing 737s for Vietnam Airlines.",
+      "What Vietnam gives 2 · farm goods (B2): It will also buy more than two and a half billion dollars of American farm products.",
+      "What Vietnam gives 3 · Trump Tower (B2): And here's the most surprising part: Hanoi has fast-tracked an eighty-six-storey Trump Tower near West Lake. It's a 920-million-dollar project, and it will reportedly be the tallest building in the capital.",
+      "So what (B2): In total, the deals are worth more than nineteen billion dollars. For my industry, if the tariff risk goes down, more FDI factories will come, and that means more tenders.",
+      "Conclusion (B2): Honestly, whatever you think of his politics, I have to admit that Trump is a really good businessman. He turned a trade negotiation into planes, farm sales and even a tower with his name on it.",
+      "Conclusion (C1): You have to hand it to him: he's a shrewd dealmaker.",
+      "Ask Lorraine (B2): How about the Philippines? It wasn't invited to the G20, and I read its trade deal with the US hasn't been signed yet. How do people there feel about it?",
+      "Transition (B2): Actually, trade and AI are exactly what the World Economic Forum looks at in its Future of Jobs Report. Can I tell you about it?"
      ],
      "facts": [
       "G20 Miami summit: 14–15/12/2026, Trump National Doral, Miami (US presidency 2026). South Africa not invited (Trump, 27/11/2025). Putin joins by video; Russia represented by FM Lavrov. Xi Jinping in person. Guests include Vietnam and Singapore; the Philippines is NOT on the guest list. (Wikipedia 2026 G20 Miami summit; Fox News live 14/12.)",
       "US–Vietnam: joint statement signed 14/12/2026 by General Secretary–State President Tô Lâm and President Trump on the Agreement on Reciprocal, Fair and Balanced Trade (ART); talks since 04/2025, 7 in-person rounds; both sides start domestic procedures to sign/implement. Vietnam to eliminate tariffs on substantially all US industrial and agricultural goods; US tariff rate on Vietnam NOT announced yet. Covers tariffs, non-tariff measures, digital trade, economic security, enforcement. (TNGlobal 15/12; AP via Yahoo 14/12.)",
       "Deals listed by the White House (>US$19bn): Boeing up to 20 777-9 for Sun PhuQuoc Airways $13.2bn; CFM–Vietnam Airlines $2.1bn; Pratt & Whitney engine repairs ~$0.5bn; Vietnam Airlines lease of 737-8 $3.3bn; ~$1bn US defence equipment (C-130J, S-92). Also >$2.6bn US farm products, civil nuclear/SMR cooperation (AP).",
+      "Trump Tower Hanoi: 86 storeys, 360 m, US$920m, 3.4 ha in the Diplomatic Quarter near West Lake; Deputy PM instruction 26/11, Hanoi directives 30/11, review council formed 06/12, target to finish procedures by 15/12 (AP via Scripps, 08/12). AP (14/12) says Hanoi approved it on Friday 11/12 → nói 'reportedly approved'. Would be Hanoi's tallest (Landmark 81 in HCMC 461 m is Vietnam's tallest). Trump Organization did not comment.",
       "Trade: US = Vietnam's 2nd-largest trading partner, largest export market; two-way trade ~US$200.4bn (+28.7%). US FDI in Vietnam: 11th of 154 investors, 1,622 projects, ~US$12.6bn (end-10/2026). US trade deficit with Vietnam $178bn (2025) (AP).",
       "Philippines: not invited to the G20 Miami. Trump touted 'the biggest trade deal' with Marcos at the ASEAN Summit (Nov 2026), but the PH ambassador said nothing was signed yet; PH reportedly faces an extra 12.5% US tariff from 24/07/2026 (Daily Tribune 18/11/2026). Earlier 2025 deal: 19% US tariff on PH goods.",
       "Dự phòng · Ukraine: weekly talks Ukraine–US–Europe–NATO; coalition meeting in Paris 16/12 (Al Jazeera 10/12). Middle East: US–Iran war in its 10th month; tankers hit mines in Hormuz; Brent ~US$95 (02/12). Vietnam GDP 2026: World Bank 9.2%, ADB 9% (09/12)."
@@ -4251,6 +4205,22 @@
       [
        "the details haven't been announced yet",
        "chi tiết chưa được công bố"
+      ],
+      [
+       "shrewd dealmaker",
+       "người đàm phán khôn khéo"
+      ],
+      [
+       "fast-track a project",
+       "đẩy nhanh dự án"
+      ],
+      [
+       "you have to hand it to him",
+       "phải công nhận ông ấy"
+      ],
+      [
+       "in return",
+       "đổi lại"
       ]
      ],
      "traps": [
@@ -4273,28 +4243,35 @@
        "Philippines was not invited",
        "The Philippines wasn't invited",
        "the Philippines."
+      ],
+      [
+       "86 floors building",
+       "an 86-storey building",
+       "Tính từ ghép không -s."
+      ],
+      [
+       "Trump is business very good",
+       "Trump is a very good businessman",
+       "Danh từ businessman."
       ]
      ],
-     "cut50": "08:00–16:00. G20 2 câu, hiệp định 4 câu (bỏ 'Deal · context' và 'Caution'), 1 câu hỏi Philippines, cô hỏi 1 câu."
+     "cut50": "07:00–17:00. G20 1 câu, hiệp định 1 câu, 3 ý 'Việt Nam đối ứng', kết luận, 1 câu hỏi Philippines."
     },
     {
-     "min": "7",
-     "min50": "4",
+     "min": "5",
+     "min50": "3",
      "part": "New",
-     "talk": "6",
-     "t": "Phần 4 (chính, WEF) · A: University in the past and the speed of change today",
+     "talk": "4",
+     "t": "Phần 3 (chính, WEF) · A: University in the past and the speed of change today",
      "aim": "Tell my own university story in the past tense, then switch to the present to compare (practise: no present tense for past stories).",
      "teacher": "Listen to Hero's one-minute story, correct past-tense errors, then answer at most two questions.",
-     "student": "Kể chuyện của mình bằng thì quá khứ, rồi chuyển sang hiện tại để so sánh. Dùng bài nói mẫu (~1 phút) + 3 câu mẫu điền ý riêng. Hỏi cô tối đa 2 câu.",
+     "student": "Kể nhanh bài nói mẫu (~1 phút, thì quá khứ) + 1 câu của mình. Hỏi cô 1 câu.",
      "lines": [
       "Model (B2): When I was young in Vietnam, people studied at university for four or five years. When they graduated, the job market was almost the same as when they started. What you learned in the first year was still useful in the last year, and often for the next twenty years.",
       "Model (B2): Today, the situation is very different. With AI, a job can change in a few months. A student can start a four-year course, and before graduation, companies may hire fewer people for that job, or AI may already do part of it.",
       "Model (B2): So my question is: if the world changes faster than our education, how should we prepare ourselves and our children?",
       "My own (B2): When I was at university, I studied ___. After I graduated, I worked as ___.",
-      "My own (B2): At that time, nobody talked about ___.",
-      "My own (B2): The biggest change I have seen in my career is ___.",
-      "Ask Lorraine 1: When you were at university, did you feel that the world was changing fast?",
-      "Ask Lorraine 2: Is there a job that you studied for, or planned to do, that doesn't exist in the same way today?"
+      "Ask Lorraine 1: When you were at university, did you feel that the world was changing fast?"
      ],
      "traps": [
       [
@@ -4303,22 +4280,22 @@
        "Kể chuyện đã qua bằng thì hiện tại (gặp ở 5 buổi)."
       ]
      ],
-     "cut50": "20:00–24:00. Bài nói mẫu 1 phút + 1 câu của mình + 1 câu hỏi cô."
+     "cut50": "17:00–20:00. Bài nói mẫu 1 phút, bỏ câu hỏi cô nếu thiếu giờ."
     },
     {
-     "min": "22",
-     "min50": "15",
+     "min": "18",
+     "min50": "14",
      "part": "New",
-     "talk": "16",
-     "t": "Phần 4 (chính, WEF) · B: Jobs and skills 2027–2032 (2027 vs 2025 report)",
+     "talk": "14",
+     "t": "Phần 3 (chính, WEF) · B: Jobs and skills 2027–2032 (2027 vs 2025 report)",
      "aim": "Summarise the 2027 report in one minute, compare three changes with 2025, link it to construction and bidding, then ask two questions.",
      "teacher": "Hero presents; Lorraine listens, corrects after step A, and asks back. At most two questions at the end.",
-     "student": "Bước A 5': tóm tắt 1 phút, nói lại lần 2 sau khi cô sửa. Bước B 10': so sánh 3 thay đổi 2025–2027 bằng mẫu câu so sánh. Bước C 10': ngành xây dựng và đấu thầu (bỏ nếu buổi 50 phút). Bước D 3': hỏi cô 2 câu. Số liệu ở mục 'Dữ liệu nền' (facts).",
+     "student": "Bước A 4': tóm tắt 1 phút, cô sửa, nói lại. Bước B 6': 3 thay đổi 2025 vs 2027. Bước C 6': xây dựng và đấu thầu. Bước D 2': hỏi cô 1 câu. Số liệu ở mục Dữ liệu nền.",
      "flow": [
       "A · Tóm tắt 1 phút → cô sửa → nói lại",
-      "B · So sánh 3 thay đổi 2025 vs 2027",
-      "C · Liên hệ xây dựng & đấu thầu (bỏ nếu 50')",
-      "D · Hỏi cô 2 câu"
+      "B · 3 thay đổi 2025 vs 2027",
+      "C · Xây dựng & đấu thầu",
+      "D · Hỏi cô 1 câu"
      ],
      "lines": [
       "A (B2): The World Economic Forum surveyed more than 1,500 large employers. They expect 217 million jobs to be created and 128 million to disappear by 2032, so the net growth is 89 million jobs.",
@@ -4327,12 +4304,10 @@
       "B (B2): Compared with the 2025 report, the 2027 report expects more jobs to be created: 217 million instead of 170 million.",
       "B (B2): In 2025, analytical thinking was the top skill. Now, AI literacy is the top skill.",
       "B (B2): The number of workers who need training has gone up from 59 to 64 out of 100.",
-      "B (B2): One thing that hasn't changed is the speed of skill change: about 40% in five years.",
       "B (B2): What surprised me most is that only 23% of employers still see a university degree as a good way to assess skills.",
       "C (B2, ý kiến riêng, sửa theo thực tế): The good news for my industry is that construction trades are among the jobs that will grow the most. Robots and AI cannot easily replace work on a real construction site.",
       "C (B2): But in my bidding team, a lot of work is paperwork: collecting documents, checking forms and preparing tables. AI can already do part of this work. So I think my team will not disappear, but our tasks will change. We will spend less time on paperwork and more time on analysis, pricing strategy and talking to clients.",
-      "D · Ask Lorraine 1: Which of these changes surprises you the most, and why?",
-      "D · Ask Lorraine 2: Where you live, do employers still care a lot about university degrees?"
+      "D · Ask Lorraine 1: Which of these changes surprises you the most, and why?"
      ],
      "facts": [
       "So sánh WEF Future of Jobs 2025 (2025–2030) với 2027 (2027–2032). Cột 2025 lấy từ trang tóm tắt chính thức của WEF; cột 2027 từ bản đầy đủ (tháng 12/2026) trong tệp của project.",
@@ -4433,17 +4408,17 @@
        "million sau số không thêm -s."
       ]
      ],
-     "cut50": "24:00–39:00. Bước A (tóm tắt + nói lại) 5', Bước B 7', bỏ Bước C, Bước D 2'."
+     "cut50": "20:00–34:00. Bước A 4', Bước B 5' (3 câu so sánh), Bước C 3' (1 đoạn), Bước D 1'."
     },
     {
-     "min": "15",
-     "min50": "10",
+     "min": "11",
+     "min50": "11",
      "part": "New",
-     "talk": "10",
-     "t": "Phần 4 (chính, WEF) · C: Our children's education and how to adapt",
+     "talk": "8",
+     "t": "Phần 3 (chính, WEF) · C: Our children's education and how to adapt",
      "aim": "A two-way talk as parents: what our children need by 2031–2032, and what I would do if AI replaced part of my job ('If…, I would…').",
      "teacher": "Hero gives his view first; Lorraine responds as a parent and teacher. At most two questions.",
-     "student": "Bước A 7': con mình cần gì năm 2031–2032 (đoạn mẫu + 3 ý, mỗi ý 2–3 câu). Bước B 8': nếu nghề mình bị AI thay một phần trong vài tháng (4 bước, 'If…, I would…'). Bước C 5': cô phản hồi, anh tóm lại 2–3 câu: 'So, what you are saying is that…'.",
+     "student": "Bước A 5': đoạn mẫu + 3 ý (mỗi ý 1–2 câu). Bước B 4': 2 bước 'If…, I would…'. Bước C 2': cô phản hồi, anh tóm lại 'So, what you are saying is that…'. Hỏi cô tối đa 1 câu.",
      "lines": [
       "A (B2): In five years, my son will be about seven or eight, in grade two or three, and your third child will be about ten or eleven. They will grow up in a world where AI is part of almost every job. The report says that AI will be used in 79% of job roles by 2032.",
       "A (B2): I think school is still important, but it is not enough. I want my son to learn three things: how to use AI well, how to think independently, and how to learn new things quickly.",
@@ -4452,11 +4427,8 @@
       "A · 3 Học suốt đời, nhiều kỹ năng: More than half of growing jobs need three or more skill groups. So I don't want my son to choose one narrow job too early.",
       "B · 1 Nhìn nhiệm vụ, không nhìn chức danh: If AI replaced part of my job, I would list my tasks and see which ones AI can't do well.",
       "B · 2 Dùng AI sớm hơn người khác: I would learn to use AI in my own work before other people do.",
-      "B · 3 Chuyển sang nghề gần kề: I would look for a nearby role that uses my experience, for example moving from paperwork to data analysis or client work.",
-      "B · 4 Giữ sức bền và mạng lưới: I would stay calm, keep learning, and talk to people in my network.",
       "C (B2): So, what you are saying is that…",
-      "Ask Lorraine 1: As a parent and a teacher, what skills do you want your third child to have by 2032?",
-      "Ask Lorraine 2: If AI could do half of your job in six months, what would you do first?"
+      "Ask Lorraine 1: As a parent and a teacher, what skills do you want your third child to have by 2032?"
      ],
      "traps": [
       [
@@ -4465,14 +4437,14 @@
        "Câu điều kiện loại 2: If + V2, would + V."
       ]
      ],
-     "cut50": "39:00–45:00. Bước A (đoạn mẫu + 1 ý) 3', Bước B 2 bước 2', 1 câu hỏi cô + tóm lại 1'."
+     "cut50": "34:00–45:00. Bước A 5', Bước B 4', 1 câu hỏi cô + tóm lại 2'."
     },
     {
      "min": "5",
      "min50": "5",
      "part": "Wrap-up",
      "talk": "3",
-     "t": "Phần 5 · Pronunciation + feedback and take-aways",
+     "t": "Phần 4 · Pronunciation + feedback and take-aways",
      "aim": "Get three corrections to practise at home and say one take-away in English.",
      "teacher": "Give the three most important corrections from tonight and one pronunciation point.",
      "student": "Nhờ cô chốt 3 lỗi chính + 1 từ phát âm. Nói lại 1 câu take-away. Chào và hẹn buổi sau (thứ Sáu 18/12, 22:00).",
@@ -4529,7 +4501,7 @@
      "vi": "Điểm Nói Preply ≥ 39"
     }
    ],
-   "note": "Hi Lorraine,\n\nThank you for Saturday's lesson and for moving tonight's lesson to Tuesday. I've prepared three topics, and I'd like to do most of the talking.\n\n1. A quick story: on Sunday I took my son to a big toy expo in Ho Chi Minh City (I'll send you some photos).\n2. The world right now: the G20 summit in Miami and the new US–Vietnam trade deal. I'd also love to hear about the Philippines.\n3. Main part: I've been reading the World Economic Forum's Future of Jobs Report 2027, and I want to compare it with the 2025 report. First, I'll tell you a short story about how university worked in Vietnam when I was young. Then I'll explain the main changes in the report. At the end, I'd like to discuss with you, as a parent and a teacher, how we should prepare our children for a world that changes so fast.\n\nPlease focus on three mistakes: missing \"is\" or \"are\", the \"-s\" after he, she, it or \"the report\", and using the present tense when I tell a story about the past. Please stop me when I make them.\n\nSee you at 9:30 tonight!\nHung",
+   "note": "Hi Lorraine,\n\nThank you for Saturday's lesson and for moving tonight's lesson to Tuesday. I've prepared three topics, and I'd like to do most of the talking.\n\n1. A quick story: on Sunday I took my son to a big toy expo in Ho Chi Minh City (I'll send you some photos).\n2. The world right now: the G20 summit in Miami, the new US–Vietnam trade deal and what Vietnam is giving in return. I'd also love to hear about the Philippines.\n3. Main part: I've been reading the World Economic Forum's Future of Jobs Report 2027, and I want to compare it with the 2025 report. First, I'll tell you a short story about how university worked in Vietnam when I was young. Then I'll explain the main changes in the report. At the end, I'd like to discuss with you, as a parent and a teacher, how we should prepare our children for a world that changes so fast.\n\nPlease focus on three mistakes: missing \"is\" or \"are\", the \"-s\" after he, she, it or \"the report\", and using the present tense when I tell a story about the past. Please stop me when I make them.\n\nSee you at 9:30 tonight!\nHung",
    "ielts": {
     "topic": "The future of work: AI, skills and a changing world",
     "vi": "Đề IELTS đồng bộ Buổi 35: báo cáo WEF Future of Jobs 2027 (phần chính) + tin thế giới + câu chuyện triển lãm đồ chơi. Học từ/cụm/cấu trúc trước, rồi Nghe → Đọc → Viết → Nói. Số liệu lấy từ Giáo trình WEF trong app.",
@@ -4881,8 +4853,8 @@
       },
       {
        "q": "Do you like going to exhibitions?",
-       "m": "Yes, I do, especially with my son. Last Sunday we went to a big toy expo at SECC. It was crowded, but he loved the building blocks and the Rubik's Cube competition.",
-       "c1": "I do, particularly ones I can share with my son, like the toy expo we went to last weekend."
+       "m": "Yes, I do, especially with my son. Last Sunday we went to a big toy expo at SECC. It was crowded, and most of the booths were from China, but he only wanted to see the robots.",
+       "c1": "I do, particularly with my son, though at last weekend's toy expo he only had eyes for the robots."
       },
       {
        "q": "What toys did you play with as a child?",
@@ -4940,7 +4912,7 @@
       },
       {
        "q": "Are toys today better than in the past?",
-       "m": "Answer: In some ways, yes. Reason: There are many educational toys, like building blocks and robots. Example: At the toy expo last Sunday, I saw kids solving Rubik's Cubes in seconds. Alternative: But many toys now have screens, and I think simple toys are still better for imagination."
+       "m": "Answer: In some ways, yes. Reason: There are many educational toys, like building blocks and robots. Example: At the toy expo last Sunday, my son walked past everything else and only stopped at the robot booths. Alternative: But many toys now have screens, and I think simple toys are still better for imagination."
       }
      ]
     }
