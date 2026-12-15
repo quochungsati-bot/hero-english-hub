@@ -4012,7 +4012,7 @@
    "duration": 60,
    "teacher": "Ms. Lorraine",
    "title": "Buổi 35 · A toy exhibition, the world right now and the WEF Future of Jobs Report 2027",
-   "vi": "Buổi học thứ Ba 15/12, 21:30, khoảng 60 phút. Anh chốt 3 phần: (1) triển lãm đồ chơi IBTE 2026 (con chỉ thích robot, đa số gian hàng Trung Quốc) + hỏi cô có hay dắt con út đi triển lãm không; (2) thế giới: G20 Miami, hiệp định Mỹ–Việt và những gì Việt Nam 'đối ứng' (tháp Trump 86 tầng ở Hà Nội, nông sản Mỹ, Boeing) → kết luận ông Trump làm kinh doanh giỏi; (3) phần chính: giáo án WEF anh soạn bên Claude ngày 14/12, giữ ý nhưng rút gọn (A đại học ngày xưa · B 2027 so với 2025 · C giáo dục cho con). Bỏ phần sửa lỗi Buổi 34. Mỗi phần cô hỏi tối đa 2 câu, sửa ngay rồi anh nói lại. Ba lỗi ưu tiên: thì quá khứ, -s ngôi 3, thiếu to be.",
+   "vi": "Buổi học thứ Ba 15/12, 21:30, khoảng 60 phút. Anh chốt 3 phần: (1) triển lãm đồ chơi IBTE 2026 (con chỉ thích robot, đa số gian hàng Trung Quốc) + hỏi cô có hay dắt con út đi triển lãm không; (2) thế giới: G20 Miami, hiệp định Mỹ–Việt và những gì Việt Nam 'đối ứng' (tháp Trump 86 tầng ở Hà Nội, nông sản Mỹ, Boeing), Đại sứ quán Mỹ mới 1,2 tỷ USD ở Cầu Giấy, Việt Nam giữ cân bằng giữa Mỹ và Trung Quốc → kết luận ông Trump làm kinh doanh giỏi; (3) phần chính: giáo án WEF anh soạn bên Claude ngày 14/12, giữ ý nhưng rút gọn (A đại học ngày xưa · B 2027 so với 2025 · C giáo dục cho con). Bỏ phần sửa lỗi Buổi 34. Mỗi phần cô hỏi tối đa 2 câu, sửa ngay rồi anh nói lại. Ba lỗi ưu tiên: thì quá khứ, -s ngôi 3, thiếu to be.",
    "skills": null,
    "basedOn": [
     "L33",
@@ -4139,14 +4139,14 @@
      "cut50": "00:00–07:00. Chào 1 phút, gửi ảnh, kể 2 phút (bỏ 'What we saw'), hỏi cô 1 câu về con út."
     },
     {
-     "min": "12",
-     "min50": "10",
+     "min": "15",
+     "min50": "12",
      "part": "New",
-     "talk": "9",
-     "t": "Phần 2 · The world right now: the G20 in Miami and the new US–Vietnam trade deal",
+     "talk": "11",
+     "t": "Phần 2 · The world right now: G20 Miami, the US–Vietnam deal and Vietnam between the US and China",
      "aim": "Summarise the G20 summit and the US–Vietnam trade deal in plain English, say what it means for construction, then ask about the Philippines.",
      "teacher": "Let Hero give the two headlines first. Then ask at most two questions, e.g. 'Is this deal good for ordinary Vietnamese people?' and 'Are you optimistic about 2027?'.",
-     "student": "G20 2 câu → hiệp định Mỹ–Việt (số liệu) → 'Việt Nam đối ứng': tháp Trump 86 tầng ở Hà Nội, nông sản Mỹ, Boeing → kết luận: ông Trump làm kinh doanh giỏi thật. Hỏi cô 1 câu về Philippines.",
+     "student": "G20 1 câu → hiệp định Mỹ–Việt → Việt Nam đối ứng (Boeing, nông sản, tháp Trump) → Đại sứ quán Mỹ mới ở Cầu Giấy → Việt Nam giữa Mỹ và Trung Quốc ('ngoại giao cây tre') → kết luận Trump làm kinh doanh giỏi. Hỏi cô 1 câu về Philippines.",
      "lines": [
       "Opener (B2): Have you been following the G20 summit this week? It's happening right now in Miami.",
       "G20 (B2): The leaders are meeting on the fourteenth and fifteenth of December at a Trump golf resort near Miami. Putin is only joining by video, South Africa wasn't invited, and Vietnam was invited as a guest.",
@@ -4154,6 +4154,11 @@
       "What Vietnam gives 1 · Boeing (B2): Vietnam is also buying a lot from America: up to twenty Boeing 777-9 planes for Sun PhuQuoc Airways, worth about thirteen billion dollars, plus engines and leased Boeing 737s for Vietnam Airlines.",
       "What Vietnam gives 2 · farm goods (B2): It will also buy more than two and a half billion dollars of American farm products.",
       "What Vietnam gives 3 · Trump Tower (B2): And here's the most surprising part: Hanoi has fast-tracked an eighty-six-storey Trump Tower near West Lake. It's a 920-million-dollar project, and it will reportedly be the tallest building in the capital.",
+      "Embassy (B2): There's another symbol I see in Hanoi: the new US Embassy. It's being built on a 3.2-hectare site next to Cau Giay Park, and it will cost about 1.2 billion dollars. It's reportedly one of the most expensive US embassies in the world.",
+      "Embassy · detail (B2): Antony Blinken broke ground in April 2023. The design uses terraces inspired by rice paddies to manage heavy rain, and the buildings are raised one metre above the flood level. As a construction person, I find that really interesting.",
+      "Between two giants (B2): But Vietnam is not choosing one side. China is our largest trading partner, and the US is our largest export market. So we have to keep a balance between them.",
+      "China side (B2): In April this year, To Lam made a state visit to Beijing. The two sides signed 32 cooperation documents, and China offered to finance new railways from the border to Hanoi and Hai Phong; the first line alone is estimated at 7.2 billion dollars.",
+      "Bamboo diplomacy (C1): We call it 'bamboo diplomacy': strong roots, but flexible branches that bend with the wind. Vietnam signs a trade deal with Trump in Miami and railway deals with Xi in Beijing in the same year.",
       "So what (B2): In total, the deals are worth more than nineteen billion dollars. For my industry, if the tariff risk goes down, more FDI factories will come, and that means more tenders.",
       "Conclusion (B2): Honestly, whatever you think of his politics, I have to admit that Trump is a really good businessman. He turned a trade negotiation into planes, farm sales and even a tower with his name on it.",
       "Conclusion (C1): You have to hand it to him: he's a shrewd dealmaker.",
@@ -4165,6 +4170,8 @@
       "US–Vietnam: joint statement signed 14/12/2026 by General Secretary–State President Tô Lâm and President Trump on the Agreement on Reciprocal, Fair and Balanced Trade (ART); talks since 04/2025, 7 in-person rounds; both sides start domestic procedures to sign/implement. Vietnam to eliminate tariffs on substantially all US industrial and agricultural goods; US tariff rate on Vietnam NOT announced yet. Covers tariffs, non-tariff measures, digital trade, economic security, enforcement. (TNGlobal 15/12; AP via Yahoo 14/12.)",
       "Deals listed by the White House (>US$19bn): Boeing up to 20 777-9 for Sun PhuQuoc Airways $13.2bn; CFM–Vietnam Airlines $2.1bn; Pratt & Whitney engine repairs ~$0.5bn; Vietnam Airlines lease of 737-8 $3.3bn; ~$1bn US defence equipment (C-130J, S-92). Also >$2.6bn US farm products, civil nuclear/SMR cooperation (AP).",
       "Trump Tower Hanoi: 86 storeys, 360 m, US$920m, 3.4 ha in the Diplomatic Quarter near West Lake; Deputy PM instruction 26/11, Hanoi directives 30/11, review council formed 06/12, target to finish procedures by 15/12 (AP via Scripps, 08/12). AP (14/12) says Hanoi approved it on Friday 11/12 → nói 'reportedly approved'. Would be Hanoi's tallest (Landmark 81 in HCMC 461 m is Vietnam's tallest). Trump Organization did not comment.",
+      "US New Embassy Campus Hanoi: ~US$1.2bn, 3.2 ha beside Cau Giay Park (northwest Hanoi); groundbreaking 15/04/2023 by Sec. Blinken, Amb. Knapper, FM Bui Thanh Son; architect Page/EYP, contractor B.L. Harbert International; rice-paddy terraces for rainwater, structures 1 m above flood plain; ~US$350m to be spent in the local economy (Global Construction Review 17/04/2023; US State Dept via PACOM). Completion date not confirmed: don't state one. Note: Hanoi = embassy; HCMC = consulate general.",
+      "Vietnam–China: To Lam state visit to Beijing mid-April 2026 (one year after Xi's Hanoi visit); ties raised to 'community with a shared future… at a higher level in the new era'; 32 cooperation documents; China offered to build/finance 3 cross-border standard-gauge railways, Lao Cai–Hanoi–Hai Phong ~US$7.2bn; China = Vietnam's largest trading partner; Vietnam open to talks on SCO partnership (Carnegie, 24/04/2026). 'Bamboo diplomacy' = Vietnam's term for balancing major powers.",
       "Trade: US = Vietnam's 2nd-largest trading partner, largest export market; two-way trade ~US$200.4bn (+28.7%). US FDI in Vietnam: 11th of 154 investors, 1,622 projects, ~US$12.6bn (end-10/2026). US trade deficit with Vietnam $178bn (2025) (AP).",
       "Philippines: not invited to the G20 Miami. Trump touted 'the biggest trade deal' with Marcos at the ASEAN Summit (Nov 2026), but the PH ambassador said nothing was signed yet; PH reportedly faces an extra 12.5% US tariff from 24/07/2026 (Daily Tribune 18/11/2026). Earlier 2025 deal: 19% US tariff on PH goods.",
       "Dự phòng · Ukraine: weekly talks Ukraine–US–Europe–NATO; coalition meeting in Paris 16/12 (Al Jazeera 10/12). Middle East: US–Iran war in its 10th month; tankers hit mines in Hormuz; Brent ~US$95 (02/12). Vietnam GDP 2026: World Bank 9.2%, ADB 9% (09/12)."
@@ -4221,6 +4228,26 @@
       [
        "in return",
        "đổi lại"
+      ],
+      [
+       "the new embassy campus",
+       "khu đại sứ quán mới"
+      ],
+      [
+       "break ground",
+       "động thổ"
+      ],
+      [
+       "strike a balance between",
+       "giữ cân bằng giữa"
+      ],
+      [
+       "bamboo diplomacy",
+       "ngoại giao cây tre"
+      ],
+      [
+       "choose sides",
+       "chọn phe"
       ]
      ],
      "traps": [
@@ -4253,12 +4280,22 @@
        "Trump is business very good",
        "Trump is a very good businessman",
        "Danh từ businessman."
+      ],
+      [
+       "Vietnam is between of US and China",
+       "Vietnam is caught between the US and China",
+       "between A and B."
+      ],
+      [
+       "consulate in Hanoi",
+       "embassy in Hanoi",
+       "Hà Nội: đại sứ quán; TP.HCM: tổng lãnh sự quán."
       ]
      ],
-     "cut50": "07:00–17:00. G20 1 câu, hiệp định 1 câu, 3 ý 'Việt Nam đối ứng', kết luận, 1 câu hỏi Philippines."
+     "cut50": "07:00–19:00. G20 1 câu, hiệp định + 3 ý đối ứng, đại sứ quán 1 câu, 'giữa hai nước lớn' 2 câu, kết luận, 1 câu hỏi Philippines."
     },
     {
-     "min": "5",
+     "min": "6",
      "min50": "3",
      "part": "New",
      "talk": "4",
@@ -4280,11 +4317,11 @@
        "Kể chuyện đã qua bằng thì hiện tại (gặp ở 5 buổi)."
       ]
      ],
-     "cut50": "17:00–20:00. Bài nói mẫu 1 phút, bỏ câu hỏi cô nếu thiếu giờ."
+     "cut50": "19:00–22:00. Bài nói mẫu 1 phút."
     },
     {
-     "min": "18",
-     "min50": "14",
+     "min": "15",
+     "min50": "13",
      "part": "New",
      "talk": "14",
      "t": "Phần 3 (chính, WEF) · B: Jobs and skills 2027–2032 (2027 vs 2025 report)",
@@ -4408,11 +4445,11 @@
        "million sau số không thêm -s."
       ]
      ],
-     "cut50": "20:00–34:00. Bước A 4', Bước B 5' (3 câu so sánh), Bước C 3' (1 đoạn), Bước D 1'."
+     "cut50": "22:00–35:00. Bước A 4', Bước B 4' (3 câu so sánh), Bước C 3', Bước D 1'."
     },
     {
-     "min": "11",
-     "min50": "11",
+     "min": "10",
+     "min50": "9",
      "part": "New",
      "talk": "8",
      "t": "Phần 3 (chính, WEF) · C: Our children's education and how to adapt",
@@ -4437,11 +4474,11 @@
        "Câu điều kiện loại 2: If + V2, would + V."
       ]
      ],
-     "cut50": "34:00–45:00. Bước A 5', Bước B 4', 1 câu hỏi cô + tóm lại 2'."
+     "cut50": "35:00–44:00. Bước A 4', Bước B 3', 1 câu hỏi cô + tóm lại 2'."
     },
     {
      "min": "5",
-     "min50": "5",
+     "min50": "6",
      "part": "Wrap-up",
      "talk": "3",
      "t": "Phần 4 · Pronunciation + feedback and take-aways",
@@ -4454,7 +4491,7 @@
       "Take-away (B2): My take-away tonight is that I need to slow down when I give numbers.",
       "Close (B2): Thank you, Lorraine. See you on Friday!"
      ],
-     "cut50": "45:00–50:00. 3 lỗi + 1 từ phát âm, chào."
+     "cut50": "44:00–50:00. 3 lỗi + 1 từ phát âm, chào."
     }
    ],
    "targets": [
@@ -4501,7 +4538,7 @@
      "vi": "Điểm Nói Preply ≥ 39"
     }
    ],
-   "note": "Hi Lorraine,\n\nThank you for Saturday's lesson and for moving tonight's lesson to Tuesday. I've prepared three topics, and I'd like to do most of the talking.\n\n1. A quick story: on Sunday I took my son to a big toy expo in Ho Chi Minh City (I'll send you some photos).\n2. The world right now: the G20 summit in Miami, the new US–Vietnam trade deal and what Vietnam is giving in return. I'd also love to hear about the Philippines.\n3. Main part: I've been reading the World Economic Forum's Future of Jobs Report 2027, and I want to compare it with the 2025 report. First, I'll tell you a short story about how university worked in Vietnam when I was young. Then I'll explain the main changes in the report. At the end, I'd like to discuss with you, as a parent and a teacher, how we should prepare our children for a world that changes so fast.\n\nPlease focus on three mistakes: missing \"is\" or \"are\", the \"-s\" after he, she, it or \"the report\", and using the present tense when I tell a story about the past. Please stop me when I make them.\n\nSee you at 9:30 tonight!\nHung",
+   "note": "Hi Lorraine,\n\nThank you for Saturday's lesson and for moving tonight's lesson to Tuesday. I've prepared three topics, and I'd like to do most of the talking.\n\n1. A quick story: on Sunday I took my son to a big toy expo in Ho Chi Minh City (I'll send you some photos).\n2. The world right now: the G20 summit in Miami, the new US–Vietnam trade deal, the new US Embassy in Hanoi, and how Vietnam balances between the US and China. I'd also love to hear about the Philippines.\n3. Main part: I've been reading the World Economic Forum's Future of Jobs Report 2027, and I want to compare it with the 2025 report. First, I'll tell you a short story about how university worked in Vietnam when I was young. Then I'll explain the main changes in the report. At the end, I'd like to discuss with you, as a parent and a teacher, how we should prepare our children for a world that changes so fast.\n\nPlease focus on three mistakes: missing \"is\" or \"are\", the \"-s\" after he, she, it or \"the report\", and using the present tense when I tell a story about the past. Please stop me when I make them.\n\nSee you at 9:30 tonight!\nHung",
    "ielts": {
     "topic": "The future of work: AI, skills and a changing world",
     "vi": "Đề IELTS đồng bộ Buổi 35: báo cáo WEF Future of Jobs 2027 (phần chính) + tin thế giới + câu chuyện triển lãm đồ chơi. Học từ/cụm/cấu trúc trước, rồi Nghe → Đọc → Viết → Nói. Số liệu lấy từ Giáo trình WEF trong app.",
