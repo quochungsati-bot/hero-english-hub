@@ -4954,6 +4954,863 @@
      ]
     }
    }
+  },
+  {
+   "no": 36,
+   "date": "2026-12-18",
+   "time": "22:00",
+   "duration": 60,
+   "teacher": "Ms. Lorraine",
+   "title": "Buổi 36 · Last week in the world, and why AI is clever but not wise",
+   "vi": "Buổi học thứ Sáu 18/12, 22:00 (theo lịch cố định thứ Hai + thứ Sáu; em chưa xác nhận lại trên Preply), khoảng 60 phút. Phần chính là phần thế giới Buổi 35 chưa kịp nói (G20, hiệp định Mỹ–Việt, Việt Nam đối ứng, Đại sứ quán Mỹ mới, Việt Nam giữa Mỹ và Trung Quốc), nay kể bằng quá khứ đơn vì là tin tuần trước. Thêm: sửa nhanh lỗi Buổi 35 + 5 từ phụ âm đầu (report, jobs, critical, drawing, drink), nói lại quan điểm 'AI thông minh nhưng không khôn ngoan' theo PREP + ảnh đèn Praha, và lần đầu thử IELTS Part 2 theo cách học cô đã đồng ý. Mỗi phần cô hỏi tối đa 2 câu. Anh muốn đổi chủ đề thì nhắn em, em sửa lại.",
+   "skills": null,
+   "basedOn": [
+    "L34",
+    "L35"
+   ],
+   "aims": [
+    "Retell last week's world news in the past simple for 3 minutes without Lorraine having to ask 'sorry?'.",
+    "Explain how Vietnam balances between the US and China and give my own conclusion.",
+    "Give my view on AI in a PREP answer (Point–Reason–Example–Point) of 1–2 minutes.",
+    "Do one IELTS Part 2 long turn: 1 minute of notes, 2 minutes of speaking without stopping.",
+    "Pronounce the first sound clearly in report, jobs, critical, drawing and drink."
+   ],
+   "prep": [
+    "Đọc to Phần 2 (6 câu + 5 từ) 3 lần; ghi âm từ 'report' và 'critical', nghe lại xem có mất âm đầu không.",
+    "Đọc to dàn ý phần thế giới 1 lần, gạch chân mọi động từ quá khứ (met, signed, agreed, visited, broke ground).",
+    "Chuẩn bị 1 ảnh Đại sứ quán Mỹ mới (phối cảnh) và ảnh đèn Praha để gửi cô.",
+    "Dán đoạn mở đầu (note) vào chat Preply khi vào lớp.",
+    "Làm thử đề Part 2 một lần với đồng hồ: 1' ghi chú, 2' nói."
+   ],
+   "stages": [
+    {
+     "min": "6",
+     "min50": "5",
+     "part": "Review",
+     "talk": "4",
+     "t": "Phần 1 · Greeting: Christmas week and the year-end rush",
+     "aim": "Small talk for 5–6 minutes using Tuesday's corrected sentences: the year-end rush before Tet and Christmas plans.",
+     "teacher": "One warm-up question, then let Hero talk. At most two follow-up questions.",
+     "student": "Hỏi thăm tiệc Giáng sinh của con cô. Kể cuối năm bận (câu đã sửa ở Buổi 35). Hỏi cô 1 câu về đêm Giáng sinh ở Philippines.",
+     "lines": [
+      "Opening (B2): Hi Lorraine! How did your son's Christmas party go? Did he sing 'A Million Dreams' again?",
+      "Year-end (B2): It's been a very busy week. At the end of each year, many clients want to get everything finished before Tet, so some tenders are still under way.",
+      "Year-end (C1): It's the usual year-end rush: everyone wants their package awarded before the holiday.",
+      "Christmas (B2): Next week is Christmas. What do Filipino families usually do on Christmas Eve? Is it a big dinner?",
+      "Transition (B2): Before we start, could I quickly fix a few mistakes from Tuesday?"
+     ],
+     "vocab": [
+      [
+       "the year-end rush",
+       "cao điểm cuối năm"
+      ],
+      [
+       "under way",
+       "đang diễn ra"
+      ],
+      [
+       "get everything finished",
+       "làm cho xong hết"
+      ],
+      [
+       "Christmas Eve",
+       "đêm Giáng sinh"
+      ],
+      [
+       "Noche Buena",
+       "bữa tối đêm Giáng sinh (Philippines)"
+      ]
+     ],
+     "traps": [
+      [
+       "in the end of the year",
+       "at the end of the year",
+       "at the end of = vào cuối."
+      ],
+      [
+       "next week is the Christmas",
+       "next week is Christmas",
+       "Ngày lễ không 'the' (Preply)."
+      ]
+     ],
+     "cut50": "00:00–05:00. Chào, 2 câu cuối năm, 1 câu hỏi Giáng sinh."
+    },
+    {
+     "min": "6",
+     "min50": "5",
+     "part": "Review",
+     "talk": "5",
+     "t": "Phần 2 · Fix-it: Tuesday's mistakes and five sounds",
+     "aim": "Say Tuesday's corrected sentences aloud and get five 'first-consonant' words clear enough for Lorraine to understand first time.",
+     "teacher": "Hero reads each sentence once; please only correct pronunciation, especially the first sound of each key word.",
+     "student": "Đọc 6 câu đã sửa, rồi 5 từ: report, jobs, critical, drawing, drink. Nhờ cô nói 'OK' hoặc 'again'.",
+     "lines": [
+      "Article (B2): Have you ever seen a report from the World Economic Forum?",
+      "Article (B2): Your son is a good singer.",
+      "Question (B2): Do you sometimes take your son to exhibitions like that?",
+      "Word form (B2): AI is intelligent, but it isn't wise.",
+      "Comparison (B2): It gives information more quickly than humans.",
+      "Word (B2): I meant 'deify', D-E-I-F-Y: to treat something like a god. I wanted to say we shouldn't deify AI.",
+      "Sounds (B2): report · jobs · critical · drawing · drink: The Future of Jobs Report says critical thinking still matters."
+     ],
+     "vocab": [
+      [
+       "deify vs defy",
+       "tôn sùng như thần / chống lại"
+      ],
+      [
+       "wise (adj) vs wisdom (n)",
+       "khôn ngoan / sự khôn ngoan"
+      ]
+     ],
+     "traps": [
+      [
+       "some report",
+       "a report",
+       "Một bản → a."
+      ],
+      [
+       "they're intelligent but not wisdom",
+       "they're intelligent but not wise",
+       "Sau be → tính từ."
+      ],
+      [
+       "quickly than",
+       "more quickly than",
+       "So sánh trạng từ dài."
+      ]
+     ],
+     "cut50": "05:00–10:00. 4 câu + 5 từ."
+    },
+    {
+     "min": "20",
+     "min50": "16",
+     "part": "New",
+     "talk": "15",
+     "t": "Phần 3 (chính) · Last week in the world: G20 Miami, the US–Vietnam deal, the new US Embassy and Vietnam between the US and China",
+     "aim": "Retell last week's world news in the past simple, explain what Vietnam gave in return, describe the new US Embassy in Hanoi and explain how Vietnam balances between the US and China; finish with my own conclusion and one question about the Philippines.",
+     "teacher": "This is the part we didn't reach on Tuesday. Let Hero talk for 2–3 minutes before interrupting. Please stop him every time he uses the present tense for last week's events, then let him repeat the sentence. At most two questions, e.g. 'Is this deal good for ordinary Vietnamese people?' and 'Should a small country choose a side?'.",
+     "student": "Kể bằng QUÁ KHỨ ĐƠN (tuần trước): G20 1 câu → hiệp định Mỹ–Việt → Việt Nam đối ứng (Boeing, nông sản, tháp Trump) → Đại sứ quán Mỹ mới ở Cầu Giấy (đại sứ quán, không phải lãnh sự quán) → Việt Nam giữa Mỹ và Trung Quốc ('ngoại giao cây tre') → kết luận Trump làm kinh doanh giỏi. Hỏi cô 1 câu về Philippines. Bật rõ phụ âm đầu: report, trade, tree, bamboo.",
+     "lines": [
+      "Opener (B2): On Tuesday we ran out of time, so today I'd like to tell you about some big news from last week.",
+      "G20 (B2): Last weekend, the G20 leaders met in Miami, at one of Trump's golf resorts. Putin only joined by video, South Africa wasn't invited, and Vietnam was invited as a guest.",
+      "Deal (B2): On Monday the fourteenth, President To Lam and President Trump signed a joint statement on a reciprocal trade agreement. Vietnam agreed to remove tariffs on almost all American industrial and farm goods.",
+      "What Vietnam gave 1 · Boeing (B2): In return, Vietnam agreed to buy a lot from America: up to twenty Boeing 777-9 planes for Sun PhuQuoc Airways, worth about thirteen billion dollars, plus engines and leased Boeing 737s for Vietnam Airlines.",
+      "What Vietnam gave 2 · farm goods (B2): Vietnam also promised to buy more than two and a half billion dollars of American farm products.",
+      "What Vietnam gave 3 · Trump Tower (B2): And the most surprising part: Hanoi fast-tracked an eighty-six-storey Trump Tower near West Lake. It's a 920-million-dollar project, and it was reportedly approved just before the summit.",
+      "Embassy (B2): There's another American symbol in Hanoi: the new US Embassy. It's being built on a 3.2-hectare site next to Cau Giay Park, and it will cost about 1.2 billion dollars. Just to be clear, it's the embassy, not a consulate; the consulate general is in Ho Chi Minh City.",
+      "Embassy · detail (B2): Antony Blinken broke ground in April 2023. The design uses terraces inspired by rice paddies to manage heavy rain, and the buildings are raised one metre above the flood level. As a construction person, I find that really clever.",
+      "Between two giants (B2): But Vietnam didn't choose one side. China is our largest trading partner, and the US is our largest export market, so we have to keep a balance.",
+      "China side (B2): In April, To Lam visited Beijing. The two sides signed 32 cooperation documents, and China offered to finance new railways from the border to Hanoi and Hai Phong; the first line alone is estimated at 7.2 billion dollars.",
+      "Bamboo diplomacy (C1): We call it 'bamboo diplomacy': strong roots, but flexible branches that bend with the wind. This year Vietnam signed railway deals with Xi in Beijing and a trade deal with Trump in Miami.",
+      "So what (B2): For my industry, if the tariff risk goes down, more FDI factories will come, and that means more tenders for us.",
+      "Conclusion (B2): Love him or hate him, Trump is a really good businessman. He got planes, farm sales and a tower with his name on it.",
+      "Conclusion (C1): You have to hand it to him: he's a shrewd dealmaker.",
+      "Ask Lorraine (B2): The Philippines wasn't at the G20, and I read that its trade deal with the US isn't signed yet. How do Filipinos feel about the US and China?"
+     ],
+     "facts": [
+      "G20 Miami summit: 14–15/12/2026, Trump National Doral, Miami (US presidency 2026). South Africa not invited (Trump, 27/11/2025). Putin joins by video; Russia represented by FM Lavrov. Xi Jinping in person. Guests include Vietnam and Singapore; the Philippines is NOT on the guest list. (Wikipedia 2026 G20 Miami summit; Fox News live 14/12.)",
+      "US–Vietnam: joint statement signed 14/12/2026 by General Secretary–State President Tô Lâm and President Trump on the Agreement on Reciprocal, Fair and Balanced Trade (ART); talks since 04/2025, 7 in-person rounds; both sides start domestic procedures to sign/implement. Vietnam to eliminate tariffs on substantially all US industrial and agricultural goods; US tariff rate on Vietnam NOT announced yet. Covers tariffs, non-tariff measures, digital trade, economic security, enforcement. (TNGlobal 15/12; AP via Yahoo 14/12.)",
+      "Deals listed by the White House (>US$19bn): Boeing up to 20 777-9 for Sun PhuQuoc Airways $13.2bn; CFM–Vietnam Airlines $2.1bn; Pratt & Whitney engine repairs ~$0.5bn; Vietnam Airlines lease of 737-8 $3.3bn; ~$1bn US defence equipment (C-130J, S-92). Also >$2.6bn US farm products, civil nuclear/SMR cooperation (AP).",
+      "Trump Tower Hanoi: 86 storeys, 360 m, US$920m, 3.4 ha in the Diplomatic Quarter near West Lake; Deputy PM instruction 26/11, Hanoi directives 30/11, review council formed 06/12, target to finish procedures by 15/12 (AP via Scripps, 08/12). AP (14/12) says Hanoi approved it on Friday 11/12 → nói 'reportedly approved'. Would be Hanoi's tallest (Landmark 81 in HCMC 461 m is Vietnam's tallest). Trump Organization did not comment.",
+      "US New Embassy Campus Hanoi: ~US$1.2bn, 3.2 ha beside Cau Giay Park (northwest Hanoi); groundbreaking 15/04/2023 by Sec. Blinken, Amb. Knapper, FM Bui Thanh Son; architect Page/EYP, contractor B.L. Harbert International; rice-paddy terraces for rainwater, structures 1 m above flood plain; ~US$350m to be spent in the local economy (Global Construction Review 17/04/2023; US State Dept via PACOM). Completion date not confirmed: don't state one. Note: Hanoi = embassy; HCMC = consulate general.",
+      "Vietnam–China: To Lam state visit to Beijing mid-April 2026 (one year after Xi's Hanoi visit); ties raised to 'community with a shared future… at a higher level in the new era'; 32 cooperation documents; China offered to build/finance 3 cross-border standard-gauge railways, Lao Cai–Hanoi–Hai Phong ~US$7.2bn; China = Vietnam's largest trading partner; Vietnam open to talks on SCO partnership (Carnegie, 24/04/2026). 'Bamboo diplomacy' = Vietnam's term for balancing major powers.",
+      "Trade: US = Vietnam's 2nd-largest trading partner, largest export market; two-way trade ~US$200.4bn (+28.7%). US FDI in Vietnam: 11th of 154 investors, 1,622 projects, ~US$12.6bn (end-10/2026). US trade deficit with Vietnam $178bn (2025) (AP).",
+      "Philippines: not invited to the G20 Miami. Trump touted 'the biggest trade deal' with Marcos at the ASEAN Summit (Nov 2026), but the PH ambassador said nothing was signed yet; PH reportedly faces an extra 12.5% US tariff from 24/07/2026 (Daily Tribune 18/11/2026). Earlier 2025 deal: 19% US tariff on PH goods.",
+      "Dự phòng · Ukraine: weekly talks Ukraine–US–Europe–NATO; coalition meeting in Paris 16/12 (Al Jazeera 10/12). Middle East: US–Iran war in its 10th month; tankers hit mines in Hormuz; Brent ~US$95 (02/12). Vietnam GDP 2026: World Bank 9.2%, ADB 9% (09/12)."
+     ],
+     "vocab": [
+      [
+       "the G20 summit",
+       "hội nghị thượng đỉnh G20"
+      ],
+      [
+       "on the sidelines of",
+       "bên lề (hội nghị)"
+      ],
+      [
+       "a joint statement",
+       "tuyên bố chung"
+      ],
+      [
+       "reciprocal trade agreement",
+       "hiệp định thương mại đối ứng"
+      ],
+      [
+       "remove / eliminate tariffs",
+       "xoá bỏ thuế quan"
+      ],
+      [
+       "trade deficit",
+       "thâm hụt thương mại"
+      ],
+      [
+       "two-way trade",
+       "kim ngạch hai chiều"
+      ],
+      [
+       "cautious optimism",
+       "lạc quan thận trọng"
+      ],
+      [
+       "the details haven't been announced yet",
+       "chi tiết chưa được công bố"
+      ],
+      [
+       "shrewd dealmaker",
+       "người đàm phán khôn khéo"
+      ],
+      [
+       "fast-track a project",
+       "đẩy nhanh dự án"
+      ],
+      [
+       "you have to hand it to him",
+       "phải công nhận ông ấy"
+      ],
+      [
+       "in return",
+       "đổi lại"
+      ],
+      [
+       "the new embassy campus",
+       "khu đại sứ quán mới"
+      ],
+      [
+       "break ground",
+       "động thổ"
+      ],
+      [
+       "strike a balance between",
+       "giữ cân bằng giữa"
+      ],
+      [
+       "bamboo diplomacy",
+       "ngoại giao cây tre"
+      ],
+      [
+       "choose sides",
+       "chọn phe"
+      ]
+     ],
+     "traps": [
+      [
+       "Vietnam and US signed a agreement",
+       "Vietnam and the US signed an agreement",
+       "the US; an trước nguyên âm."
+      ],
+      [
+       "19 billions dollars",
+       "19 billion dollars",
+       "billion sau số không -s."
+      ],
+      [
+       "The talks start in April 2025",
+       "The talks started in April 2025",
+       "Quá khứ đơn."
+      ],
+      [
+       "Philippines was not invited",
+       "The Philippines wasn't invited",
+       "the Philippines."
+      ],
+      [
+       "86 floors building",
+       "an 86-storey building",
+       "Tính từ ghép không -s."
+      ],
+      [
+       "Trump is business very good",
+       "Trump is a very good businessman",
+       "Danh từ businessman."
+      ],
+      [
+       "Vietnam is between of US and China",
+       "Vietnam is caught between the US and China",
+       "between A and B."
+      ],
+      [
+       "consulate in Hanoi",
+       "embassy in Hanoi",
+       "Hà Nội: đại sứ quán; TP.HCM: tổng lãnh sự quán."
+      ],
+      [
+       "The leaders meet in Miami last week",
+       "The leaders met in Miami last week",
+       "Sự kiện tuần trước → quá khứ đơn."
+      ],
+      [
+       "Vietnam agree to buy",
+       "Vietnam agreed to buy",
+       "agreed (quá khứ)."
+      ],
+      [
+       "The embassy is building",
+       "The embassy is being built",
+       "Công trình → bị động."
+      ]
+     ],
+     "cut50": "10:00–26:00. G20 1 câu, hiệp định + 3 ý đối ứng, đại sứ quán 2 câu, 'giữa hai nước lớn' 2 câu, kết luận, 1 câu hỏi Philippines. Giữ quá khứ đơn."
+    },
+    {
+     "min": "15",
+     "min50": "12",
+     "part": "New",
+     "talk": "11",
+     "t": "Phần 4 · AI is clever but not wise: my view, the Prague lights and old phones",
+     "aim": "Give my view on AI in 1–2 minutes using P-R-E-P (Point–Reason–Example–Point), then describe the Prague Christmas lights clearly and ask Lorraine about the 'old phones' news.",
+     "teacher": "Let Hero give his PREP answer without interrupting, then correct one or two points and ask him to say the key sentence again. At most two questions.",
+     "student": "PREP 'Is AI smart?' bằng câu đã sửa → ví dụ đàm phán (đọc cảm xúc khách hàng) → kể lại ảnh Praha (12 bức tranh của trẻ mẫu giáo thành đèn Giáng sinh) → hỏi cô về điện thoại đời cũ.",
+     "lines": [
+      "Point (B2): On Tuesday you asked me if AI is smart. I'd say AI is clever, but it isn't wise.",
+      "Reason (B2): It can process information much more quickly than we can, but wisdom comes from experience, and AI has no real experience of people.",
+      "Example (B2): For example, in a negotiation with a client, AI can give me the numbers, but I have to read the room: is the client worried, or just bargaining?",
+      "Point (C1): So AI informs the decision, but the accountability stays with us. If we rely on it too much, our own skills slowly erode.",
+      "Prague (B2): The photo I sent you was from Prague, in the Czech Republic. In the Žižkov district, the Christmas street lights were designed by kindergarten children.",
+      "Prague · detail (B2): There are twelve light designs, all copied from children's drawings, from seven local kindergartens. The lights went up at the end of November and will stay until the sixth of January.",
+      "Prague · meaning (B2): The project went viral. Many people saw it as the opposite of AI images: simple, human and a bit imperfect.",
+      "My view (C1): In a year of AI slop, a child's drawing feels like a breath of fresh air.",
+      "Ask Lorraine (B2): You mentioned that some companies want to bring back old phones. Would you buy one for your sons?"
+     ],
+     "facts": [
+      "Prague 3 (Žižkov): Christmas street lights reproduced from kindergarten children's drawings; 6 designs on Seifertova + 6 on Hartigova = 12 (5 from 2025 + 7 new in 2026); 7 local kindergartens; switched on 28/11/2026 (first Advent weekend), up until 06/01/2027; new pieces cost about CZK 250,000; went viral, Snopes rated the claim true (Expats.cz). Some media framed it as an antidote to 'AI slop' (que.es 11/12/2026); the district itself did not mention AI.",
+      "Hùng wrote 'deifying AI' in the chat (= treating AI like a god): correct word. Lorraine read it as 'defying' (= resisting); her explanation 'treating AI like a God' matches deify. Say it politely, no need to argue.",
+      "Lorraine's view (B35): she doesn't rely much on Preply Insights because they are often wrong; fluency matters more than perfect grammar; native speakers say 'Got it' instead of full sentences."
+     ],
+     "vocab": [
+      [
+       "AI informs the decision",
+       "AI hỗ trợ thông tin cho quyết định"
+      ],
+      [
+       "accountability",
+       "trách nhiệm giải trình"
+      ],
+      [
+       "read the room",
+       "đọc được không khí"
+      ],
+      [
+       "erode / erosion",
+       "mai một"
+      ],
+      [
+       "go viral",
+       "lan truyền mạnh"
+      ],
+      [
+       "kindergarten",
+       "mẫu giáo"
+      ],
+      [
+       "a breath of fresh air",
+       "một làn gió mới"
+      ],
+      [
+       "AI slop",
+       "nội dung AI kém chất lượng tràn lan"
+      ],
+      [
+       "dumbphone / feature phone",
+       "điện thoại 'cục gạch'"
+      ]
+     ],
+     "traps": [
+      [
+       "They use the lines to decorate on the street",
+       "They turned the drawings into street lights",
+       "lights /laɪts/; turn A into B."
+      ],
+      [
+       "the rowing from children",
+       "children's drawings",
+       "drawing /ˈdrɔː.ɪŋ/: bật /d/."
+      ],
+      [
+       "AI can smart than the human",
+       "AI is smarter than humans",
+       "be + adj-er than."
+      ]
+     ],
+     "cut50": "26:00–38:00. PREP 4 câu, Praha 3 câu, 1 câu hỏi."
+    },
+    {
+     "min": "8",
+     "min50": "7",
+     "part": "New",
+     "talk": "6",
+     "t": "Phần 5 · IELTS Part 2 (new routine): describe a piece of technology you use at work",
+     "aim": "Try the routine Lorraine agreed on: 1 minute to make notes, 2 minutes to speak without stopping, then her correction and one retry.",
+     "teacher": "Give Hero the cue card, time 1 minute for notes and 2 minutes for speaking. Correct the two most important mistakes afterwards, then ask him to repeat one sentence.",
+     "student": "Đề: Describe a piece of technology you use at work. 5 ô: Cái gì · Dùng khi nào · Dùng thế nào · Ưu và nhược · Cảm nghĩ. Nói đủ 2 phút, không dừng.",
+     "lines": [
+      "Cue card: Describe a piece of technology you use at work. You should say: what it is · when you use it · how you use it · and explain how you feel about it.",
+      "Model (B2): I'd like to talk about an AI assistant that I use almost every day at work. I started using it about a year ago. I mainly use it when I prepare tenders: it helps me draft clarification emails, summarise long documents and check the bill of quantities for missing items. It saves me a lot of time, maybe an hour a day. However, it sometimes makes mistakes with numbers, so I always check the result myself. Overall, I think it's a great tool, but it's only a tool. The final decision is always mine.",
+      "Model (C1): What I value most is that it handles the first draft, which frees me up for the judgement calls."
+     ],
+     "vocab": [
+      [
+       "draft",
+       "soạn nháp"
+      ],
+      [
+       "summarise",
+       "tóm tắt"
+      ],
+      [
+       "bill of quantities (BOQ)",
+       "bảng khối lượng"
+      ],
+      [
+       "save time",
+       "tiết kiệm thời gian"
+      ],
+      [
+       "double-check",
+       "kiểm tra lại"
+      ]
+     ],
+     "traps": [
+      [
+       "I use it since one year",
+       "I've been using it for about a year",
+       "Hiện tại hoàn thành tiếp diễn."
+      ],
+      [
+       "It save me a lot of time",
+       "It saves me a lot of time",
+       "-s ngôi 3."
+      ]
+     ],
+     "cut50": "38:00–45:00. 1' ghi chú + 2' nói + sửa 2 lỗi."
+    },
+    {
+     "min": "5",
+     "min50": "5",
+     "part": "Wrap-up",
+     "talk": "3",
+     "t": "Phần 6 · Feedback and take-aways",
+     "aim": "Get three corrections and one pronunciation point; say one take-away.",
+     "teacher": "Please give the three most important corrections from tonight, and tell Hero whether his first sounds (report, critical, drawing) were clear.",
+     "student": "Nhờ cô chốt 3 lỗi + nhận xét phụ âm đầu. Nói 1 câu take-away. Chúc Giáng sinh, hỏi lịch buổi sau.",
+     "lines": [
+      "Ask (B2): Could you give me the three most important corrections from tonight?",
+      "Sounds (B2): Were my first sounds clear tonight, for example in 'report' and 'critical'?",
+      "Take-away (B2): My take-away tonight is that I need to use the past tense for last week's news.",
+      "Close (B2): Thank you, Lorraine. Merry Christmas to you and your family!"
+     ],
+     "cut50": "45:00–50:00."
+    }
+   ],
+   "targets": [
+    {
+     "k": "talk",
+     "op": ">=",
+     "v": 70,
+     "vi": "Anh nói ≥ 70% thời lượng (Buổi 35: ~44%, ước lượng)"
+    },
+    {
+     "k": "cat:past",
+     "op": "<=",
+     "v": 2,
+     "vi": "Quá khứ đơn ≤ 2 lỗi (phần thế giới kể tin tuần trước)"
+    },
+    {
+     "k": "cat:article",
+     "op": "<=",
+     "v": 2,
+     "vi": "Mạo từ ≤ 2 lỗi (Buổi 35: 3; a report, a good singer, Christmas)"
+    },
+    {
+     "k": "cat:question",
+     "op": "<=",
+     "v": 2,
+     "vi": "Câu hỏi sai cấu trúc ≤ 2 (Buổi 35: 3)"
+    },
+    {
+     "k": "cat:wordform",
+     "op": "<=",
+     "v": 1,
+     "vi": "Từ loại ≤ 1 (Buổi 35: 3; wise/wisdom, more quickly than)"
+    },
+    {
+     "k": "cat:core",
+     "op": "<=",
+     "v": 2,
+     "vi": "Thiếu to be / động từ ≤ 2 (Buổi 35: 3)"
+    },
+    {
+     "k": "cat:pron",
+     "op": "<=",
+     "v": 2,
+     "vi": "Từ cô không nghe ra ≤ 2 (Buổi 35: 5)"
+    },
+    {
+     "k": "score:Nói",
+     "op": ">=",
+     "v": 39,
+     "vi": "Điểm Nói Preply ≥ 39"
+    }
+   ],
+   "note": "Hi Lorraine,\n\nThank you for Tuesday's lesson. I really liked our talk about AI, and I agree with you: fluency first.\n\nTonight I'd like to do most of the talking:\n\n1. A quick fix of Tuesday's mistakes (a report, a good singer, 'Christmas' with no 'the') and five words where I drop the first sound: report, jobs, critical, drawing, drink.\n2. The part we didn't reach on Tuesday: last week's world news. The G20 in Miami, the new US–Vietnam trade deal, the new US Embassy in Hanoi, and how Vietnam balances between the US and China. I'd love to hear about the Philippines too.\n3. My answer to your question 'Is AI smart?', and the Prague Christmas lights I tried to show you.\n4. If we have time, one IELTS Part 2 question with the routine you suggested: 1 minute of notes, 2 minutes of speaking, then your corrections.\n\nPlease stop me when I use the present tense for last week's news, and tell me when you can't understand a word.\n\nSee you at 10 pm!\nHung",
+   "ielts": {
+    "topic": "Big powers, trade and a small country's balance",
+    "vi": "Đề IELTS đồng bộ Buổi 36: tin thế giới tuần trước (G20, hiệp định Mỹ–Việt, Đại sứ quán Mỹ mới, Việt Nam giữa Mỹ và Trung Quốc) + AI và con người. Học từ/cụm/cấu trúc trước, rồi Nghe → Đọc → Viết → Nói. Số liệu theo phần facts của giáo án (AP, TNGlobal, Global Construction Review).",
+    "kb": [],
+    "vocab": [
+     [
+      "reciprocal trade agreement",
+      "hiệp định thương mại đối ứng",
+      "Vietnam and the US signed a joint statement on a reciprocal trade agreement."
+     ],
+     [
+      "remove tariffs",
+      "xoá bỏ thuế quan",
+      "Vietnam agreed to remove tariffs on almost all US goods."
+     ],
+     [
+      "in return",
+      "đổi lại",
+      "In return, Vietnam agreed to buy Boeing planes."
+     ],
+     [
+      "fast-track",
+      "đẩy nhanh",
+      "Hanoi fast-tracked the tower project."
+     ],
+     [
+      "break ground",
+      "động thổ",
+      "Blinken broke ground on the embassy in 2023."
+     ],
+     [
+      "largest trading partner",
+      "đối tác thương mại lớn nhất",
+      "China is Vietnam's largest trading partner."
+     ],
+     [
+      "largest export market",
+      "thị trường xuất khẩu lớn nhất",
+      "The US is Vietnam's largest export market."
+     ],
+     [
+      "strike a balance",
+      "giữ cân bằng",
+      "Vietnam tries to strike a balance between the two powers."
+     ],
+     [
+      "bamboo diplomacy",
+      "ngoại giao cây tre",
+      "Bamboo diplomacy means firm roots and flexible branches."
+     ],
+     [
+      "choose sides",
+      "chọn phe",
+      "Small countries often don't want to choose sides."
+     ],
+     [
+      "shrewd dealmaker",
+      "người đàm phán khôn khéo",
+      "Love him or hate him, he's a shrewd dealmaker."
+     ],
+     [
+      "reportedly",
+      "theo báo chí đưa tin",
+      "The tower was reportedly approved last week."
+     ]
+    ],
+    "grammar": [
+     {
+      "t": "Kể tin tuần trước: quá khứ đơn",
+      "vi": "Sự kiện đã xảy ra (last week, on Monday) → V2. Lỗi lặp lại nhiều buổi: dùng hiện tại khi kể.",
+      "pattern": "Last week / On Monday + S + V2 (met, signed, agreed, visited)",
+      "ex": [
+       "The G20 leaders met in Miami last weekend.",
+       "To Lam and Trump signed a joint statement on Monday.",
+       "Vietnam agreed to remove tariffs."
+      ],
+      "drill": [
+       [
+        "The leaders / meet / in Miami / last weekend",
+        "The leaders met in Miami last weekend."
+       ],
+       [
+        "Vietnam / agree / buy US farm goods",
+        "Vietnam agreed to buy US farm goods."
+       ],
+       [
+        "To Lam / visit / Beijing / in April",
+        "To Lam visited Beijing in April."
+       ]
+      ]
+     },
+     {
+      "t": "Bị động cho công trình: is being built / was approved",
+      "vi": "Công trình không tự xây → bị động. Đang xây: is being built. Đã duyệt: was approved.",
+      "pattern": "S + is being + V3 · S + was + V3 · S + will be + V3",
+      "ex": [
+       "The new embassy is being built next to Cau Giay Park.",
+       "The tower was reportedly approved last week.",
+       "The buildings are raised one metre above the flood level."
+      ],
+      "drill": [
+       [
+        "The embassy / build / now",
+        "The embassy is being built now."
+       ],
+       [
+        "The tower / approve / last Friday (reportedly)",
+        "The tower was reportedly approved last Friday."
+       ],
+       [
+        "The railway / finance / by China (future)",
+        "The railway will be financed by China."
+       ]
+      ]
+     }
+    ],
+    "listen": {
+     "t": "Section 4-style: a short talk on Vietnam's balancing act",
+     "vi": "Bài nói ~190 từ (giọng máy đọc), dựa trên các tin đã kiểm chứng trong giáo án. Ở mức C1 chỉ nghe 1 lần.",
+     "txt": "Good evening. Tonight I want to look at how a middle-sized country deals with two superpowers. Vietnam's biggest trading partner is China, but its largest export market is the United States. In April this year, Vietnam's leader To Lam visited Beijing, where the two sides signed thirty-two cooperation documents, and China offered to finance new railways to the port of Hai Phong. Then, in December, the same leader signed a joint statement on a reciprocal trade agreement with President Trump. Vietnam agreed to remove tariffs on almost all American industrial and farm goods, and to buy Boeing aircraft and more than two and a half billion dollars of farm products. Meanwhile, in Hanoi, a new American embassy is being built on a three-point-two-hectare site, at a cost of about one point two billion dollars. Vietnamese officials call this approach bamboo diplomacy: firm roots, but flexible branches. Critics say it is risky. Supporters say that, for a country that depends on trade, it is simply common sense.",
+     "gaps": [
+      [
+       "China offered to finance new railways to the port of ____.",
+       [
+        "Hai Phong",
+        "Haiphong"
+       ]
+      ],
+      [
+       "The two sides signed ____ cooperation documents.",
+       [
+        "32",
+        "thirty-two"
+       ]
+      ],
+      [
+       "Vietnam agreed to buy more than two and a half billion dollars of ____ products.",
+       [
+        "farm"
+       ]
+      ],
+      [
+       "The new embassy site is ____ hectares.",
+       [
+        "3.2",
+        "three point two"
+       ]
+      ],
+      [
+       "Officials call this approach ____ diplomacy.",
+       [
+        "bamboo"
+       ]
+      ]
+     ],
+     "mcq": [
+      [
+       "What is Vietnam's largest export market?",
+       [
+        "China",
+        "The United States",
+        "Japan"
+       ],
+       1
+      ],
+      [
+       "What did Vietnam agree to do in December?",
+       [
+        "Remove tariffs on almost all US goods",
+        "Stop trading with China",
+        "Build a railway to the US"
+       ],
+       0
+      ],
+      [
+       "What do supporters say about bamboo diplomacy?",
+       [
+        "It is risky",
+        "It is common sense",
+        "It is new"
+       ],
+       1
+      ]
+     ]
+    },
+    "read": {
+     "t": "Bending without breaking",
+     "vi": "Bài đọc kiểu IELTS Academic ~290 từ, 20 phút. Dạng: True/False/Not Given, điền từ, trắc nghiệm.",
+     "txt": "A In mid-December 2026, the leaders of the G20 met at a golf resort near Miami. Vietnam, which is not a G20 member, was invited as a guest. On the first day of the summit, Vietnam's leader To Lam and US President Donald Trump signed a joint statement on a reciprocal trade agreement. Vietnam agreed to eliminate tariffs on substantially all American industrial and agricultural goods. The US tariff rate on Vietnamese goods was not announced.\n\nB The White House listed commercial deals worth more than 19 billion dollars, led by an order for up to twenty Boeing 777-9 aircraft for Sun PhuQuoc Airways. Vietnam also agreed to buy more than 2.6 billion dollars of US farm products. In Hanoi, an 86-storey Trump Tower near West Lake, a 920-million-dollar project, was reportedly approved just days before the summit.\n\nC American investment in Vietnam is also visible in concrete. A new US embassy campus is being built on a 3.2-hectare site beside Cau Giay Park. Work began in April 2023, and the project is expected to cost about 1.2 billion dollars. Its design uses terraces inspired by rice paddies to manage heavy rain.\n\nD Yet Vietnam has not chosen sides. China remains its largest trading partner, and in April 2026 To Lam made a state visit to Beijing, where the two sides signed 32 documents and China offered to finance cross-border railways. Officials describe this as bamboo diplomacy. For contractors, the balance matters: lower tariff risk could bring more foreign-invested factories, and with them, more tenders.",
+     "tfng": [
+      [
+       "Vietnam is a member of the G20.",
+       "F"
+      ],
+      [
+       "The US announced its new tariff rate on Vietnamese goods at the summit.",
+       "F"
+      ],
+      [
+       "The largest deal on the White House list involved Boeing aircraft.",
+       "T"
+      ],
+      [
+       "The Trump Tower will be the tallest building in Vietnam.",
+       "NG"
+      ],
+      [
+       "Construction of the new embassy began in 2023.",
+       "T"
+      ]
+     ],
+     "complete": [
+      [
+       "The embassy site is beside ____ Park.",
+       [
+        "Cau Giay"
+       ]
+      ],
+      [
+       "The embassy design uses terraces inspired by rice ____.",
+       [
+        "paddies"
+       ]
+      ],
+      [
+       "In Beijing, the two sides signed ____ documents.",
+       [
+        "32",
+        "thirty-two"
+       ]
+      ]
+     ],
+     "mcq": [
+      [
+       "What is the main idea of paragraph D?",
+       [
+        "Vietnam has moved closer to China than the US",
+        "Vietnam keeps a balance between the two powers",
+        "Contractors oppose the trade deal"
+       ],
+       1
+      ],
+      [
+       "According to the writer, why does the balance matter to contractors?",
+       [
+        "It could bring more factories and tenders",
+        "It lowers the price of steel",
+        "It ends all tariffs on construction"
+       ],
+       0
+      ]
+     ]
+    },
+    "write": [
+     {
+      "k": "t2",
+      "t": "Task 2 · Opinion essay",
+      "p": "Some people think that small countries should choose one powerful ally. Others believe they should stay friendly with all major powers. Discuss both views and give your own opinion.",
+      "min": 250,
+      "min_b1": 180,
+      "time": 40,
+      "outline": [
+       "Mở bài: paraphrase + quan điểm (balance is wiser for a trading nation).",
+       "Thân 1: lợi ích của một đồng minh mạnh (security, clear rules) + ví dụ.",
+       "Thân 2: lợi ích của cân bằng (trade with both, investment, less risk) + ví dụ Việt Nam: China largest trading partner, US largest export market.",
+       "Kết bài: nhắc quan điểm + điều kiện (clear principles, not just opportunism)."
+      ],
+      "phrases": [
+       "It is often argued that…",
+       "On the other hand, …",
+       "A case in point is…",
+       "This suggests that…",
+       "On balance, I believe that…",
+       "provided that…"
+      ]
+     },
+     {
+      "k": "t1",
+      "t": "Task 1 (General) · Email to a foreign client",
+      "p": "A foreign client is worried about how the new US–Vietnam trade agreement might affect their factory project. Write an email to them. In your email: explain the main points of the agreement; say how it might affect material prices; suggest a meeting to discuss the tender.",
+      "min": 150,
+      "min_b1": 120,
+      "time": 20,
+      "outline": [
+       "Dear Mr/Ms …, + lý do viết.",
+       "Đoạn 1: điểm chính (joint statement 14/12; tariffs on US goods removed; US rate not announced yet).",
+       "Đoạn 2: ảnh hưởng giá (US equipment may be cheaper; we will monitor; price adjustment clause).",
+       "Đoạn 3: đề xuất họp + cảm ơn."
+      ],
+      "phrases": [
+       "I am writing to update you on…",
+       "The key points are as follows:",
+       "At this stage, it is too early to say…",
+       "We will keep you informed.",
+       "Would you be available for a short call on…?"
+      ]
+     }
+    ],
+    "speak": {
+     "p1": [
+      {
+       "q": "Do you follow international news?",
+       "m": "Yes, every morning. I read the headlines in English, mainly about trade and the economy, because they affect FDI and my work in construction.",
+       "c1": "Religiously, mostly the economic side, since trade news feeds straight into our tender pipeline."
+      },
+      {
+       "q": "Do you use AI at work?",
+       "m": "Yes, almost every day. I use it to draft emails and summarise documents, but I always check the result myself.",
+       "c1": "Daily, for first drafts and summaries, though I treat it as a starting point, not the final word."
+      },
+      {
+       "q": "Is there a famous building in your city?",
+       "m": "Yes. In Ho Chi Minh City, Landmark 81 is the tallest building in Vietnam. I like it because you can see the whole city from the top.",
+       "c1": "Landmark 81, which dominates the skyline and is still the tallest tower in the country."
+      },
+      {
+       "q": "Do you like Christmas?",
+       "m": "Yes, I do, although it isn't a public holiday in Vietnam. I like the lights in the city, and my son loves the decorations.",
+       "c1": "Very much, even though it's not an official holiday here; the city lights alone make it special."
+      }
+     ],
+     "p2": {
+      "q": "Describe an important building that is being built in your country.",
+      "bul": [
+       "what it is",
+       "where it is",
+       "what it looks like",
+       "and explain why it is important."
+      ],
+      "notes": [
+       "What: new US Embassy, Hanoi",
+       "Where: 3.2 ha, beside Cau Giay Park",
+       "Looks: rice-paddy terraces, 1 m above flood level",
+       "Cost ~1.2bn USD, ground broken April 2023",
+       "Why: symbol of US–Vietnam ties; I'm in construction"
+      ],
+      "m": "I'd like to talk about the new US Embassy in Hanoi, which is being built at the moment. It's on a 3.2-hectare site next to Cau Giay Park, in the north-west of the city. The project started in April 2023, when the US Secretary of State broke ground, and it's expected to cost about 1.2 billion dollars, so it's one of the most expensive embassies the US has built. What I find interesting as a construction person is the design: the landscape uses terraces inspired by rice paddies to manage heavy rain, and the buildings are raised one metre above the flood level. I think it's important because it shows how close the two countries have become, especially now that they have just signed a new trade agreement. At the same time, Vietnam also keeps good relations with China, so for me the building is a symbol of balance rather than choosing sides."
+     },
+     "p3": [
+      {
+       "q": "Why do big countries spend so much on embassies?",
+       "m": "Because an embassy is a symbol. A large, modern embassy shows that the relationship is important and long-term. It's also about security and having space for many staff."
+      },
+      {
+       "q": "Should small countries choose one powerful ally?",
+       "m": "I don't think so. For a trading country like Vietnam, it's safer to stay friendly with everyone. If you depend on one partner, you have less room to negotiate."
+      },
+      {
+       "q": "Do trade deals help ordinary people?",
+       "m": "Sometimes. Lower tariffs can make some products cheaper and bring more factories and jobs. But farmers may face more competition, so the government needs to support them."
+      },
+      {
+       "q": "Will AI change how countries negotiate?",
+       "m": "Partly. AI can analyse data and prepare options much faster, but the final deal depends on trust and on reading people, and that's still a human skill."
+      }
+     ]
+    }
+   }
   }
  ],
  "work": [
