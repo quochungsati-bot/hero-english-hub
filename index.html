@@ -81,6 +81,7 @@ main{padding:clamp(20px,3.5vw,44px) max(4vw,16px) 110px;max-width:1140px;width:1
 .chip{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);font-size:14px}
 button.chip:hover{border-color:var(--teal)}.chip.on{background:var(--tealbg);border-color:var(--teal);color:var(--teal);font-weight:600}
 .lpbar{display:flex;height:10px;border-radius:6px;overflow:hidden;margin:10px 0 6px;gap:2px}.lpbar i{display:block;height:100%}.lpseg.doing,.lpdot.doing{background:var(--amber)}.lpseg.t,.lpdot.t{background:var(--teal)}.lpseg.done,.lpdot.done{background:var(--green)}.lpdot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.frqtop{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}.frqwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}table.frq{border-collapse:collapse;font-size:13px;min-width:100%}table.frq th,table.frq td{padding:4px 3px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}table.frq th:first-child,table.frq td:first-child{text-align:left;white-space:normal;min-width:150px;position:sticky;left:0;background:var(--panel)}.frqc{display:inline-block;min-width:26px;height:24px;line-height:24px;border-radius:6px;background:color-mix(in srgb,var(--amber) calc(var(--a)*100%),transparent);font-weight:600}.frqd{border-top:1px solid var(--line);padding:8px 0}.frqd summary{cursor:pointer}.frqd .ver{margin-top:6px}
 .cmpb{position:relative;height:8px;margin-top:6px;max-width:220px}.cmpb i{position:absolute;left:0;height:4px;border-radius:3px;background:var(--amber);top:4px}.cmpb i.pv{top:0;background:var(--line)}
 .mlab{display:none;color:var(--mute)}
 .tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--soft);color:var(--mute);white-space:nowrap}
@@ -457,11 +458,12 @@ mark.err{background:var(--redbg);color:inherit;border-bottom:2px solid var(--red
 <!-- PREPLY -->
 <section class="view" id="v-preply">
  <h1>Preply Bridge</h1>
- <div class="tabs" id="prTabs"><button data-t="sched" class="on">Lịch học</button><button data-t="lib">Thư viện bài học</button><button data-t="plan">Giáo án buổi tới</button><button data-t="cmp">So sánh buổi học</button><button data-t="course">Khoá học Preply</button><button data-t="mist">Mistake Bank</button><button data-t="log">Nhật ký buổi học</button></div>
+ <div class="tabs" id="prTabs"><button data-t="sched" class="on">Lịch học</button><button data-t="lib">Thư viện bài học</button><button data-t="plan">Giáo án buổi tới</button><button data-t="cmp">So sánh buổi học</button><button data-t="freq">Lỗi hay gặp</button><button data-t="course">Khoá học Preply</button><button data-t="mist">Mistake Bank</button><button data-t="log">Nhật ký buổi học</button></div>
  <div id="pr-sched"></div>
  <div id="pr-lib" hidden></div>
  <div id="pr-course" hidden><div id="courseList"></div></div>
  <div id="pr-cmp" hidden></div>
+ <div id="pr-freq" hidden></div>
  <div id="pr-plan" hidden><div id="lpBox"></div><h3 style="margin-top:20px">Giáo án tự sinh (dự phòng)</h3><div class="row sp" style="margin-bottom:12px"><p class="mute" style="margin:0">Tự gom tình huống sắp tới (03_Work_Agenda) + 3 lỗi chưa thuộc (02_Mistake_Bank) + bài trong khoá. Học viên nói ≥ 70% thời lượng.</p>
   <div class="row"><select id="planWa" style="width:auto"></select><select id="planCl" style="width:auto"></select><button class="btn sm" id="planAI">AI chuốt giáo án</button><button class="btn pri sm" id="planCopy">Copy gửi giáo viên</button><a class="btn sm" id="planGo" target="_blank" rel="noopener">Vào lớp Preply</a></div></div><pre id="planTxt"></pre></div>
  <div id="pr-mist" hidden>
@@ -1256,7 +1258,7 @@ $('#fKB').onsubmit=e=>{e.preventDefault();addRow('kb',{id:uid('KB'),term_or_phra
 $('#kAI').onclick=async()=>{const t=$('#kT').value.trim();if(!t)return toast('Nhập thuật ngữ trước');try{const r=parseJSON(await ai(COACH,[{role:'user',content:`Term used by international general contractors: "${t}" (category ${$('#kC').value}). Return JSON only: {"b2_explanation":"one plain-English B2 sentence","sample_sentence":"one realistic sentence a bidding manager would say to an FDI client"}`}],300)||'');if(!r)return needAI();$('#kE').value=r.b2_explanation||'';$('#kS').value=r.sample_sentence||''}catch(e){toast(e.message)}};
 
 /* ================= PREPLY ================= */
-$('#prTabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#prTabs button').forEach(x=>x.classList.toggle('on',x===b));['sched','lib','plan','cmp','course','mist','log'].forEach(k=>$('#pr-'+k).hidden=k!==b.dataset.t)};
+$('#prTabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#prTabs button').forEach(x=>x.classList.toggle('on',x===b));['sched','lib','plan','cmp','freq','course','mist','log'].forEach(k=>$('#pr-'+k).hidden=k!==b.dataset.t)};
 /* Preply course (8 bài với giáo viên) */
 const courseDone=l=>P.course?.[l.id]??/completed/i.test(l.status||'');
 function renderCourse(){const el=$('#courseList');if(!COURSE.length){el.innerHTML='<div class="empty">Chưa tải được data/preply-lessons.json</div>';return}
@@ -1354,6 +1356,39 @@ function renderCmp(){const el=$('#pr-cmp');if(!el)return;if(!LIB.length){el.inne
  el.innerHTML=`<p class="mute">Sau mỗi buổi, Claude thêm buổi mới vào Thư viện bài học; trang này tự so với buổi trước: lỗi nào hết, giảm, vẫn lặp lại hay mới xuất hiện, điểm Preply, thời lượng anh nói và mục tiêu của giáo án.</p><div class="row" style="margin-bottom:12px">${[...L].reverse().map(x=>`<button class="chip ${x===l?'on':''}" data-cmpl="${esc(x.id)}">${esc(x.title.split('·')[0].trim())}</button>`).join('')}</div>`+cmpView(l)}
 $('#pr-cmp').addEventListener('click',e=>{const t=e.target.closest('[data-cmpl]');if(t){CMPO=t.dataset.cmpl;renderCmp()}});
 document.addEventListener('click',e=>{const t=e.target.closest('[data-cmpcopy]');if(!t)return;const l=LIB.find(x=>x.id===t.dataset.cmpcopy);if(l)copy(cmpReport(l))});
+/* Lỗi hay gặp: gộp errors[].cat của mọi buổi trong Thư viện (tự cập nhật khi thêm buổi) + bài ôn data/error-review.json (tiến độ lưu trên máy ở P.erv) */
+let ERV={sets:[]},ERO=null;const ervP=()=>{P.erv=P.erv||{a:{}};return P.erv};
+function frqData(){const L=lesSorted(),du=x=>+x.duration||50,m={};
+ L.forEach((l,i)=>(l.errors||[]).forEach(e=>{const k=e.cat||'other',r=m[k]=m[k]||{k,tot:0,per:{},ex:[]};const n=+e.n||0;r.tot+=n;r.per[l.id]=(r.per[l.id]||0)+n;if(e.ex)r.ex.push({no:l.no,ex:e.ex,fix:e.fix||''})}));
+ const h=Math.min(3,Math.floor(L.length/2)),early=L.slice(0,h),late=L.slice(-h),rate=(xs,k)=>xs.length?xs.reduce((a,x)=>a+(m[k].per[x.id]||0)/du(x)*10,0)/xs.length:0;
+ const rows=Object.values(m).map(r=>{const les=L.filter(x=>r.per[x.id]>0).length,a=rate(early,r.k),b=rate(late,r.k);return{...r,les,a,b,tr:b<=a*.6?'down':b>=a*1.25&&b>0?'up':'same'}}).sort((x,y)=>y.tot-x.tot||y.les-x.les);
+ return{L,rows}}
+function ervStat(st){const a=ervP().a;let ok=0,done=0;st.items.forEach((_,i)=>{const v=a[st.id+'-'+i];if(v){done++;if(v.ok)ok++}});return{ok,done,n:st.items.length}}
+function renderFreq(){const el=$('#pr-freq');if(!el)return;if(!LIB.length){el.innerHTML='<div class="empty">Chưa tải được dữ liệu buổi học</div>';return}
+ const {L,rows}=frqData(),mx=Math.max(1,...rows.flatMap(r=>Object.values(r.per))),top=rows.slice(0,6),tag={down:['↓ Đang giảm','done'],same:['Chưa giảm rõ','doing'],up:['↑ Tăng','new']};
+ const nm=x=>'B'+x.no,a=ervP().a;
+ let h=`<p class="mute">Tự gộp lỗi từ <b>${L.length} buổi có báo cáo</b> (${esc(L.map(nm).join(', '))}). Số lần ước đếm từ báo cáo từng buổi; xu hướng so ${Math.min(3,Math.floor(L.length/2))} buổi đầu với ${Math.min(3,Math.floor(L.length/2))} buổi gần nhất (lỗi trên 10 phút). Thêm buổi mới vào Thư viện là bảng tự cập nhật.</p>
+ <div class="card"><h3 style="margin-top:0">Top nhóm lỗi lặp lại</h3><div class="frqtop">${top.map((r,i)=>`<div class="ver"><div class="mute">#${i+1} · ${r.les}/${L.length} buổi</div><b style="font-weight:600">${esc(lpCat(r.k))}</b><div><b style="font-size:22px;font-weight:600">${r.tot}</b> <span class="mute">lần</span> <span class="tag ${tag[r.tr][1]}">${tag[r.tr][0]}</span></div>${ERV.sets.some(s=>s.cat===r.k)?`<button class="btn sm" data-erv="${esc(r.k)}" style="margin-top:6px">Làm bài ôn →</button>`:''}</div>`).join('')}</div></div>
+ <div class="card" style="margin-top:12px"><h3 style="margin-top:0">Số lần mỗi buổi</h3><div class="frqwrap"><table class="frq"><thead><tr><th>Nhóm lỗi</th>${L.map(x=>`<th>${esc(nm(x))}</th>`).join('')}<th>Tổng</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(lpCat(r.k))}</td>${L.map(x=>{const v=r.per[x.id]||0;return `<td><span class="frqc" style="--a:${v?(.15+.85*v/mx).toFixed(2):0}">${v||''}</span></td>`}).join('')}<td><b style="font-weight:600">${r.tot}</b></td></tr>`).join('')}</tbody></table></div><p class="mute" style="margin:8px 0 0;font-size:13px">Ô càng đậm càng nhiều lỗi. Vuốt ngang để xem đủ các buổi.</p></div>
+ <div class="card" style="margin-top:12px"><h3 style="margin-top:0">Câu thật của anh theo nhóm</h3>${top.map(r=>`<details class="frqd"><summary><b style="font-weight:600">${esc(lpCat(r.k))}</b> <span class="mute">· ${r.ex.length} buổi</span></summary>${[...r.ex].reverse().map(x=>`<div class="ver"><span class="tag t">B${esc(x.no)}</span> <span class="bad-t">${esc(x.ex)}</span><div class="ok-t">→ ${esc(x.fix)}</div></div>`).join('')}</details>`).join('')}</div>
+ <h3 style="margin:20px 0 6px">Bài ôn theo nhóm lỗi</h3><p class="mute" style="margin-top:0">${ERV.sets.length} bài, câu lấy từ lỗi thật trong các buổi (đã ẩn danh) và tình huống thầu. Đúng ≥ 85% là đạt; nhóm chưa đạt làm lại sau 2 ngày, trước buổi Preply.</p>
+ <div class="row" style="margin-bottom:12px">${ERV.sets.map(st=>{const s=ervStat(st);return `<button class="chip ${st.id===ERO?'on':''}" data-erv="${esc(st.id)}">${esc(st.title.split('·')[0].trim())} ${s.done?`· ${s.ok}/${s.n}`:''}</button>`}).join('')}</div>`;
+ const st=ERV.sets.find(x=>x.id===ERO);
+ if(st){const s=ervStat(st);h+=`<div class="card" id="ervSet"><div class="row sp"><h3 style="margin:0">${esc(st.title)}</h3><span class="tag ${s.ok===s.n?'done':'t'}">${s.ok}/${s.n}</span></div><p>${esc(st.rule)}</p><div class="gf">${esc(st.formula)}</div>
+  <details class="frqd" style="margin:8px 0"><summary>Câu mẫu để nói to (${st.model.length})</summary>${st.model.map(x=>`<div class="row" style="flex-wrap:nowrap"><span class="ok-t" style="flex:1" lang="en">✓ ${esc(x)}</span><button class="btn sm ghost" data-say="${esc(x)}">Nghe</button></div>`).join('')}</details>`+
+  st.items.map((q,i)=>{const k=st.id+'-'+i,v=a[k];const fb=v?`<div class="fb ${v.ok?'ok':'bad'}">${v.ok?'Đúng.':`Chưa đúng. Đáp án: <b lang="en">${esc(q.answer[0])}</b>`} ${esc(q.explain)}</div>`:'';
+   if(q.type==='choice')return `<div class="qz"><div lang="en">${i+1}. ${esc(q.q)}</div><div class="opts">${q.options.map(o=>`<button class="chip opt ${v&&v.v===o?(v.ok?'ok':'bad'):''} ${v&&!v.ok&&q.answer.includes(o)?'ok':''}" data-ek="${esc(k)}" data-ev="${esc(o)}">${esc(o)}</button>`).join('')}</div>${fb}</div>`;
+   return `<div class="qz"><div>${i+1}. ${esc(q.q)}</div><form class="row" data-ef="${esc(k)}" style="margin-top:8px;flex-wrap:nowrap"><input lang="en" value="${esc(v?v.v:'')}" class="${v?(v.ok?'ok':'bad'):''}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Câu trả lời"><button class="btn sm" style="white-space:nowrap;flex:none">Kiểm tra</button></form>${fb}</div>`}).join('')+
+  `<div class="row" style="margin-top:10px"><button class="btn sm" data-ervreset="${esc(st.id)}">Làm lại bài này</button>${s.done===s.n?`<span class="mute">${s.ok/s.n>=.85?'Đạt. Chuyển sang bài tiếp theo.':'Chưa đạt 85%: làm lại sau 2 ngày.'}</span>`:''}</div></div>`}
+ el.innerHTML=h}
+function ervAns(k,v){const i=k.lastIndexOf('-'),st=ERV.sets.find(x=>x.id===k.slice(0,i)),q=st?.items[+k.slice(i+1)];if(!q)return;
+ ervP().a[k]={v,ok:q.answer.some(x=>normA(x)===normA(v))};saveP();if(typeof active==='function')active();const y=window.scrollY;renderFreq();window.scrollTo(0,y)}
+$('#pr-freq').addEventListener('click',e=>{const t=e.target.closest('[data-erv],[data-ek],[data-ervreset]');if(!t)return;
+ if(t.dataset.ek){ervAns(t.dataset.ek,t.dataset.ev);return}
+ if(t.dataset.ervreset){const a=ervP().a;Object.keys(a).forEach(k=>{if(k.startsWith(t.dataset.ervreset+'-'))delete a[k]});saveP();renderFreq();return}
+ const id=t.dataset.erv,st=ERV.sets.find(x=>x.id===id||x.cat===id);if(st){ERO=st.id;renderFreq();$('#ervSet')?.scrollIntoView({behavior:'smooth',block:'start'})}});
+$('#pr-freq').addEventListener('submit',e=>{const f=e.target.closest('[data-ef]');if(!f)return;e.preventDefault();const v=f.querySelector('input').value.trim();if(v)ervAns(f.dataset.ef,v)});
+fetch('data/error-review.json').then(r=>r.json()).then(j=>{ERV={sets:Array.isArray(j.sets)?j.sets:[]};renderFreq()}).catch(()=>{});
 /* Thư viện bài học: nội dung ôn tập (đã ẩn danh) ở data/lesson-reviews.json, toàn văn buổi học ở tab 06_Lesson_Library của Sheet */
 const LTABS=[['sum','Tổng quan'],['pi','Nhận xét Preply'],['gram','Ngữ pháp cần ôn'],['ex','Bài tập'],['rw','Câu của anh B2/C1'],['voc','Từ vựng & phát âm'],['tr','Toàn văn buổi học'],['cmp','So với buổi trước']];
 const normA=v=>String(v??'').toLowerCase().replace(/[’‘]/g,"'").replace(/[“”]/g,'"').replace(/\s+/g,' ').replace(/[\s.!?]+$/,'').trim();
@@ -1562,8 +1597,8 @@ $('#pr-lib').addEventListener('input',e=>{if(e.target.id==='auSeek'){AUD.current
 
 function libAns(k,v){const l=LIB.find(x=>x.id===LIBO);if(!l)return;const [eid,i]=k.split('-');const q=l.exercises.find(x=>x.id===eid)?.items[+i];if(!q)return;
  const ok=q.answer.some(a=>normA(a)===normA(v));const r=libRev(l.id);r.a[k]={v,ok};r.last=todayISO();saveP();active();const y=window.scrollY;renderLib();window.scrollTo(0,y);renderHome()}
-fetch('data/lesson-reviews.json').then(r=>r.json()).then(j=>{LIB=Array.isArray(j)?j:[];renderLib();renderPreply();renderHome();renderLP();renderCmp()}).catch(()=>renderLib());
-fetch('data/lesson-plans.json').then(r=>r.json()).then(j=>{GA={cats:j.cats||{},plans:Array.isArray(j.plans)?j.plans:[],work:Array.isArray(j.work)?j.work:[]};renderLP();renderCmp();if(typeof IE!=='undefined')ieRender();if(LIBO&&LIBT==='cmp')renderLib()}).catch(()=>{});
+fetch('data/lesson-reviews.json').then(r=>r.json()).then(j=>{LIB=Array.isArray(j)?j:[];renderLib();renderPreply();renderHome();renderLP();renderCmp();renderFreq()}).catch(()=>renderLib());
+fetch('data/lesson-plans.json').then(r=>r.json()).then(j=>{GA={cats:j.cats||{},plans:Array.isArray(j.plans)?j.plans:[],work:Array.isArray(j.work)?j.work:[]};renderLP();renderCmp();renderFreq();if(typeof IE!=='undefined')ieRender();if(LIBO&&LIBT==='cmp')renderLib()}).catch(()=>{});
 
 function upcoming(){return [...D.wa].filter(w=>w.status!=='Done').sort((a,b)=>String(a.target_date).localeCompare(String(b.target_date)))}
 const VI_RX=/[ăâđêôơưạảãáàặẳẵắằậẩẫấầẹẻẽéèệểễếềịỉĩíìọỏõóòộổỗốồợởỡớờụủũúùựửữứừỵỷỹýỳ]/i;
