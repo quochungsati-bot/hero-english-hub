@@ -4957,12 +4957,12 @@
   },
   {
    "no": 36,
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "time": "22:00",
    "duration": 60,
    "teacher": "Ms. Lorraine",
    "title": "Buổi 36 · Last week in the world, and why AI is clever but not wise",
-   "vi": "Buổi học thứ Bảy 19/12, 22:00 (theo trang Lesson Insights Buổi 35 trên Preply), khoảng 60 phút. Phần chính là phần thế giới Buổi 35 chưa kịp nói (G20, hiệp định Mỹ–Việt, Việt Nam đối ứng, Đại sứ quán Mỹ mới, Việt Nam giữa Mỹ và Trung Quốc), nay kể bằng quá khứ đơn vì là tin tuần trước. Thêm: sửa nhanh lỗi Buổi 35 + 5 từ phụ âm đầu (report, jobs, critical, drawing, drink), nói lại quan điểm 'AI thông minh nhưng không khôn ngoan' theo PREP + ảnh đèn Praha, và lần đầu thử IELTS Part 2 theo cách học cô đã đồng ý. Mỗi phần cô hỏi tối đa 2 câu. Anh muốn đổi chủ đề thì nhắn em, em sửa lại.",
+   "vi": "Buổi học thứ Hai 21/12, 22:00 (theo preply.com/en/lessons ngày 19/12; buổi thứ Bảy 19/12 không còn trên Preply), khoảng 60 phút. Phần chính là phần thế giới Buổi 35 chưa kịp nói (G20, hiệp định Mỹ–Việt, Việt Nam đối ứng, Đại sứ quán Mỹ mới, Việt Nam giữa Mỹ và Trung Quốc), nay kể bằng quá khứ đơn vì là tin tuần trước. Thêm: sửa nhanh lỗi Buổi 35 + 5 từ phụ âm đầu (report, jobs, critical, drawing, drink), nói lại quan điểm 'AI thông minh nhưng không khôn ngoan' theo PREP + ảnh đèn Praha, và lần đầu thử IELTS Part 2 theo cách học cô đã đồng ý. Mỗi phần cô hỏi tối đa 2 câu. Anh muốn đổi chủ đề thì nhắn em, em sửa lại.",
    "skills": null,
    "basedOn": [
     "L34",
@@ -5093,7 +5093,7 @@
      "student": "Kể bằng QUÁ KHỨ ĐƠN (tuần trước): G20 1 câu → hiệp định Mỹ–Việt → Việt Nam đối ứng (Boeing, nông sản, tháp Trump) → Đại sứ quán Mỹ mới ở Cầu Giấy (đại sứ quán, không phải lãnh sự quán) → Việt Nam giữa Mỹ và Trung Quốc ('ngoại giao cây tre') → kết luận Trump làm kinh doanh giỏi. Hỏi cô 1 câu về Philippines. Bật rõ phụ âm đầu: report, trade, tree, bamboo.",
      "lines": [
       "Opener (B2): On Tuesday we ran out of time, so today I'd like to tell you about some big news from last week.",
-      "G20 (B2): Last weekend, the G20 leaders met in Miami, at one of Trump's golf resorts. Putin only joined by video, South Africa wasn't invited, and Vietnam was invited as a guest.",
+      "G20 (B2): Last week, the G20 leaders met in Miami, at one of Trump's golf resorts. Putin only joined by video, South Africa wasn't invited, and Vietnam was invited as a guest.",
       "Deal (B2): On Monday the fourteenth, President To Lam and President Trump signed a joint statement on a reciprocal trade agreement. Vietnam agreed to remove tariffs on almost all American industrial and farm goods.",
       "What Vietnam gave 1 · Boeing (B2): In return, Vietnam agreed to buy a lot from America: up to twenty Boeing 777-9 planes for Sun PhuQuoc Airways, worth about thirteen billion dollars, plus engines and leased Boeing 737s for Vietnam Airlines.",
       "What Vietnam gave 2 · farm goods (B2): Vietnam also promised to buy more than two and a half billion dollars of American farm products.",
@@ -5525,14 +5525,14 @@
       "vi": "Sự kiện đã xảy ra (last week, on Monday) → V2. Lỗi lặp lại nhiều buổi: dùng hiện tại khi kể.",
       "pattern": "Last week / On Monday + S + V2 (met, signed, agreed, visited)",
       "ex": [
-       "The G20 leaders met in Miami last weekend.",
+       "The G20 leaders met in Miami last week.",
        "To Lam and Trump signed a joint statement on Monday.",
        "Vietnam agreed to remove tariffs."
       ],
       "drill": [
        [
         "The leaders / meet / in Miami / last weekend",
-        "The leaders met in Miami last weekend."
+        "The leaders met in Miami last week."
        ],
        [
         "Vietnam / agree / buy US farm goods",
