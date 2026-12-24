@@ -1,5 +1,880 @@
 [
  {
+  "id": "L36",
+  "no": 36,
+  "date": "2026-12-21",
+  "duration": 62,
+  "title": "Buổi 36 · Drought and blackouts, violent content online, and children growing up with AI",
+  "topic": "Dự án mới bận rộn; thời tiết ấm, hạn hán năm sau, cắt điện luân phiên, giá thực phẩm; trữ nước tưới cây; Việt Nam siết phim và clip bạo lực trên mạng, 'giang hồ mạng'; cấm mạng xã hội cho trẻ; thế giới thay đổi nhanh; trẻ em và thiết bị, bố mẹ đồng hành cùng con; kỹ năng cốt lõi, mai một kỹ năng, AI làm bài tập; phát triển nhận thức, nền tảng học tập",
+  "summary": "Buổi học thứ Hai 21/12, 22:00 (Preply: \"Weather and social media\"), audio khoảng 62 phút, gồm cả phần chốt lịch cuối buổi. Anh mở đầu bằng việc đang bận một dự án mới quan trọng. Khoảng 10 phút đầu nói về thời tiết: năm sau có thể hạn hán, mùa nóng hay cắt điện, rau và thực phẩm tăng giá; Lorraine kể cách hứng nước máy lạnh để tưới cây. Tiếp theo anh tự đưa ra chủ đề mới: Việt Nam siết phim và clip có nội dung bạo lực trên mạng; anh ủng hộ vì xem mỗi ngày sẽ ảnh hưởng đến trẻ. Lorraine muốn cấm hẳn mạng xã hội với trẻ nhỏ và thiếu niên. Phần dài nhất là chuyện nuôi con thời thiết bị số: bố mẹ phải đồng hành, giúp con lọc thông tin, trẻ ngày nay so mình với cả thế giới chứ không chỉ với hàng xóm. Cuối buổi quay lại AI: mai một kỹ năng (skill erosion), trẻ dùng AI quá sớm sẽ mất nền tảng kiến thức, AI chỉ là công cụ. Lorraine chữa bài khoảng 9 phút rồi hai bên đổi giờ học đêm 24/12 sang sớm hơn.",
+  "review": {
+   "vi": "So với giáo án: phần chính (tin thế giới: G20, hiệp định Mỹ–Việt, Đại sứ quán Mỹ) lần thứ hai chưa làm; chỉ ý 'AI là công cụ, coi chừng mai một kỹ năng' của Phần 4 được nói đến. Phần còn lại là chủ đề anh tự mở. Điểm tốt: anh dẫn được một chủ đề xã hội khó trong hơn 10 phút, có quan điểm rõ (đồng ý vì sao), dùng lại 'you are what you eat' và 'skill erosion'; Preply khen 'The world is changing very fast'; điểm Nói 42 (+1), cao nhất trong các buổi có điểm trong app. Điểm chưa đạt: anh nói 27 phút, 52% (mục tiêu 70%). Lỗi nổi bật nhất là câu thiếu động từ chính, lặp nhiều lần với 'easy to' (they easy to…, the children easy to lost…). Phát âm vẫn là nút thắt: artists, actors, ban, promote, entertainment, root đều làm cô phải hỏi lại, riêng 'root' mất gần 2 phút. Lorraine phát hiện thói quen mới: anh thêm -s vào chỗ không cần (energies, days by days) nhưng lại thiếu -s ở chỗ cần (many signal). Các con số lỗi là em đếm từ bản chép máy nên có thể lệch 1–2. Bước tiếp: Buổi 37 là đêm Noel nên chỉ trò chuyện, cài sẵn mẫu 'It's easy for sb to…'; phần thế giới nên bỏ hẳn hoặc rút còn 5 phút vì tin đã cũ."
+  },
+  "strengths": [
+   "Tự mở và giữ một chủ đề xã hội khó (nội dung bạo lực trên mạng) hơn 10 phút, có quan điểm và lý do.",
+   "Preply khen: 'The world is changing very fast' (hiện tại tiếp diễn cho xu hướng đang diễn ra).",
+   "Dùng lại từ đã học đúng ngữ cảnh: skill erosion, 'this is the food you eat', emotional intelligence.",
+   "Khi cô không hiểu 'root', anh không bỏ cuộc: đánh vần, đổi từ, hỏi 'How can I use root with knowledge?'",
+   "Có ý hay về trẻ em: ngày xưa so với nhà hàng xóm, ngày nay so với cả thế giới."
+  ],
+  "focus": [
+   "It's easy for sb to V: It's easy for children to lose… (không 'the children easy to lost')",
+   "many + danh từ số nhiều: many signals, many storms; không thêm -s vào energy, day by day",
+   "Âm cuối và âm giữa: artists /ˈɑːtɪsts/, actors /ˈæktəz/, ban /bæn/, promote /prəˈməʊt/, root /ruːt/",
+   "There isn't / there wasn't + danh từ: There wasn't any internet (không 'they're not internet')",
+   "Bị động: It's checked by experts before it's shown in cinemas"
+  ],
+  "errors": [
+   {
+    "group": "Câu thiếu to be / động từ",
+    "n": 5,
+    "repeat": true,
+    "cat": "core",
+    "ex": "So the government can enough energy for everyone / they easy to throw in your souls / the children easy to lost / the government very strictly to ban / the electricity often black out",
+    "fix": "So the government doesn't have enough electricity for everyone / it easily gets into your mind / it's easy for children to lose… / the government is very strict about banning… / there are often blackouts"
+   },
+   {
+    "group": "Số nhiều và lượng từ",
+    "n": 4,
+    "repeat": true,
+    "cat": "plural",
+    "ex": "I see many signal for that (Preply) / so many energy / many storm / the content … many violence",
+    "fix": "I see many signals of that / so much energy / many storms / a lot of violence"
+   },
+   {
+    "group": "Hoà hợp chủ ngữ – động từ",
+    "n": 4,
+    "repeat": true,
+    "cat": "s3",
+    "ex": "the content relate to the violence / the world change very fast / the teacher don't allow / many students in Vietnam is…",
+    "fix": "the content relates to violence / the world is changing very fast / the teachers don't allow / many students in Vietnam are…"
+   },
+   {
+    "group": "Mạo từ a/the",
+    "n": 3,
+    "repeat": true,
+    "cat": "article",
+    "ex": "next year is very difficult year / I think it's the good way / in kindergarten school",
+    "fix": "next year will be a very difficult year / I think it's a good way / in kindergarten"
+   },
+   {
+    "group": "Từ loại",
+    "n": 3,
+    "repeat": true,
+    "cat": "wordform",
+    "ex": "very strictly (cô chữa: very strict) / it's a good prepare for the future / because now they development so fast",
+    "fix": "very strict / it's good preparation for the future / because they're developing so fast"
+   },
+   {
+    "group": "Giới từ và cấu trúc",
+    "n": 4,
+    "repeat": true,
+    "cat": "structure",
+    "ex": "I spend on energies to it (Preply) / day by days / they stick to silence / you have to find … your children can adapt",
+    "fix": "I spend energy on it / day by day / they sit quietly / you have to find the core skills so that your children can adapt"
+   },
+   {
+    "group": "Quá khứ đơn",
+    "n": 2,
+    "repeat": true,
+    "cat": "past",
+    "ex": "And now the government ban that (cô chữa: they banned it) / in the history they're not internet",
+    "fix": "The government has banned it / In the past, there wasn't any internet"
+   },
+   {
+    "group": "Câu hỏi sai cấu trúc",
+    "n": 3,
+    "repeat": true,
+    "cat": "question",
+    "ex": "Your husband, he works at home? / Do you want some days government have the policy like Vietnamese? / How do you think?",
+    "fix": "Does your husband work at home? / Would you like your government to have a policy like Vietnam's? / What do you think?"
+   },
+   {
+    "group": "Bị động",
+    "n": 2,
+    "repeat": true,
+    "cat": "passive",
+    "ex": "they will check and apply by some experts / some clip … not checked by government",
+    "fix": "new films are checked by experts / clips that aren't checked by the government"
+   },
+   {
+    "group": "Chọn từ",
+    "n": 3,
+    "repeat": false,
+    "cat": "word",
+    "ex": "raise the rise of food / origin of knowledge, root of knowledge / AI area",
+    "fix": "food prices will rise / learning foundations, foundational knowledge / the age of AI"
+   },
+   {
+    "group": "Phát âm làm người nghe hiểu nhầm",
+    "n": 6,
+    "repeat": true,
+    "cat": "pron",
+    "ex": "artists → 'off-stay' / actors → 'after' / promote violence → 'romance, remove violence' / entertainment → 'entitlement' / skill erosion → 'Ebrochian' / root → 'roof'",
+    "fix": "artists /ˈɑːtɪsts/ · actors /ˈæktəz/ · promote /prəˈməʊt/ · entertainment /ˌentəˈteɪnmənt/ · erosion /ɪˈrəʊʒən/ · root /ruːt/"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "It's easy for sb to V (không 'sb easy to V')",
+    "formula": "It + is + easy / hard / important + for + sb + to + V nguyên mẫu",
+    "rule": "Buổi 36 lỗi này lặp 4 lần. 'easy' là tính từ nên câu cần chủ ngữ It và động từ is. Muốn nói 'dễ bị', dùng easily + động từ.",
+    "right": [
+     "It's easy for children to lose their focus.",
+     "It's hard for parents to check everything.",
+     "Children are easily influenced by what they watch.",
+     "It's easy for bidders to miss a deadline during the holidays."
+    ],
+    "wrong": [
+     "the children easy to lost",
+     "they easy to throw in your souls",
+     "it easy to make them far away"
+    ]
+   },
+   {
+    "title": "Thêm -s đúng chỗ",
+    "formula": "many + N số nhiều (signals) · much + N không đếm được (energy) · day by day (không s)",
+    "rule": "Lorraine nhận xét anh có thói quen gắn -s vào chỗ không cần, nhưng lại bỏ ở chỗ cần. Tự hỏi: sau từ này có 'many' không? Có → thêm s.",
+    "right": [
+     "I see many signals of that.",
+     "I spend a lot of energy on this project.",
+     "If you watch it day by day, it changes you."
+    ],
+    "wrong": [
+     "many signal",
+     "I spend on energies to it",
+     "days by days watching"
+    ]
+   },
+   {
+    "title": "There is / there was + danh từ, và bị động để nói quy định",
+    "formula": "There wasn't any + N · S + is/are + V3 + by …",
+    "rule": "Tiếng Việt 'ngày xưa không có internet' → There wasn't any internet. Nói về kiểm duyệt, phê duyệt thì dùng bị động.",
+    "right": [
+     "In the past, there wasn't any internet.",
+     "There isn't enough electricity in the hot season.",
+     "New films are checked by experts before they are released."
+    ],
+    "wrong": [
+     "in the history they're not internet",
+     "the government can enough energy",
+     "they will check and apply by some experts"
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "id": "s1",
+    "title": "Bài 1 · It's easy for sb to V",
+    "items": [
+     {
+      "type": "choice",
+      "q": "___ easy for children to copy what they see online.",
+      "options": [
+       "They",
+       "It's",
+       "Is"
+      ],
+      "answer": [
+       "It's"
+      ],
+      "explain": "It + is + easy for sb to V."
+     },
+     {
+      "type": "choice",
+      "q": "It's easy for them to ___ their basic skills.",
+      "options": [
+       "lost",
+       "lose",
+       "losing"
+      ],
+      "answer": [
+       "lose"
+      ],
+      "explain": "to + V nguyên mẫu; lost là V2/V3."
+     },
+     {
+      "type": "choice",
+      "q": "Children are ___ influenced by violent videos.",
+      "options": [
+       "easy",
+       "easily"
+      ],
+      "answer": [
+       "easily"
+      ],
+      "explain": "Trạng từ bổ nghĩa cho influenced."
+     },
+     {
+      "type": "choice",
+      "q": "It's important ___ parents to spend time with their children.",
+      "options": [
+       "for",
+       "to",
+       "with"
+      ],
+      "answer": [
+       "for"
+      ],
+      "explain": "important for sb to V."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'The children easy to lost the core skills.' (bắt đầu bằng It's)",
+      "answer": [
+       "it's easy for children to lose the core skills.",
+       "it's easy for children to lose their core skills.",
+       "it's easy for the children to lose the core skills.",
+       "it is easy for children to lose the core skills."
+      ],
+      "explain": "It's easy for sb to V; lose (không lost)."
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Bài 2 · -s đúng chỗ",
+    "items": [
+     {
+      "type": "choice",
+      "q": "I see many ___ that next year will be difficult.",
+      "options": [
+       "signal",
+       "signals"
+      ],
+      "answer": [
+       "signals"
+      ],
+      "explain": "many + số nhiều (Preply)."
+     },
+     {
+      "type": "choice",
+      "q": "I spend a lot of ___ on this project.",
+      "options": [
+       "energy",
+       "energies"
+      ],
+      "answer": [
+       "energy"
+      ],
+      "explain": "energy không đếm được (Preply)."
+     },
+     {
+      "type": "choice",
+      "q": "If you watch this content day by ___, it affects you.",
+      "options": [
+       "day",
+       "days"
+      ],
+      "answer": [
+       "day"
+      ],
+      "explain": "Cụm cố định (Lorraine chữa)."
+     },
+     {
+      "type": "choice",
+      "q": "People use so ___ electricity in the hot season.",
+      "options": [
+       "many",
+       "much"
+      ],
+      "answer": [
+       "much"
+      ],
+      "explain": "electricity không đếm được."
+     },
+     {
+      "type": "choice",
+      "q": "There will be ___ next year.",
+      "options": [
+       "many storm",
+       "many storms"
+      ],
+      "answer": [
+       "many storms"
+      ],
+      "explain": "many + số nhiều."
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Bài 3 · There is/was và bị động",
+    "items": [
+     {
+      "type": "choice",
+      "q": "In the past, ___ any internet.",
+      "options": [
+       "they weren't",
+       "there wasn't",
+       "it not have"
+      ],
+      "answer": [
+       "there wasn't"
+      ],
+      "explain": "Nói 'không có' → there wasn't."
+     },
+     {
+      "type": "choice",
+      "q": "___ enough electricity for everyone.",
+      "options": [
+       "There isn't",
+       "The government can"
+      ],
+      "answer": [
+       "There isn't"
+      ],
+      "explain": "Câu cô gợi ý trong buổi."
+     },
+     {
+      "type": "choice",
+      "q": "Every film ___ by experts before it's released.",
+      "options": [
+       "checks",
+       "is checked",
+       "checked"
+      ],
+      "answer": [
+       "is checked"
+      ],
+      "explain": "Bị động hiện tại: is + V3."
+     },
+     {
+      "type": "choice",
+      "q": "The government is very ___ about violent content.",
+      "options": [
+       "strict",
+       "strictly"
+      ],
+      "answer": [
+       "strict"
+      ],
+      "explain": "Sau be → tính từ (cô chữa)."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'In the history they're not internet.'",
+      "answer": [
+       "in the past, there wasn't any internet.",
+       "in the past there wasn't any internet.",
+       "in the past, there was no internet.",
+       "in the past there was no internet."
+      ],
+      "explain": "In the past + there was no / wasn't any."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Bài 4 · Chọn từ và câu hỏi",
+    "items": [
+     {
+      "type": "choice",
+      "q": "Young children need strong learning ___.",
+      "options": [
+       "roots",
+       "foundations"
+      ],
+      "answer": [
+       "foundations"
+      ],
+      "explain": "Cô: 'root of knowledge' không tự nhiên."
+     },
+     {
+      "type": "choice",
+      "q": "Social media has a big ___ on teenagers.",
+      "options": [
+       "impact",
+       "affect"
+      ],
+      "answer": [
+       "impact"
+      ],
+      "explain": "Danh từ: impact / influence. affect là động từ."
+     },
+     {
+      "type": "choice",
+      "q": "These videos ___ violence.",
+      "options": [
+       "promote",
+       "remove"
+      ],
+      "answer": [
+       "promote"
+      ],
+      "explain": "promote = cổ xuý; remove = xoá bỏ, ngược nghĩa."
+     },
+     {
+      "type": "choice",
+      "q": "___ do you think about this?",
+      "options": [
+       "How",
+       "What"
+      ],
+      "answer": [
+       "What"
+      ],
+      "explain": "What do you think?"
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng câu hỏi: 'Your husband, he works at home?'",
+      "answer": [
+       "does your husband work at home?"
+      ],
+      "explain": "Does + S + V nguyên mẫu."
+     }
+    ]
+   }
+  ],
+  "rewrites": [
+   {
+    "orig": "Recently, I'm very busy. About a new project. … I spend on energies to it.",
+    "err": "spend + O + on; energy không s",
+    "b2": "I've been very busy lately with a new project. I'm spending a lot of energy on it.",
+    "c1": "I've been flat out on a new project, and it's taking up most of my energy.",
+    "work": "The team has been spending most of its energy on the method statement."
+   },
+   {
+    "orig": "Because if you're watching this content day by day, they easy to throw in your souls and in the future it become to the action by instinct.",
+    "err": "thiếu to be; become to; souls",
+    "b2": "If you watch this content every day, it gets into your mind, and one day you may act on it without thinking.",
+    "c1": "Repeated exposure normalises violence, until it becomes almost instinctive.",
+    "work": "If a site team sees unsafe habits every day, they start to look normal."
+   },
+   {
+    "orig": "In the history they're not internet, they just play in the small area. And now they compare to the children in the world through the internet.",
+    "err": "in the history; there wasn't; compare themselves with",
+    "b2": "In the past, there wasn't any internet, so children compared themselves only with their neighbours. Now they compare themselves with children all over the world.",
+    "c1": "Children used to measure themselves against the kids next door; now they measure themselves against the whole world.",
+    "work": "We used to compete with local contractors; now we're compared with firms from all over the world."
+   },
+   {
+    "orig": "If the children use the AI so early, the children easy to lost a root of core knowledge.",
+    "err": "It's easy for; lose; root → foundation",
+    "b2": "If children use AI too early, it's easy for them to miss the learning foundations they need.",
+    "c1": "Introducing AI too early risks undermining children's cognitive development.",
+    "work": "If junior engineers rely on software too early, they never build a solid technical foundation."
+   },
+   {
+    "orig": "You have to find some core knowledge or core skill to your children can adapt to the world.",
+    "err": "to + mệnh đề → so that",
+    "b2": "You have to help your children build core skills so that they can adapt to a changing world.",
+    "c1": "Our job is to equip children with core skills that will still matter whatever the world looks like.",
+    "work": "We train our estimators in core skills so that they can adapt to any type of project."
+   }
+  ],
+  "pron": [
+   {
+    "word": "artist / artists",
+    "ipa": "/ˈɑː.tɪst/ · /ˈɑː.tɪsts/",
+    "tip": "Cô nghe thành 'off-stay'. Giữ /t/ giữa từ và cụm /st/ cuối.",
+    "example": "Many artists post their work online."
+   },
+   {
+    "word": "actor",
+    "ipa": "/ˈæk.tər/",
+    "tip": "Nghe thành 'after'. Bật /k/ rõ trước /t/: AK-ter.",
+    "example": "The actor apologised to the public."
+   },
+   {
+    "word": "promote",
+    "ipa": "/prəˈməʊt/",
+    "tip": "Nghe thành 'romance / remove'. Bật /p/ đầu, nhấn âm 2, giữ /t/ cuối. 'remove violence' là ngược nghĩa.",
+    "example": "Some clips promote violence."
+   },
+   {
+    "word": "root",
+    "ipa": "/ruːt/",
+    "tip": "Nghe thành 'roof'. Kéo dài /uː/, kết bằng /t/, môi không chạm răng.",
+    "example": "We need to find the root cause of the delay."
+   },
+   {
+    "word": "erosion",
+    "ipa": "/ɪˈrəʊ.ʒən/",
+    "tip": "Nghe thành 'Ebrochian'. 3 âm tiết: i-ROH-zhən.",
+    "example": "Over-reliance on AI leads to skill erosion."
+   },
+   {
+    "word": "entertainment",
+    "ipa": "/ˌen.təˈteɪn.mənt/",
+    "tip": "Nghe thành 'entitlement'. Nhấn âm 3: en-ter-TAIN-ment.",
+    "example": "They say it's only for entertainment."
+   }
+  ],
+  "prep": {
+   "upgrades": [
+    {
+     "b1": "many signal for that",
+     "c1": "all the signs point in that direction"
+    },
+    {
+     "b1": "the government very strictly to ban",
+     "c1": "the government is cracking down on violent content"
+    },
+    {
+     "b1": "root of knowledge",
+     "c1": "the foundations of learning"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "rotational blackout",
+     "ipa": "/rəʊˈteɪ.ʃən.əl ˈblæk.aʊt/",
+     "vi": "cắt điện luân phiên",
+     "example": "The site needs a generator because of rotational blackouts."
+    },
+    {
+     "term": "power outage",
+     "ipa": "/ˈpaʊər ˈaʊ.tɪdʒ/",
+     "vi": "mất điện",
+     "example": "We lost two hours because of a power outage."
+    },
+    {
+     "term": "drought",
+     "ipa": "/draʊt/",
+     "vi": "hạn hán",
+     "example": "Farmers are preparing for a drought next year."
+    },
+    {
+     "term": "promote violence",
+     "ipa": "/prəˈməʊt ˈvaɪə.ləns/",
+     "vi": "cổ xuý bạo lực",
+     "example": "The clip was removed because it promoted violence."
+    },
+    {
+     "term": "crack down on",
+     "ipa": "/kræk ˈdaʊn ɒn/",
+     "vi": "mạnh tay xử lý",
+     "example": "The authorities are cracking down on fake documents."
+    },
+    {
+     "term": "cognitive development",
+     "ipa": "/ˈkɒɡ.nə.tɪv dɪˈvel.əp.mənt/",
+     "vi": "phát triển nhận thức",
+     "example": "Reading aloud supports a child's cognitive development."
+    },
+    {
+     "term": "learning foundations",
+     "ipa": "/ˈlɜː.nɪŋ faʊnˈdeɪ.ʃənz/",
+     "vi": "nền tảng học tập",
+     "example": "Strong learning foundations matter more than early results."
+    },
+    {
+     "term": "root cause",
+     "ipa": "/ˌruːt ˈkɔːz/",
+     "vi": "nguyên nhân gốc rễ",
+     "example": "The client asked us to explain the root cause of the delay."
+    }
+   ],
+   "compareTitle": "Giáo án Buổi 36 và thực tế",
+   "compareHead": [
+    "Phần",
+    "Giáo án (60')",
+    "Thực tế (62')"
+   ],
+   "compare": [
+    [
+     "Phần 1 · Chào hỏi, cuối năm",
+     "6'",
+     "≈ 1,5': đang bận dự án mới quan trọng"
+    ],
+    [
+     "Phần 2 · Sửa lỗi Buổi 35 + 5 từ phụ âm đầu",
+     "6'",
+     "Không làm"
+    ],
+    [
+     "Phần 3 (chính) · Tin thế giới, Mỹ–Việt, Đại sứ quán",
+     "20'",
+     "Không làm (lần thứ hai bỏ lỡ)"
+    ],
+    [
+     "Phần 4 · AI 'clever but not wise', đèn Praha",
+     "15'",
+     "≈ 9': mai một kỹ năng, AI làm bài tập, nền tảng học tập, AI chỉ là công cụ"
+    ],
+    [
+     "Phần 5 · IELTS Part 2",
+     "8'",
+     "Không làm"
+    ],
+    [
+     "Ngoài giáo án: thời tiết, hạn hán, cắt điện",
+     "—",
+     "≈ 10'"
+    ],
+    [
+     "Ngoài giáo án: siết nội dung bạo lực trên mạng",
+     "—",
+     "≈ 11': chủ đề anh tự mở"
+    ],
+    [
+     "Ngoài giáo án: trẻ em, thiết bị, bố mẹ đồng hành",
+     "—",
+     "≈ 16'"
+    ],
+    [
+     "Phần 6 · Nhận xét + chốt lịch",
+     "5'",
+     "≈ 9' nhận xét + 5' đổi giờ học đêm 24/12"
+    ]
+   ]
+  },
+  "speaking": {
+   "task": "Nói 2 phút: 'Should children under 16 use social media?' theo P-R-E-P. Bắt buộc dùng: It's easy for children to…, promote violence, so that. Ghi âm, nghe lại 4 từ: artist, actor, promote, root.",
+   "starter": "I don't think young children should use social media on their own, because it's easy for them to copy what they see."
+  },
+  "transcriptTab": "06_Lesson_Library",
+  "preplyLogId": "PLB36X2026121",
+  "newWords": [
+   {
+    "term": "blackout",
+    "vi": "cắt điện, mất điện diện rộng",
+    "ipa": "/ˈblæk.aʊt/"
+   },
+   {
+    "term": "intermittent",
+    "vi": "gián đoạn, lúc có lúc không",
+    "ipa": "/ˌɪn.təˈmɪt.ənt/"
+   },
+   {
+    "term": "ornamental plant",
+    "vi": "cây cảnh",
+    "ipa": "/ˌɔː.nəˈmen.təl plɑːnt/"
+   },
+   {
+    "term": "hostile",
+    "vi": "thù địch, hung hăng",
+    "ipa": "/ˈhɒs.taɪl/"
+   },
+   {
+    "term": "lock up",
+    "vi": "bỏ tù, giam giữ",
+    "ipa": "/lɒk ˈʌp/"
+   },
+   {
+    "term": "demoralizing",
+    "vi": "làm nản lòng, sa sút tinh thần",
+    "ipa": "/dɪˈmɒr.ə.laɪ.zɪŋ/"
+   },
+   {
+    "term": "glued to",
+    "vi": "dán mắt vào",
+    "ipa": "/ɡluːd tuː/"
+   },
+   {
+    "term": "instinct",
+    "vi": "bản năng",
+    "ipa": "/ˈɪn.stɪŋkt/"
+   },
+   {
+    "term": "foundational knowledge",
+    "vi": "kiến thức nền tảng",
+    "ipa": "/faʊnˈdeɪ.ʃən.əl ˈnɒl.ɪdʒ/"
+   },
+   {
+    "term": "overpower",
+    "vi": "lấn át, chế ngự",
+    "ipa": "/ˌəʊ.vəˈpaʊər/"
+   }
+  ],
+  "audio": {
+   "name": "HeroHub_L36.m4a",
+   "duration": 3715.3,
+   "mb": 23,
+   "start": 0
+  },
+  "insights": {
+   "source": "Preply Lesson Insights 192133566 (AI tự tạo, có thể sai) + Claude nghe audio.",
+   "scores": [
+    [
+     "Ngữ pháp",
+     22,
+     "Ổn định"
+    ],
+    [
+     "Từ vựng",
+     40,
+     "Ổn định"
+    ],
+    [
+     "Nói",
+     42,
+     "+1 điểm"
+    ]
+   ],
+   "talk": {
+    "you": 27,
+    "teacher": 25,
+    "youPct": 52,
+    "target": 70
+   },
+   "topics": [
+    {
+     "t": "Biến đổi khí hậu và chuẩn bị cho hạn hán",
+     "b": [
+      "Nắng nóng, hạn hán, thiếu nước ảnh hưởng nông nghiệp và giá thực phẩm",
+      "rotational blackouts, power outages, declining supplies",
+      "Tiết kiệm nước: hứng nước máy lạnh tưới cây"
+     ]
+    },
+    {
+     "t": "Giải trí bạo lực và chính sách",
+     "b": [
+      "Quy định về phim, diễn viên, YouTube, mạng xã hội",
+      "Nêu ý kiến về việc cấm nội dung cổ xuý bạo lực",
+      "promoting violence, violent content"
+     ]
+    },
+    {
+     "t": "Trẻ em, thiết bị và cân bằng gia đình",
+     "b": [
+      "So sánh trẻ em Việt Nam, Philippines và các thế hệ trước",
+      "Vì sao bố mẹ nên theo sát và giới hạn giờ dùng thiết bị",
+      "Cân bằng công việc, chơi ngoài trời, thời gian gia đình"
+     ]
+    }
+   ],
+   "keyLearning": [],
+   "well": [
+    {
+     "said": "The world is changing very fast.",
+     "type": "Hiện tại tiếp diễn",
+     "vi": "Preply khen: dùng đúng cho sự thay đổi đang diễn ra."
+    }
+   ],
+   "fixes": [
+    {
+     "type": "Lượng từ",
+     "recurring": true,
+     "said": "I see many signal for that.",
+     "fix": "I see many signals for that.",
+     "c1": "All the signs point that way.",
+     "vi": "many + danh từ số nhiều."
+    },
+    {
+     "type": "Giới từ",
+     "recurring": true,
+     "said": "I spend on energies to it.",
+     "fix": "I spend energy on it.",
+     "c1": "I'm pouring a lot of energy into it.",
+     "vi": "spend + energy/time/money + on sth."
+    }
+   ],
+   "vocab": [
+    [
+     "blackout",
+     "B1",
+     "danh từ",
+     "cắt điện"
+    ],
+    [
+     "outage",
+     "B2",
+     "danh từ",
+     "mất điện"
+    ],
+    [
+     "lock up",
+     "B1",
+     "cụm từ",
+     "bỏ tù"
+    ],
+    [
+     "strict",
+     "B1",
+     "tính từ",
+     "nghiêm khắc"
+    ],
+    [
+     "promote violence",
+     "B2",
+     "cụm từ",
+     "cổ xuý bạo lực"
+    ],
+    [
+     "agriculture",
+     "B1",
+     "danh từ",
+     "nông nghiệp"
+    ],
+    [
+     "strictly",
+     "B2",
+     "trạng từ",
+     "một cách nghiêm ngặt"
+    ],
+    [
+     "instinct",
+     "B2",
+     "danh từ",
+     "bản năng"
+    ],
+    [
+     "urban",
+     "B1",
+     "tính từ",
+     "thuộc đô thị"
+    ],
+    [
+     "psychology",
+     "B1",
+     "danh từ",
+     "tâm lý học"
+    ]
+   ],
+   "synonyms": [
+    [
+     "affect",
+     "impact, influence (Lorraine: đổi từ để khỏi lặp)"
+    ],
+    [
+     "root of knowledge",
+     "learning foundations / foundational knowledge"
+    ]
+   ],
+   "pron": [
+    {
+     "word": "agriculture",
+     "ctx": "... for agriculture ...",
+     "ipa": "/ˈæɡ.rɪ.kʌl.tʃər/",
+     "tip": "Nhấn âm đầu AG; đuôi -ture đọc /tʃər/."
+    },
+    {
+     "word": "wrong",
+     "ctx": "... the wrong laws.",
+     "ipa": "/rɒŋ/",
+     "tip": "w câm; kết bằng /ŋ/."
+    },
+    {
+     "word": "social",
+     "ctx": "... the social media.",
+     "ipa": "/ˈsəʊ.ʃəl/",
+     "tip": "Lorraine: đã rõ."
+    },
+    {
+     "word": "kindergarten",
+     "ctx": "... the kindergarten school ...",
+     "ipa": "/ˈkɪn.dəˌɡɑː.tən/",
+     "tip": "Nói 'kindergarten' là đủ, không thêm school."
+    }
+   ],
+   "pronNote": "Preply đánh dấu 4 chỗ, Lorraine cho đọc lại và thấy ổn. Các từ thật sự gây hiểu nhầm trong buổi: artists, actors, promote, entertainment, erosion, root (xem tab Phát âm). Cô nhắc: âm cuối quan trọng để phân biệt động từ, danh từ, tính từ; chỉ có -ing là người bản xứ hay lược /ɡ/.",
+   "homework": [
+    "Đã xong: actor, artist, cognitive development (từ vựng, 3 phút)",
+    "Còn lại: Matching verbs to singular or plural subjects (ngữ pháp, 3 phút)",
+    "Còn lại: Keeping the Courtyard Green Through the Drought (nói, 3 phút)"
+   ],
+   "plan": [
+    {
+     "when": "Buổi 37 (thứ Năm 24/12, 22:00)",
+     "what": "Đêm Noel: kể chuyện tối qua, ông già Noel, cuộc đời Chúa Jesus, đức tin, Cebu và TP.HCM, lời chúc. Cài sẵn It's easy for sb to V và many + s."
+    }
+   ]
+  }
+ },
+ {
   "id": "L35",
   "no": 35,
   "date": "2026-12-15",

@@ -5811,6 +5811,999 @@
      ]
     }
    }
+  },
+  {
+   "no": 37,
+   "date": "2026-12-24",
+   "time": "22:00",
+   "duration": 60,
+   "teacher": "Ms. Lorraine",
+   "title": "Buổi 37 · Christmas Eve special: Santa Claus, the life of Jesus, faith, and a Christmas wish",
+   "vi": "Buổi học đêm Noel, thứ Năm 24/12, 22:00 giờ Việt Nam (kiểm tra trên preply.com tối 24/12; cô nhờ học sớm hơn lịch 23:00). Bên Philippines là 23:00, hết giờ là 23:50, sát bữa Noche Buena lúc nửa đêm, nên kết thúc đúng giờ. Dàn ý theo ý anh: tối nay ở nhà → tối qua đưa con xem trang trí Noel và triển lãm Van Gogh → ông già Noel từ đâu ra → mỗi Noel xem về cuộc đời Chúa Jesus → đức tin của cô → Noel ở Cebu và TP.HCM → xin dời buổi thứ Bảy vì bay ra Hà Nội họp → lời chúc. Trọng tâm: Noel, tôn giáo, ông già Noel và lời chúc. Mỗi phần hỏi cô tối đa 2 câu; lỗi Buổi 36 được cài sẵn trong mục 'Lỗi dễ mắc'.",
+   "skills": null,
+   "basedOn": [
+    "L36",
+    "L34"
+   ],
+   "aims": [
+    "Tell last night's story in the past simple for 2 minutes: the mall, the decorations and the Van Gogh exhibition.",
+    "Explain where Santa Claus comes from, and retell the life of Jesus in six clear sentences.",
+    "Ask a personal question about faith politely, and give Lorraine an easy way not to answer.",
+    "Compare Christmas in Cebu and Ho Chi Minh City with 'whereas', 'while' and 'both'.",
+    "Move Saturday's lesson politely (reason, apology, new time) and give a sincere Christmas wish."
+   ],
+   "prep": [
+    "Mở sẵn 2–3 ảnh tối qua (ông già Noel, tuần lộc, người tuyết, một bức Van Gogh) để gửi cô; chọn ảnh không lộ mặt con nếu anh muốn giữ riêng tư.",
+    "Đọc to câu chuyện tối qua (Phần 2) 2 lần, gạch chân động từ quá khứ: took, saw, went, stood, asked, loved.",
+    "Đọc to 6 câu về cuộc đời Chúa Jesus (Phần 4) và lời chúc cuối buổi (Phần 7) 2 lần.",
+    "Điền chỗ trống [ ] ở Phần 2: con thích gì nhất, anh thích bức tranh nào. Kiểm tra câu 'My son still believes in Santa' có đúng không; chi tiết con phản ứng thế nào trong bài mẫu là em giả định, sửa lại theo thật.",
+    "Dán lời chào (note) vào chat Preply khi vào lớp."
+   ],
+   "stages": [
+    {
+     "min": "6",
+     "min50": "5",
+     "part": "New",
+     "talk": "3",
+     "t": "Phần 1 · Merry Christmas Eve! Tonight at your home and at mine",
+     "aim": "Open warmly, say what my family is doing tonight, and find out what the atmosphere is like at Lorraine's home.",
+     "teacher": "It's Christmas Eve, so please keep it relaxed. Tell Hero about your evening, then let him tell you about his.",
+     "student": "Chúc Noel, cảm ơn cô vẫn dạy tối nay. Kể tối nay nhà mình chỉ ăn uống ở nhà. Hỏi cô 2 câu: không khí ở nhà, và có đi nhà thờ không.",
+     "lines": [
+      "Opening (B2): Merry Christmas Eve, Lorraine! Thank you for teaching tonight. It's almost midnight there, isn't it?",
+      "Tonight (B2): We're staying in tonight. We had a nice dinner at home, just the family. We went out last night instead, because the streets are too crowded on Christmas Eve.",
+      "Tonight (C1): We're having a quiet night in. We did our celebrating last night to avoid the crowds.",
+      "Ask 1 (B2): What's the atmosphere like at your home tonight? Is everyone in the kitchen?",
+      "Ask 2 (B2): Are you going to church tonight, or did you go to the dawn Mass this morning?",
+      "Time check (B2): I'll make sure we finish on time, so you don't miss Noche Buena."
+     ],
+     "facts": [
+      "Philippines đi trước Việt Nam 1 giờ: 22:00 ở TP.HCM = 23:00 ở Cebu.",
+      "24/12/2026 là ngày nghỉ đặc biệt (special non-working day) và 25/12 là ngày lễ chính thức ở Philippines (Proclamation 1006, theo suroy.ph). Ở Việt Nam 25/12 không phải ngày nghỉ.",
+      "Simbang Gabi: 9 thánh lễ liên tiếp trước bình minh, 16–24/12; lễ cuối ngày 24/12 gọi là Misa de Gallo. Nhiều người tin rằng đi đủ 9 lễ thì điều ước có thể thành (Wikipedia)."
+     ],
+     "vocab": [
+      [
+       "stay in",
+       "ở nhà, không đi ra ngoài"
+      ],
+      [
+       "a quiet night in",
+       "một buổi tối yên tĩnh ở nhà"
+      ],
+      [
+       "atmosphere",
+       "không khí"
+      ],
+      [
+       "dawn Mass",
+       "thánh lễ lúc rạng sáng"
+      ],
+      [
+       "Noche Buena",
+       "bữa ăn nửa đêm Giáng sinh (Philippines)"
+      ]
+     ],
+     "traps": [
+      [
+       "Tonight my family just eat, not go out",
+       "Tonight my family is just eating at home. We aren't going out.",
+       "Kế hoạch tối nay → hiện tại tiếp diễn, đủ to be."
+      ],
+      [
+       "Your family, they go to church?",
+       "Is your family going to church?",
+       "Câu hỏi cần đảo to be / trợ động từ (Buổi 36: Your husband, he works at home?)."
+      ],
+      [
+       "the Christmas",
+       "Christmas",
+       "Ngày lễ không có the."
+      ]
+     ],
+     "cut50": "00:00–05:00. Chúc Noel, 1 câu về tối nay, 2 câu hỏi."
+    },
+    {
+     "min": "10",
+     "min50": "9",
+     "part": "New",
+     "talk": "8",
+     "t": "Phần 2 · Last night: Santa, reindeer, a snowman and Van Gogh",
+     "aim": "Tell the story of last night in the past simple, in order, with one detail about my son and one feeling of my own.",
+     "teacher": "Please let Hero finish the whole story first. Then correct past tense verbs and missing plural -s, and ask one question about the exhibition.",
+     "student": "Kể theo thứ tự: tối qua → đến Gigamall → trang trí Noel → lên xem Van Gogh → con phản ứng thế nào → cảm nghĩ của mình. Gửi 1–2 ảnh. Hỏi cô 1 câu về con út và nghệ thuật.",
+     "lines": [
+      "Start (B2): Last night I took my son to a big shopping mall called Gigamall to see the Christmas decorations again.",
+      "Decorations (B2): There was a Santa Claus, some reindeer and a big snowman. My son has never seen real snow, so he loved the snowman.",
+      "Son (B2): He ran from one decoration to the next, and he wanted to take a photo with all of them. His favourite was [the reindeer].",
+      "Next (B2): After that, we went upstairs to a Van Gogh exhibition. It was a light show: they projected the paintings onto the walls and the floor, so we felt like we were inside them.",
+      "Painting (B2): I liked [The Starry Night] best. He painted it in 1889, only a year before he died.",
+      "Painter (B2): Van Gogh painted for only about ten years, but he made around 860 oil paintings. He was poor and unhappy for most of his life, and he only became famous after he died.",
+      "Feeling (C1): It struck me that he never knew how much the world would love his work.",
+      "Ask Lorraine (B2): Does your youngest son like drawing or painting?",
+      "Bridge (B2): By the way, my son keeps asking me about Santa Claus, so I looked up where he comes from."
+     ],
+     "facts": [
+      "Van Gogh (1853–1890): cha là mục sư Giáo hội Cải cách Hà Lan; 1/1879 đi truyền giáo ở vùng mỏ than Borinage (Bỉ); khoảng 860 tranh sơn dầu trong hơn 10 năm; The Starry Night vẽ năm 1889 tại Saint-Rémy; mất 29/07/1890, 37 tuổi (Wikipedia). Chi tiết cha là mục sư rất hợp chủ đề tôn giáo tối nay nếu cô hỏi thêm về hoạ sĩ.",
+      "Gigamall có khu Gigaversal với triển lãm ánh sáng 'Van Gogh & Impressionist Masters' (gigaversal.com). Em đoán đây là triển lãm anh xem. Nếu là tranh treo tường, đổi câu 'It was a light show…' thành 'There were copies of his most famous paintings'.",
+      "Phát âm Van Gogh: Anh /væn ˈɡɒx/ hoặc /væn ˈɡɒf/, Mỹ /væn ˈɡoʊ/. Cô quen giọng Mỹ, nói 'van GOH' là cô hiểu ngay."
+     ],
+     "vocab": [
+      [
+       "decorations",
+       "đồ trang trí (số nhiều)"
+      ],
+      [
+       "reindeer",
+       "tuần lộc (số nhiều giữ nguyên)"
+      ],
+      [
+       "snowman",
+       "người tuyết"
+      ],
+      [
+       "exhibition",
+       "triển lãm"
+      ],
+      [
+       "project A onto B",
+       "chiếu A lên B"
+      ],
+      [
+       "It struck me that…",
+       "tôi chợt nhận ra rằng…"
+      ],
+      [
+       "missionary",
+       "nhà truyền giáo"
+      ]
+     ],
+     "traps": [
+      [
+       "Last night I take my son",
+       "Last night I took my son",
+       "take → took."
+      ],
+      [
+       "many decoration, some reindeers",
+       "many decorations, some reindeer",
+       "many + số nhiều; reindeer không thêm s."
+      ],
+      [
+       "He very like the snowman",
+       "He loved the snowman / He liked it very much",
+       "very much đứng cuối."
+      ],
+      [
+       "the picture of Van Gogh is very beautiful",
+       "Van Gogh's paintings are beautiful",
+       "picture → painting; số nhiều đi với are."
+      ],
+      [
+       "he easy to understand",
+       "it's easy for him to understand",
+       "It's easy for sb to V: lỗi 'easy to' lặp 4 lần ở Buổi 36."
+      ]
+     ],
+     "cut50": "05:00–14:00. Kể 6 câu chính + 1 ảnh + 1 câu hỏi; bỏ câu C1 nếu thiếu giờ.",
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "Last night I took my son to a big shopping mall to see the Christmas decorations again. There was a Santa Claus, some reindeer and a big snowman. My son has never seen real snow, so he loved the snowman, and he wanted a photo with everything. After that, we went upstairs to a Van Gogh exhibition. I thought he would be bored, but he was surprisingly quiet and he looked at the colours for a long time. I liked it too. Van Gogh only painted for about ten years, and he only became famous after he died. We got home late, but it was a lovely evening."
+      },
+      {
+       "lv": "C1",
+       "txt": "We did our celebrating a night early. I took my son to see the Christmas displays at a big mall, and he made a beeline for the snowman, having never seen real snow. Then we wandered into a Van Gogh exhibition upstairs. I'd expected him to lose interest within minutes, but he was captivated by the colours. What stayed with me was how little recognition Van Gogh got in his lifetime. He worked at a furious pace for barely a decade and never knew what he'd left behind."
+      }
+     ]
+    },
+    {
+     "min": "7",
+     "min50": "6",
+     "part": "New",
+     "talk": "5",
+     "t": "Phần 3 · Santa Claus: from a real bishop to the man in red",
+     "aim": "Explain in five sentences where Santa Claus comes from, then discuss whether parents should tell children the truth.",
+     "teacher": "Let Hero explain first. Then tell him what your sons believed about Santa when they were small.",
+     "student": "Kể 5 câu nguồn gốc ông già Noel (quá khứ đơn) → nói quan điểm của mình: có nên nói thật với con không → hỏi cô 1 câu. Sau đó chuyển sang Chúa Jesus: ông già Noel vui, nhưng Noel thật ra là về ai?",
+     "lines": [
+      "Origin 1 (B2): Did you know that Santa Claus was based on a real person? He was Saint Nicholas, a bishop who lived in the fourth century in what is now Turkey.",
+      "Origin 2 (B2): He was famous for giving secret gifts to poor people.",
+      "Origin 3 (B2): Dutch people called him 'Sinterklaas', and they brought the story to New York. That name became 'Santa Claus'.",
+      "Origin 4 (B2): The reindeer came later. They became famous because of an American poem from 1823.",
+      "Origin 5 (B2): In the 1930s, Coca-Cola adverts made the red suit popular all over the world, but Coca-Cola didn't invent him.",
+      "My view (B2): My son still believes in Santa, and I don't want to tell him the truth yet. Childhood is short, so I'd like him to enjoy the magic.",
+      "My view (C1): I see it as a harmless bit of magic. What I want him to remember is the spirit of giving.",
+      "Ask Lorraine (B2): When did your children find out the truth about Santa?",
+      "Bridge to Part 4 (B2): Santa is fun, but Christmas is really about someone else. Can I share something I do every year?"
+     ],
+     "facts": [
+      "Thánh Nicholas: giám mục thành Myra (nay là Demre, Thổ Nhĩ Kỳ), thế kỷ 4, nổi tiếng tặng quà bí mật cho người nghèo (Wikipedia).",
+      "Sinterklaas do người Hà Lan mang đến New Amsterdam (nay là New York) thế kỷ 17; 'Santa Claus' là cách đọc trại của tên này.",
+      "Bài thơ 'A Visit from St. Nicholas' đăng 23/12/1823 ở Troy, New York: xe trượt tuyết và tuần lộc.",
+      "Quảng cáo Coca-Cola thập niên 1930 làm hình ảnh áo đỏ phổ biến, nhưng Coca-Cola không tạo ra ông già Noel.",
+      "Câu 'My son still believes in Santa' là em giả định: nếu không đúng, đổi thành 'My son loves Santa'."
+     ],
+     "vocab": [
+      [
+       "bishop",
+       "giám mục"
+      ],
+      [
+       "be based on",
+       "dựa trên"
+      ],
+      [
+       "sleigh",
+       "xe trượt tuyết (tuần lộc kéo)"
+      ],
+      [
+       "the spirit of giving",
+       "tinh thần cho đi"
+      ],
+      [
+       "find out",
+       "phát hiện ra"
+      ],
+      [
+       "harmless",
+       "vô hại"
+      ]
+     ],
+     "traps": [
+      [
+       "Santa Claus is come from Turkey",
+       "The story of Santa Claus comes from Turkey",
+       "comes from, không có is."
+      ],
+      [
+       "He give the gift for poor people",
+       "He gave gifts to poor people",
+       "gave; give sth TO sb; gifts số nhiều."
+      ],
+      [
+       "My son belief Santa",
+       "My son believes in Santa",
+       "believe (v) in; belief là danh từ."
+      ]
+     ],
+     "cut50": "14:00–20:00. Origin 1, 2, 3, 5 + quan điểm + 1 câu hỏi."
+    },
+    {
+     "min": "12",
+     "min50": "10",
+     "part": "New",
+     "talk": "9",
+     "t": "Phần 4 · My Christmas habit: the life of Jesus",
+     "aim": "Explain a yearly habit in the present simple, retell the life of Jesus in six sentences in the past simple and passive, and say what I admire.",
+     "teacher": "Hero does this every year and would like to tell the story in his own words. Please correct 'was born', 'was crucified' and other passives, and add anything he leaves out.",
+     "student": "Nói thói quen (hiện tại đơn) → kể 6 câu (quá khứ + bị động) → một điều mình khâm phục → hỏi cô 1 câu. Dùng 'Christians believe…' khi nói về phép lạ và sự sống lại: vừa đúng vừa tôn trọng.",
+     "lines": [
+      "Habit (B2): Every year at Christmas, I watch a film or a programme about the life of Jesus. I've done this for many years. It's become my own little tradition.",
+      "Why (B2): I don't watch it only for religion. I want to understand why one man's life still matters to billions of people two thousand years later.",
+      "Story 1 (B2): Jesus was born in Bethlehem, in a very poor place, because there was no room at the inn.",
+      "Story 2 (B2): He grew up in Nazareth, and he worked as a carpenter. As a construction person, I like that detail!",
+      "Story 3 (B2): When he was about thirty, he started teaching. He told simple stories, called parables, and he spent time with poor and sick people.",
+      "Story 4 (B2): He was betrayed by one of his own friends, and he was crucified in Jerusalem.",
+      "Story 5 (B2): Even on the cross, he forgave the people who killed him.",
+      "Story 6 (B2): Christians believe he rose from the dead on the third day. That's why they celebrate Easter.",
+      "What I admire (B2): What I admire most is forgiveness. It's easy to talk about, but it's very hard to do.",
+      "What I admire (C1): He led by serving others. It's the purest example of servant leadership I know.",
+      "Ask Lorraine (B2): Which part of the story means the most to you?"
+     ],
+     "facts": [
+      "Các chi tiết trong 6 câu theo Phúc Âm (Matthew, Mark, Luke, John). Ngày 25/12 không có trong Kinh Thánh; đó là ngày giáo hội chọn về sau.",
+      "Servant leadership là chủ đề anh đã học với cô ở Buổi 14: dùng lại được ngay ở đây.",
+      "Cách nói trung lập, tôn trọng: 'Christians believe…', 'According to the Gospels…'."
+     ],
+     "vocab": [
+      [
+       "be born in",
+       "sinh ra ở"
+      ],
+      [
+       "carpenter",
+       "thợ mộc"
+      ],
+      [
+       "parable",
+       "dụ ngôn"
+      ],
+      [
+       "betray",
+       "phản bội"
+      ],
+      [
+       "be crucified",
+       "bị đóng đinh trên thập giá"
+      ],
+      [
+       "forgive – forgave – forgiven",
+       "tha thứ"
+      ],
+      [
+       "rise from the dead",
+       "sống lại"
+      ],
+      [
+       "servant leadership",
+       "lãnh đạo phục vụ"
+      ]
+     ],
+     "traps": [
+      [
+       "Jesus born in Bethlehem",
+       "Jesus was born in Bethlehem",
+       "Luôn có was/were + born."
+      ],
+      [
+       "He crucified in Jerusalem",
+       "He was crucified in Jerusalem",
+       "Bị động: was + V3; bỏ was là ngược nghĩa."
+      ],
+      [
+       "Every year I watched",
+       "Every year I watch",
+       "Thói quen → hiện tại đơn."
+      ],
+      [
+       "I have this habit since many years",
+       "I've had this habit for many years",
+       "for + khoảng thời gian."
+      ],
+      [
+       "root of knowledge / roof",
+       "the roots of Christianity /ruːts/",
+       "root /uː/; Buổi 36 cô nghe thành 'roof'."
+      ]
+     ],
+     "cut50": "20:00–30:00. Thói quen 2 câu, 6 câu chuyện, 1 điều khâm phục, 1 câu hỏi."
+    },
+    {
+     "min": "8",
+     "min50": "7",
+     "part": "New",
+     "talk": "3",
+     "t": "Phần 5 · Faith: a personal question for Lorraine",
+     "aim": "Ask about Lorraine's faith politely, listen well, react, and share my own view in two or three sentences.",
+     "teacher": "Please answer only as much as you feel like. Hero will listen and react. Tell him if any of his questions sounds too direct.",
+     "student": "Xin phép trước khi hỏi. Hỏi 2 câu, rồi nghe. Đừng hỏi thẳng 'Do you still believe in Jesus 100%?': nghe như chất vấn. Phản hồi bằng 1 câu cảm nhận, rồi nói quan điểm của mình.",
+     "lines": [
+      "Permission (B2): May I ask you a personal question? Please feel free to skip it.",
+      "Ask 1 (B2): What does your faith mean to you in your daily life?",
+      "Ask 2 (B2): Has your faith always been this strong, or has it changed over the years?",
+      "Ask 2 (C1): Have there been times when your faith was tested?",
+      "React (B2): That's beautiful. Thank you for sharing that with me.",
+      "React (B2): I can see that it gives you a lot of strength.",
+      "My view (B2): In Vietnam, many families keep an altar at home and honour their ancestors. For us, that's a big part of our spiritual life.",
+      "My view (B2): I think every religion teaches people to be kind and to forgive. For me, how people live matters more than which religion they follow.",
+      "My view (C1): Whatever we believe, I think we all need something bigger than ourselves to hold on to."
+     ],
+     "facts": [
+      "Khảo sát Pew 2026: 92% người lớn Philippines theo Kitô giáo, trong đó 76% Công giáo, 12% Tin Lành. Khảo sát 2024: 79% cầu nguyện hằng ngày.",
+      "Việt Nam: người Công giáo khoảng 7% dân số (số liệu 2020, Wikipedia).",
+      "Chưa chắc cô theo Công giáo hay Tin Lành: hỏi 'Are you Catholic?' chỉ khi cô tự nhắc đến; dùng 'church' và 'faith' là an toàn."
+     ],
+     "vocab": [
+      [
+       "faith",
+       "đức tin"
+      ],
+      [
+       "feel free to skip it",
+       "cứ bỏ qua nếu cô muốn"
+      ],
+      [
+       "be tested",
+       "bị thử thách"
+      ],
+      [
+       "ancestors",
+       "tổ tiên"
+      ],
+      [
+       "altar",
+       "bàn thờ"
+      ],
+      [
+       "spiritual",
+       "thuộc về tinh thần, tâm linh"
+      ]
+     ],
+     "traps": [
+      [
+       "Do you still believe Jesus 100%?",
+       "Has your faith always been this strong?",
+       "Câu gốc dễ nghe như nghi ngờ; câu sửa mở và lịch sự."
+      ],
+      [
+       "How do you think about religion?",
+       "What do you think about religion?",
+       "think → What, không phải How (Buổi 36: How do you think?)."
+      ],
+      [
+       "believe Jesus / believe in Jesus",
+       "believe in Jesus = có đức tin; believe him = tin lời anh ấy",
+       "Thêm in khi nói về đức tin."
+      ],
+      [
+       "Vietnamese have many religion",
+       "Vietnam has many religions",
+       "Vietnam has; many + số nhiều."
+      ]
+     ],
+     "cut50": "30:00–37:00. Xin phép, 2 câu hỏi, 1 câu phản hồi, 2 câu quan điểm."
+    },
+    {
+     "min": "9",
+     "min50": "7",
+     "part": "New",
+     "talk": "6",
+     "t": "Phần 6 · Two cities at Christmas: Cebu and Ho Chi Minh City",
+     "aim": "Compare Christmas in two cities with whereas, while, both and unlike, then finish with one clear conclusion.",
+     "teacher": "Let Hero compare first, then correct or add details about Cebu. Please check his facts!",
+     "student": "So sánh 4 ý: ý nghĩa → đêm 24 → nhà thờ → mùa lễ kéo dài bao lâu. Kết luận bằng ý 'Noel của Philippines giống Tết của Việt Nam'. Hỏi cô 1 câu về Cebu.",
+     "lines": [
+      "Main idea (B2): In Ho Chi Minh City, Christmas is a night out, whereas in Cebu it's a family night at home. So this year my family is doing it the Filipino way!",
+      "Meaning (B2): In Cebu, Christmas is mainly religious. In my city, it's mostly about lights, photos and food, and most people who join in aren't Christian.",
+      "Christmas Eve (B2): Tonight the streets around our cathedral are packed. Its Christmas lights stay on until early tomorrow morning.",
+      "Churches (B2): Both cities have a famous old church. Yours is much older: the Basilica of Santo Niño was founded in 1565, while our cathedral was built in the late nineteenth century.",
+      "Season (B2): Your season starts in September, while ours only lasts about a month. And Christmas Day isn't a public holiday here, so I'm working tomorrow.",
+      "Music (B2): I read that a famous Filipino Christmas song, 'Ang Pasko ay Sumapit', was originally a Cebuano song from 1933. Do you know the Cebuano version?",
+      "Conclusion (B2): For me, Christmas in the Philippines is like Tet in Vietnam: everyone goes home, and the family eats together at midnight.",
+      "Conclusion (C1): The decorations look the same, but the heart of it is different: yours is about faith and family, ours is about festivity.",
+      "Cebuano greeting: Maayong Pasko! (Merry Christmas)"
+     ],
+     "facts": [
+      "Cebu: Magellan tặng tượng Santo Niño (Chúa Hài đồng) năm 1521; Vương cung thánh đường Santo Niño lập năm 1565, nhà thờ lâu đời nhất Philippines (Wikipedia).",
+      "Cebu 2026: cây thông khổng lồ ở Fuente Osmeña cháy nhỏ ở chân cây ngày 6/12, không ai bị thương, thiệt hại khoảng 1.500 peso (philnews.ph). Chuyện nhỏ thú vị để hỏi thêm nếu còn giờ.",
+      "'Kasadya Ning Taknaa' (tiếng Cebuano, Vicente Rubi và Mariano Vestil, 1933) là bản gốc của 'Ang Pasko ay Sumapit' (Wikipedia).",
+      "TP.HCM 2026: Nhà thờ Đức Bà bật đèn từ 8/12; đêm 24/12 đèn sáng đến khoảng 5:30 sáng (VietNamNet, bnews). Nhà thờ đang trùng tu: đã nói kỹ ở Buổi 34, không kể lại.",
+      "Đã hỏi cô ở Buổi 31 và 34, tránh lặp: Noel bắt đầu từ tháng 9 có đúng không, món lechon và các món Noel nhà cô."
+     ],
+     "vocab": [
+      [
+       "whereas / while",
+       "trong khi (đối lập)"
+      ],
+      [
+       "a night out / a night in",
+       "tối đi chơi / tối ở nhà"
+      ],
+      [
+       "packed",
+       "đông nghẹt"
+      ],
+      [
+       "be founded in",
+       "được thành lập năm"
+      ],
+      [
+       "festivity",
+       "không khí lễ hội"
+      ],
+      [
+       "join in",
+       "tham gia cùng"
+      ]
+     ],
+     "traps": [
+      [
+       "Philippine have Christmas from September",
+       "In the Philippines, Christmas starts in September",
+       "the Philippines; starts."
+      ],
+      [
+       "Cebu is more old than",
+       "Cebu's church is much older than ours",
+       "old → older."
+      ],
+      [
+       "In Vietnam not have holiday",
+       "Christmas isn't a public holiday in Vietnam",
+       "Đủ chủ ngữ + to be."
+      ],
+      [
+       "Most of people",
+       "Most people",
+       "most + danh từ số nhiều."
+      ],
+      [
+       "In Vietnam have many people go to street",
+       "In Vietnam, many people go out on the streets",
+       "Không 'In Vietnam have'."
+      ]
+     ],
+     "cut50": "37:00–44:00. Ý chính, 3 điểm so sánh, 1 kết luận."
+    },
+    {
+     "min": "8",
+     "min50": "6",
+     "part": "Wrap-up",
+     "talk": "5",
+     "t": "Phần 7 · My trip to Hanoi, moving Saturday's lesson, and a Christmas wish",
+     "aim": "Explain why I need to move Saturday's lesson, apologise and suggest a new time, then give Lorraine a sincere Christmas wish.",
+     "teacher": "Please help Hero agree a new time for next week, then give him just three corrections. After that, go and enjoy your Noche Buena!",
+     "student": "Báo dời lịch thứ Bảy 26/12: lý do → xin lỗi → đề xuất tuần sau. Nói mình vừa mệt vừa hào hứng. Không nêu tên dự án hay tên khách hàng. Nhờ cô chốt 3 lỗi, rồi kết thúc bằng lời chúc.",
+     "lines": [
+      "Reschedule 1 (B2): Before we finish, I need to ask you a favour. I'm afraid I can't make our lesson on Saturday evening.",
+      "Reason (B2): I'm flying to Hanoi on Saturday morning for a meeting at three in the afternoon. It's about the new project I mentioned on Monday.",
+      "Distance (B2): Hanoi is about 1,200 kilometres from here, and I'm flying back the same evening. That's more than 2,300 kilometres in one day!",
+      "Feeling (B2): It'll be a tiring day, but I'm really excited, because this project is very important to my company. I need to prepare more carefully than usual.",
+      "Feeling (C1): It's a punishing schedule, but there's a lot riding on this one, so I want to be thoroughly prepared.",
+      "New time (B2): Could we move the lesson to next week? Which evening would suit you best?",
+      "Sorry (B2): I'm sorry for the short notice, and thank you for understanding.",
+      "Corrections (B2): Could you give me just three corrections from tonight?",
+      "Thanks (B2): This year you've given me more than English. You've given me the confidence to speak. I'm truly grateful for your patience.",
+      "Wish (B2): I wish you and your family good health, peace and a home full of laughter. I hope next year is kind to all of you.",
+      "Wish (C1): May the peace of this night stay with you and your family throughout the coming year.",
+      "Close (B2): Merry Christmas, Lorraine! Maayong Pasko! See you next week."
+     ],
+     "traps": [
+      [
+       "I will change the lesson to next week, please sympathy for me",
+       "Could we move the lesson to next week? Thank you for understanding.",
+       "'Mong cô thông cảm' = Thank you for understanding, không dùng sympathy."
+      ],
+      [
+       "I fly to Hanoi in Saturday morning",
+       "I'm flying to Hanoi on Saturday morning",
+       "on + ngày; kế hoạch đã chốt → am flying."
+      ],
+      [
+       "I'm very exciting",
+       "I'm very excited",
+       "-ed cho cảm xúc của người."
+      ],
+      [
+       "I wish you have a good health",
+       "I wish you good health",
+       "wish + sb + danh từ; không có a."
+      ]
+     ],
+     "vocab": [
+      [
+       "ask sb a favour",
+       "nhờ ai một việc"
+      ],
+      [
+       "I can't make it",
+       "tôi không đến / không dự được"
+      ],
+      [
+       "short notice",
+       "báo gấp"
+      ],
+      [
+       "suit you",
+       "tiện cho cô"
+      ],
+      [
+       "a punishing schedule",
+       "lịch trình rất vất vả"
+      ],
+      [
+       "there's a lot riding on it",
+       "việc này rất hệ trọng"
+      ],
+      [
+       "be grateful for",
+       "biết ơn vì"
+      ]
+     ],
+     "cut50": "44:00–50:00. Dời lịch 4 câu, 3 lỗi, lời chúc.",
+     "facts": [
+      "TP.HCM – Hà Nội khoảng 1.160 km theo đường bay, nên khứ hồi khoảng 2.300 km. Con số 1.500 km gần với đường bộ hơn, vì vậy câu mẫu dùng 'about 1,200 kilometres'.",
+      "Lịch Preply hiện có: thứ Bảy 26/12 22:00 (cần dời), thứ Hai 28/12 và thứ Sáu 01/01 22:00. Anh tự đổi buổi thứ Bảy trên Preply sau khi thống nhất giờ với cô."
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "k": "talk",
+     "op": ">=",
+     "v": 60,
+     "vi": "Anh nói ≥ 60% thời lượng (Buổi 36: 52% theo Preply; tối nay có phần nghe cô kể)"
+    },
+    {
+     "k": "cat:past",
+     "op": "<=",
+     "v": 2,
+     "vi": "Quá khứ đơn ≤ 2 lỗi (kể chuyện tối qua)"
+    },
+    {
+     "k": "cat:core",
+     "op": "<=",
+     "v": 2,
+     "vi": "Thiếu to be / động từ ≤ 2 (Buổi 36: 5)"
+    },
+    {
+     "k": "cat:plural",
+     "op": "<=",
+     "v": 2,
+     "vi": "Số nhiều ≤ 2 (Buổi 36: 4; many + s)"
+    },
+    {
+     "k": "cat:passive",
+     "op": "<=",
+     "v": 1,
+     "vi": "Bị động ≤ 1 (was born, was crucified)"
+    },
+    {
+     "k": "cat:question",
+     "op": "<=",
+     "v": 2,
+     "vi": "Câu hỏi sai cấu trúc ≤ 2 (đã có câu mẫu)"
+    },
+    {
+     "k": "cat:pron",
+     "op": "<=",
+     "v": 3,
+     "vi": "Từ cô không nghe ra ≤ 3 (Buổi 36: 6)"
+    },
+    {
+     "k": "score:Nói",
+     "op": ">=",
+     "v": 42,
+     "vi": "Điểm Nói Preply ≥ 42 (Buổi 36: 42)"
+    }
+   ],
+   "note": "Hi Lorraine,\n\nMerry Christmas Eve! Thank you for teaching tonight, and for suggesting an earlier time.\n\nNo drills tonight, just a Christmas conversation. I'd like to:\n\n1. Tell you about last night: I took my son to see Santa, the reindeer and a snowman, and then we visited a Van Gogh exhibition.\n2. Talk about where Santa Claus comes from.\n3. Share something I do every Christmas: I watch a film about the life of Jesus, and I'd like to retell the story in English.\n4. Hear about your family's Christmas Eve and what your faith means to you. Please share only what you're comfortable with.\n5. Compare Christmas in Cebu and in Ho Chi Minh City.\n\nI also need to move our Saturday lesson to next week because of a work trip. We can choose a new time at the end.\n\nPlease correct my past tense and my missing plural -s. I'll make sure we finish on time so you can enjoy Noche Buena.\n\nSee you at 10 pm my time (11 pm yours)!\nHung",
+   "ielts": {
+    "topic": "Christmas in two cities: faith, family and festivity",
+    "vi": "Đề IELTS đồng bộ Buổi 37 đêm Noel: kể chuyện tối qua, triển lãm Van Gogh, truyền thống và tôn giáo, so sánh Cebu và TP.HCM. Dữ kiện lấy từ mục 'Thông tin nền' của giáo án.",
+    "kb": [],
+    "vocab": [
+     [
+      "a quiet night in",
+      "một buổi tối yên tĩnh ở nhà",
+      "We're having a quiet night in this Christmas Eve."
+     ],
+     [
+      "packed",
+      "đông nghẹt",
+      "The streets around the cathedral are packed tonight."
+     ],
+     [
+      "decorations",
+      "đồ trang trí",
+      "The Christmas decorations at the mall were beautiful."
+     ],
+     [
+      "exhibition",
+      "triển lãm",
+      "We visited a Van Gogh exhibition last night."
+     ],
+     [
+      "project onto",
+      "chiếu lên",
+      "They projected the paintings onto the walls."
+     ],
+     [
+      "be founded in",
+      "được thành lập năm",
+      "The basilica was founded in 1565."
+     ],
+     [
+      "faith",
+      "đức tin",
+      "Her faith gives her strength."
+     ],
+     [
+      "forgive",
+      "tha thứ",
+      "He forgave the people who hurt him."
+     ],
+     [
+      "ancestors",
+      "tổ tiên",
+      "Many Vietnamese families honour their ancestors at home."
+     ],
+     [
+      "tradition",
+      "truyền thống",
+      "Watching this film has become my own little tradition."
+     ],
+     [
+      "whereas",
+      "trong khi (đối lập)",
+      "We go out, whereas they stay at home."
+     ],
+     [
+      "be grateful for",
+      "biết ơn vì",
+      "I'm grateful for my family's health."
+     ]
+    ],
+    "grammar": [
+     {
+      "t": "Bị động quá khứ: was born, was founded, was crucified",
+      "vi": "Chủ ngữ nhận hành động → was/were + V3. Bỏ was là sai hoặc ngược nghĩa.",
+      "pattern": "S + was/were + V3 (+ in/by …)",
+      "ex": [
+       "Jesus was born in Bethlehem.",
+       "The basilica was founded in 1565.",
+       "The song was written in 1933."
+      ],
+      "drill": [
+       [
+        "Jesus / bear / in Bethlehem",
+        "Jesus was born in Bethlehem."
+       ],
+       [
+        "The basilica / found / in 1565",
+        "The basilica was founded in 1565."
+       ],
+       [
+        "He / betray / by a friend",
+        "He was betrayed by a friend."
+       ]
+      ]
+     },
+     {
+      "t": "So sánh hai nơi: whereas, while, both, unlike",
+      "vi": "whereas / while nối hai mệnh đề đối lập; both + danh từ số nhiều; unlike + danh từ.",
+      "pattern": "S1 + V …, whereas/while + S2 + V … · Both cities + V · Unlike + N, S + V",
+      "ex": [
+       "In Vietnam people go out, whereas in the Philippines they stay at home.",
+       "Both cities have a famous old church.",
+       "Unlike Cebu, Ho Chi Minh City has no holiday on 25 December."
+      ],
+      "drill": [
+       [
+        "Cebu: religious / HCMC: festive (whereas)",
+        "In Cebu, Christmas is religious, whereas in Ho Chi Minh City it's festive."
+       ],
+       [
+        "both cities / have / a famous church",
+        "Both cities have a famous church."
+       ],
+       [
+        "your season / start / September; ours / last / a month (while)",
+        "Your season starts in September, while ours lasts about a month."
+       ]
+      ]
+     }
+    ],
+    "listen": {
+     "t": "Section 4-style: a short talk about Christmas in two cities",
+     "vi": "Bài nói ~190 từ (giọng máy đọc), dựa trên dữ kiện đã kiểm chứng trong giáo án. Ở mức C1 chỉ nghe 1 lần.",
+     "txt": "Good evening. Tonight I'd like to compare Christmas Eve in two Asian cities, Cebu in the Philippines and Ho Chi Minh City in Vietnam. In Cebu, the days before Christmas begin very early. From the sixteenth to the twenty-fourth of December, many people go to church before sunrise. There are nine of these services, and some believe that if you attend all nine, your wish may come true. On Christmas Eve, families gather at home for a midnight meal called Noche Buena. The city also has the oldest church in the country, founded in 1565. In Ho Chi Minh City, the picture is different. Only a small part of the population is Catholic, and the twenty-fifth of December is a normal working day. However, the city still loves Christmas. Malls put up giant trees and snowmen, and thousands of young people go out to take photos. Around the cathedral, the lights stay on until the early morning. So in one city, Christmas brings people home. In the other, it brings them out onto the streets.",
+     "gaps": [
+      [
+       "There are ____ services before Christmas in the Philippines.",
+       [
+        "nine",
+        "9"
+       ]
+      ],
+      [
+       "The midnight meal is called Noche ____.",
+       [
+        "Buena"
+       ]
+      ],
+      [
+       "The oldest church was founded in ____.",
+       [
+        "1565"
+       ]
+      ],
+      [
+       "In Vietnam, 25 December is a normal ____ day.",
+       [
+        "working"
+       ]
+      ],
+      [
+       "The cathedral lights stay on until the early ____.",
+       [
+        "morning"
+       ]
+      ]
+     ],
+     "mcq": [
+      [
+       "When do the nine church services take place?",
+       [
+        "In the evening after dinner",
+        "Before sunrise",
+        "At midnight on Christmas Eve"
+       ],
+       1
+      ],
+      [
+       "What do many young people in Ho Chi Minh City do?",
+       [
+        "Go out to take photos",
+        "Cook a midnight meal",
+        "Go back to their home town"
+       ],
+       0
+      ],
+      [
+       "What is the speaker's main point?",
+       [
+        "Cebu's Christmas is better",
+        "Christmas has a different role in each city",
+        "Both cities celebrate in the same way"
+       ],
+       1
+      ]
+     ]
+    },
+    "read": {
+     "t": "The painter who never knew",
+     "vi": "Bài đọc kiểu IELTS Academic ~270 từ, 20 phút. Dạng: True/False/Not Given, điền từ, trắc nghiệm.",
+     "txt": "A Today, people queue to stand inside Vincent van Gogh's paintings. In light exhibitions around the world, his works are projected onto walls and floors, and even small children seem to enjoy the colours. It is hard to believe that the painter himself was almost unknown when he died.\n\nB Van Gogh was born in the Netherlands in 1853. His father was a church minister, and religion shaped his early life. In January 1879 he became a missionary in the Borinage, a poor coal-mining district in Belgium. The church soon dismissed him, and he later returned to his parents' home.\n\nC He then turned to art. In just over ten years he produced about 2,100 works, including around 860 oil paintings, most of them in the last two years of his life. The Starry Night, one of his best-known pictures, dates from 1889, when he was living in an asylum at Saint-Rémy in the south of France. He died in July 1890, at the age of 37. One of the few paintings known to have been sold in his lifetime was The Red Vineyard.\n\nD Why does his story still move people? One reason is his honesty: he painted what he felt, not what buyers wanted. Another is the gap between his life and his fame. For parents who take their children to these exhibitions, there is a simple lesson. Good work is not always recognised at once, and some people never see the results of what they have built.",
+     "tfng": [
+      [
+       "Van Gogh was famous when he died.",
+       "F"
+      ],
+      [
+       "His father worked for the church.",
+       "T"
+      ],
+      [
+       "He was a missionary in France.",
+       "F"
+      ],
+      [
+       "Most of his oil paintings date from his last two years.",
+       "T"
+      ],
+      [
+       "The Red Vineyard was his favourite painting.",
+       "NG"
+      ]
+     ],
+     "complete": [
+      [
+       "The Borinage was a poor coal-____ district.",
+       [
+        "mining"
+       ]
+      ],
+      [
+       "He produced around ____ oil paintings.",
+       [
+        "860"
+       ]
+      ],
+      [
+       "The Starry Night dates from ____.",
+       [
+        "1889"
+       ]
+      ]
+     ],
+     "mcq": [
+      [
+       "What is paragraph B mainly about?",
+       [
+        "Van Gogh's religious background",
+        "Van Gogh's most famous works",
+        "Van Gogh's family problems"
+       ],
+       0
+      ],
+      [
+       "What lesson does the writer give in paragraph D?",
+       [
+        "Artists should paint what buyers want",
+        "Children should not visit exhibitions",
+        "Recognition may come late, or never"
+       ],
+       2
+      ]
+     ]
+    },
+    "write": [
+     {
+      "k": "t2",
+      "t": "Task 2 · Opinion essay",
+      "p": "In many countries, religious festivals such as Christmas have become mainly commercial events. Is this a positive or a negative development? Give reasons for your answer and include relevant examples.",
+      "min": 250,
+      "min_b1": 180,
+      "time": 40,
+      "outline": [
+       "Mở bài: paraphrase + quan điểm (mixed, but mostly positive if the meaning is kept).",
+       "Thân 1: mặt tốt (families spend time together, shops and tourism benefit) + ví dụ TP.HCM.",
+       "Thân 2: mặt xấu (people forget the meaning, pressure to spend) + ví dụ.",
+       "Kết bài: nhắc quan điểm + điều kiện."
+      ],
+      "phrases": [
+       "It is undeniable that…",
+       "One clear benefit is that…",
+       "The downside, however, is that…",
+       "A good example is…",
+       "As long as…",
+       "On balance, …"
+      ]
+     },
+     {
+      "k": "t1",
+      "t": "Task 1 (General) · Season's greetings to a foreign client",
+      "p": "Write a short email to a foreign client at the end of the year. In your email: thank them for working with you this year; mention one thing you achieved together; wish them a happy holiday and say you look forward to working with them next year.",
+      "min": 150,
+      "min_b1": 100,
+      "time": 20,
+      "outline": [
+       "Dear Mr/Ms …, + As the year comes to a close, …",
+       "Đoạn 1: cảm ơn sự hợp tác.",
+       "Đoạn 2: một kết quả cụ thể (không nêu tên dự án, số tiền).",
+       "Đoạn 3: lời chúc + năm mới."
+      ],
+      "phrases": [
+       "As the year comes to a close, …",
+       "Thank you for your trust and cooperation.",
+       "I am particularly proud of…",
+       "I wish you and your family a joyful holiday season.",
+       "We look forward to working with you in 2027."
+      ]
+     }
+    ],
+    "speak": {
+     "p1": [
+      {
+       "q": "Do you celebrate Christmas?",
+       "m": "Yes, in a simple way. We aren't doing anything big. We have dinner at home, and I take my son to see the lights.",
+       "c1": "In a low-key way, yes: a family dinner at home and a trip to see the lights."
+      },
+      {
+       "q": "Do you like visiting exhibitions?",
+       "m": "Yes, I do, especially with my son. Last night we went to a Van Gogh exhibition, and he loved the colours.",
+       "c1": "I do, all the more so now that I can see them through my son's eyes."
+      },
+      {
+       "q": "Do you prefer staying in or going out on holidays?",
+       "m": "It depends. When my son is excited, we go out, but on very crowded nights I prefer staying in.",
+       "c1": "I'm happy either way, though on the busiest nights nothing beats staying in."
+      },
+      {
+       "q": "Is there a tradition you follow every year?",
+       "m": "Yes. Every Christmas I watch a film about the life of Jesus. I've done it for many years.",
+       "c1": "Yes, a rather personal one: every Christmas I watch something about the life of Jesus."
+      }
+     ],
+     "p2": {
+      "q": "Describe an evening you enjoyed with your family.",
+      "bul": [
+       "when it was",
+       "where you went",
+       "what you did",
+       "and explain why you enjoyed it."
+      ],
+      "notes": [
+       "When: 23 December, last night",
+       "Where: a big mall, Christmas decorations",
+       "What: Santa, reindeer, snowman → Van Gogh exhibition",
+       "Son: loved the snowman, photos",
+       "Why: time together, phones away, surprise"
+      ],
+      "m": "I'd like to talk about the evening before Christmas Eve. I took my son to a big shopping mall because he wanted to see the Christmas decorations again. There was a Santa Claus, some reindeer and a big snowman. We don't have snow in the south of Vietnam, so the snowman was very special for him, and he wanted to take a lot of photos. After that, we went upstairs to a Van Gogh exhibition. To be honest, I thought he would get bored after five minutes, but he was interested in the colours, and he asked me some questions about the paintings. I told him that Van Gogh only painted for about ten years and only became famous after he died. We got home quite late, but I didn't feel tired. I enjoyed that evening for two reasons. First, I'm usually busy at the end of the year, so time with my son is precious. Second, I learned something new too. It wasn't expensive or complicated, but I think we'll both remember it."
+     },
+     "p3": [
+      {
+       "q": "Why are festivals important for families?",
+       "m": "Because they give everyone a reason to stop working and come home. In Vietnam, Tet does this, and in the Philippines, Christmas does the same."
+      },
+      {
+       "q": "Have religious festivals become too commercial?",
+       "m": "In some ways, yes. Shops use them to sell more. But if families still spend time together, I don't think it's a big problem."
+      },
+      {
+       "q": "Should children learn about different religions?",
+       "m": "I think so. It helps them understand and respect other people. They don't have to follow a religion to learn from it."
+      },
+      {
+       "q": "Do you think traditions will disappear in the future?",
+       "m": "Some will change, but they won't disappear. People may use new technology, but they still need a feeling of belonging."
+      }
+     ]
+    }
+   }
   }
  ],
  "work": [
