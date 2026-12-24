@@ -5819,7 +5819,7 @@
    "duration": 60,
    "teacher": "Ms. Lorraine",
    "title": "Buổi 37 · Christmas Eve special: Santa Claus, the life of Jesus, faith, and a Christmas wish",
-   "vi": "Buổi học đêm Noel, thứ Năm 24/12, 22:00 giờ Việt Nam (kiểm tra trên preply.com tối 24/12; cô nhờ học sớm hơn lịch 23:00). Bên Philippines là 23:00, hết giờ là 23:50, sát bữa Noche Buena lúc nửa đêm, nên kết thúc đúng giờ. Dàn ý theo ý anh: tối nay ở nhà → tối qua đưa con xem trang trí Noel và triển lãm Van Gogh → ông già Noel từ đâu ra → mỗi Noel xem về cuộc đời Chúa Jesus → đức tin của cô → Noel ở Cebu và TP.HCM → xin dời buổi thứ Bảy vì bay ra Hà Nội họp → lời chúc. Trọng tâm: Noel, tôn giáo, ông già Noel và lời chúc. Mỗi phần hỏi cô tối đa 2 câu; lỗi Buổi 36 được cài sẵn trong mục 'Lỗi dễ mắc'.",
+   "vi": "Buổi học đêm Noel, thứ Năm 24/12, 22:00 giờ Việt Nam (kiểm tra trên preply.com tối 24/12; cô nhờ học sớm hơn lịch 23:00). Bên Philippines là 23:00, hết giờ là 23:50, sát bữa Noche Buena lúc nửa đêm, nên kết thúc đúng giờ. Dàn ý theo ý anh: tối nay ăn tối ở nhà rồi dắt con ra nhà thờ xem hang đá và 'tuyết' → tối qua đưa con xem trang trí Noel và triển lãm Van Gogh → ông già Noel từ đâu ra → mỗi Noel xem về cuộc đời Chúa Jesus → đức tin của cô → Noel ở Cebu và TP.HCM → xin dời buổi thứ Bảy vì bay ra Hà Nội họp → lời chúc. Trọng tâm: Noel, tôn giáo, ông già Noel và lời chúc. Mỗi phần hỏi cô tối đa 2 câu; lỗi Buổi 36 được cài sẵn trong mục 'Lỗi dễ mắc'.",
    "skills": null,
    "basedOn": [
     "L36",
@@ -5845,14 +5845,18 @@
      "min50": "5",
      "part": "New",
      "talk": "3",
-     "t": "Phần 1 · Merry Christmas Eve! Tonight at your home and at mine",
-     "aim": "Open warmly, say what my family is doing tonight, and find out what the atmosphere is like at Lorraine's home.",
+     "t": "Phần 1 · Merry Christmas Eve! Tonight at the church near my home",
+     "aim": "Open warmly, tell Lorraine about tonight's visit to the church with my son, and find out what the atmosphere is like at her home.",
      "teacher": "It's Christmas Eve, so please keep it relaxed. Tell Hero about your evening, then let him tell you about his.",
-     "student": "Chúc Noel, cảm ơn cô vẫn dạy tối nay. Kể tối nay nhà mình chỉ ăn uống ở nhà. Hỏi cô 2 câu: không khí ở nhà, và có đi nhà thờ không.",
+     "student": "Chúc Noel, cảm ơn cô vẫn dạy tối nay. Kể chuyện vừa xảy ra tối nay (quá khứ đơn): ăn tối ở nhà → dắt con ra nhà thờ gần nhà → hang đá → tuyết bằng bọt → con rất thích. Gửi 1 ảnh nếu có. Hỏi cô 2 câu.",
      "lines": [
       "Opening (B2): Merry Christmas Eve, Lorraine! Thank you for teaching tonight. It's almost midnight there, isn't it?",
-      "Tonight (B2): We're staying in tonight. We had a nice dinner at home, just the family. We went out last night instead, because the streets are too crowded on Christmas Eve.",
-      "Tonight (C1): We're having a quiet night in. We did our celebrating last night to avoid the crowds.",
+      "Tonight 1 (B2): We had dinner at home tonight, and after that I took my son to a church near our home.",
+      "Tonight 2 (B2): The service had just finished, so it wasn't too crowded.",
+      "Tonight 3 (B2): There was a beautiful nativity scene. It showed the cave where Jesus was born, with Mary, Joseph and the baby.",
+      "Tonight 4 (B2): They used a foam machine to make fake snow. It looked like it was really snowing!",
+      "Tonight 5 (B2): My son was so excited. He tried to catch the snow with his hands.",
+      "Tonight (C1): We timed it perfectly: the service had just ended, so my son had the nativity scene and the 'snow' almost to himself.",
       "Ask 1 (B2): On Monday you said you'd have a small celebration with your kids. What's the atmosphere like at your home tonight?",
       "Ask 2 (B2): Are you going to church tonight, or did you go to the dawn Mass this morning?",
       "Time check (B2): I'll make sure we finish on time, so you don't miss Noche Buena."
@@ -5860,16 +5864,29 @@
      "facts": [
       "Philippines đi trước Việt Nam 1 giờ: 22:00 ở TP.HCM = 23:00 ở Cebu.",
       "24/12/2026 là ngày nghỉ đặc biệt (special non-working day) và 25/12 là ngày lễ chính thức ở Philippines (Proclamation 1006, theo suroy.ph). Ở Việt Nam 25/12 không phải ngày nghỉ.",
-      "Simbang Gabi: 9 thánh lễ liên tiếp trước bình minh, 16–24/12; lễ cuối ngày 24/12 gọi là Misa de Gallo. Nhiều người tin rằng đi đủ 9 lễ thì điều ước có thể thành (Wikipedia)."
+      "Simbang Gabi: 9 thánh lễ liên tiếp trước bình minh, 16–24/12; lễ cuối ngày 24/12 gọi là Misa de Gallo. Nhiều người tin rằng đi đủ 9 lễ thì điều ước có thể thành (Wikipedia).",
+      "Câu 'He tried to catch the snow with his hands' và 'with Mary, Joseph and the baby' là em giả định: bỏ nếu không đúng."
      ],
      "vocab": [
       [
-       "stay in",
-       "ở nhà, không đi ra ngoài"
+       "nativity scene",
+       "cảnh hang đá Chúa Giáng sinh"
       ],
       [
-       "a quiet night in",
-       "một buổi tối yên tĩnh ở nhà"
+       "cave",
+       "hang đá"
+      ],
+      [
+       "the service / Mass",
+       "buổi lễ / thánh lễ"
+      ],
+      [
+       "foam machine",
+       "máy tạo bọt"
+      ],
+      [
+       "fake snow",
+       "tuyết giả"
       ],
       [
        "atmosphere",
@@ -5886,9 +5903,14 @@
      ],
      "traps": [
       [
-       "Tonight my family just eat, not go out",
-       "Tonight my family is just eating at home. We aren't going out.",
-       "Kế hoạch tối nay → hiện tại tiếp diễn, đủ to be."
+       "My son was very exciting",
+       "My son was very excited",
+       "-ed cho cảm xúc của người; the snow was exciting."
+      ],
+      [
+       "the place Jesus born",
+       "the place where Jesus was born",
+       "where + S + was born."
       ],
       [
        "Your family, they go to church?",
@@ -5901,7 +5923,7 @@
        "Ngày lễ không có the."
       ]
      ],
-     "cut50": "00:00–05:00. Chúc Noel, 1 câu về tối nay, 2 câu hỏi."
+     "cut50": "00:00–05:00. Chúc Noel, Tonight 1–5, 2 câu hỏi."
     },
     {
      "min": "10",
@@ -5993,7 +6015,7 @@
       },
       {
        "lv": "C1",
-       "txt": "We did our celebrating a night early. I took my son to see the Christmas displays at a big mall, and he made a beeline for the snowman, having never seen real snow. Then we wandered into a Van Gogh exhibition upstairs. I'd expected him to lose interest within minutes, but he was captivated by the colours. What stayed with me was how little recognition Van Gogh got in his lifetime. He worked at a furious pace for barely a decade and never knew what he'd left behind."
+       "txt": "Last night I took my son to see the Christmas displays at a big mall, and he made a beeline for the snowman, having never seen real snow. Then we wandered into a Van Gogh exhibition upstairs. I'd expected him to lose interest within minutes, but he was captivated by the colours. What stayed with me was how little recognition Van Gogh got in his lifetime. He worked at a furious pace for barely a decade and never knew what he'd left behind."
       }
      ]
     },
@@ -6081,7 +6103,7 @@
      "lines": [
       "Habit (B2): Every year at Christmas, I watch a film or a programme about the life of Jesus. I've done this for many years. It's become my own little tradition.",
       "Why (B2): I don't watch it only for religion. I want to understand why one man's life still matters to billions of people two thousand years later.",
-      "Story 1 (B2): Jesus was born in Bethlehem, in a very poor place, because there was no room at the inn.",
+      "Story 1 (B2): Jesus was born in Bethlehem, in a very poor place, because there was no room at the inn. That's the scene my son saw tonight!",
       "Story 2 (B2): He grew up in Nazareth, and he worked as a carpenter. As a construction person, I like that detail!",
       "Story 3 (B2): When he was about thirty, he started teaching. He told simple stories, called parables, and he spent time with poor and sick people.",
       "Story 4 (B2): He was betrayed by one of his own friends, and he was crucified in Jerusalem.",
@@ -6244,7 +6266,7 @@
      "teacher": "Let Hero compare first, then correct or add details about Cebu. Please check his facts!",
      "student": "So sánh 4 ý: ý nghĩa → đêm 24 → nhà thờ → mùa lễ kéo dài bao lâu. Kết luận bằng ý 'Noel của Philippines giống Tết của Việt Nam'. Hỏi cô 1 câu về Cebu.",
      "lines": [
-      "Main idea (B2): In Ho Chi Minh City, Christmas is a night out, whereas in Cebu it's a family night at home. So this year my family is doing it the Filipino way!",
+      "Main idea (B2): In Ho Chi Minh City, Christmas is a night out, whereas in Cebu it's a family night at home. Tonight my family did a bit of both: dinner at home, then a visit to the church.",
       "Meaning (B2): In Cebu, Christmas is mainly religious. In my city, it's mostly about lights, photos and food, and most people who join in aren't Christian.",
       "Christmas Eve (B2): Tonight the streets around our cathedral are packed. Its Christmas lights stay on until early tomorrow morning.",
       "Churches (B2): Both cities have a famous old church. Yours is much older: the Basilica of Santo Niño was founded in 1565, while our cathedral was built in the late nineteenth century.",
@@ -6448,7 +6470,7 @@
      "vi": "Điểm Nói Preply ≥ 42 (Buổi 36: 42)"
     }
    ],
-   "note": "Hi Lorraine,\n\nMerry Christmas Eve! Thank you for teaching tonight, and for suggesting an earlier time.\n\nNo drills tonight, just a Christmas conversation. I'd like to:\n\n1. Tell you about last night: I took my son to see Santa, the reindeer and a snowman, and then we visited a Van Gogh exhibition.\n2. Talk about where Santa Claus comes from.\n3. Share something I do every Christmas: I watch a film about the life of Jesus, and I'd like to retell the story in English.\n4. Hear about your family's Christmas Eve and what your faith means to you. Please share only what you're comfortable with.\n5. Compare Christmas in Cebu and in Ho Chi Minh City.\n\nI also need to move our Saturday lesson to next week because of a work trip. We can choose a new time at the end.\n\nPlease correct my past tense and my missing plural -s. I'll make sure we finish on time so you can enjoy Noche Buena.\n\nSee you at 10 pm my time (11 pm yours)!\nHung",
+   "note": "Hi Lorraine,\n\nMerry Christmas Eve! Thank you for teaching tonight, and for suggesting an earlier time.\n\nNo drills tonight, just a Christmas conversation. I'd like to:\n\n1. Tell you about tonight: I took my son to a church near our home to see the nativity scene and some 'snow'. Last night I also took him to see Santa, the reindeer and a snowman, and then we visited a Van Gogh exhibition.\n2. Talk about where Santa Claus comes from.\n3. Share something I do every Christmas: I watch a film about the life of Jesus, and I'd like to retell the story in English.\n4. Hear about your family's Christmas Eve and what your faith means to you. Please share only what you're comfortable with.\n5. Compare Christmas in Cebu and in Ho Chi Minh City.\n\nI also need to move our Saturday lesson to next week because of a work trip. We can choose a new time at the end.\n\nPlease correct my past tense and my missing plural -s. I'll make sure we finish on time so you can enjoy Noche Buena.\n\nSee you at 10 pm my time (11 pm yours)!\nHung",
    "ielts": {
     "topic": "Christmas in two cities: faith, family and festivity",
     "vi": "Đề IELTS đồng bộ Buổi 37 đêm Noel: kể chuyện tối qua, triển lãm Van Gogh, truyền thống và tôn giáo, so sánh Cebu và TP.HCM. Dữ kiện lấy từ mục 'Thông tin nền' của giáo án.",
