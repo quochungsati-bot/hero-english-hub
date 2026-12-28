@@ -6826,6 +6826,1107 @@
      ]
     }
    }
+  },
+  {
+   "no": 38,
+   "date": "2026-12-28",
+   "time": "22:00",
+   "duration": 60,
+   "teacher": "Ms. Lorraine",
+   "title": "Buổi 38 · The day we almost missed the meeting: a delayed flight to Hanoi",
+   "vi": "Buổi thứ Hai 28/12, 22:00 (theo lịch trong app, anh kiểm tra lại trên Preply). Phần chính là chuyện thật của anh hôm thứ Bảy: chạy gấp ra sân bay, chuyến bay bị dời đến 18:00, sếp bình tĩnh tìm phương án, chọn ai đi trước nếu chỉ có một vé, rồi may mắn bay được, đến sớm 30 phút, họp thành công, mang quà về, rồi sáng Chủ nhật dắt con ra công viên chơi cát. Từ câu chuyện chuyển sang luyện đàm phán giá bằng tình huống bịa, quan điểm về lãnh đạo và năm mới. Phần 1, 6, 7, 8, 9 là em đề xuất thêm, thiếu giờ thì bỏ Phần 6 hoặc 8 trước. Số liệu thật của cuộc họp không đưa vào đây vì web là công khai.",
+   "skills": null,
+   "basedOn": [
+    "L36"
+   ],
+   "aims": [
+    "Tell a true travel story for 5 minutes in the past simple, with the past perfect for earlier events.",
+    "Use the passive correctly: was delayed, were fully booked, was brought in.",
+    "Report what people said and decided: he said we would…, he asked his secretary to…",
+    "Turn the story into an opinion about leadership with PREP, and negotiate a price politely in a role-play.",
+    "Ask Lorraine five natural questions with the right auxiliary verb."
+   ],
+   "prep": [
+    "Đọc to bài mẫu B2 ở Phần 2 và Phần 3, mỗi bài 2 lần.",
+    "Nhớ 4 mốc: 8:30 họp xong → 9:40 giờ bay → 6 p.m. giờ dời → 3 p.m. giờ họp.",
+    "Bảo mật: không kể tên khách hàng, tên dự án hay bất kỳ con số nào của cuộc họp. Thuộc câu: I'm afraid I can't share the details, because they're confidential.",
+    "Đọc rõ âm cuối 5 từ: delayed, booked, relieved, degrees, airport.",
+    "Dán tin nhắn (note) vào chat Preply khi vào lớp."
+   ],
+   "stages": [
+    {
+     "min": "5",
+     "min50": "4",
+     "part": "New",
+     "talk": "2",
+     "t": "Phần 1 · After Christmas: how was your Noche Buena?",
+     "aim": "Open warmly, ask Lorraine about her Christmas with two correct questions, and lead into my trip.",
+     "teacher": "Please tell Hero about your Christmas for two or three minutes. He'll listen and react, then start his story.",
+     "student": "Hỏi cô 2 câu về Noel, nghe và phản hồi 1 câu, rồi dẫn vào chuyện Hà Nội. Đừng kể ngay chi tiết, chỉ gợi tò mò.",
+     "lines": [
+      "Opening (B2): Hi Lorraine! It's good to see you again. How was your Christmas?",
+      "Ask (B2): Did your whole family stay up for Noche Buena?",
+      "React (B2): That sounds lovely. I'm glad you had time with your kids.",
+      "Me (B2): I took a day trip to Hanoi for work on Saturday, and it nearly went wrong.",
+      "Bridge (B2): Do you remember the meeting I told you about? Let me tell you what happened. It was like a film!",
+      "Bridge (C1): You won't believe the day I had on Saturday."
+     ],
+     "vocab": [
+      [
+       "stay up",
+       "thức khuya"
+      ],
+      [
+       "a day trip",
+       "chuyến đi trong ngày"
+      ],
+      [
+       "nearly went wrong",
+       "suýt hỏng việc"
+      ]
+     ],
+     "traps": [
+      [
+       "Your family, they stay up late?",
+       "Did your family stay up late?",
+       "Hỏi quá khứ: Did + S + V (Buổi 36: Your husband, he works at home?)."
+      ],
+      [
+       "How your Christmas?",
+       "How was your Christmas?",
+       "Thiếu to be."
+      ]
+     ],
+     "cut50": "00:00–04:00. 2 câu hỏi, 1 phản hồi, 1 câu dẫn."
+    },
+    {
+     "min": "9",
+     "min50": "8",
+     "part": "New",
+     "talk": "8",
+     "t": "Phần 2 (chính) · The rush to the airport and the bad news",
+     "aim": "Tell the first half of the story in order, in the past simple and past perfect, and stop at the moment of tension.",
+     "teacher": "Please don't interrupt the story. Note any past tense mistakes, then correct the three most important ones and let him retell that part.",
+     "student": "Kể theo mốc giờ: 8:30 → 9:40 → 18:00 → 15:00. Dừng một nhịp trước câu 'delayed until six p.m.' để tạo hồi hộp.",
+     "lines": [
+      "1 (B2): On Saturday I had to fly to Hanoi with my boss and our project director. We had an important meeting at 3 p.m.",
+      "2 (B2): Our flight was at 9:40, but my boss had another meeting that morning, and it only finished at 8:30. So we rushed to the airport.",
+      "3 (B2): Luckily, we had already checked in online, and the biometric check with our ID cards was very quick.",
+      "4 (B2): We got to the gate just in time, but nobody was boarding. That was strange.",
+      "5 (B2): Then we heard the announcement. Our flight was delayed until six p.m.!",
+      "6 (B2): I thought, 'Wow, we're going to miss the meeting.' The flight takes two hours, and it's almost another hour by car from the airport.",
+      "Tension (C1): We made it to the gate with minutes to spare, only to find that nobody was boarding.",
+      "Check (B2): Can you guess what my boss did next?"
+     ],
+     "facts": [
+      "Giờ giấc theo lời anh kể: 8:30 sếp họp xong, 9:40 giờ bay, báo dời đến 18:00, họp lúc 15:00, bay 2 tiếng, khoảng 1.200 km, thêm gần 1 tiếng đi xe.",
+      "Nếu cô hỏi về quyền lợi khi bay trễ ở Việt Nam: từ 1/7/2026 (Nghị định 208/2026), trễ 2 giờ hãng phục vụ nước, 3 giờ có đồ ăn, từ 4 giờ khách có thể yêu cầu hoàn vé; bồi thường chỉ khi lỗi do hãng (Tuổi Trẻ)."
+     ],
+     "vocab": [
+      [
+       "rush to",
+       "chạy gấp đến"
+      ],
+      [
+       "check in online",
+       "làm thủ tục trực tuyến"
+      ],
+      [
+       "biometric check",
+       "kiểm tra sinh trắc học"
+      ],
+      [
+       "just in time",
+       "vừa kịp lúc"
+      ],
+      [
+       "board / boarding",
+       "lên máy bay"
+      ],
+      [
+       "announcement",
+       "thông báo"
+      ],
+      [
+       "be delayed until",
+       "bị dời đến (giờ)"
+      ],
+      [
+       "miss the meeting",
+       "lỡ cuộc họp"
+      ]
+     ],
+     "traps": [
+      [
+       "The plane delay to 6 p.m.",
+       "The flight was delayed until 6 p.m.",
+       "Bị động was delayed; until + giờ mới."
+      ],
+      [
+       "We run to the airport",
+       "We rushed to the airport",
+       "Kể chuyện → quá khứ đơn."
+      ],
+      [
+       "We lost the meeting",
+       "We missed the meeting",
+       "Lỡ họp, lỡ chuyến bay = miss."
+      ],
+      [
+       "Before we check in online",
+       "We had already checked in online",
+       "Việc xảy ra trước → had + V3."
+      ]
+     ],
+     "cut50": "04:00–12:00. Câu 1–6, bỏ câu C1.",
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "On Saturday I had to fly to Hanoi with my boss and our project director for an important meeting at 3 p.m. Our flight was at 9:40, but my boss had another meeting first, and it only finished at 8:30. We rushed to the airport. Luckily, we had already checked in online, so everything was very quick. We got to the gate just in time, but nobody was boarding. Then we heard the announcement: our flight was delayed until 6 p.m. I thought, 'We're going to miss the meeting!'"
+      },
+      {
+       "lv": "C1",
+       "txt": "We were cutting it fine from the start. My boss's previous meeting overran, or so it felt, and we raced to the airport with barely an hour to go. Thanks to online check-in, we made it to the gate with minutes to spare, only to find that nobody was boarding. Then came the announcement: the flight had been pushed back to six in the evening, three hours after our meeting was due to start."
+      }
+     ]
+    },
+    {
+     "min": "11",
+     "min50": "9",
+     "part": "New",
+     "talk": "9",
+     "t": "Phần 3 (chính) · One ticket, three people: who flies first?",
+     "aim": "Describe how my boss handled the problem, and use reported speech and the first conditional to explain who had priority.",
+     "teacher": "Before Hero tells you the decision, guess who my boss chose as number two, and say why. Then correct his reported speech.",
+     "student": "Kể: sếp bình tĩnh → phòng chờ → tìm vé → thứ tự ưu tiên → tin tốt. Trước khi nói đáp án, hỏi cô đoán xem ai đi thứ hai: đây là chỗ tương tác hay nhất.",
+     "lines": [
+      "1 (B2): My boss stayed very calm. He had a VIP ticket, so he took us to the lounge, and we had a buffet there.",
+      "2 (B2): He asked his secretary to find the next available flight, but all the later flights were fully booked.",
+      "3 (B2): We looked at every option. My boss also asked someone he knew at the airport for help. Any seat in any class was fine.",
+      "4 (B2): Then we had to decide who would go first. If there was only one ticket, my boss would go.",
+      "Ask Lorraine (B2): If there were two tickets, who should go with him: me or the project director? What do you think?",
+      "5 (B2): I said the project director should go, because we weren't going to agree the price that day, and he could present the technical part.",
+      "6 (B2): But my boss disagreed. He said we would negotiate the final price at that meeting, so I had to be the second person.",
+      "7 (B2): We waited and had lunch. Then we got some good news: they were bringing in another plane at 11:30, and they were 99 per cent sure we would take off.",
+      "8 (B2): All three of us were so relieved. We were really lucky!",
+      "Lesson (C1): He put the purpose of the meeting before anyone's feelings, including mine."
+     ],
+     "facts": [
+      "Đoạn 'ông anh đi cùng đi ra khỏi sân bay' trong bản ghi giọng nói nghe chưa rõ nên không đưa vào bài.",
+      "Không nêu tên dự án, tên khách hàng hay con số giá. Nói 'a new project' và 'the price' là đủ."
+     ],
+     "vocab": [
+      [
+       "the lounge",
+       "phòng chờ hạng thương gia / VIP"
+      ],
+      [
+       "the next available flight",
+       "chuyến bay sớm nhất còn chỗ"
+      ],
+      [
+       "fully booked",
+       "hết chỗ"
+      ],
+      [
+       "any class",
+       "hạng vé nào cũng được"
+      ],
+      [
+       "have priority",
+       "được ưu tiên"
+      ],
+      [
+       "project director",
+       "giám đốc dự án"
+      ],
+      [
+       "negotiate the final price",
+       "thương thảo chốt giá"
+      ],
+      [
+       "take off",
+       "cất cánh"
+      ],
+      [
+       "relieved",
+       "nhẹ nhõm"
+      ]
+     ],
+     "traps": [
+      [
+       "All the flight is full",
+       "All the flights were full",
+       "all the + số nhiều + were."
+      ],
+      [
+       "My boss said me that…",
+       "My boss told me that… / My boss said that…",
+       "tell sb; say không đi thẳng với người."
+      ],
+      [
+       "If have one ticket, my boss go first",
+       "If there was only one ticket, my boss would go first",
+       "there is/was; tường thuật → would."
+      ],
+      [
+       "We were very relief",
+       "We were very relieved",
+       "relief là danh từ; relieved là tính từ."
+      ],
+      [
+       "easy to find the ticket",
+       "It wasn't easy for us to find a ticket",
+       "It's (not) easy for sb to V, lỗi lặp nhiều nhất Buổi 36."
+      ]
+     ],
+     "cut50": "12:00–21:00. Câu 1, 2, 4, câu đố cho cô, 6, 7, 8.",
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "My boss stayed calm. He took us to the lounge, and we had something to eat while his secretary looked for another flight. The problem was that all the later flights were fully booked. So we had to decide who would go first. If there was only one ticket, my boss would go. I suggested that our project director should be second, because he could present the technical part. But my boss disagreed. He said we were going to negotiate the final price, so he needed me there. Then, after lunch, we heard that another plane was coming at 11:30. We were so relieved!"
+      },
+      {
+       "lv": "C1",
+       "txt": "What impressed me was how composed my boss was. While his secretary chased every available seat, he was already working out who mattered most in that room. I argued for our project director, since I assumed we'd be discussing technical matters. He overruled me: this was the meeting where the price would be settled, so I had to be there. In the end we didn't have to choose, because a replacement aircraft was brought in and all three of us got away."
+      }
+     ]
+    },
+    {
+     "min": "8",
+     "min50": "6",
+     "part": "New",
+     "talk": "7",
+     "t": "Phần 4 · Thirty minutes early: the cold, the meeting and the flight home",
+     "aim": "Finish the story with a clear ending, compare the weather in two cities, and describe the meeting without confidential details.",
+     "teacher": "Ask Hero how he felt when he walked into the meeting. Then check his comparatives, 'degrees', and past tense in the ending.",
+     "student": "Kể: đến sớm 30 phút → trời lạnh → cuộc họp thành công → ghé một công trường → bay về lúc 8 giờ tối → quà của sếp. Cuộc họp chỉ nói chung, không nêu con số.",
+     "lines": [
+      "1 (B2): We took off, and in the end we arrived thirty minutes before the meeting!",
+      "2 (B2): But it was freezing in Hanoi! It was about 14 degrees, while in Ho Chi Minh City it was 27 or 28.",
+      "3 (B2): The meeting was a success. The client could see how much energy we had, so the negotiation moved quickly.",
+      "4 (B2): They understood our situation, and both sides were flexible.",
+      "5 (B2): After that, we visited a construction site, and then we went back to the airport for our flight at eight p.m.",
+      "6 (B2): We landed at about ten. My boss had bought some local specialities for each of us to take home to our families. That was so thoughtful!",
+      "Ending (B2): Everything went so well after that. It felt like it was meant to be.",
+      "Ending (C1): Looking back, everything fell into place, even the delay.",
+      "Polite limit (B2): I'm afraid I can't share the details, because they're confidential.",
+      "Ask Lorraine (B2): Is it ever cold in Cebu? What's the coldest place you've ever been to?"
+     ],
+     "facts": [
+      "Nhiệt độ và giờ giấc theo lời anh kể: Hà Nội khoảng 14°C, TP.HCM 27–28°C, bay về 20:00, hạ cánh khoảng 22:00.",
+      "Bảo mật: không kể tên khách hàng, tên dự án hay bất kỳ con số nào của cuộc họp. Nếu cô hỏi, dùng câu 'Polite limit'."
+     ],
+     "vocab": [
+      [
+       "freezing",
+       "lạnh cóng"
+      ],
+      [
+       "degrees",
+       "độ (số nhiều)"
+      ],
+      [
+       "be a success",
+       "thành công"
+      ],
+      [
+       "flexible",
+       "linh hoạt"
+      ],
+      [
+       "construction site",
+       "công trường"
+      ],
+      [
+       "local specialities",
+       "đặc sản địa phương"
+      ],
+      [
+       "thoughtful",
+       "chu đáo"
+      ],
+      [
+       "it was meant to be",
+       "như đã được sắp đặt"
+      ],
+      [
+       "confidential",
+       "bảo mật"
+      ]
+     ],
+     "traps": [
+      [
+       "14 degree",
+       "14 degrees /dɪˈɡriːz/",
+       "Số nhiều, đọc rõ /z/ cuối."
+      ],
+      [
+       "Hanoi is more cold than",
+       "Hanoi is colder than Ho Chi Minh City",
+       "cold → colder."
+      ],
+      [
+       "We arrived before the meeting 30 minutes",
+       "We arrived 30 minutes before the meeting",
+       "Khoảng thời gian đứng trước before."
+      ],
+      [
+       "The meeting was very success",
+       "The meeting was very successful / was a success",
+       "success là danh từ; successful là tính từ."
+      ],
+      [
+       "My boss buy gift for we",
+       "My boss bought gifts for us",
+       "buy → bought; for us."
+      ]
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "In the end, we arrived thirty minutes before the meeting! It was freezing in Hanoi, only about 14 degrees, and we had come from 28 degrees. The meeting was a success. The client could see our energy, and both sides were flexible. After that, we visited a construction site, and then we flew home at eight in the evening. My boss bought some local specialities for each of us to take home to our families. We landed at about ten. I was tired, but I was very happy. It felt like it was meant to be."
+      },
+      {
+       "lv": "C1",
+       "txt": "Against all the odds, we walked in half an hour early, straight from 28 degrees into 14. The client picked up on our energy, and what could have been a drawn-out negotiation moved remarkably fast. We even squeezed in a site visit before the flight home. The touch I'll remember, though, is my boss buying local specialities for each of our families. Looking back, everything fell into place, even the delay."
+      }
+     ],
+     "cut50": "21:00–27:00. Câu 1, 2, 3, 6 và Ending."
+    },
+    {
+     "part": "New",
+     "t": "Phần 5 · Home at eleven, and Sunday in the park",
+     "aim": "End the story on a personal note: getting home, playing with my son, and how it gave me my energy back.",
+     "teacher": "Ask Hero one follow-up question about his son or the park. Correct his past tense and 'energy'.",
+     "student": "Kể 5 câu: về nhà 11 giờ → con còn thức → ngủ → sáng Chủ nhật ra công viên → thấy hồi phục. Rồi hỏi cô 1 câu.",
+     "lines": [
+      "1 (B2): I got home at about eleven p.m. I had been out for almost the whole day!",
+      "2 (B2): I thought my son would be asleep, but he was still awake. We played for a little while, and then we both fell asleep.",
+      "3 (B2): On Sunday morning, I took him to the park near our home to play in the sand.",
+      "4 (B2): The park has just been renovated. It has new sand and new play equipment, so we were both excited.",
+      "5 (B2): I was really tired, but playing with him gave me my energy back.",
+      "Feeling (C1): I was running on empty, but an hour in the sandpit with my son recharged me.",
+      "Ask Lorraine (B2): What do you do to get your energy back after a long week?"
+     ],
+     "facts": [
+      "Trong lúc kể, anh nói đi từ 11 giờ sáng tới 11 giờ đêm, nhưng 8:30 sáng đã chạy ra sân bay, nên câu mẫu nói 'almost the whole day'."
+     ],
+     "vocab": [
+      [
+       "be still awake",
+       "vẫn còn thức"
+      ],
+      [
+       "fall asleep – fell asleep",
+       "ngủ thiếp đi"
+      ],
+      [
+       "be renovated",
+       "được cải tạo, làm mới"
+      ],
+      [
+       "sandpit",
+       "hố cát chơi"
+      ],
+      [
+       "play equipment",
+       "thiết bị vui chơi (không đếm được)"
+      ],
+      [
+       "give me my energy back",
+       "giúp tôi hồi phục"
+      ]
+     ],
+     "traps": [
+      [
+       "My son still not sleep",
+       "My son was still awake",
+       "Thiếu to be; awake là tính từ."
+      ],
+      [
+       "In Sunday morning I bring my son to park",
+       "On Sunday morning I took my son to the park",
+       "On + ngày; took; the park."
+      ],
+      [
+       "many equipments",
+       "new play equipment / a lot of equipment",
+       "equipment không đếm được, không s."
+      ],
+      [
+       "I feel recover energy",
+       "It gave me my energy back",
+       "give sb their energy back."
+      ]
+     ],
+     "min": "5",
+     "min50": "4",
+     "talk": "4",
+     "cut50": "27:00–31:00. Câu 1, 2, 3, 5 và 1 câu hỏi."
+    },
+    {
+     "min": "8",
+     "min50": "7",
+     "part": "New",
+     "talk": "5",
+     "t": "Phần 6 · Role-play: negotiating a price (invented case)",
+     "aim": "Use polite negotiation language: explain a higher price, react to a discount request, and make a conditional offer.",
+     "teacher": "You are the client. Say: 'Your price is higher than the others. Could you reduce it by six per cent?' Push back once, then accept a fair offer. All the numbers are invented.",
+     "student": "Cô đóng vai khách hàng, anh là nhà thầu. Đây là tình huống bịa, số liệu bịa. Theo 4 bước: ghi nhận → giải thích giá → đề nghị có điều kiện → chốt lại. Không dùng số thật của cuộc họp thứ Bảy.",
+     "lines": [
+      "Client: Your price is higher than the others. Could you reduce it by six per cent?",
+      "Acknowledge (B2): I understand your concern about the price.",
+      "Explain (B2): Our price is higher because the schedule is very tight, so we need more people on site.",
+      "Client: Can we meet in the middle?",
+      "Offer (B2): I'm afraid that would be difficult for us. We could reduce the price by two per cent if you could agree to faster payment.",
+      "Offer (C1): We have some room to move on price, provided that we can also look at the payment terms.",
+      "Close (B2): So, just to confirm: two per cent, with payment within thirty days. Is that right?",
+      "Careful answer (B2): Thank you for the suggestion. We'd need some time to consider it carefully."
+     ],
+     "facts": [
+      "Mọi con số trong phần này là bịa để luyện, không liên quan đến dự án thật.",
+      "Công thức đàm phán: nhượng bộ luôn đi kèm điều kiện: We could… if you could…"
+     ],
+     "vocab": [
+      [
+       "reduce the price by 2%",
+       "giảm giá 2% (by = mức giảm)"
+      ],
+      [
+       "meet in the middle",
+       "mỗi bên nhường một nửa"
+      ],
+      [
+       "a tight schedule",
+       "tiến độ gấp"
+      ],
+      [
+       "payment terms",
+       "điều khoản thanh toán"
+      ],
+      [
+       "provided that",
+       "với điều kiện là"
+      ],
+      [
+       "mobilise workers",
+       "huy động công nhân"
+      ],
+      [
+       "consider sth carefully",
+       "cân nhắc kỹ"
+      ]
+     ],
+     "traps": [
+      [
+       "We can reduce to 2%",
+       "We can reduce the price by 2%",
+       "by = giảm đi bao nhiêu; to = còn bao nhiêu. Sai là lệch hẳn nghĩa."
+      ],
+      [
+       "Our price is high than competitor",
+       "Our price is higher than our competitor's",
+       "higher than; 's = giá của đối thủ."
+      ],
+      [
+       "half half",
+       "meet in the middle / split the difference",
+       "'Cưa đôi' không nói half half."
+      ],
+      [
+       "If you will pay faster, we reduce",
+       "If you pay faster, we can reduce the price",
+       "Sau if dùng hiện tại đơn, không will."
+      ]
+     ],
+     "cut50": "31:00–38:00. Diễn 1 lượt, cô sửa, diễn lại 1 lượt."
+    },
+    {
+     "min": "6",
+     "min50": "6",
+     "part": "New",
+     "talk": "4",
+     "t": "Phần 7 · What I learned: staying calm and choosing priorities",
+     "aim": "Turn a story into an opinion: give a point, a reason, an example from Saturday and a conclusion (PREP), without preparation.",
+     "teacher": "Ask the two questions below, one at a time. Let Hero speak for 90 seconds each time, correct him, then let him try again.",
+     "student": "Trả lời theo PREP, mỗi câu 60–90 giây, lấy ví dụ từ thứ Bảy. Sau đó hỏi cô về một chuyến đi trục trặc của cô.",
+     "lines": [
+      "Teacher question 1: What makes a good leader in a crisis?",
+      "Point (B2): I think a good leader stays calm, because the team copies the leader's feelings.",
+      "Example (B2): On Saturday, my boss didn't blame anyone. He gave each person a clear task.",
+      "Teacher question 2: Do you agree with your boss's decision about the second ticket?",
+      "Point (B2): At first I didn't agree, but now I understand. The most important question is: what is the goal of this meeting?",
+      "Point (B2): The goal was the price, so the person who knew the price had to be there.",
+      "What I'd change (B2): Next time, I'd fly the evening before. It's easy for one delay to ruin the whole plan.",
+      "What I'd change (C1): For a meeting that matters, I'd build in a buffer, just as we do in a construction schedule.",
+      "Ask Lorraine (B2): Have you ever missed something important because of a delay?"
+     ],
+     "facts": [
+      "Liên hệ công việc: 'buffer' hay 'float' trong tiến độ thi công chính là khoảng dự phòng cho chuyến bay."
+     ],
+     "vocab": [
+      [
+       "in a crisis",
+       "trong tình huống khẩn cấp"
+      ],
+      [
+       "blame",
+       "đổ lỗi"
+      ],
+      [
+       "a clear task",
+       "nhiệm vụ rõ ràng"
+      ],
+      [
+       "ruin the plan",
+       "làm hỏng kế hoạch"
+      ],
+      [
+       "build in a buffer",
+       "chừa khoảng dự phòng"
+      ],
+      [
+       "priority",
+       "ưu tiên"
+      ]
+     ],
+     "traps": [
+      [
+       "A good leader need calm",
+       "A good leader needs to stay calm",
+       "needs to + V; stay calm."
+      ],
+      [
+       "I am agree",
+       "I agree",
+       "agree là động từ, không có am."
+      ],
+      [
+       "We should priority the meeting",
+       "We should prioritise the meeting",
+       "priority là danh từ; prioritise là động từ."
+      ],
+      [
+       "one delay easy to ruin the plan",
+       "It's easy for one delay to ruin the plan",
+       "It's easy for sth to V."
+      ]
+     ],
+     "cut50": "38:00–44:00. 2 câu hỏi của cô, mỗi câu 60 giây; hỏi cô 1 câu."
+    },
+    {
+     "min": "4",
+     "min50": "2",
+     "part": "New",
+     "talk": "2",
+     "t": "Phần 8 · Goodbye 2026, hello 2027",
+     "aim": "Ask about New Year in the Philippines, share one result of 2026 and one goal for 2027, and confirm the next lesson.",
+     "teacher": "Tell Hero which New Year traditions your family really follows. Then ask him for one goal for 2027.",
+     "student": "Hỏi cô về đêm giao thừa → nói 1 kết quả năm 2026 và 1 mục tiêu 2027 → chốt buổi thứ Sáu 01/01.",
+     "lines": [
+      "Ask (B2): I read that Filipino families put twelve round fruits on the table for New Year. Do you do that?",
+      "React (B2): That's interesting! In Vietnam, we also prepare fruit for Tet: a tray of five fruits.",
+      "2026 (B2): This year I've had two English lessons almost every week, and I'm much more confident when I speak.",
+      "2027 (B2): My goal for next year is to give a presentation in English at work by June.",
+      "2027 (C1): By this time next year, I want to be running meetings in English, not just surviving them.",
+      "Next lesson (B2): Our next lesson is on Friday, New Year's Day. Are you teaching that day, or would you like to move it?",
+      "Wish (B2): I wish you and your family a happy and healthy New Year!"
+     ],
+     "facts": [
+      "Giao thừa ở Philippines: bữa ăn nửa đêm Media Noche, 12 loại quả tròn cho 12 tháng, mặc đồ chấm bi, trẻ con nhảy lên lúc nửa đêm để cao thêm, làm ồn để xua điều xấu (Western Union).",
+      "01/01/2027 là ngày lễ chính thức ở Philippines, rơi vào thứ Sáu (Inquirer), trùng lịch học thứ Sáu 22:00. Nên hỏi cô.",
+      "Mục tiêu thuyết trình ở công ty trước tháng 6/2027 là mục tiêu anh đã đặt từ Buổi 32."
+     ],
+     "vocab": [
+      [
+       "Media Noche",
+       "bữa ăn đêm giao thừa (Philippines)"
+      ],
+      [
+       "round fruits",
+       "các loại quả tròn"
+      ],
+      [
+       "New Year's Eve / New Year's Day",
+       "đêm 31/12 / ngày 1/1"
+      ],
+      [
+       "be confident",
+       "tự tin"
+      ]
+     ],
+     "traps": [
+      [
+       "Happy new year for you",
+       "Happy New Year to you",
+       "Happy New Year to sb."
+      ],
+      [
+       "twelve round fruit",
+       "twelve round fruits",
+       "Đếm loại quả → fruits."
+      ],
+      [
+       "In this year I learn English",
+       "This year I've learned a lot of English",
+       "Năm chưa hết → present perfect; không có In."
+      ]
+     ],
+     "cut50": "44:00–46:00. 1 mục tiêu 2027 và chốt lịch thứ Sáu."
+    },
+    {
+     "min": "4",
+     "min50": "4",
+     "part": "Wrap-up",
+     "talk": "2",
+     "t": "Phần 9 · Feedback: three corrections and one retell",
+     "aim": "Leave with three corrections and one improved 30-second version of the story.",
+     "teacher": "Give Hero three corrections: one past tense, one plural -s and one sound. Then let him retell the whole trip in 30 seconds.",
+     "student": "Ghi 3 lỗi, rồi kể lại cả chuyến đi trong 30 giây (5 câu).",
+     "lines": [
+      "Ask (B2): Could you give me three corrections from tonight?",
+      "Clarify (B2): Which words were hard to understand?",
+      "Retell (B2): Our flight was delayed until six p.m. My boss stayed calm. All the other flights were full. Then another plane came, and we took off. We arrived thirty minutes early!",
+      "Close (B2): Thank you, Lorraine. See you on Friday, or another day if you prefer!"
+     ],
+     "vocab": [
+      [
+       "retell",
+       "kể lại"
+      ],
+      [
+       "hard to understand",
+       "khó nghe ra"
+      ]
+     ],
+     "traps": [
+      [
+       "priority /ˈpraɪəti/",
+       "priority /praɪˈɒrəti/",
+       "Nhấn âm 2: prai-O-ri-ty."
+      ],
+      [
+       "delay đọc thiếu âm cuối",
+       "delayed /dɪˈleɪd/",
+       "Bật /d/ cuối, nếu không cô nghe thành hiện tại."
+      ],
+      [
+       "airport /'eə.pɔː/ thiếu t",
+       "airport /ˈeəpɔːt/",
+       "Giữ /t/ cuối."
+      ]
+     ],
+     "cut50": "46:00–50:00. 3 lỗi + kể lại 30 giây."
+    }
+   ],
+   "targets": [
+    {
+     "k": "talk",
+     "op": ">=",
+     "v": 65,
+     "vi": "Anh nói ≥ 65% thời lượng (Buổi 36: 52%)"
+    },
+    {
+     "k": "cat:past",
+     "op": "<=",
+     "v": 2,
+     "vi": "Quá khứ đơn ≤ 2 lỗi (cả buổi là kể chuyện)"
+    },
+    {
+     "k": "cat:passive",
+     "op": "<=",
+     "v": 1,
+     "vi": "Bị động ≤ 1 (was delayed, were booked)"
+    },
+    {
+     "k": "cat:core",
+     "op": "<=",
+     "v": 3,
+     "vi": "Thiếu to be / động từ ≤ 3 (Buổi 36: 5)"
+    },
+    {
+     "k": "cat:plural",
+     "op": "<=",
+     "v": 2,
+     "vi": "Số nhiều ≤ 2 (flights, degrees, tickets; Buổi 36: 4)"
+    },
+    {
+     "k": "cat:question",
+     "op": "<=",
+     "v": 1,
+     "vi": "Câu hỏi sai cấu trúc ≤ 1 (Buổi 36: 3)"
+    },
+    {
+     "k": "cat:pron",
+     "op": "<=",
+     "v": 3,
+     "vi": "Từ cô không nghe ra ≤ 3 (Buổi 36: 6)"
+    },
+    {
+     "k": "score:Nói",
+     "op": ">=",
+     "v": 42,
+     "vi": "Điểm Nói Preply ≥ 42 (Buổi 36: 42)"
+    }
+   ],
+   "note": "Hi Lorraine,\n\nI hope you had a wonderful Christmas! Tonight I'd like to tell you a true story and then talk about it with you.\n\n1. First, I'd love to hear about your Christmas.\n2. My story: on Saturday I had to fly to Hanoi with my boss for an important meeting, and our flight was delayed by more than eight hours. I'll tell you how we solved it, and about my Sunday in the park with my son.\n3. In the middle of the story I'll ask you to guess a decision my boss made.\n4. A short role-play with invented numbers: you are the client and you ask me for a discount.\n5. Then please ask me: What makes a good leader in a crisis? Do you agree with your boss's decision?\n6. At the end, let's talk about New Year in the Philippines and our Friday lesson, because it's New Year's Day.\n\nPlease let me finish the story first, then correct my past tense, my plural -s and my final sounds.\n\nSee you soon!\nHung",
+   "ielts": {
+    "topic": "Travel problems, staying calm and making decisions",
+    "vi": "Đề IELTS đồng bộ Buổi 38: kể một chuyến đi trục trặc, bị động, câu tường thuật, lãnh đạo và ưu tiên. Bài nghe và bài đọc là tình huống hư cấu để luyện.",
+    "kb": [],
+    "vocab": [
+     [
+      "be delayed until",
+      "bị dời đến",
+      "The flight was delayed until six p.m."
+     ],
+     [
+      "fully booked",
+      "hết chỗ",
+      "All the later flights were fully booked."
+     ],
+     [
+      "the next available flight",
+      "chuyến sớm nhất còn chỗ",
+      "Could you put us on the next available flight?"
+     ],
+     [
+      "just in time",
+      "vừa kịp lúc",
+      "We got to the gate just in time."
+     ],
+     [
+      "miss a meeting",
+      "lỡ cuộc họp",
+      "I don't want to miss the meeting."
+     ],
+     [
+      "relieved",
+      "nhẹ nhõm",
+      "We were so relieved when we took off."
+     ],
+     [
+      "have priority",
+      "được ưu tiên",
+      "Safety always has priority."
+     ],
+     [
+      "stay calm",
+      "giữ bình tĩnh",
+      "Good leaders stay calm under pressure."
+     ],
+     [
+      "take off",
+      "cất cánh",
+      "The plane took off at noon."
+     ],
+     [
+      "build in a buffer",
+      "chừa khoảng dự phòng",
+      "Always build in a buffer for important trips."
+     ],
+     [
+      "announcement",
+      "thông báo",
+      "We heard an announcement at the gate."
+     ],
+     [
+      "negotiate",
+      "thương thảo",
+      "We negotiated the final price."
+     ]
+    ],
+    "grammar": [
+     {
+      "t": "Bị động quá khứ: was delayed, were booked",
+      "vi": "Chuyến bay không tự hoãn: nó bị hoãn → was/were + V3.",
+      "pattern": "S + was/were + V3 (+ until/by …)",
+      "ex": [
+       "The flight was delayed until 6 p.m.",
+       "All the seats were booked.",
+       "Another plane was brought in."
+      ],
+      "drill": [
+       [
+        "The flight / delay / until six",
+        "The flight was delayed until six."
+       ],
+       [
+        "All the tickets / sell",
+        "All the tickets were sold."
+       ],
+       [
+        "The meeting / move / to Monday",
+        "The meeting was moved to Monday."
+       ]
+      ]
+     },
+     {
+      "t": "Câu tường thuật: say, tell, ask",
+      "vi": "say (that) + câu; tell + người + (that); ask + người + to V. will → would, can → could.",
+      "pattern": "He said (that) S + would… · He told me (that)… · He asked me to V",
+      "ex": [
+       "He said we would negotiate the price.",
+       "He told me that I had to go.",
+       "He asked his secretary to find a flight."
+      ],
+      "drill": [
+       [
+        "\"Find a flight,\" he said to her. (ask)",
+        "He asked her to find a flight."
+       ],
+       [
+        "\"We will agree the price today,\" he said.",
+        "He said we would agree the price that day."
+       ],
+       [
+        "\"You must go,\" he said to me. (tell)",
+        "He told me that I had to go."
+       ]
+      ]
+     }
+    ],
+    "listen": {
+     "t": "Section 1-style: changing a flight at the airline desk",
+     "vi": "Đoạn thoại hư cấu ~150 từ (giọng máy đọc). Ở mức C1 chỉ nghe 1 lần.",
+     "txt": "Good morning. How can I help you? Hello. Our flight to Da Nang has been delayed until five p.m., and we have a meeting at two. Is there an earlier flight? Let me check. How many passengers are there? There are three of us. I'm sorry, the ten o'clock flight is fully booked. There are two seats on the eleven fifteen flight, but they're in business class. That's fine. Two of us can take those seats. What about our colleague? I can put him on the waiting list. If somebody cancels, he'll have priority. Thank you. Is there an extra charge? No, there isn't, because the delay is our responsibility. Please go to gate twelve by ten forty-five. And could I have a phone number, so that we can contact your colleague? Of course. I'll write it down for you. Thank you for your help.",
+     "gaps": [
+      [
+       "The original flight is delayed until ____ p.m.",
+       [
+        "five",
+        "5"
+       ]
+      ],
+      [
+       "There are ____ passengers in the group.",
+       [
+        "three",
+        "3"
+       ]
+      ],
+      [
+       "The two seats are in ____ class.",
+       [
+        "business"
+       ]
+      ],
+      [
+       "The colleague goes on the ____ list.",
+       [
+        "waiting"
+       ]
+      ],
+      [
+       "They must go to gate ____.",
+       [
+        "twelve",
+        "12"
+       ]
+      ]
+     ],
+     "mcq": [
+      [
+       "Why do they need an earlier flight?",
+       [
+        "They have a meeting at two",
+        "They want business class",
+        "Their colleague is ill"
+       ],
+       0
+      ],
+      [
+       "What is the problem with the ten o'clock flight?",
+       [
+        "It is cancelled",
+        "It is too expensive",
+        "It is fully booked"
+       ],
+       2
+      ],
+      [
+       "Why is there no extra charge?",
+       [
+        "They are regular customers",
+        "The airline is responsible for the delay",
+        "The seats are in economy"
+       ],
+       1
+      ]
+     ]
+    },
+    "read": {
+     "t": "Why calm leaders make better decisions",
+     "vi": "Bài đọc luyện tập ~230 từ, 15 phút (bài tự soạn, không trích nghiên cứu). Dạng: True/False/Not Given, điền từ, trắc nghiệm.",
+     "txt": "A Plans fail. Flights are delayed, deliveries arrive late, and key people fall ill. What separates a strong team from a weak one is often not the plan itself, but the first ten minutes after it breaks down.\n\nB In those minutes, people look at their leader. If the leader panics or looks for someone to blame, the team becomes silent, and useful ideas are lost. If the leader stays calm and gives each person a clear task, the team starts to solve the problem.\n\nC A calm leader also asks a better question. Instead of asking 'Who is the most senior person?', he or she asks 'What is the purpose?'. Imagine that only two people can attend a meeting. If the meeting is about design, the engineer should go. If it is about price, the person who prepared the price should go. The answer may disappoint someone, but it is easy to explain.\n\nD Finally, good leaders learn from the problem. Construction managers add extra time, called a buffer or float, to their schedules, because they know that rain and late deliveries are normal. Travellers can do the same. Arriving the evening before an important meeting costs one hotel night. Missing the meeting may cost far more.",
+     "tfng": [
+      [
+       "The writer says that good plans never fail.",
+       "F"
+      ],
+      [
+       "Blaming people can stop useful ideas.",
+       "T"
+      ],
+      [
+       "The most senior person should always attend.",
+       "F"
+      ],
+      [
+       "Float is extra time in a schedule.",
+       "T"
+      ],
+      [
+       "Most managers travel the evening before a meeting.",
+       "NG"
+      ]
+     ],
+     "complete": [
+      [
+       "Each person should get a clear ____.",
+       [
+        "task"
+       ]
+      ],
+      [
+       "The key question is about the ____ of the meeting.",
+       [
+        "purpose"
+       ]
+      ],
+      [
+       "Extra time in a schedule is a float or a ____.",
+       [
+        "buffer"
+       ]
+      ]
+     ],
+     "mcq": [
+      [
+       "What is paragraph C mainly about?",
+       [
+        "Choosing people by purpose",
+        "Designing a building",
+        "Training engineers"
+       ],
+       0
+      ],
+      [
+       "What does the writer suggest in paragraph D?",
+       [
+        "Cancelling risky meetings",
+        "Paying for faster flights",
+        "Allowing extra time"
+       ],
+       2
+      ]
+     ]
+    },
+    "write": [
+     {
+      "k": "t2",
+      "t": "Task 2 · Opinion essay",
+      "p": "Some people believe that the most important quality of a leader is the ability to stay calm under pressure. To what extent do you agree or disagree? Give reasons for your answer and include relevant examples.",
+      "min": 250,
+      "min_b1": 180,
+      "time": 40,
+      "outline": [
+       "Mở bài: paraphrase + quan điểm (largely agree).",
+       "Thân 1: bình tĩnh giúp cả nhóm nghĩ rõ + ví dụ chuyến bay.",
+       "Thân 2: chưa đủ, còn cần quyết đoán và biết mục tiêu.",
+       "Kết bài: nhắc quan điểm."
+      ],
+      "phrases": [
+       "I largely agree that…",
+       "The main reason is that…",
+       "A good example of this is…",
+       "That said, calmness alone is not enough.",
+       "On balance, …"
+      ]
+     },
+     {
+      "k": "t1",
+      "t": "Task 1 (General) · Email about a delayed flight",
+      "p": "Your flight has been delayed and you may arrive late for a meeting with a client. Write an email to the client. In your email: explain what has happened; apologise and give your new arrival time; suggest how the meeting can start without you.",
+      "min": 150,
+      "min_b1": 100,
+      "time": 20,
+      "outline": [
+       "Dear Mr/Ms …, + lý do viết email.",
+       "Đoạn 1: chuyến bay bị dời, giờ mới.",
+       "Đoạn 2: xin lỗi + giờ đến dự kiến.",
+       "Đoạn 3: đề xuất đồng nghiệp trình bày phần kỹ thuật trước (online)."
+      ],
+      "phrases": [
+       "I am writing to let you know that…",
+       "Our flight has been delayed until…",
+       "I apologise for any inconvenience.",
+       "We now expect to arrive at…",
+       "May I suggest that…"
+      ]
+     }
+    ],
+    "speak": {
+     "p1": [
+      {
+       "q": "Do you often travel by plane?",
+       "m": "Yes, quite often, mostly for work. Last Saturday I flew to Hanoi and came back on the same day.",
+       "c1": "Fairly often, almost always for work, and usually there and back in a day."
+      },
+      {
+       "q": "What do you do when your flight is delayed?",
+       "m": "I tell the people who are waiting for me, and then I look for another flight. After that, I read or answer emails.",
+       "c1": "I let people know straight away, then look for alternatives before I allow myself a coffee."
+      },
+      {
+       "q": "Do you prefer hot or cold weather?",
+       "m": "I like cool weather, but 14 degrees is too cold for me! I live in the south, so I'm used to the heat.",
+       "c1": "Cool rather than cold: anything below fifteen degrees and I'm out of my comfort zone."
+      },
+      {
+       "q": "Are you usually early or late?",
+       "m": "I try to be early, especially for meetings. If I arrive early, I have time to prepare.",
+       "c1": "Early, on principle. It buys me time to settle in and read the room."
+      }
+     ],
+     "p2": {
+      "q": "Describe a journey that did not go as planned.",
+      "bul": [
+       "where you were going",
+       "what went wrong",
+       "how the problem was solved",
+       "and explain how you felt about it."
+      ],
+      "notes": [
+       "Where: Hanoi, meeting at 3 p.m.",
+       "Wrong: delayed 9:40 → 6 p.m.",
+       "Solved: boss calm, all flights full, another plane at 11:30",
+       "Arrived 30 minutes early, 14 degrees",
+       "Felt: worried → relieved"
+      ],
+      "m": "I'd like to talk about a trip to Hanoi last Saturday. I was travelling with my boss and our project director, and we had an important meeting at three in the afternoon. Our flight was at 9:40, but when we got to the gate, nobody was boarding. Then we heard that the flight was delayed until six p.m. I was really worried, because the meeting was very important to us. My boss stayed calm. He took us to the lounge, and he asked his secretary to find another flight. Unfortunately, all the later flights were fully booked. We even discussed who should go first if there was only one ticket. Then we got some good news. Another plane was brought in, and we took off much earlier than we expected. We arrived thirty minutes before the meeting. It was only 14 degrees in Hanoi, so I was very cold, but the meeting was a success, and we flew home the same evening. I learned two things that day. First, a leader has to stay calm. Second, next time I'll fly the evening before."
+     },
+     "p3": [
+      {
+       "q": "Why do some people panic when plans change?",
+       "m": "I think they feel they've lost control. If they have a second plan, it's easier for them to stay calm."
+      },
+      {
+       "q": "Should airlines pay passengers when flights are delayed?",
+       "m": "Yes, if the airline caused the delay. But if the reason is bad weather, I think food and clear information are enough."
+      },
+      {
+       "q": "Can video calls replace business trips?",
+       "m": "For small updates, yes. But for negotiation, I prefer to meet face to face, because you can see people's reactions."
+      },
+      {
+       "q": "What makes a good decision-maker?",
+       "m": "A good decision-maker knows the goal, listens to the team, and then decides quickly. They also explain the reason."
+      }
+     ]
+    }
+   }
   }
  ],
  "work": [
