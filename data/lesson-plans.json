@@ -6833,8 +6833,8 @@
    "time": "22:00",
    "duration": 60,
    "teacher": "Ms. Lorraine",
-   "title": "Buổi 38 · The day we almost missed the meeting: a delayed flight to Hanoi",
-   "vi": "Buổi thứ Hai 28/12, 22:00 (theo lịch trong app, anh kiểm tra lại trên Preply). Phần chính là chuyện thật của anh hôm thứ Bảy: chạy gấp ra sân bay, chuyến bay bị dời đến 18:00, sếp bình tĩnh tìm phương án, chọn ai đi trước nếu chỉ có một vé, rồi may mắn bay được, đến sớm 30 phút, họp thành công, mang quà về, rồi sáng Chủ nhật dắt con ra công viên chơi cát. Từ câu chuyện chuyển sang luyện đàm phán giá bằng tình huống bịa, quan điểm về lãnh đạo và năm mới. Phần 1, 6, 7, 8, 9 là em đề xuất thêm, thiếu giờ thì bỏ Phần 6 hoặc 8 trước. Số liệu thật của cuộc họp không đưa vào đây vì web là công khai.",
+   "title": "Buổi 38 · A delayed flight to Hanoi, my weekend, and today's news about Cuba",
+   "vi": "Buổi thứ Hai 28/12, 22:00 (theo lịch trong app, anh kiểm tra lại trên Preply). Theo dàn ý anh kể: hỏi cô về Noel → chuyến bay trễ đi Hà Nội (phần chính) → Chủ nhật chơi với con và đá banh → công việc năm tới → tin Mỹ và Cuba. Bản 50 phút đủ hết các ý, nhưng phải giữ đúng giờ: mỗi ý chỉ nói câu chính. Nếu trễ giờ, rút Phần 6 còn 1 câu và Phần 5 còn 3 câu; giữ Phần 2, 3 và 7. Phần 8 (năm mới) là dự phòng, chỉ có ở bản 60 phút. Vì web là công khai, giáo án không ghi số liệu hay thông tin nhận diện dự án.",
    "skills": null,
    "basedOn": [
     "L36"
@@ -6843,29 +6843,31 @@
     "Tell a true travel story for 5 minutes in the past simple, with the past perfect for earlier events.",
     "Use the passive correctly: was delayed, were fully booked, was brought in.",
     "Report what people said and decided: he said we would…, he asked his secretary to…",
-    "Turn the story into an opinion about leadership with PREP, and negotiate a price politely in a role-play.",
-    "Ask Lorraine five natural questions with the right auxiliary verb."
+    "Explain a business situation in four clear sentences.",
+    "Talk about sensitive news carefully, and ask for Lorraine's opinion politely."
    ],
    "prep": [
     "Đọc to bài mẫu B2 ở Phần 2 và Phần 3, mỗi bài 2 lần.",
     "Nhớ 4 mốc: 8:30 họp xong → 9:40 giờ bay → 6 p.m. giờ dời → 3 p.m. giờ họp.",
-    "Bảo mật: không kể tên khách hàng, tên dự án hay bất kỳ con số nào của cuộc họp. Thuộc câu: I'm afraid I can't share the details, because they're confidential.",
+    "Bảo mật: không kể tên khách hàng, loại công trình, địa phương hay bất kỳ con số nào của cuộc họp. Thuộc câu: I'm afraid I can't share the details, because they're confidential.",
     "Đọc rõ âm cuối 5 từ: delayed, booked, relieved, degrees, airport.",
     "Dán tin nhắn (note) vào chat Preply khi vào lớp."
    ],
    "stages": [
     {
-     "min": "5",
-     "min50": "4",
+     "min": "6",
+     "min50": "6",
      "part": "New",
      "talk": "2",
-     "t": "Phần 1 · After Christmas: how was your Noche Buena?",
-     "aim": "Open warmly, ask Lorraine about her Christmas with two correct questions, and lead into my trip.",
+     "t": "Phần 1 · After Christmas: church, the party and going out",
+     "aim": "Ask Lorraine about her Christmas with correct past simple questions, react, and lead into my trip.",
      "teacher": "Please tell Hero about your Christmas for two or three minutes. He'll listen and react, then start his story.",
-     "student": "Hỏi cô 2 câu về Noel, nghe và phản hồi 1 câu, rồi dẫn vào chuyện Hà Nội. Đừng kể ngay chi tiết, chỉ gợi tò mò.",
+     "student": "Hỏi cô 2–3 câu về Noel: sau lễ ở nhà thờ làm gì, tiệc có hoạt động gì, có đi đâu chơi không. Nghe, phản hồi 1 câu, rồi dẫn vào chuyện Hà Nội.",
      "lines": [
       "Opening (B2): Hi Lorraine! It's good to see you again. How was your Christmas?",
-      "Ask (B2): Did your whole family stay up for Noche Buena?",
+      "Ask 1 (B2): What did you do after church on Christmas Eve?",
+      "Ask 2 (B2): Did you play any games or do anything special at your Christmas party?",
+      "Ask 3 (B2): Did you go anywhere else with your family after that?",
       "React (B2): That sounds lovely. I'm glad you had time with your kids.",
       "Me (B2): I took a day trip to Hanoi for work on Saturday, and it nearly went wrong.",
       "Bridge (B2): Do you remember the meeting I told you about? Let me tell you what happened. It was like a film!",
@@ -6895,9 +6897,14 @@
        "How your Christmas?",
        "How was your Christmas?",
        "Thiếu to be."
+      ],
+      [
+       "After pray, you go where?",
+       "Where did you go after church?",
+       "Từ hỏi + did + S + V; 'sau buổi cầu nguyện' = after church / after Mass."
       ]
      ],
-     "cut50": "00:00–04:00. 2 câu hỏi, 1 phản hồi, 1 câu dẫn."
+     "cut50": "00:00–06:00. Hỏi 2–3 câu, 1 phản hồi, 1 câu dẫn."
     },
     {
      "min": "9",
@@ -6978,7 +6985,7 @@
        "Việc xảy ra trước → had + V3."
       ]
      ],
-     "cut50": "04:00–12:00. Câu 1–6, bỏ câu C1.",
+     "cut50": "06:00–14:00. Câu 1–6, bỏ câu C1.",
      "models": [
       {
        "lv": "B2",
@@ -6991,10 +6998,10 @@
      ]
     },
     {
-     "min": "11",
+     "min": "10",
      "min50": "9",
      "part": "New",
-     "talk": "9",
+     "talk": "8",
      "t": "Phần 3 (chính) · One ticket, three people: who flies first?",
      "aim": "Describe how my boss handled the problem, and use reported speech and the first conditional to explain who had priority.",
      "teacher": "Before Hero tells you the decision, guess who my boss chose as number two, and say why. Then correct his reported speech.",
@@ -7080,7 +7087,7 @@
        "It's (not) easy for sb to V, lỗi lặp nhiều nhất Buổi 36."
       ]
      ],
-     "cut50": "12:00–21:00. Câu 1, 2, 4, câu đố cho cô, 6, 7, 8.",
+     "cut50": "14:00–23:00. Câu 1, 2, 4, câu đố cho cô, 6, 7, 8.",
      "models": [
       {
        "lv": "B2",
@@ -7093,10 +7100,10 @@
      ]
     },
     {
-     "min": "8",
+     "min": "7",
      "min50": "6",
      "part": "New",
-     "talk": "7",
+     "talk": "6",
      "t": "Phần 4 · Thirty minutes early: the cold, the meeting and the flight home",
      "aim": "Finish the story with a clear ending, compare the weather in two cities, and describe the meeting without confidential details.",
      "teacher": "Ask Hero how he felt when he walked into the meeting. Then check his comparatives, 'degrees', and past tense in the ending.",
@@ -7192,20 +7199,21 @@
        "txt": "Against all the odds, we walked in half an hour early, straight from 28 degrees into 14. The client picked up on our energy, and what could have been a drawn-out negotiation moved remarkably fast. We even squeezed in a site visit before the flight home. The touch I'll remember, though, is my boss buying local specialities for each of our families. Looking back, everything fell into place, even the delay."
       }
      ],
-     "cut50": "21:00–27:00. Câu 1, 2, 3, 6 và Ending."
+     "cut50": "23:00–29:00. Câu 1, 2, 3, 6 và Ending."
     },
     {
      "part": "New",
-     "t": "Phần 5 · Home at eleven, and Sunday in the park",
-     "aim": "End the story on a personal note: getting home, playing with my son, and how it gave me my energy back.",
-     "teacher": "Ask Hero one follow-up question about his son or the park. Correct his past tense and 'energy'.",
-     "student": "Kể 5 câu: về nhà 11 giờ → con còn thức → ngủ → sáng Chủ nhật ra công viên → thấy hồi phục. Rồi hỏi cô 1 câu.",
+     "t": "Phần 5 · My Sunday: the park and football",
+     "aim": "Tell a short story about Sunday: playing with my son, then football, and how both helped me recover.",
+     "teacher": "Ask Hero one follow-up question about his son or his football team. Correct his past tense.",
+     "student": "Kể: về nhà 11 giờ, con còn thức → sáng Chủ nhật chơi cát → chiều đá banh → chỉ đá được 20–30 phút nhưng rất vui.",
      "lines": [
-      "1 (B2): I got home at about eleven p.m. I had been out for almost the whole day!",
-      "2 (B2): I thought my son would be asleep, but he was still awake. We played for a little while, and then we both fell asleep.",
-      "3 (B2): On Sunday morning, I took him to the park near our home to play in the sand.",
-      "4 (B2): The park has just been renovated. It has new sand and new play equipment, so we were both excited.",
-      "5 (B2): I was really tired, but playing with him gave me my energy back.",
+      "1 (B2): I got home at about eleven p.m. My son was still awake, so we played for a little while, and then we both fell asleep.",
+      "2 (B2): On Sunday morning, I took him to the park near our home to play in the sand. The park has just been renovated, so we were both excited.",
+      "3 (B2): I was really tired, but playing with him gave me my energy back.",
+      "4 (B2): In the afternoon, I played football. My head had been full of work all week, so I needed to relax.",
+      "5 (B2): I usually play the whole match, but this time I could only play for twenty or thirty minutes. I was exhausted!",
+      "6 (B2): But I really enjoyed it. It was a great way to end the week.",
       "Feeling (C1): I was running on empty, but an hour in the sandpit with my son recharged me.",
       "Ask Lorraine (B2): What do you do to get your energy back after a long week?"
      ],
@@ -7236,6 +7244,14 @@
       [
        "give me my energy back",
        "giúp tôi hồi phục"
+      ],
+      [
+       "the whole match",
+       "cả trận"
+      ],
+      [
+       "exhausted",
+       "kiệt sức"
       ]
      ],
      "traps": [
@@ -7255,182 +7271,199 @@
        "equipment không đếm được, không s."
       ],
       [
-       "I feel recover energy",
-       "It gave me my energy back",
-       "give sb their energy back."
+       "I only can play 20 minute",
+       "I could only play for 20 minutes",
+       "could only + V; for + khoảng thời gian; minutes."
+      ],
+      [
+       "I very enjoy football",
+       "I really enjoy football / I enjoy football very much",
+       "really đứng trước động từ."
       ]
      ],
+     "min": "6",
+     "min50": "5",
+     "talk": "5",
+     "cut50": "29:00–34:00. Câu 1, 2, 4, 5, 6."
+    },
+    {
      "min": "5",
+     "part": "New",
+     "t": "Phần 6 · Work next year: why public projects matter",
+     "aim": "Explain a business situation in four sentences: the market, the reason, our choice and the benefit.",
+     "teacher": "Ask Hero: Why are public projects important for your company next year? Correct his linking words and final -s.",
+     "student": "Nói 4 câu theo thứ tự: thị trường → lý do → lựa chọn → lợi ích. Chỉ nói 'public projects', không nói đây là công trình gì, ở đâu, cho ai.",
+     "lines": [
+      "1 (B2): Today I finished the last documents for our new project, so I feel relieved.",
+      "2 (B2): I think the private property market in Vietnam will slow down next year.",
+      "3 (B2): So my company is focusing more on public projects, such as infrastructure and public buildings.",
+      "4 (B2): These projects are our bread and butter. They'll keep our teams busy in a difficult year.",
+      "C1: With private property cooling, public investment is what will keep our teams employed.",
+      "Ask Lorraine (B2): Is the government building a lot in the Philippines too?"
+     ],
+     "facts": [
+      "Nhận định thị trường nhà ở tư nhân giảm năm 2027 là ý kiến của anh, nên câu mẫu dùng 'I think'.",
+      "Bảo mật: không nói loại công trình, địa phương, khách hàng hay tình trạng hợp đồng; không gửi ảnh dự án cho cô nếu ảnh chưa được công bố."
+     ],
+     "vocab": [
+      [
+       "our bread and butter",
+       "'nồi cơm' của công ty"
+      ],
+      [
+       "the private property market",
+       "thị trường bất động sản tư nhân"
+      ],
+      [
+       "slow down",
+       "chậm lại"
+      ],
+      [
+       "public projects",
+       "dự án công"
+      ],
+      [
+       "infrastructure",
+       "hạ tầng (không đếm được)"
+      ],
+      [
+       "keep sb busy",
+       "giữ cho ai có việc làm"
+      ]
+     ],
+     "traps": [
+      [
+       "Next year real estate will reduce",
+       "Next year the property market will slow down",
+       "Thị trường 'slow down', không 'reduce'."
+      ],
+      [
+       "public project is important",
+       "public projects are important",
+       "Nói chung → số nhiều + are."
+      ],
+      [
+       "many infrastructures",
+       "a lot of infrastructure",
+       "infrastructure không đếm được."
+      ],
+      [
+       "We focus in",
+       "We focus on",
+       "focus on."
+      ]
+     ],
      "min50": "4",
      "talk": "4",
-     "cut50": "27:00–31:00. Câu 1, 2, 3, 5 và 1 câu hỏi."
+     "cut50": "34:00–38:00. Câu 2, 3, 4."
     },
     {
      "min": "8",
-     "min50": "7",
      "part": "New",
+     "t": "Phần 7 · In the news today: the US strike on Cuba",
+     "aim": "Talk about sad and sensitive news carefully: say what is reported, admit what I don't know, and ask for Lorraine's view.",
+     "teacher": "Share only what you're comfortable with. Help Hero sound careful and balanced, and correct 'the US', 'Cuba' and passive forms.",
+     "student": "Nói 5 ý: hôm nay có tin gì → em bận nên chưa hiểu hết lý do → buồn vì dân thường chịu khổ → Việt Nam và Cuba thân thiết → hy vọng hoà bình và tái thiết. Rồi hỏi cô 2 câu.",
+     "lines": [
+      "Ask 1 (B2): Have you heard the news about the US and Cuba?",
+      "News (B2): The US launched air strikes on military sites in Havana today.",
+      "Honest (B2): I've been so busy that I don't fully understand the reasons yet.",
+      "Reasons (B2): The US says Cuba was building attack drones. Cuba says the attack was completely unjustified.",
+      "Feeling (B2): Whatever the reason, it's very sad. When countries fight, ordinary people suffer the most.",
+      "Vietnam (B2): Vietnam and Cuba have been close friends for a long time, so many people here care about this.",
+      "Cuba (B2): Life in Cuba is already very hard. People don't have enough fuel and other basic things.",
+      "Hope (B2): I hope it ends soon, and I hope the US will help Cuba rebuild and develop.",
+      "Hope (C1): I hope cooler heads prevail, and that ordinary Cubans get the support they need to rebuild.",
+      "Ask 2 (B2): What do you think about it? How do people in the Philippines feel?"
+     ],
+     "facts": [
+      "Đây là tin trong ngày, còn thay đổi nhanh. Em tra lúc khoảng 21:00 ngày 28/12.",
+      "Báo chí gọi đây là 'strike' (cuộc không kích), chưa gọi là 'war'. Quan chức Mỹ nói chiến dịch có giới hạn, chưa có kế hoạch đánh tiếp (CBS News).",
+      "Rạng sáng 28/12 giờ Mỹ: máy bay F-35 đánh các kho và cơ sở quân sự ở cảng Havana. Mỹ nói Cuba chế tạo drone tấn công; Chủ tịch Díaz-Canel nói Cuba không phát triển vũ khí để tấn công Mỹ và gọi đây là cuộc tấn công 'completely unjustified' (CBS News).",
+      "Thương vong: Cuba thông báo 1 người bị thương (CBS News). Em chưa thấy nguồn nào xác nhận có dân thường thiệt mạng, nên đừng nói 'many civilians died'.",
+      "Bối cảnh 2026: Mỹ phong toả nhiên liệu Cuba từ tháng 1, căng thẳng tăng dần trong tháng 12 (Al Jazeera).",
+      "Việt Nam: người phát ngôn Phạm Thu Hằng kêu gọi chấm dứt ngay hoạt động quân sự nhằm vào Cuba và giải quyết bất đồng bằng biện pháp hoà bình (VietnamPlus, 28/12)."
+     ],
+     "vocab": [
+      [
+       "air strike",
+       "cuộc không kích"
+      ],
+      [
+       "launch a strike on",
+       "mở cuộc tấn công vào"
+      ],
+      [
+       "civilians / ordinary people",
+       "dân thường"
+      ],
+      [
+       "suffer",
+       "chịu khổ"
+      ],
+      [
+       "unjustified",
+       "vô cớ, không chính đáng"
+      ],
+      [
+       "shortage",
+       "sự thiếu thốn"
+      ],
+      [
+       "rebuild",
+       "tái thiết"
+      ],
+      [
+       "cooler heads prevail",
+       "sự bình tĩnh thắng thế"
+      ]
+     ],
+     "traps": [
+      [
+       "The war of America and Cuba",
+       "the conflict between the US and Cuba",
+       "between A and B; hiện báo chí dùng strike / conflict."
+      ],
+      [
+       "Many civilian died",
+       "Ordinary people suffer the most",
+       "Chưa có nguồn xác nhận số dân thường thiệt mạng."
+      ],
+      [
+       "Cuba is very poor country",
+       "Cuba is a very poor country",
+       "Thiếu mạo từ a; nói 'Life in Cuba is very hard' tế nhị hơn."
+      ],
+      [
+       "I don't know reason is what",
+       "I don't know what the reason is",
+       "Câu hỏi gián tiếp: what + S + is."
+      ],
+      [
+       "How do you think about the war?",
+       "What do you think about it?",
+       "think → What (Buổi 36)."
+      ]
+     ],
+     "min50": "8",
      "talk": "5",
-     "t": "Phần 6 · Role-play: negotiating a price (invented case)",
-     "aim": "Use polite negotiation language: explain a higher price, react to a discount request, and make a conditional offer.",
-     "teacher": "You are the client. Say: 'Your price is higher than the others. Could you reduce it by six per cent?' Push back once, then accept a fair offer. All the numbers are invented.",
-     "student": "Cô đóng vai khách hàng, anh là nhà thầu. Đây là tình huống bịa, số liệu bịa. Theo 4 bước: ghi nhận → giải thích giá → đề nghị có điều kiện → chốt lại. Không dùng số thật của cuộc họp thứ Bảy.",
-     "lines": [
-      "Client: Your price is higher than the others. Could you reduce it by six per cent?",
-      "Acknowledge (B2): I understand your concern about the price.",
-      "Explain (B2): Our price is higher because the schedule is very tight, so we need more people on site.",
-      "Client: Can we meet in the middle?",
-      "Offer (B2): I'm afraid that would be difficult for us. We could reduce the price by two per cent if you could agree to faster payment.",
-      "Offer (C1): We have some room to move on price, provided that we can also look at the payment terms.",
-      "Close (B2): So, just to confirm: two per cent, with payment within thirty days. Is that right?",
-      "Careful answer (B2): Thank you for the suggestion. We'd need some time to consider it carefully."
-     ],
-     "facts": [
-      "Mọi con số trong phần này là bịa để luyện, không liên quan đến dự án thật.",
-      "Công thức đàm phán: nhượng bộ luôn đi kèm điều kiện: We could… if you could…"
-     ],
-     "vocab": [
-      [
-       "reduce the price by 2%",
-       "giảm giá 2% (by = mức giảm)"
-      ],
-      [
-       "meet in the middle",
-       "mỗi bên nhường một nửa"
-      ],
-      [
-       "a tight schedule",
-       "tiến độ gấp"
-      ],
-      [
-       "payment terms",
-       "điều khoản thanh toán"
-      ],
-      [
-       "provided that",
-       "với điều kiện là"
-      ],
-      [
-       "mobilise workers",
-       "huy động công nhân"
-      ],
-      [
-       "consider sth carefully",
-       "cân nhắc kỹ"
-      ]
-     ],
-     "traps": [
-      [
-       "We can reduce to 2%",
-       "We can reduce the price by 2%",
-       "by = giảm đi bao nhiêu; to = còn bao nhiêu. Sai là lệch hẳn nghĩa."
-      ],
-      [
-       "Our price is high than competitor",
-       "Our price is higher than our competitor's",
-       "higher than; 's = giá của đối thủ."
-      ],
-      [
-       "half half",
-       "meet in the middle / split the difference",
-       "'Cưa đôi' không nói half half."
-      ],
-      [
-       "If you will pay faster, we reduce",
-       "If you pay faster, we can reduce the price",
-       "Sau if dùng hiện tại đơn, không will."
-      ]
-     ],
-     "cut50": "31:00–38:00. Diễn 1 lượt, cô sửa, diễn lại 1 lượt."
-    },
-    {
-     "min": "6",
-     "min50": "6",
-     "part": "New",
-     "talk": "4",
-     "t": "Phần 7 · What I learned: staying calm and choosing priorities",
-     "aim": "Turn a story into an opinion: give a point, a reason, an example from Saturday and a conclusion (PREP), without preparation.",
-     "teacher": "Ask the two questions below, one at a time. Let Hero speak for 90 seconds each time, correct him, then let him try again.",
-     "student": "Trả lời theo PREP, mỗi câu 60–90 giây, lấy ví dụ từ thứ Bảy. Sau đó hỏi cô về một chuyến đi trục trặc của cô.",
-     "lines": [
-      "Teacher question 1: What makes a good leader in a crisis?",
-      "Point (B2): I think a good leader stays calm, because the team copies the leader's feelings.",
-      "Example (B2): On Saturday, my boss didn't blame anyone. He gave each person a clear task.",
-      "Teacher question 2: Do you agree with your boss's decision about the second ticket?",
-      "Point (B2): At first I didn't agree, but now I understand. The most important question is: what is the goal of this meeting?",
-      "Point (B2): The goal was the price, so the person who knew the price had to be there.",
-      "What I'd change (B2): Next time, I'd fly the evening before. It's easy for one delay to ruin the whole plan.",
-      "What I'd change (C1): For a meeting that matters, I'd build in a buffer, just as we do in a construction schedule.",
-      "Ask Lorraine (B2): Have you ever missed something important because of a delay?"
-     ],
-     "facts": [
-      "Liên hệ công việc: 'buffer' hay 'float' trong tiến độ thi công chính là khoảng dự phòng cho chuyến bay."
-     ],
-     "vocab": [
-      [
-       "in a crisis",
-       "trong tình huống khẩn cấp"
-      ],
-      [
-       "blame",
-       "đổ lỗi"
-      ],
-      [
-       "a clear task",
-       "nhiệm vụ rõ ràng"
-      ],
-      [
-       "ruin the plan",
-       "làm hỏng kế hoạch"
-      ],
-      [
-       "build in a buffer",
-       "chừa khoảng dự phòng"
-      ],
-      [
-       "priority",
-       "ưu tiên"
-      ]
-     ],
-     "traps": [
-      [
-       "A good leader need calm",
-       "A good leader needs to stay calm",
-       "needs to + V; stay calm."
-      ],
-      [
-       "I am agree",
-       "I agree",
-       "agree là động từ, không có am."
-      ],
-      [
-       "We should priority the meeting",
-       "We should prioritise the meeting",
-       "priority là danh từ; prioritise là động từ."
-      ],
-      [
-       "one delay easy to ruin the plan",
-       "It's easy for one delay to ruin the plan",
-       "It's easy for sth to V."
-      ]
-     ],
-     "cut50": "38:00–44:00. 2 câu hỏi của cô, mỗi câu 60 giây; hỏi cô 1 câu."
+     "cut50": "38:00–46:00. Hai câu hỏi và 5 ý chính."
     },
     {
      "min": "4",
-     "min50": "2",
+     "min50": "0",
      "part": "New",
      "talk": "2",
      "t": "Phần 8 · Goodbye 2026, hello 2027",
-     "aim": "Ask about New Year in the Philippines, share one result of 2026 and one goal for 2027, and confirm the next lesson.",
+     "aim": "Ask about New Year in the Philippines and share one result of 2026 and one goal for 2027.",
      "teacher": "Tell Hero which New Year traditions your family really follows. Then ask him for one goal for 2027.",
-     "student": "Hỏi cô về đêm giao thừa → nói 1 kết quả năm 2026 và 1 mục tiêu 2027 → chốt buổi thứ Sáu 01/01.",
+     "student": "Phần dự phòng, chỉ làm khi còn giờ: hỏi cô về đêm giao thừa → 1 kết quả 2026 → 1 mục tiêu 2027.",
      "lines": [
       "Ask (B2): I read that Filipino families put twelve round fruits on the table for New Year. Do you do that?",
       "React (B2): That's interesting! In Vietnam, we also prepare fruit for Tet: a tray of five fruits.",
       "2026 (B2): This year I've had two English lessons almost every week, and I'm much more confident when I speak.",
       "2027 (B2): My goal for next year is to give a presentation in English at work by June.",
       "2027 (C1): By this time next year, I want to be running meetings in English, not just surviving them.",
-      "Next lesson (B2): Our next lesson is on Friday, New Year's Day. Are you teaching that day, or would you like to move it?",
       "Wish (B2): I wish you and your family a happy and healthy New Year!"
      ],
      "facts": [
@@ -7473,18 +7506,19 @@
        "Năm chưa hết → present perfect; không có In."
       ]
      ],
-     "cut50": "44:00–46:00. 1 mục tiêu 2027 và chốt lịch thứ Sáu."
+     "cut50": "Bỏ, chỉ chúc năm mới ở cuối buổi."
     },
     {
-     "min": "4",
+     "min": "5",
      "min50": "4",
      "part": "Wrap-up",
      "talk": "2",
-     "t": "Phần 9 · Feedback: three corrections and one retell",
+     "t": "Phần 9 · Feedback, and Friday's lesson",
      "aim": "Leave with three corrections and one improved 30-second version of the story.",
      "teacher": "Give Hero three corrections: one past tense, one plural -s and one sound. Then let him retell the whole trip in 30 seconds.",
-     "student": "Ghi 3 lỗi, rồi kể lại cả chuyến đi trong 30 giây (5 câu).",
+     "student": "Hỏi về buổi thứ Sáu 01/01 → ghi 3 lỗi → kể lại chuyến đi trong 30 giây (5 câu).",
      "lines": [
+      "Next lesson (B2): Our next lesson is on Friday, New Year's Day. Are you teaching that day, or would you like to move it?",
       "Ask (B2): Could you give me three corrections from tonight?",
       "Clarify (B2): Which words were hard to understand?",
       "Retell (B2): Our flight was delayed until six p.m. My boss stayed calm. All the other flights were full. Then another plane came, and we took off. We arrived thirty minutes early!",
@@ -7517,7 +7551,7 @@
        "Giữ /t/ cuối."
       ]
      ],
-     "cut50": "46:00–50:00. 3 lỗi + kể lại 30 giây."
+     "cut50": "46:00–50:00. Chốt thứ Sáu, 3 lỗi, kể lại 30 giây."
     }
    ],
    "targets": [
@@ -7570,7 +7604,7 @@
      "vi": "Điểm Nói Preply ≥ 42 (Buổi 36: 42)"
     }
    ],
-   "note": "Hi Lorraine,\n\nI hope you had a wonderful Christmas! Tonight I'd like to tell you a true story and then talk about it with you.\n\n1. First, I'd love to hear about your Christmas.\n2. My story: on Saturday I had to fly to Hanoi with my boss for an important meeting, and our flight was delayed by more than eight hours. I'll tell you how we solved it, and about my Sunday in the park with my son.\n3. In the middle of the story I'll ask you to guess a decision my boss made.\n4. A short role-play with invented numbers: you are the client and you ask me for a discount.\n5. Then please ask me: What makes a good leader in a crisis? Do you agree with your boss's decision?\n6. At the end, let's talk about New Year in the Philippines and our Friday lesson, because it's New Year's Day.\n\nPlease let me finish the story first, then correct my past tense, my plural -s and my final sounds.\n\nSee you soon!\nHung",
+   "note": "Hi Lorraine,\n\nI hope you had a wonderful Christmas! I have a lot to tell you tonight:\n\n1. First, I'd love to hear about your Christmas: what you did after church, the party, and whether you went anywhere.\n2. My story: on Saturday I had to fly to Hanoi with my boss for an important meeting, and our flight was delayed by more than eight hours. In the middle of the story I'll ask you to guess a decision my boss made.\n3. My Sunday: the park with my son, and football.\n4. My work next year, in a few sentences.\n5. Today's news about the US and Cuba. I'd like to hear your view, but only if you're comfortable talking about it.\n\nPlease keep an eye on the time and move me on if I talk too long about one topic. Let me finish each story first, then correct my past tense, my plural -s and my final sounds.\n\nWe also need to check our Friday lesson, because it's New Year's Day.\n\nSee you soon!\nHung",
    "ielts": {
     "topic": "Travel problems, staying calm and making decisions",
     "vi": "Đề IELTS đồng bộ Buổi 38: kể một chuyến đi trục trặc, bị động, câu tường thuật, lãnh đạo và ưu tiên. Bài nghe và bài đọc là tình huống hư cấu để luyện.",
