@@ -74,7 +74,7 @@
   "hung": {
    "label": "Lịch chính · 16 giờ/tuần",
    "forecast": "Với 16 giờ/tuần (khoảng 830 giờ/năm, tính cả PMI): đủ giờ để chạm C1 trong khoảng 12 tháng nếu giữ đều.",
-   "note": "Chỉ học buổi tối, ngoài giờ làm việc: T2–T6 21:00–23:00, T7 và CN 20:00–23:00. Preply T2 và T6 lúc 22:00 (theo preply.com, tự đổi theo Preply → Lịch học). Khoảng 1/4 thời gian là tiếng Anh chuyên môn PMI.",
+   "note": "Chỉ học buổi tối, ngoài giờ làm việc: T2–T6 21:00–23:00, T7 và CN 20:00–23:00. Preply theo lịch thật trên preply.com (thường T2 và T6 lúc 22:00; buổi dời lịch tự hiện trong tuần). Khoảng 1/4 thời gian là tiếng Anh chuyên môn PMI.",
    "sessions": [
     {
      "day": 1,
