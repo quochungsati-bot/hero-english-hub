@@ -1,5 +1,1807 @@
 [
  {
+  "id": "L38",
+  "no": 38,
+  "date": "2026-12-28",
+  "duration": 55,
+  "title": "Buổi 38 · A delayed flight, a big meeting, and a 'mischievous' little boy",
+  "topic": "Chuyến bay đi Hà Nội bị hoãn vì lỗi kỹ thuật, quyết định ai đi trước, đến sớm 30 phút; thị trường 2027 và đầu tư công; con trai vào chào cô, từ mischievous; bảo tàng nghệ thuật số; tin Mỹ và Cuba; yêu cầu IELTS với giáo viên",
+  "summary": "Buổi học thứ Hai 28/12, 22:00 (Preply: \"Travel problems and 'mischievous'\"), audio khoảng 55 phút. Sau vài phút hỏi thăm và nói về kế hoạch cuối năm, anh kể trọn câu chuyện chuyến bay đi Hà Nội trong khoảng 13 phút: lao ra sân bay, chuyến bay hoãn đến 18:00 vì lỗi kỹ thuật, vào phòng chờ tìm vé khác, bàn xem ai đi trước, đổi máy bay lúc 11:30, tới sớm 30 phút và cuộc họp thành công. Anh nói thêm về thị trường bất động sản 2027 và đầu tư công. Giữa buổi con trai vào chào cô; anh dùng từ 'mischievous' và hai bên mất vài phút để cô nghe ra và giải nghĩa. Cô kể về một bảo tàng nghệ thuật số. Phần cuối là tin Mỹ và Cuba, chuẩn bị 72 giờ khẩn cấp, và yêu cầu IELTS với giáo viên ở Việt Nam. Cuối buổi Lorraine khen anh nói rõ hơn hẳn các buổi trước.",
+  "review": {
+   "vi": "So với giáo án: phần chính (chuyến bay, ai đi trước, cuộc họp) làm trọn vẹn; phần công việc 2027 và Cuba có làm; Chủ nhật đi công viên và đá banh, đón năm mới chưa làm. Điểm tốt nhất từ đầu khoá: anh nói 30 phút, 60% thời lượng, cao nhất trong các buổi có số liệu; điểm Nói 47 (+2), cũng cao nhất; Lorraine nói 'your words when you speak have become clear this time… it's working'. Điểm chưa đạt: chỉ đạt 1/8 mục tiêu. Lý do dễ hiểu là anh kể dài hơn nên lộ nhiều lỗi hơn, nhưng có một mẫu rất rõ: khi kể chuyện, anh trượt về hiện tại đơn (we rush, he say, we get there, I come home), dù Buổi 37 kể đúng 'I took'. Từ quan trọng nhất của câu chuyện là plane lại nghe thành 'plan' suốt buổi. 'Delay' cũng thiếu bị động dù giáo án đã cài sẵn. Con số lỗi là em đếm từ bản chép máy nên có thể lệch 1–2."
+  },
+  "strengths": [
+   "Nói 30 phút, 60% thời lượng: cao nhất trong các buổi có số liệu Preply.",
+   "Điểm Nói 47 (+2), cao nhất từ trước đến nay; Ngữ pháp giữ 23, Từ vựng giữ 41.",
+   "Lorraine: 'Your words when you speak have become clear this time… I'm not sure what you're doing outside our lessons, but it's working.'",
+   "Kể trọn một câu chuyện công việc có mở đầu, cao trào, quyết định và kết quả trong khoảng 13 phút.",
+   "Khi cô nghe nhầm mischievous thành mysterious, anh không bỏ cuộc mà hỏi 'Can you explain the meaning?' cho đến khi rõ."
+  ],
+  "focus": [
+   "Kể chuyện → quá khứ đơn từ đầu đến cuối: rushed, saw, said, got, came home, had to",
+   "Bị động: Our flight was delayed until 6 p.m. / All the flights were fully booked",
+   "plane /pleɪn/ khác plan /plæn/; lounge /laʊndʒ/; mischievous /ˈmɪstʃɪvəs/ (3 âm tiết)",
+   "be + tính từ: uncertain, careful, close (không uncertainly, carefully, closely)",
+   "Số nhiều sau số đếm: three people, thirty minutes, two hours"
+  ],
+  "errors": [
+   {
+    "group": "Quá khứ đơn khi kể chuyện",
+    "n": 6,
+    "repeat": true,
+    "cat": "past",
+    "ex": "we rush to the airport / I see many people stand up there / he say we delay / we get there and we get to the meeting early / I come home at 11 p.m. / I have to wake up at 2 a.m.",
+    "fix": "we rushed to the airport / I saw many people standing there / they said our flight was delayed / we got to the meeting early / I got home at 11 p.m. / I had to wake up at 2 a.m."
+   },
+   {
+    "group": "Từ loại",
+    "n": 6,
+    "repeat": true,
+    "cat": "wordform",
+    "ex": "the world is uncertainly / he's very carefully / a closely relationship / the deeply of meaning / we have the conveniently to negotiation / very strictly required",
+    "fix": "the world is uncertain / he's very careful / a close relationship / the exact meaning / it was easier for us to negotiate / very strict"
+   },
+   {
+    "group": "Câu thiếu to be / động từ",
+    "n": 5,
+    "repeat": true,
+    "cat": "core",
+    "ex": "everything okay / Mexico near Cuba, right? / I off three days / my boss very calm / that action can dangerous",
+    "fix": "everything's okay / Mexico is near Cuba, right? / I'm off for three days / my boss was very calm / that can be dangerous"
+   },
+   {
+    "group": "Giới từ và cấu trúc",
+    "n": 5,
+    "repeat": true,
+    "cat": "structure",
+    "ex": "have some error technical (Preply) / early thirty minutes before (Preply) / the lesson on 30 / focus to technical / that's why the reason some government…",
+    "fix": "had a technical error / thirty minutes early / the lesson on the 30th / focus on the technical part / that's why some governments…"
+   },
+   {
+    "group": "Câu hỏi sai cấu trúc",
+    "n": 4,
+    "repeat": true,
+    "cat": "question",
+    "ex": "Where's your student come from? (Preply) / And how your holiday? / And is it still peace? / In Philippines, the people often to try to get the IELTS?",
+    "fix": "Where is your student from? / How was your holiday? / Is it still peaceful? / Do people in the Philippines often take the IELTS test?"
+   },
+   {
+    "group": "Số nhiều và số đếm",
+    "n": 4,
+    "repeat": true,
+    "cat": "plural",
+    "ex": "three person / two hour / all the lion dance competition / some government",
+    "fix": "three people / two hours / all the lion dance competitions / some governments"
+   },
+   {
+    "group": "Hoà hợp chủ ngữ – động từ",
+    "n": 4,
+    "repeat": true,
+    "cat": "s3",
+    "ex": "The US have the habit / this plane have the technical error / US attack Cuba / everyone have…",
+    "fix": "The US has a habit / this plane had a technical error / the US attacked Cuba / everyone has…"
+   },
+   {
+    "group": "Mạo từ a/the",
+    "n": 4,
+    "repeat": true,
+    "cat": "article",
+    "ex": "It's very crazy day (Preply) / the Cuba / explain a mischievous / meaning of mischievous",
+    "fix": "It was a very crazy day / Cuba / explain 'mischievous' / the meaning of 'mischievous'"
+   },
+   {
+    "group": "Bị động",
+    "n": 2,
+    "repeat": true,
+    "cat": "passive",
+    "ex": "we delay to 6 p.m. / she said full book (cô chữa: fully booked)",
+    "fix": "our flight was delayed until 6 p.m. / all the flights were fully booked"
+   },
+   {
+    "group": "Chọn từ",
+    "n": 3,
+    "repeat": false,
+    "cat": "word",
+    "ex": "I will instead of him to present / take a lunch (cô chữa: had lunch) / the real estate will go to down (cô: drop)",
+    "fix": "I would present instead of him / had lunch / the property market will drop"
+   },
+   {
+    "group": "Phát âm làm người nghe hiểu nhầm",
+    "n": 5,
+    "repeat": true,
+    "cat": "pron",
+    "ex": "plane → 'plan' (cô: They what, sorry?) / mischievous → 'mysterious' / wedding (cô: What do you call the party?) / lounge → 'launch' / go down → 'What do you mean, go?'",
+    "fix": "plane /pleɪn/ · mischievous /ˈmɪs.tʃɪ.vəs/ · wedding /ˈwed.ɪŋ/ · lounge /laʊndʒ/ · drop /drɒp/"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Kể chuyện: giữ quá khứ đơn đến câu cuối",
+    "formula": "S + V2 … · had to + V · was / were",
+    "rule": "Buổi 38 anh mở đầu bằng quá khứ rồi trượt về hiện tại ở 6 chỗ. Mẹo: trước khi kể, đọc to chuỗi động từ của câu chuyện: rushed → saw → said → waited → took off → got there → came home.",
+    "right": [
+     "We rushed to the airport, but nobody was boarding.",
+     "They said our flight was delayed.",
+     "I had to wake up at 2 a.m. to edit the slides.",
+     "We got there thirty minutes early, and I got home at 11 p.m."
+    ],
+    "wrong": [
+     "we rush to the airport",
+     "he say we delay to 6 p.m.",
+     "I come home at 11 p.m."
+    ]
+   },
+   {
+    "title": "Bị động cho việc trục trặc",
+    "formula": "was / were + V3 (+ until / by)",
+    "rule": "Chuyến bay, vé, cuộc họp không tự làm: chúng bị hoãn, được đặt, bị huỷ. Thiếu was là nghe thành 'chúng tôi trì hoãn'.",
+    "right": [
+     "Our flight was delayed until 6 p.m.",
+     "All the flights were fully booked.",
+     "The plane was replaced by another one.",
+     "The site handover was delayed by two weeks."
+    ],
+    "wrong": [
+     "we delay to 6 p.m.",
+     "she said full book"
+    ]
+   },
+   {
+    "title": "Sau 'be' là tính từ, không phải trạng từ -ly",
+    "formula": "be + adj · V + adv · adj + N",
+    "rule": "Lỗi từ loại nhiều nhất buổi. Sau is/are/was dùng tính từ; đứng trước danh từ cũng là tính từ; chỉ thêm -ly khi bổ nghĩa cho động từ.",
+    "right": [
+     "The world is uncertain.",
+     "European clients are very careful when they invest.",
+     "The two countries have a close relationship.",
+     "We prepared carefully, so the client decided quickly."
+    ],
+    "wrong": [
+     "the world is uncertainly",
+     "he's very carefully when investment",
+     "a closely relationship"
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "id": "s1",
+    "title": "Bài 1 · Kể chuyện ở quá khứ",
+    "items": [
+     {
+      "type": "choice",
+      "q": "On Saturday, we ___ to the airport after my boss's meeting.",
+      "options": [
+       "rush",
+       "rushed",
+       "are rushing"
+      ],
+      "answer": [
+       "rushed"
+      ],
+      "explain": "Kể chuyện → V2."
+     },
+     {
+      "type": "choice",
+      "q": "They ___ our flight was delayed.",
+      "options": [
+       "say",
+       "said",
+       "told"
+      ],
+      "answer": [
+       "said"
+      ],
+      "explain": "say → said; told cần người nghe (told us)."
+     },
+     {
+      "type": "choice",
+      "q": "I ___ wake up at 2 a.m. to edit the presentation.",
+      "options": [
+       "have to",
+       "had to",
+       "must"
+      ],
+      "answer": [
+       "had to"
+      ],
+      "explain": "have to → had to."
+     },
+     {
+      "type": "choice",
+      "q": "I ___ home at 11 p.m. that night.",
+      "options": [
+       "come",
+       "got",
+       "get"
+      ],
+      "answer": [
+       "got"
+      ],
+      "explain": "get home → got home."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng ở quá khứ: 'We get to the meeting early 30 minutes.'",
+      "answer": [
+       "we got to the meeting 30 minutes early.",
+       "we got to the meeting thirty minutes early.",
+       "we got to the meeting 30 minutes earlier."
+      ],
+      "explain": "got; số phút + early (Preply)."
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Bài 2 · Bị động: delayed, booked",
+    "items": [
+     {
+      "type": "choice",
+      "q": "Our flight ___ until 6 p.m.",
+      "options": [
+       "delayed",
+       "was delayed",
+       "delays"
+      ],
+      "answer": [
+       "was delayed"
+      ],
+      "explain": "Chuyến bay bị hoãn → was + V3."
+     },
+     {
+      "type": "choice",
+      "q": "All the later flights were ___.",
+      "options": [
+       "full book",
+       "fully booked",
+       "full booking"
+      ],
+      "answer": [
+       "fully booked"
+      ],
+      "explain": "Cô chữa: fully booked."
+     },
+     {
+      "type": "choice",
+      "q": "The plane ___ a technical error.",
+      "options": [
+       "have",
+       "had",
+       "was"
+      ],
+      "answer": [
+       "had"
+      ],
+      "explain": "Ngôi 3, chuyện đã qua → had."
+     },
+     {
+      "type": "choice",
+      "q": "The submission date was ___ by one week.",
+      "options": [
+       "extend",
+       "extended",
+       "extending"
+      ],
+      "answer": [
+       "extended"
+      ],
+      "explain": "was + V3."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'He writes this plane have some error technical.' (bắt đầu: The plane had…)",
+      "answer": [
+       "the plane had a technical error.",
+       "the plane had some technical errors.",
+       "the plane had technical errors."
+      ],
+      "explain": "Tính từ đứng trước danh từ (Preply + cô chữa)."
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Bài 3 · Tính từ hay trạng từ",
+    "items": [
+     {
+      "type": "choice",
+      "q": "The market is very ___ this year.",
+      "options": [
+       "uncertainly",
+       "uncertain"
+      ],
+      "answer": [
+       "uncertain"
+      ],
+      "explain": "Sau be → tính từ."
+     },
+     {
+      "type": "choice",
+      "q": "Foreign investors are very ___ about risk.",
+      "options": [
+       "careful",
+       "carefully"
+      ],
+      "answer": [
+       "careful"
+      ],
+      "explain": "Sau be → tính từ."
+     },
+     {
+      "type": "choice",
+      "q": "We have a ___ relationship with this client.",
+      "options": [
+       "closely",
+       "close"
+      ],
+      "answer": [
+       "close"
+      ],
+      "explain": "Trước danh từ → tính từ."
+     },
+     {
+      "type": "choice",
+      "q": "We prepared ___ for the negotiation.",
+      "options": [
+       "careful",
+       "carefully"
+      ],
+      "answer": [
+       "carefully"
+      ],
+      "explain": "Bổ nghĩa cho động từ prepared → trạng từ."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'They are very carefully when investment.'",
+      "answer": [
+       "they are very careful when they invest.",
+       "they're very careful when they invest.",
+       "they are very careful when investing.",
+       "they're very careful when investing."
+      ],
+      "explain": "careful; when + S + V."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Bài 4 · Số nhiều, ngày tháng, câu hỏi",
+    "items": [
+     {
+      "type": "choice",
+      "q": "There were three ___ on the trip: my boss, the project director and me.",
+      "options": [
+       "person",
+       "people",
+       "persons"
+      ],
+      "answer": [
+       "people"
+      ],
+      "explain": "person → people."
+     },
+     {
+      "type": "choice",
+      "q": "We have a lesson on ___.",
+      "options": [
+       "30",
+       "the 30th",
+       "the 30"
+      ],
+      "answer": [
+       "the 30th"
+      ],
+      "explain": "Ngày tháng dùng số thứ tự (cô chữa: the 31st)."
+     },
+     {
+      "type": "choice",
+      "q": "Where ___ your student from?",
+      "options": [
+       "is",
+       "does",
+       "do"
+      ],
+      "answer": [
+       "is"
+      ],
+      "explain": "Where is … from? (Preply)."
+     },
+     {
+      "type": "choice",
+      "q": "___ your holiday?",
+      "options": [
+       "How",
+       "How was",
+       "How did"
+      ],
+      "answer": [
+       "How was"
+      ],
+      "explain": "Thiếu to be."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'I off three days.'",
+      "answer": [
+       "i'm off for three days.",
+       "i am off for three days.",
+       "i have three days off.",
+       "i've got three days off."
+      ],
+      "explain": "be off / have … days off."
+     }
+    ]
+   }
+  ],
+  "rewrites": [
+   {
+    "orig": "So we asked her when the plan take off, and he say we delay to 6 p.m.",
+    "err": "plane; took off; said; was delayed",
+    "b2": "We asked when the plane would take off, and they said our flight was delayed until 6 p.m.",
+    "c1": "When we asked about our departure time, we were told the flight had been pushed back to 6 p.m.",
+    "work": "We asked about the handover date, and we were told it had been pushed back to March."
+   },
+   {
+    "orig": "The project my project director, he's focused on the technical, and I focus on the commercial.",
+    "err": "chủ ngữ lặp (Preply)",
+    "b2": "My project director focuses on the technical side, and I focus on the commercial side.",
+    "c1": "The project director leads on the technical side, while I handle the commercial negotiation.",
+    "work": "Our design manager leads on the technical proposal, while I handle the commercial terms."
+   },
+   {
+    "orig": "When we prepare very carefully, so when we go to that meeting we have the conveniently to negotiation. So client see our ability, our professional.",
+    "err": "It's easy for sb to V; professionalism",
+    "b2": "We prepared very carefully, so it was easier for us to negotiate. The client could see our ability and professionalism, and they decided quickly.",
+    "c1": "Thorough preparation gave us the upper hand in the negotiation, and the client made a swift decision.",
+    "work": "Because we prepared thoroughly, the client could see our professionalism from the first slide."
+   },
+   {
+    "orig": "He's very carefully when investment the project.",
+    "err": "be + adj; when + S + V",
+    "b2": "European clients are very careful when they invest in a project.",
+    "c1": "European investors tend to carry out thorough due diligence before committing.",
+    "work": "This investor is very careful, so we should explain every risk clearly."
+   }
+  ],
+  "pron": [
+   {
+    "word": "plane",
+    "ipa": "/pleɪn/",
+    "tip": "/eɪ/ dài, khác 'plan' /plæn/. Cả câu chuyện nghe thành 'they changed the plan'. Luyện cặp: plane – plan.",
+    "example": "They changed the plane, so we took off at 11.30."
+   },
+   {
+    "word": "mischievous",
+    "ipa": "/ˈmɪs.tʃɪ.vəs/",
+    "tip": "3 âm tiết: MIS-chi-vəs. Nhấn âm đầu, bật /tʃ/ và /v/. Cô nghe thành 'mysterious' /mɪˈstɪə.ri.əs/.",
+    "example": "My son is a little mischievous."
+   },
+   {
+    "word": "lounge",
+    "ipa": "/laʊndʒ/",
+    "tip": "Kết thúc bằng /ndʒ/, khác 'launch' /lɔːntʃ/ và 'lunch' /lʌntʃ/.",
+    "example": "We waited in the business lounge."
+   },
+   {
+    "word": "wedding",
+    "ipa": "/ˈwed.ɪŋ/",
+    "tip": "Bắt đầu bằng /w/ tròn môi, /e/ ngắn. Cô phải hỏi 'What do you call the party?'",
+    "example": "I'm going to a wedding on the 31st."
+   },
+   {
+    "word": "prepare / present",
+    "ipa": "/prɪˈpeər/ · /prɪˈzent/",
+    "tip": "Giữ rõ cụm /pr/ đầu từ; bản chép nghe thành 'repair' và 'resend'.",
+    "example": "I prepared the slides, and I presented the commercial part."
+   },
+   {
+    "word": "directly",
+    "ipa": "/daɪˈrekt.li/",
+    "tip": "Preply đánh dấu. Giữ /kt/ trước -ly.",
+    "example": "We didn't answer directly at the meeting."
+   }
+  ],
+  "prep": {
+   "upgrades": [
+    {
+     "b1": "we delay to 6 p.m.",
+     "c1": "our flight was pushed back to 6 p.m."
+    },
+    {
+     "b1": "the markets of real estate will go to down",
+     "c1": "the property market is expected to cool"
+    },
+    {
+     "b1": "is the source of work for my company",
+     "c1": "public projects will keep our pipeline full"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "technical error",
+     "ipa": "/ˈtek.nɪ.kəl ˈer.ər/",
+     "vi": "lỗi kỹ thuật",
+     "example": "The flight was delayed because of a technical error."
+    },
+    {
+     "term": "fully booked",
+     "ipa": "/ˌfʊl.i ˈbʊkt/",
+     "vi": "hết chỗ",
+     "example": "All the flights were fully booked."
+    },
+    {
+     "term": "get by",
+     "ipa": "/ɡet ˈbaɪ/",
+     "vi": "tạm ổn, xoay xở được",
+     "example": "How are you? – Just getting by."
+    },
+    {
+     "term": "seal the deal",
+     "ipa": "/siːl ðə diːl/",
+     "vi": "chốt hợp đồng, chốt thoả thuận",
+     "example": "We hope to seal the deal in January."
+    },
+    {
+     "term": "mischievous",
+     "ipa": "/ˈmɪs.tʃɪ.vəs/",
+     "vi": "tinh nghịch, lém lỉnh",
+     "example": "He's a mischievous little boy who loves playing tricks."
+    },
+    {
+     "term": "play tricks (on sb)",
+     "ipa": "/pleɪ trɪks/",
+     "vi": "bày trò, chọc phá",
+     "example": "He loves playing tricks on his dad."
+    },
+    {
+     "term": "optical / visual illusion",
+     "ipa": "/ˈɒp.tɪ.kəl ɪˈluː.ʒən/",
+     "vi": "ảo ảnh thị giác",
+     "example": "The museum is full of visual illusions."
+    },
+    {
+     "term": "escalate",
+     "ipa": "/ˈes.kə.leɪt/",
+     "vi": "leo thang",
+     "example": "Let's solve this before the dispute escalates."
+    }
+   ],
+   "compareTitle": "Giáo án Buổi 38 và thực tế",
+   "compareHead": [
+    "Phần",
+    "Giáo án (60')",
+    "Thực tế (55')"
+   ],
+   "compare": [
+    [
+     "Phần 1 · Hỏi thăm sau Noel",
+     "6'",
+     "≈ 6,5': học viên khác của cô, kế hoạch cuối năm, tiệc cưới"
+    ],
+    [
+     "Phần 2 (chính) · Lao ra sân bay, tin hoãn",
+     "9'",
+     "≈ 2,5'"
+    ],
+    [
+     "Phần 3 (chính) · Một vé, ba người",
+     "10'",
+     "≈ 7': phòng chờ, tìm vé, ai đi trước, đổi máy bay"
+    ],
+    [
+     "Phần 4 · Đến sớm, cuộc họp",
+     "7'",
+     "≈ 3': đến sớm 30 phút, thức từ 2 giờ sáng chuẩn bị"
+    ],
+    [
+     "Phần 5 · Chủ nhật, đá banh",
+     "6'",
+     "Không làm; con trai vào chào cô ≈ 1,5'"
+    ],
+    [
+     "Phần 6 · Công việc năm 2027",
+     "5'",
+     "≈ 3'"
+    ],
+    [
+     "Phần 7 · Mỹ và Cuba",
+     "8'",
+     "≈ 5,5' + 1' đầu buổi"
+    ],
+    [
+     "Phần 8 · Đón năm mới",
+     "4'",
+     "Không làm"
+    ],
+    [
+     "Ngoài giáo án: bảo tàng số, mischievous",
+     "—",
+     "≈ 14'"
+    ],
+    [
+     "Ngoài giáo án: IELTS với giáo viên",
+     "—",
+     "≈ 8,5'"
+    ],
+    [
+     "Phần 9 · Nhận xét",
+     "5'",
+     "≈ 3': Lesson Insights chưa về nên cô không chữa theo câu"
+    ]
+   ]
+  },
+  "speaking": {
+   "task": "Kể lại chuyến bay trong 2 phút, chỉ dùng quá khứ: rushed, was delayed, were fully booked, waited, took off, got there, came home. Ghi âm, đếm số lần trượt về hiện tại (mục tiêu 0) và nghe lại 'plane'.",
+   "starter": "Last Saturday, I had to fly to Hanoi with my boss for an important meeting, but our flight was delayed."
+  },
+  "transcriptTab": "06_Lesson_Library",
+  "preplyLogId": "PLB38X2026128",
+  "newWords": [
+   {
+    "term": "Monday blues",
+    "vi": "uể oải ngày đầu tuần",
+    "ipa": "/ˈmʌn.deɪ bluːz/"
+   },
+   {
+    "term": "dead tired",
+    "vi": "mệt rã rời",
+    "ipa": "/ded ˈtaɪəd/"
+   },
+   {
+    "term": "barely",
+    "vi": "hầu như không",
+    "ipa": "/ˈbeə.li/"
+   },
+   {
+    "term": "the following day",
+    "vi": "ngày hôm sau",
+    "ipa": "/ðə ˈfɒl.əʊ.ɪŋ deɪ/"
+   },
+   {
+    "term": "worth the money",
+    "vi": "đáng đồng tiền",
+    "ipa": "/wɜːθ ðə ˈmʌn.i/"
+   },
+   {
+    "term": "nauseous",
+    "vi": "buồn nôn",
+    "ipa": "/ˈnɔː.zi.əs/"
+   },
+   {
+    "term": "naughty",
+    "vi": "nghịch, hư",
+    "ipa": "/ˈnɔː.ti/"
+   },
+   {
+    "term": "mineral resources",
+    "vi": "tài nguyên khoáng sản",
+    "ipa": "/ˈmɪn.ər.əl rɪˈzɔː.sɪz/"
+   },
+   {
+    "term": "newly imposed",
+    "vi": "mới được áp dụng (quy định)",
+    "ipa": "/ˈnjuː.li ɪmˈpəʊzd/"
+   },
+   {
+    "term": "have a good command of English",
+    "vi": "thành thạo tiếng Anh",
+    "ipa": "/ɡʊd kəˈmɑːnd əv ˈɪŋ.ɡlɪʃ/"
+   }
+  ],
+  "audio": {
+   "name": "HeroHub_L38.m4a",
+   "duration": 3284.8,
+   "mb": 21,
+   "start": 0
+  },
+  "insights": {
+   "source": "Preply Lesson Insights 196779939 (AI tự tạo, có thể sai) + Claude nghe audio.",
+   "scores": [
+    [
+     "Ngữ pháp",
+     23,
+     "Ổn định"
+    ],
+    [
+     "Từ vựng",
+     41,
+     "Ổn định"
+    ],
+    [
+     "Nói",
+     47,
+     "+2 điểm"
+    ]
+   ],
+   "talk": {
+    "you": 30,
+    "teacher": 20,
+    "youPct": 60,
+    "target": 65
+   },
+   "topics": [
+    {
+     "t": "Kế hoạch nghỉ lễ cuối năm",
+     "b": [
+      "Kế hoạch năm mới, tiệc gia đình, tiệc cưới ngày 31/12",
+      "Sửa cách nói ngày: the thirty-first, the following day"
+     ]
+    },
+    {
+     "t": "Chuyến công tác và chuyến bay trễ",
+     "b": [
+      "Kể lỗi kỹ thuật làm trễ chuyến bay trước cuộc họp quan trọng",
+      "technical error, fully booked, you had lunch",
+      "Đàm phán thành công dù ít lựa chọn đi lại và ngủ ít"
+     ]
+    },
+    {
+     "t": "Nghệ thuật số và tả tính cách trẻ",
+     "b": [
+      "Bảo tàng số, ảo ảnh thị giác, hologram, triển lãm Van Gogh",
+      "mischievous: trẻ tinh nghịch, thích bày trò",
+      "Phân biệt mysterious và mischievous"
+     ]
+    }
+   ],
+   "keyLearning": [],
+   "well": [
+    {
+     "said": "I will take him to the other lion dance competition.",
+     "type": "Thì tương lai",
+     "vi": "Preply khen: dùng đúng will cho dự định."
+    }
+   ],
+   "fixes": [
+    {
+     "type": "Hiện tại đơn · danh từ",
+     "recurring": false,
+     "said": "He writes this plan have some error technical.",
+     "fix": "The board said the plane had some technical errors.",
+     "c1": "The board showed a technical fault with the aircraft.",
+     "vi": "have → had; tính từ đứng trước danh từ. (Câu Preply gợi ý giữ chữ 'plan' vì máy cũng nghe nhầm plane.)"
+    },
+    {
+     "type": "Trạng từ",
+     "recurring": false,
+     "said": "We get there and we get to the meeting early thirty minutes before.",
+     "fix": "We got there and we got to the meeting thirty minutes early.",
+     "c1": "We made it with half an hour to spare.",
+     "vi": "Số phút đứng trước early; kể chuyện → got."
+    },
+    {
+     "type": "Hiện tại đơn · câu hỏi",
+     "recurring": true,
+     "said": "Where's your student come from?",
+     "fix": "Where is your student from?",
+     "c1": "Whereabouts is your student from?",
+     "vi": "Where is… from, hoặc Where does… come from."
+    },
+    {
+     "type": "Cấu trúc câu",
+     "recurring": true,
+     "said": "The project my project director, he's focused on the technical, and I focus on the commercial.",
+     "fix": "My project director is focused on the technical side, and I focus on the commercial side.",
+     "c1": "The project director leads on technical matters while I handle the commercial side.",
+     "vi": "Không lặp chủ ngữ."
+    },
+    {
+     "type": "Mạo từ",
+     "recurring": true,
+     "said": "It's very crazy day.",
+     "fix": "It was a very crazy day.",
+     "c1": "It was an absolutely crazy day.",
+     "vi": "a + tính từ + danh từ đếm được."
+    }
+   ],
+   "vocab": [
+    [
+     "get by",
+     "B1",
+     "cụm từ",
+     "tạm ổn"
+    ],
+    [
+     "technical error",
+     "B1",
+     "cụm từ",
+     "lỗi kỹ thuật"
+    ],
+    [
+     "fully booked",
+     "B1",
+     "cụm từ",
+     "hết chỗ"
+    ],
+    [
+     "dip",
+     "B1",
+     "động từ",
+     "giảm nhẹ"
+    ],
+    [
+     "drop",
+     "A2",
+     "động từ",
+     "giảm"
+    ],
+    [
+     "illusion",
+     "B2",
+     "danh từ",
+     "ảo ảnh"
+    ],
+    [
+     "mysterious",
+     "B1",
+     "tính từ",
+     "bí ẩn"
+    ],
+    [
+     "mischievous",
+     "B1",
+     "tính từ",
+     "tinh nghịch"
+    ],
+    [
+     "appointment",
+     "A2",
+     "danh từ",
+     "cuộc hẹn"
+    ],
+    [
+     "commercial",
+     "B1",
+     "tính từ",
+     "thuộc về thương mại"
+    ],
+    [
+     "forecast",
+     "B1",
+     "danh từ",
+     "dự báo"
+    ],
+    [
+     "funding",
+     "B1",
+     "danh từ",
+     "nguồn vốn"
+    ]
+   ],
+   "synonyms": [
+    [
+     "clarify (the Space and Time Cube)",
+     "explain"
+    ]
+   ],
+   "pron": [
+    {
+     "word": "forecast",
+     "ctx": "... the forecast next ...",
+     "ipa": "/ˈfɔː.kɑːst/",
+     "tip": "Nhấn âm đầu; giữ /st/ cuối."
+    },
+    {
+     "word": "think",
+     "ctx": "... I think the ...",
+     "ipa": "/θɪŋk/",
+     "tip": "Lưỡi giữa răng cho /θ/; lỗi cũ từ Buổi 33, 35."
+    },
+    {
+     "word": "technical",
+     "ctx": "... the technical error ...",
+     "ipa": "/ˈtek.nɪ.kəl/",
+     "tip": "Bật /k/ trước /n/: TEK-ni-kəl."
+    },
+    {
+     "word": "directly",
+     "ctx": "... on directly at ...",
+     "ipa": "/daɪˈrekt.li/",
+     "tip": "Giữ /kt/ trước -ly."
+    }
+   ],
+   "pronNote": "Lorraine khen anh nói rõ hơn hẳn buổi này. Các từ còn gây hiểu nhầm: plane (nghe thành plan), mischievous (mysterious), lounge (launch), wedding.",
+   "homework": [
+    "Từ vựng: From your saved words (3 phút, Preply tự tạo)",
+    "Còn lại từ Buổi 37: Yes/no questions with do / does (ngữ pháp, 3 phút)"
+   ],
+   "plan": [
+    {
+     "when": "Buổi 39 (thứ Tư 30/12, 22:00)",
+     "what": "Kể lại chuyến bay trong 2 phút chỉ bằng quá khứ; luyện plane – plan, lounge – launch; rồi chuyện Chủ nhật và năm mới 2027 (phần chưa làm của Buổi 38)."
+    }
+   ]
+  }
+ },
+ {
+  "id": "L37",
+  "no": 37,
+  "date": "2026-12-24",
+  "duration": 55,
+  "title": "Buổi 37 · Christmas Eve: church, faith, and what children really learn from Christmas",
+  "topic": "Noel ở Việt Nam và Philippines; đưa con ra nhà thờ xem hang đá và tuyết giả; thói quen xem phim về cuộc đời Chúa Jesus; tôn trọng đa dạng tôn giáo; Tết và Noel; ông già Noel; dời buổi học; tin về bệnh hô hấp mới; nối âm (connected speech)",
+  "summary": "Buổi học đêm Noel, thứ Năm 24/12, 22:00 (Preply: \"Christmas traditions and values\"), audio khoảng 55 phút. Anh mở đầu bằng việc hỏi Noel ở Philippines: ngày nào là chính, ai được nghỉ. Sau đó anh kể chuyện vừa xảy ra tối nay: ăn tối ở nhà, dắt con ra nhà thờ gần nhà, xem hang đá và tuyết giả làm bằng máy tạo bọt. Cô bất ngờ khi biết anh có thói quen xem phim về cuộc đời Chúa Jesus mỗi dịp Noel. Phần sâu nhất là câu hỏi của cô: vì sao nên cho con biết về Noel. Anh trả lời: tôn giáo nào cũng có điều tốt, anh muốn con tôn trọng sự đa dạng và không áp đặt con. Tiếp theo là Tết và Noel giống nhau ở sự sẻ chia, dạy con ý nghĩa thật của Noel, dời buổi thứ Bảy vì đi công tác, và một tin về bệnh hô hấp mới. Lorraine nhận xét khoảng 10 phút, có giới thiệu nối âm kiểu người bản xứ (do you → d'you).",
+  "review": {
+   "vi": "So với giáo án: đã làm phần 1 (nhà thờ tối nay), phần 5 (đức tin, nhưng cô hỏi anh chứ không phải anh hỏi cô) và phần dời lịch. Phần ông già Noel và cuộc đời Chúa Jesus chỉ nhắc qua; Van Gogh, so sánh Cebu và lời chúc chưa làm. Đạt 4/8 mục tiêu. Điểm tốt: Preply tăng cả ba điểm trong cùng một buổi: Ngữ pháp 23 (+1, lần đầu vượt mức 22 kể từ cuối tháng 11), Từ vựng 41 (+1), Nói 45 (+3). Anh kể đúng quá khứ ở câu khó 'After having dinner at home tonight, I took my son to the church'; cô khen dùng 'diversity' rất đắt. Điểm chưa đạt: câu hỏi vẫn thiếu trợ động từ (You have any activity…? You have to go to church?), đây là lỗi nhiều nhất buổi và cũng là bài tập cô giao. Các từ của chính chủ đề Noel lại khó nghe nhất: atmosphere, Christian, church, religion, fake. Con số lỗi là em đếm từ bản chép máy nên có thể lệch 1–2."
+  },
+  "strengths": [
+   "Preply tăng cả ba điểm: Ngữ pháp 23 (+1), Từ vựng 41 (+1), Nói 45 (+3).",
+   "Mở câu chuyện bằng cấu trúc khó và đúng: 'After having dinner at home tonight, I took my son to the church near our home.'",
+   "Cô khen dùng từ 'diversity' đúng chỗ; ý 'every religion has something good' rõ và chín chắn.",
+   "Preply khen: 'There is a festival', 'We party with my family at home', 'One day I will tell him more information'.",
+   "Biết hỏi lại khi không hiểu ('What activity?') và lịch sự hỏi 'Do we need to finish early for you?'"
+  ],
+  "focus": [
+   "Câu hỏi hiện tại đơn: Do you have…? / Do you have to…? / Where does he come from?",
+   "Bỏ 'the' trước ngày lễ và tên riêng: Christmas, Jesus, midnight; nhưng giữ 'the Philippines'",
+   "be + tính từ: My son was very excited; we won't be scared anymore",
+   "atmosphere /ˈætməsfɪə/, Christian /ˈkrɪstʃən/, religion /rɪˈlɪdʒən/, fake /feɪk/",
+   "when he grows up (không 'when he grown'); used to + V cho thói quen đã qua"
+  ],
+  "errors": [
+   {
+    "group": "Câu hỏi sai cấu trúc",
+    "n": 5,
+    "repeat": true,
+    "cat": "question",
+    "ex": "You have any activity for the midnight? (Preply) / You have to go to church? (Preply) / How many days is the people…? / How does parents teach kids? / And where is he come from?",
+    "fix": "Do you have any activities for midnight? / Do you have to go to church? / How many days off do people have? / How do parents teach kids? / And where does he come from?"
+   },
+   {
+    "group": "Mạo từ a/the",
+    "n": 5,
+    "repeat": true,
+    "cat": "article",
+    "ex": "for the midnight (Preply) / They think the Christmas is a festival / where the Jesus was born / in Philippines / I have the negotiation",
+    "fix": "for midnight / They think Christmas is a festival / where Jesus was born / in the Philippines / I have a negotiation"
+   },
+   {
+    "group": "Giới từ và cấu trúc",
+    "n": 5,
+    "repeat": true,
+    "cat": "structure",
+    "ex": "I'm very busy for some projects (Preply) / I mentioned you the project / I start on the morning / How many percent of people…? / I have the habit I will watch",
+    "fix": "I'm very busy with some projects / I told you about the project / I'll leave in the morning / What percentage of people…? / I have a habit of watching"
+   },
+   {
+    "group": "Câu thiếu to be / động từ",
+    "n": 4,
+    "repeat": true,
+    "cat": "core",
+    "ex": "We just the main meal (Preply) / my son very excited / the whole country off / we will not scare anymore",
+    "fix": "We just have the main meal / my son was very excited / the whole country is off / we won't be scared anymore"
+   },
+   {
+    "group": "Hoà hợp chủ ngữ – động từ",
+    "n": 3,
+    "repeat": true,
+    "cat": "s3",
+    "ex": "he don't have many questions / the atmosphere become less funny / when he grow…",
+    "fix": "he doesn't have many questions / the atmosphere has become less fun / when he grows up"
+   },
+   {
+    "group": "Từ loại",
+    "n": 3,
+    "repeat": true,
+    "cat": "wordform",
+    "ex": "I can say some deeply thinking / the schedule lesson on Saturday / have the traditional like that",
+    "fix": "I've thought deeply about it / the scheduled lesson on Saturday / have a tradition like that"
+   },
+   {
+    "group": "Chọn từ",
+    "n": 3,
+    "repeat": false,
+    "cat": "word",
+    "ex": "they divide many services / the reason of Christmas / stick to one religion for me",
+    "fix": "they hold several services / the real meaning of Christmas / I don't want him to follow a religion just because of me"
+   },
+   {
+    "group": "Quá khứ đơn",
+    "n": 2,
+    "repeat": true,
+    "cat": "past",
+    "ex": "when I university, I have the habit… I will watch / in my childhood, I have some friends",
+    "fix": "when I was at university, I used to watch it every year / when I was a child, I had some friends"
+   },
+   {
+    "group": "Số nhiều",
+    "n": 1,
+    "repeat": true,
+    "cat": "plural",
+    "ex": "connect with some religion",
+    "fix": "connect with some religions"
+   },
+   {
+    "group": "Phát âm làm người nghe hiểu nhầm",
+    "n": 7,
+    "repeat": true,
+    "cat": "pron",
+    "ex": "youngest → cô hỏi 'I'm sorry? My youngest?' / atmosphere (cô phải nhắc lại từ) / church → 'Church?' / fake → 'What's that word again?' / disease → 'The what?' / title → 'The title?' / forgiveness → 'Did you say forgiveness?'",
+    "fix": "youngest /ˈjʌŋɡɪst/ · atmosphere /ˈætməsfɪə/ · church /tʃɜːtʃ/ · fake /feɪk/ · disease /dɪˈziːz/ · title /ˈtaɪtl/ · forgiveness /fəˈɡɪvnəs/"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Do you have…? Do you have to…?",
+    "formula": "Do / Does / Did + S + V nguyên mẫu …?",
+    "rule": "Đây là lỗi nhiều nhất buổi và là bài tập cô giao. Tiếng Việt chỉ thêm 'không' cuối câu; tiếng Anh phải đặt Do/Does lên đầu, và động từ chính về nguyên mẫu.",
+    "right": [
+     "Do you have any activities for midnight?",
+     "Do you have to go to church tonight?",
+     "Where does Santa Claus come from?",
+     "Does the client have any comments on our bid?"
+    ],
+    "wrong": [
+     "You have any activity for the midnight?",
+     "You have to go to church?",
+     "And where is he come from?"
+    ]
+   },
+   {
+    "title": "Khi nào bỏ 'the'",
+    "formula": "Ø + Christmas / midnight / Jesus / tên ngày lễ · the + Philippines",
+    "rule": "Tên ngày lễ, tên người và 'midnight' đứng một mình. 'the' chỉ dùng cho tên nước có dạng số nhiều hoặc nhóm: the Philippines, the US.",
+    "right": [
+     "Christmas is a festival here, not a religious day.",
+     "Jesus was born in Bethlehem.",
+     "We eat together at midnight.",
+     "In the Philippines, Christmas starts in September."
+    ],
+    "wrong": [
+     "the Christmas is a festival",
+     "the Jesus was born",
+     "for the midnight"
+    ]
+   },
+   {
+    "title": "used to + V: thói quen ngày xưa",
+    "formula": "S + used to + V nguyên mẫu (+ when I was…)",
+    "rule": "Kể thói quen đã kết thúc thì dùng used to, không dùng 'I have the habit I will…'. Thói quen vẫn còn: I watch it every year.",
+    "right": [
+     "When I was at university, I used to watch that film every Christmas.",
+     "My friend's mother used to cook a big meal for us.",
+     "We used to submit bids on paper; now it's all online."
+    ],
+    "wrong": [
+     "when I university, I have the habit I will watch the movie"
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "id": "s1",
+    "title": "Bài 1 · Câu hỏi với do / does",
+    "items": [
+     {
+      "type": "choice",
+      "q": "___ any activities for midnight?",
+      "options": [
+       "You have",
+       "Do you have",
+       "Are you have"
+      ],
+      "answer": [
+       "Do you have"
+      ],
+      "explain": "Do + S + V nguyên mẫu (Preply và cô chữa)."
+     },
+     {
+      "type": "choice",
+      "q": "___ to go to church tonight?",
+      "options": [
+       "Do you have",
+       "You have",
+       "Have you"
+      ],
+      "answer": [
+       "Do you have"
+      ],
+      "explain": "have to là động từ thường → cần Do."
+     },
+     {
+      "type": "choice",
+      "q": "Where ___ Santa Claus come from?",
+      "options": [
+       "is",
+       "do",
+       "does"
+      ],
+      "answer": [
+       "does"
+      ],
+      "explain": "Ngôi 3 số ít → does; come giữ nguyên mẫu."
+     },
+     {
+      "type": "choice",
+      "q": "How ___ parents teach their kids to share?",
+      "options": [
+       "does",
+       "do",
+       "are"
+      ],
+      "answer": [
+       "do"
+      ],
+      "explain": "parents số nhiều → do."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'How many days off is the people have?'",
+      "answer": [
+       "how many days off do people have?",
+       "how many days off do the people have?"
+      ],
+      "explain": "How many + N + do + S + V."
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Bài 2 · Có 'the' hay không",
+    "items": [
+     {
+      "type": "choice",
+      "q": "Many Vietnamese people think ___ is a festival.",
+      "options": [
+       "the Christmas",
+       "Christmas"
+      ],
+      "answer": [
+       "Christmas"
+      ],
+      "explain": "Ngày lễ không có the."
+     },
+     {
+      "type": "choice",
+      "q": "In ___, the biggest day is the 24th.",
+      "options": [
+       "Philippines",
+       "the Philippines"
+      ],
+      "answer": [
+       "the Philippines"
+      ],
+      "explain": "Tên nước dạng số nhiều → the."
+     },
+     {
+      "type": "choice",
+      "q": "We always eat together at ___.",
+      "options": [
+       "midnight",
+       "the midnight"
+      ],
+      "answer": [
+       "midnight"
+      ],
+      "explain": "at midnight (cô chữa)."
+     },
+     {
+      "type": "choice",
+      "q": "This cave shows where ___ was born.",
+      "options": [
+       "the Jesus",
+       "Jesus"
+      ],
+      "answer": [
+       "Jesus"
+      ],
+      "explain": "Tên người không có the."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'In Philippines, the Christmas start in September.'",
+      "answer": [
+       "in the philippines, christmas starts in september.",
+       "in the philippines christmas starts in september."
+      ],
+      "explain": "the Philippines; Christmas; starts."
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Bài 3 · to be, grow up, used to",
+    "items": [
+     {
+      "type": "choice",
+      "q": "My son ___ very excited, and he tried to catch the snow.",
+      "options": [
+       "was",
+       "did",
+       "—"
+      ],
+      "answer": [
+       "was"
+      ],
+      "explain": "excited là tính từ → cần was."
+     },
+     {
+      "type": "choice",
+      "q": "When he ___, I'll let him watch the film.",
+      "options": [
+       "grown",
+       "grows up",
+       "will grow up"
+      ],
+      "answer": [
+       "grows up"
+      ],
+      "explain": "when + hiện tại đơn (cô chữa)."
+     },
+     {
+      "type": "choice",
+      "q": "If we understand the disease, we won't ___ anymore.",
+      "options": [
+       "scare",
+       "be scared",
+       "scared"
+      ],
+      "answer": [
+       "be scared"
+      ],
+      "explain": "be + scared (lỗi cũ M13)."
+     },
+     {
+      "type": "choice",
+      "q": "When I was at university, I ___ that film every year.",
+      "options": [
+       "used to watch",
+       "have the habit watch",
+       "am watching"
+      ],
+      "answer": [
+       "used to watch"
+      ],
+      "explain": "Thói quen đã qua."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'We just the main meal.'",
+      "answer": [
+       "we just have the main meal.",
+       "we just have a main meal."
+      ],
+      "explain": "Thiếu động từ have (Preply)."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Bài 4 · Giới từ và chọn từ",
+    "items": [
+     {
+      "type": "choice",
+      "q": "I'm very busy ___ some projects this year.",
+      "options": [
+       "for",
+       "with",
+       "of"
+      ],
+      "answer": [
+       "with"
+      ],
+      "explain": "busy with sth (Preply)."
+     },
+     {
+      "type": "choice",
+      "q": "I ___ the project last week.",
+      "options": [
+       "mentioned you",
+       "told you about"
+      ],
+      "answer": [
+       "told you about"
+      ],
+      "explain": "tell sb about sth; mention sth to sb."
+     },
+     {
+      "type": "choice",
+      "q": "___ of Filipinos are Christian?",
+      "options": [
+       "How many percent",
+       "What percentage"
+      ],
+      "answer": [
+       "What percentage"
+      ],
+      "explain": "Hỏi tỷ lệ → What percentage of…"
+     },
+     {
+      "type": "choice",
+      "q": "Children should learn the real ___ of Christmas.",
+      "options": [
+       "reason",
+       "meaning"
+      ],
+      "answer": [
+       "meaning"
+      ],
+      "explain": "Cô: the real meaning of Christmas."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'I will flying to Hanoi on the Saturday morning.'",
+      "answer": [
+       "i'm flying to hanoi on saturday morning.",
+       "i am flying to hanoi on saturday morning.",
+       "i'll be flying to hanoi on saturday morning."
+      ],
+      "explain": "Kế hoạch đã chốt → am flying; on Saturday morning."
+     }
+    ]
+   }
+  ],
+  "rewrites": [
+   {
+    "orig": "For me, I think every religion has a good character or has something good… I want my son to recognize everything in the world have the good things. And he's respectful for diversity.",
+    "err": "have → has; respect + O",
+    "b2": "I think every religion has something good to teach us. I want my son to see the good in everything and to respect diversity.",
+    "c1": "Every faith has something worth learning from, and I'd like my son to grow up open-minded and respectful of differences.",
+    "work": "Every contractor on this project works differently, but we respect that diversity and learn from it."
+   },
+   {
+    "orig": "When I university, or until maybe a few years ago, I have the habit at the Christmas Day, I will watch the movie The Life of Jesus.",
+    "err": "used to; when I was; bỏ the",
+    "b2": "When I was at university, I used to watch a film about the life of Jesus every Christmas.",
+    "c1": "For years, watching a film about the life of Jesus was my own little Christmas ritual.",
+    "work": "When I started in tendering, I used to check every page of the bid by hand."
+   },
+   {
+    "orig": "So maybe when he grow up more, I will allow him to watch the movie.",
+    "err": "when + hiện tại đơn; grows up",
+    "b2": "When he grows up a little, I'll let him watch the film.",
+    "c1": "I'll introduce him to the film once he's old enough to take it in.",
+    "work": "Once the design is more developed, we'll give you a firm price."
+   },
+   {
+    "orig": "I mentioned you the project… I start on the morning, maybe 10 a.m., and we have the 3 p.m. meeting and I will come back.",
+    "err": "tell sb about; in the morning; kế hoạch → V-ing",
+    "b2": "I told you about that project. I'm flying out in the morning, we have a meeting at 3 p.m., and I'm coming back the same day.",
+    "c1": "It's a day trip: I fly out in the morning, meet the client at three, and I'm home by night.",
+    "work": "We're visiting the site in the morning and meeting the consultant at 3 p.m."
+   }
+  ],
+  "pron": [
+   {
+    "word": "atmosphere",
+    "ipa": "/ˈæt.məs.fɪər/",
+    "tip": "Nhấn âm ĐẦU: AT-məs-fear. Từ này anh dùng 5–6 lần trong buổi và máy lẫn cô đều khó nhận ra.",
+    "example": "The atmosphere in the city is wonderful tonight."
+   },
+   {
+    "word": "Christian",
+    "ipa": "/ˈkrɪs.tʃən/",
+    "tip": "2 âm tiết: KRIS-chən. Nghe thành 'distance'. Bật /kr/ đầu từ.",
+    "example": "His family is Christian."
+   },
+   {
+    "word": "church",
+    "ipa": "/tʃɜːtʃ/",
+    "tip": "Bắt đầu và kết thúc đều bằng /tʃ/. Đọc thiếu cuối là cô phải hỏi lại 'Church?'.",
+    "example": "We went to a church near our home."
+   },
+   {
+    "word": "religion",
+    "ipa": "/rɪˈlɪdʒ.ən/",
+    "tip": "Nhấn âm 2: ri-LI-jən. Dễ nghe nhầm thành 'reason'.",
+    "example": "Every religion teaches kindness."
+   },
+   {
+    "word": "fake",
+    "ipa": "/feɪk/",
+    "tip": "Nguyên âm đôi /eɪ/, bật /k/ cuối. Cô luyện: 'not feck, but fake'.",
+    "example": "They made fake snow with a foam machine."
+   },
+   {
+    "word": "d'you (do you)",
+    "ipa": "/dʒu/",
+    "tip": "Nối âm: người bản xứ nói 'd'you' gần như 'ju'. Cần nghe ra; khi họp thì cứ nói rõ 'Do you'.",
+    "example": "D'you have any plans for tonight?"
+   }
+  ],
+  "prep": {
+   "upgrades": [
+    {
+     "b1": "many people go out very crowded on the streets",
+     "c1": "the streets are packed on Christmas Eve"
+    },
+    {
+     "b1": "the good traditional of this religion",
+     "c1": "the values behind this tradition"
+    },
+    {
+     "b1": "some guys sell the issue",
+     "c1": "some people profit from fear"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "Christmas rush",
+     "ipa": "/ˈkrɪs.məs rʌʃ/",
+     "vi": "cảnh tất bật, đông đúc trước Noel",
+     "example": "We were stuck in the Christmas rush for an hour."
+    },
+    {
+     "term": "night service",
+     "ipa": "/naɪt ˈsɜː.vɪs/",
+     "vi": "buổi lễ tối ở nhà thờ",
+     "example": "The night service finished at nine."
+    },
+    {
+     "term": "Mass",
+     "ipa": "/mæs/",
+     "vi": "thánh lễ",
+     "example": "They go to midnight Mass every year."
+    },
+    {
+     "term": "diversity",
+     "ipa": "/daɪˈvɜː.sə.ti/",
+     "vi": "sự đa dạng",
+     "example": "We respect cultural diversity in our team."
+    },
+    {
+     "term": "forgiveness",
+     "ipa": "/fəˈɡɪv.nəs/",
+     "vi": "sự tha thứ",
+     "example": "Christmas reminds people of forgiveness."
+    },
+    {
+     "term": "be grateful for",
+     "ipa": "/ˈɡreɪt.fəl fɔːr/",
+     "vi": "biết ơn vì",
+     "example": "Write down three things you're grateful for."
+    },
+    {
+     "term": "the real meaning of",
+     "ipa": "/ðə rɪəl ˈmiː.nɪŋ əv/",
+     "vi": "ý nghĩa thật của",
+     "example": "Parents can explain the real meaning of Christmas."
+    },
+    {
+     "term": "connected speech",
+     "ipa": "/kəˌnek.tɪd ˈspiːtʃ/",
+     "vi": "nối âm khi nói tự nhiên",
+     "example": "Learning connected speech helps you follow native speakers in meetings."
+    }
+   ],
+   "compareTitle": "Giáo án Buổi 37 và thực tế",
+   "compareHead": [
+    "Phần",
+    "Giáo án (60')",
+    "Thực tế (55')"
+   ],
+   "compare": [
+    [
+     "Phần 1 · Chúc Noel, nhà thờ tối nay",
+     "6'",
+     "≈ 14': Noel hai nước, nhà thờ, hang đá, tuyết giả"
+    ],
+    [
+     "Phần 2 · Trung tâm thương mại, Van Gogh",
+     "10'",
+     "Không làm (Van Gogh được nhắc ở Buổi 38)"
+    ],
+    [
+     "Phần 3 · Ông già Noel",
+     "7'",
+     "≈ 2': chỉ nhắc qua, chưa kể nguồn gốc"
+    ],
+    [
+     "Phần 4 · Cuộc đời Chúa Jesus",
+     "12'",
+     "≈ 2': kể thói quen xem phim, chưa kể 6 câu chuyện"
+    ],
+    [
+     "Phần 5 · Đức tin",
+     "8'",
+     "≈ 7': cô hỏi vì sao dạy con về Noel, anh nêu quan điểm"
+    ],
+    [
+     "Phần 6 · Cebu và TP.HCM",
+     "9'",
+     "≈ 9': Noel xưa và nay, Tết và Noel"
+    ],
+    [
+     "Phần 7 · Dời lịch và lời chúc",
+     "8'",
+     "≈ 2,5' dời lịch; chưa có lời chúc"
+    ],
+    [
+     "Ngoài giáo án: bệnh hô hấp mới",
+     "—",
+     "≈ 6'"
+    ],
+    [
+     "Nhận xét của cô + nối âm",
+     "—",
+     "≈ 10'"
+    ]
+   ]
+  },
+  "speaking": {
+   "task": "Nói 2 phút: 'What do you want your child to learn from Christmas?' theo P-R-E-P. Bắt buộc dùng: respect diversity, the real meaning of, when he grows up, used to. Ghi âm, nghe lại 4 từ: atmosphere, Christian, religion, church.",
+   "starter": "I want my son to learn the real meaning of Christmas, not just the presents."
+  },
+  "transcriptTab": "06_Lesson_Library",
+  "preplyLogId": "PLB37X2026124",
+  "newWords": [
+   {
+    "term": "Noche Buena",
+    "vi": "bữa ăn nửa đêm Giáng sinh (Philippines)",
+    "ipa": "/ˌnɒtʃ.eɪ ˈbweɪ.nə/"
+   },
+   {
+    "term": "in the spirit of Christmas",
+    "vi": "trong không khí Noel",
+    "ipa": "/ɪn ðə ˈspɪr.ɪt əv ˈkrɪs.məs/"
+   },
+   {
+    "term": "sound asleep",
+    "vi": "ngủ say",
+    "ipa": "/saʊnd əˈsliːp/"
+   },
+   {
+    "term": "foam machine",
+    "vi": "máy tạo bọt",
+    "ipa": "/fəʊm məˈʃiːn/"
+   },
+   {
+    "term": "cave",
+    "vi": "hang đá",
+    "ipa": "/keɪv/"
+   },
+   {
+    "term": "reindeer",
+    "vi": "tuần lộc (số nhiều giữ nguyên)",
+    "ipa": "/ˈreɪn.dɪər/"
+   },
+   {
+    "term": "altar",
+    "vi": "bàn thờ",
+    "ipa": "/ˈɔːl.tər/"
+   },
+   {
+    "term": "alarming",
+    "vi": "đáng lo ngại",
+    "ipa": "/əˈlɑː.mɪŋ/"
+   },
+   {
+    "term": "incubate",
+    "vi": "ủ bệnh, ấp",
+    "ipa": "/ˈɪŋ.kjə.beɪt/"
+   },
+   {
+    "term": "material things",
+    "vi": "của cải vật chất",
+    "ipa": "/məˈtɪə.ri.əl θɪŋz/"
+   }
+  ],
+  "audio": {
+   "name": "HeroHub_L37.m4a",
+   "duration": 3304.9,
+   "mb": 21,
+   "start": 0
+  },
+  "insights": {
+   "source": "Preply Lesson Insights 192133569 (AI tự tạo, có thể sai) + Claude nghe audio.",
+   "scores": [
+    [
+     "Ngữ pháp",
+     23,
+     "+1 điểm"
+    ],
+    [
+     "Từ vựng",
+     41,
+     "+1 điểm"
+    ],
+    [
+     "Nói",
+     45,
+     "+3 điểm"
+    ]
+   ],
+   "talk": {
+    "you": 26,
+    "teacher": 25,
+    "youPct": 51,
+    "target": 60
+   },
+   "topics": [
+    {
+     "t": "Noel ở Việt Nam và Philippines",
+     "b": [
+      "So sánh ngày lễ chính, ngày nghỉ, bữa ăn gia đình, lịch làm việc",
+      "Tả không khí, đường phố đông, tiệc và hoạt động",
+      "Christmas Eve, Christmas Day, night service"
+     ]
+    },
+    {
+     "t": "Truyền thống gia đình và đa dạng tôn giáo",
+     "b": [
+      "Giới thiệu Noel, hang đá, tuyết giả, phim cho con",
+      "Tôn trọng các tôn giáo khác nhau, tìm giá trị tốt trong mỗi đức tin",
+      "Christian, childhood, forgiveness, the real meaning"
+     ]
+    },
+    {
+     "t": "Dạy con giá trị ngoài món quà",
+     "b": [
+      "Dạy con chia sẻ, tha thứ, biết ơn",
+      "So sánh Noel với Tết và dịp sum họp",
+      "Ông già Noel, tặng quà, tuyết"
+     ]
+    }
+   ],
+   "keyLearning": [],
+   "well": [
+    {
+     "said": "There is a festival.",
+     "type": "Mạo từ",
+     "vi": "Preply khen: dùng đúng a."
+    },
+    {
+     "said": "We party with my family at home.",
+     "type": "Giới từ",
+     "vi": "Preply khen: dùng đúng with."
+    },
+    {
+     "said": "One day, I will tell him more information related to Santa Claus.",
+     "type": "Thì tương lai",
+     "vi": "Preply và cô khen cách dựng câu."
+    }
+   ],
+   "fixes": [
+    {
+     "type": "Hiện tại đơn · câu hỏi",
+     "recurring": true,
+     "said": "You have any activity for the midnight?",
+     "fix": "Do you have any activities for midnight?",
+     "c1": "Have you got anything planned for midnight?",
+     "vi": "Câu hỏi cần Do; midnight không có the."
+    },
+    {
+     "type": "Hiện tại đơn · thiếu động từ",
+     "recurring": true,
+     "said": "We just the main meal.",
+     "fix": "We just have the main meal.",
+     "c1": "We keep it simple: just a good family meal.",
+     "vi": "Câu thiếu động từ have."
+    },
+    {
+     "type": "Giới từ",
+     "recurring": true,
+     "said": "This year, I'm very busy for some projects.",
+     "fix": "This year, I'm very busy with some projects.",
+     "c1": "I've been tied up with several projects this year.",
+     "vi": "busy with sth."
+    },
+    {
+     "type": "Hiện tại đơn · câu hỏi",
+     "recurring": true,
+     "said": "You have to go to church?",
+     "fix": "Do you have to go to church?",
+     "c1": "Are you expected at church tonight?",
+     "vi": "have to cũng cần Do trong câu hỏi."
+    }
+   ],
+   "vocab": [
+    [
+     "atmosphere",
+     "B1",
+     "danh từ",
+     "không khí"
+    ],
+    [
+     "service",
+     "B1",
+     "danh từ",
+     "buổi lễ"
+    ],
+    [
+     "mass",
+     "B2",
+     "danh từ",
+     "thánh lễ"
+    ],
+    [
+     "Christian",
+     "B1",
+     "tính từ",
+     "thuộc Kitô giáo"
+    ],
+    [
+     "forgiveness",
+     "B1",
+     "danh từ",
+     "sự tha thứ"
+    ],
+    [
+     "festival",
+     "A2",
+     "danh từ",
+     "lễ hội"
+    ],
+    [
+     "tradition",
+     "A2",
+     "danh từ",
+     "truyền thống"
+    ],
+    [
+     "diversity",
+     "B2",
+     "danh từ",
+     "sự đa dạng"
+    ],
+    [
+     "forgive",
+     "B1",
+     "động từ",
+     "tha thứ"
+    ],
+    [
+     "policy",
+     "B1",
+     "danh từ",
+     "chính sách"
+    ],
+    [
+     "Lunar New Year",
+     "B1",
+     "cụm từ",
+     "Tết Nguyên đán"
+    ]
+   ],
+   "synonyms": [
+    [
+     "exact keywords",
+     "exact terms"
+    ]
+   ],
+   "pron": [
+    {
+     "word": "festival",
+     "ctx": "... the festival.",
+     "ipa": "/ˈfes.tɪ.vəl/",
+     "tip": "Cô đọc lại và thấy ổn."
+    },
+    {
+     "word": "forgive",
+     "ctx": "... give forgive and ...",
+     "ipa": "/fəˈɡɪv/",
+     "tip": "Nhấn âm 2; giữ /v/ cuối."
+    },
+    {
+     "word": "colorful",
+     "ctx": "... the colorful different ...",
+     "ipa": "/ˈkʌl.ə.fəl/",
+     "tip": "Nhấn âm đầu, 3 âm tiết."
+    },
+    {
+     "word": "right",
+     "ctx": "Right?",
+     "ipa": "/raɪt/",
+     "tip": "Bật /t/ cuối nhẹ."
+    }
+   ],
+   "pronNote": "Lorraine nói 'no issues' với 4 từ Preply đánh dấu. Các từ thật sự gây khó nghe trong buổi: atmosphere, Christian, church, religion, fake, title (xem tab Phát âm). Một lỗi Preply ghi ('The gist, they review the correct slide') là máy nghe nhầm; cô cũng không hiểu và bỏ qua.",
+   "homework": [
+    "Từ vựng: atmosphere, Christian, diversity (3 phút)",
+    "Ngữ pháp: Yes/no questions with do / does (3 phút) · nên làm trước",
+    "Nói: A Christmas Gathering for Everyone (3 phút)"
+   ],
+   "plan": [
+    {
+     "when": "Buổi 38 (thứ Hai 28/12, 22:00)",
+     "what": "Kể chuyến bay trễ đi Hà Nội bằng quá khứ đơn và bị động; mỗi câu hỏi cho cô bắt đầu bằng Do / Did / What."
+    }
+   ]
+  }
+ },
+ {
   "id": "L36",
   "no": 36,
   "date": "2026-12-21",
