@@ -1,0 +1,2035 @@
+{
+ "_note": "Luyện 4 kỹ năng theo lỗi cũ, Claude soạn 29/12/2026 từ errors[] của data/lesson-reviews.json (Buổi 10, 11, 28–38). Mọi dự án, nhân vật là giả lập. Lịch: mỗi tối thứ Hai–thứ Sáu một bài, quay vòng từ schedule.start.",
+ "updated": "2026-12-29",
+ "schedule": {
+  "start": "2026-12-29",
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "lessons": [
+  {
+   "id": "E01",
+   "cats": [
+    "core"
+   ],
+   "t": "To be: don't drop the verb",
+   "vi": "Câu thiếu to be / động từ chính",
+   "rule": "Trước tính từ, V-ing, địa điểm và thời lượng nghỉ (off) phải có am / is / are / was / were / will be. Trước khi nói, tự hỏi: câu này có động từ chưa?",
+   "f": "S + am/is/are/was + adj · S + will be + adj · It's + adj + to V",
+   "old": [
+    [
+     38,
+     "my boss very calm",
+     "my boss was very calm"
+    ],
+    [
+     37,
+     "my son very excited",
+     "my son was very excited"
+    ],
+    [
+     34,
+     "everything will crowded",
+     "everything will be crowded"
+    ],
+    [
+     30,
+     "I very busy for my job",
+     "I've been very busy with work"
+    ]
+   ],
+   "daily": [
+    {
+     "u": "Tả người, tâm trạng, tình trạng",
+     "s": "Vợ hỏi con thế nào khi anh đón con ở trường",
+     "en": "He's a bit tired, but he's happy because tomorrow is a day off.",
+     "vi": "Con hơi mệt nhưng vui vì mai được nghỉ."
+    },
+    {
+     "u": "Nhận xét một việc: It's + adj + to V",
+     "s": "Rủ bạn đi ăn tối cuối tuần",
+     "en": "It's hard to park there on Saturdays, so it's easier to take a taxi.",
+     "vi": "Thứ Bảy ở đó khó đậu xe, nên đi taxi dễ hơn."
+    }
+   ],
+   "work": [
+    {
+     "s": "Mở đầu họp Pre-Tender, báo tình trạng hồ sơ",
+     "b2": "Our technical proposal is ready, but two supplier quotations are still missing.",
+     "c1": "Our technical proposal is complete; the only outstanding items are two supplier quotations.",
+     "vi": "Hồ sơ kỹ thuật đã sẵn sàng, chỉ còn thiếu hai báo giá nhà cung cấp."
+    },
+    {
+     "s": "Trả lời PMC về rủi ro tầng hầm mùa mưa",
+     "b2": "The basement work will be difficult in the rainy season, so our pumps are already on standby.",
+     "c1": "The basement works will be challenging in the rainy season, which is why standby pumping is already in place.",
+     "vi": "Thi công tầng hầm mùa mưa sẽ khó, nên bơm dự phòng đã sẵn sàng."
+    }
+   ],
+   "listen": {
+    "t": "A Monday call with the client's project manager",
+    "txt": "Good morning. How {{are}} you today? I {{am}} fine, thank you, but this week {{is}} very busy for us. The site visit {{was}} useful, and our engineers {{were}} impressed by the access road. The soil report {{is}} not ready yet. It will {{be}} available on Thursday afternoon. We {{are}} a little concerned about the basement, because the water level {{is}} high.",
+    "q": [
+     [
+      "What is not ready yet?",
+      [
+       "The access road",
+       "The soil report",
+       "The site visit"
+      ],
+      1
+     ],
+     [
+      "Why is the speaker concerned?",
+      [
+       "The water level is high",
+       "The engineers are late",
+       "The week is short"
+      ],
+      0
+     ]
+    ]
+   },
+   "read": {
+    "t": "Site status note (dữ liệu giả lập)",
+    "s": [
+     [
+      "The piling work is almost complete.",
+      0,
+      ""
+     ],
+     [
+      "The main crane ready for inspection.",
+      "The main crane is ready for inspection.",
+      "Trước ready phải có is."
+     ],
+     [
+      "Two access roads are open, but the north gate is still closed.",
+      0,
+      ""
+     ],
+     [
+      "The subcontractor very concerned about the rain.",
+      "The subcontractor is very concerned about the rain.",
+      "Trước concerned phải có is."
+     ],
+     [
+      "The next delivery will late by two days.",
+      "The next delivery will be late by two days.",
+      "will + BE + tính từ."
+     ],
+     [
+      "Our safety team is on site every day.",
+      0,
+      ""
+     ],
+     [
+      "It easy to reach the store room from the south gate.",
+      "It is easy to reach the store room from the south gate.",
+      "It IS + adj + to V."
+     ]
+    ],
+    "q": [
+     [
+      "Which gate is closed?",
+      [
+       "The south gate",
+       "The north gate",
+       "Both gates"
+      ],
+      1
+     ],
+     [
+      "What is almost finished?",
+      [
+       "The piling work",
+       "The crane inspection",
+       "The store room"
+      ],
+      0
+     ]
+    ]
+   },
+   "write": {
+    "tr": [
+     [
+      "Tuần này tôi rất bận.",
+      [
+       "I'm very busy this week",
+       "I am very busy this week",
+       "This week I'm very busy",
+       "I've been very busy this week"
+      ],
+      "(i'm|i am|i've been|i have been)( very| really| so)+ busy"
+     ],
+     [
+      "Tối nay đường sẽ rất đông.",
+      [
+       "The streets will be very crowded tonight",
+       "The roads will be very crowded tonight"
+      ],
+      "will be( very| really| so)* (crowded|busy)"
+     ],
+     [
+      "Chủ đầu tư lo về tiến độ.",
+      [
+       "The client is concerned about the schedule",
+       "The client is worried about the schedule"
+      ],
+      "(is|are)( very)* (concerned|worried) about"
+     ],
+     [
+      "Dễ hiểu bản vẽ này.",
+      [
+       "It's easy to understand this drawing",
+       "It is easy to understand this drawing",
+       "This drawing is easy to understand"
+      ],
+      "(it's|it is) easy to|is easy to understand"
+     ]
+    ],
+    "task": {
+     "p": "Write a short message (40–70 words) to a client's project manager: tell them the status of three things (the drawings, the site, your team). Use am / is / are / will be in every sentence.",
+     "m": "Dear Ms Sato, here is a quick update. The structural drawings are complete, but the MEP drawings are still under review. The site is dry and the access road is open. Our team is ready to start on Monday. The first concrete pour will be on Thursday morning, and I will be on site all day.",
+     "min": 40,
+     "max": 70
+    }
+   },
+   "speak": [
+    {
+     "q": "How was your day, and how do you feel now?",
+     "m": "It was quite a long day, but it was productive. I'm a bit tired now, but I'm happy because my son is still awake and we can read a book together."
+    },
+    {
+     "q": "What is your neighbourhood like at the weekend?",
+     "m": "It's quite lively. The cafés are full in the morning, and the streets are very crowded in the evening. It's hard to find a parking space, so I'm usually on foot."
+    },
+    {
+     "q": "The client asks: Is your team ready for this project?",
+     "m": "Yes, we are. Our project director is available from the first day, our key engineers are experienced in similar factories, and our equipment is already in the region. The only open point is the soil report, which will be ready next week."
+    }
+   ]
+  },
+  {
+   "id": "E02",
+   "cats": [
+    "plural"
+   ],
+   "t": "Plurals and quantifiers",
+   "vi": "Số nhiều và lượng từ",
+   "rule": "Sau many / some / a few / three / all the + danh từ đếm được phải có -s. every + danh từ số ít + động từ số ít. information, equipment, energy, advice, feedback không đếm được: dùng a lot of / much.",
+   "f": "many / some / three + N-s · every + N + V-s · a lot of + information / equipment",
+   "old": [
+    [
+     38,
+     "three person / two hour",
+     "three people / two hours"
+    ],
+    [
+     36,
+     "many storm / so many energy",
+     "many storms / so much energy"
+    ],
+    [
+     35,
+     "I have many information from AI",
+     "I get a lot of information from AI"
+    ],
+    [
+     34,
+     "many family have organized the party",
+     "many families held small parties"
+    ]
+   ],
+   "daily": [
+    {
+     "u": "Kể số lượng đếm được",
+     "s": "Kể cô Lorraine nghe cuối tuần của gia đình",
+     "en": "We invited a few friends, and the kids played games for three hours.",
+     "vi": "Nhà mình mời vài người bạn, tụi nhỏ chơi game ba tiếng."
+    },
+    {
+     "u": "Nói về thứ không đếm được",
+     "s": "Xin lời khuyên của một phụ huynh khác",
+     "en": "Could you give me some advice? There's so much information about schools online.",
+     "vi": "Cho mình xin ít lời khuyên nhé? Trên mạng nhiều thông tin về trường quá."
+    }
+   ],
+   "work": [
+    {
+     "s": "Trình bày năng lực trong phỏng vấn thầu",
+     "b2": "We have completed several factories for Japanese clients, and every project was handed over with full as-built documents.",
+     "c1": "We have delivered a number of factories for Japanese clients, each handed over with a full set of as-built documents.",
+     "vi": "Chúng tôi đã hoàn thành nhiều nhà máy cho khách Nhật, dự án nào cũng bàn giao đủ hồ sơ hoàn công."
+    },
+    {
+     "s": "Viết RFI xin thêm thông tin",
+     "b2": "We need more information about the process equipment and a few missing drawings.",
+     "c1": "We would appreciate further information on the process equipment, together with the outstanding drawings.",
+     "vi": "Chúng tôi cần thêm thông tin về thiết bị công nghệ và vài bản vẽ còn thiếu."
+    }
+   ],
+   "listen": {
+    "t": "A contractor describes the site team",
+    "txt": "We have two {{teams}} on this site and about ninety {{workers}} in total. Every {{engineer}} has a tablet, so they can check the {{drawings}} at any time. We received a lot of {{information}} from the client last week, including fifteen {{documents}} about safety. Most of the {{equipment}} is already here, but we are still waiting for three {{pumps}} and some steel {{doors}}.",
+    "q": [
+     [
+      "How many pumps are they waiting for?",
+      [
+       "Two",
+       "Three",
+       "Fifteen"
+      ],
+      1
+     ],
+     [
+      "What does every engineer have?",
+      [
+       "A tablet",
+       "A pump",
+       "A safety document"
+      ],
+      0
+     ]
+    ]
+   },
+   "read": {
+    "t": "Email to a supplier (dữ liệu giả lập)",
+    "s": [
+     [
+      "Thank you for sending your quotation yesterday.",
+      0,
+      ""
+     ],
+     [
+      "We have some question about the delivery dates.",
+      "We have some questions about the delivery dates.",
+      "some + question-S (đếm được)."
+     ],
+     [
+      "Every item need a test certificate.",
+      "Every item needs a test certificate.",
+      "every + số ít + động từ thêm -s."
+     ],
+     [
+      "We also need two samples of each door.",
+      0,
+      ""
+     ],
+     [
+      "Could you send us more informations about the fire rating?",
+      "Could you send us more information about the fire rating?",
+      "information không có -s."
+     ],
+     [
+      "Our client has rejected many product without certificates.",
+      "Our client has rejected many products without certificates.",
+      "many + product-S."
+     ],
+     [
+      "Please reply within three days.",
+      0,
+      ""
+     ]
+    ],
+    "q": [
+     [
+      "What must every item have?",
+      [
+       "A sample",
+       "A test certificate",
+       "A discount"
+      ],
+      1
+     ],
+     [
+      "How soon should the supplier reply?",
+      [
+       "Within two days",
+       "Within three days",
+       "Next month"
+      ],
+      1
+     ]
+    ]
+   },
+   "write": {
+    "tr": [
+     [
+      "Tôi có ba câu hỏi về phạm vi công việc.",
+      [
+       "I have three questions about the scope of work",
+       "I have three questions about the scope"
+      ],
+      "three questions"
+     ],
+     [
+      "Gia đình nào cũng có truyền thống riêng.",
+      [
+       "Every family has its own tradition",
+       "Every family has its own traditions",
+       "Every family has their own traditions"
+      ],
+      "every family has"
+     ],
+     [
+      "Chúng tôi cần thêm thông tin.",
+      [
+       "We need more information",
+       "We need some more information"
+      ],
+      "more information\\b"
+     ],
+     [
+      "Nhiều nhà thầu đã rút lui.",
+      [
+       "Many contractors have withdrawn",
+       "Many contractors withdrew",
+       "Many contractors pulled out"
+      ],
+      "many contractors"
+     ]
+    ],
+    "task": {
+     "p": "Write a short email (40–70 words) to a subcontractor: ask for three documents, some information about their equipment, and the number of workers they can send.",
+     "m": "Dear Mr Tan, thank you for your interest in this package. Please send us three documents: your company profile, your safety record and a list of similar projects. We also need some information about your equipment. Finally, please confirm how many workers you can send in the first two weeks. We hope to receive your reply within five days.",
+     "min": 40,
+     "max": 70
+    }
+   },
+   "speak": [
+    {
+     "q": "What do you usually buy when you go to the supermarket with your family?",
+     "m": "We usually buy a lot of vegetables, some fruit and a few snacks for my son. We go twice a week, and it takes about two hours because he looks at all the toys."
+    },
+    {
+     "q": "How many public holidays do people have in your country, and what do families do?",
+     "m": "We have several public holidays, and Tet is the longest one. Most families clean their houses, cook traditional dishes and visit their relatives. Every family has its own way to celebrate."
+    },
+    {
+     "q": "The client asks: How many people and how much equipment will you mobilise?",
+     "m": "In the first month, we will mobilise about sixty workers and four engineers. Most of the equipment is our own, including two cranes and several pumps. We will add more workers when the steel structure starts."
+    }
+   ]
+  },
+  {
+   "id": "E03",
+   "cats": [
+    "question"
+   ],
+   "t": "Questions with do, does, did and be",
+   "vi": "Câu hỏi thiếu trợ động từ",
+   "rule": "Câu hỏi tiếng Anh không chỉ lên giọng. Động từ thường: do / does / did + S + V nguyên mẫu. To be: đảo is / are / was lên trước chủ ngữ. Hỏi ý kiến: What do you think? (không phải How do you think?).",
+   "f": "(Wh-) + do/does/did + S + V? · (Wh-) + is/are/was + S? · Can / Could + S + V?",
+   "old": [
+    [
+     38,
+     "And how your holiday?",
+     "How was your holiday?"
+    ],
+    [
+     37,
+     "You have any activity for the midnight?",
+     "Do you have any activities for midnight?"
+    ],
+    [
+     36,
+     "Your husband, he works at home?",
+     "Does your husband work at home?"
+    ],
+    [
+     33,
+     "How do you think about that?",
+     "What do you think about that?"
+    ]
+   ],
+   "daily": [
+    {
+     "u": "Hỏi thăm (be): How is / How was…?",
+     "s": "Mở đầu buổi học với cô Lorraine",
+     "en": "How was your weekend? Was the weather nice in your city?",
+     "vi": "Cuối tuần của cô thế nào? Thời tiết chỗ cô có đẹp không?"
+    },
+    {
+     "u": "Hỏi thói quen, sở thích (do / does)",
+     "s": "Nói chuyện với phụ huynh khác ở cổng trường",
+     "en": "Does your son like swimming? How often does he practise?",
+     "vi": "Con anh có thích bơi không? Bé tập bao lâu một lần?"
+    }
+   ],
+   "work": [
+    {
+     "s": "Hỏi làm rõ phạm vi trong họp Pre-Tender",
+     "b2": "Does the scope include the temporary power supply?",
+     "c1": "Could you confirm whether the temporary power supply falls within the contractor's scope?",
+     "vi": "Phạm vi có bao gồm nguồn điện tạm không?"
+    },
+    {
+     "s": "Hỏi về quy trình xét thầu",
+     "b2": "When do you plan to announce the shortlist, and how many bidders will you invite?",
+     "c1": "Could you share when the shortlist will be announced and how many bidders you intend to invite?",
+     "vi": "Khi nào quý vị công bố danh sách ngắn, và mời bao nhiêu nhà thầu?"
+    }
+   ],
+   "listen": {
+    "t": "Clarification meeting: questions from the bidder",
+    "txt": "Thank you for the presentation. We have a few questions. First, {{does}} the client want one contract or two? Second, {{when}} do we need to submit the method statement? Third, {{did}} you receive our email about the site visit? {{Is}} the access road open to heavy trucks? And {{how}} many copies of the bid {{do}} you need? Finally, {{who}} is our contact person, and {{can}} we call them directly?",
+    "q": [
+     [
+      "How many contracts does the client want?",
+      [
+       "One",
+       "Two",
+       "The speaker doesn't know yet"
+      ],
+      2
+     ],
+     [
+      "What did the bidder send an email about?",
+      [
+       "The site visit",
+       "The method statement",
+       "The bid copies"
+      ],
+      0
+     ]
+    ]
+   },
+   "read": {
+    "t": "List of clarification questions (dữ liệu giả lập)",
+    "s": [
+     [
+      "Does the contractor need to provide a site office for the client?",
+      0,
+      ""
+     ],
+     [
+      "What the working hours on site?",
+      "What are the working hours on site?",
+      "Thiếu are."
+     ],
+     [
+      "Who approves the shop drawings?",
+      0,
+      "Who làm chủ ngữ thì không cần do/does."
+     ],
+     [
+      "The client accept alternative materials?",
+      "Does the client accept alternative materials?",
+      "Động từ thường cần Does."
+     ],
+     [
+      "When we can visit the site again?",
+      "When can we visit the site again?",
+      "Đảo can lên trước we."
+     ],
+     [
+      "Is there a height limit for the crane?",
+      0,
+      ""
+     ],
+     [
+      "How long does the approval process takes?",
+      "How long does the approval process take?",
+      "Đã có does thì động từ về nguyên mẫu."
+     ]
+    ],
+    "q": [
+     [
+      "Which question is about drawings?",
+      [
+       "Who approves the shop drawings?",
+       "Is there a height limit?",
+       "When can we visit?"
+      ],
+      0
+     ],
+     [
+      "What does the bidder want to know about materials?",
+      [
+       "The price",
+       "If alternatives are accepted",
+       "The colour"
+      ],
+      1
+     ]
+    ]
+   },
+   "write": {
+    "tr": [
+     [
+      "Kỳ nghỉ của bạn thế nào?",
+      [
+       "How was your holiday",
+       "How was your vacation"
+      ],
+      "how was your (holiday|vacation|break)"
+     ],
+     [
+      "Vợ anh có làm việc ở nhà không?",
+      [
+       "Does your wife work from home",
+       "Does your wife work at home"
+      ],
+      "does your wife work"
+     ],
+     [
+      "Bạn nghĩ gì về phương án này?",
+      [
+       "What do you think about this option",
+       "What do you think of this option"
+      ],
+      "what do you think (about|of)"
+     ],
+     [
+      "Chủ đầu tư có chấp nhận vật liệu thay thế không?",
+      [
+       "Does the client accept alternative materials",
+       "Will the client accept alternative materials"
+      ],
+      "(does|will|would) the (client|employer|owner) accept"
+     ]
+    ],
+    "task": {
+     "p": "Write four questions for a client before a site visit (40–70 words): time, meeting point, safety rules, and one technical point. Use at least one question with do/does, one with is/are, and one with can/could.",
+     "m": "Dear Mr Kim, before the site visit on Tuesday, we have four short questions. What time does the visit start? Where is the meeting point? Do our engineers need special safety equipment? Could you also tell us whether the existing pile layout is available? Thank you, and we look forward to meeting you.",
+     "min": 40,
+     "max": 70
+    }
+   },
+   "speak": [
+    {
+     "q": "Ask Ms Lorraine three questions about her New Year plans.",
+     "m": "Do you have any plans for New Year's Eve? Are you going to stay at home or visit your family? And what does your family usually eat on that night?"
+    },
+    {
+     "q": "You meet a new neighbour. Ask three questions to start a conversation.",
+     "m": "Hi, did you move in last week? Where are you from? Do you have any children? My son is looking for new friends in the building."
+    },
+    {
+     "q": "You are in a pre-tender meeting. Ask the client three questions about scope, schedule and payment.",
+     "m": "Does our scope include the external works? When do you expect to sign the contract? And how often will the contractor be paid: monthly or by milestone?"
+    }
+   ]
+  },
+  {
+   "id": "E04",
+   "cats": [
+    "article"
+   ],
+   "t": "A, an, the or nothing",
+   "vi": "Mạo từ a / the (the Philippines)",
+   "rule": "Lần đầu nhắc một thứ đếm được: a / an. Cả hai cùng biết thứ nào: the. Tên nước thường không có the (Vietnam, Cuba), trừ the Philippines, the US, the UK. Lễ tết, tôn giáo, tên riêng: không the (Christmas, Jesus).",
+   "f": "a + N (mới) → the + N (đã biết) · the Philippines / the US · — Vietnam / Christmas",
+   "old": [
+    [
+     38,
+     "the Cuba",
+     "Cuba"
+    ],
+    [
+     37,
+     "in Philippines",
+     "in the Philippines"
+    ],
+    [
+     37,
+     "They think the Christmas is a festival",
+     "They think Christmas is a festival"
+    ],
+    [
+     36,
+     "next year is very difficult year",
+     "next year will be a very difficult year"
+    ]
+   ],
+   "daily": [
+    {
+     "u": "Giới thiệu một thứ mới (a) rồi nhắc lại (the)",
+     "s": "Kể về quán mới gần nhà",
+     "en": "There's a new café near my house. The coffee is good, and the owner is very friendly.",
+     "vi": "Gần nhà mình có quán cà phê mới. Cà phê ngon, chủ quán rất thân thiện."
+    },
+    {
+     "u": "Tên nước và ngày lễ",
+     "s": "Nói chuyện lễ tết với cô Lorraine",
+     "en": "In the Philippines, Christmas starts in September. In Vietnam, Tet is the biggest holiday.",
+     "vi": "Ở Philippines, Giáng sinh bắt đầu từ tháng 9. Ở Việt Nam, Tết là lễ lớn nhất."
+    }
+   ],
+   "work": [
+    {
+     "s": "Mở đầu buổi thuyết trình thầu",
+     "b2": "We are a Vietnamese general contractor, and today we will present a solution for the basement.",
+     "c1": "As a Vietnamese general contractor, we are here today to present a solution tailored to the basement works.",
+     "vi": "Chúng tôi là tổng thầu Việt Nam, hôm nay xin trình bày giải pháp cho phần tầng hầm."
+    },
+    {
+     "s": "Viết RFI nhắc tới tài liệu cụ thể",
+     "b2": "We found a difference between the drawing and the specification. Please confirm the correct thickness.",
+     "c1": "We have identified a discrepancy between the drawing and the specification. Kindly confirm the correct thickness.",
+     "vi": "Chúng tôi thấy khác biệt giữa bản vẽ và chỉ dẫn kỹ thuật. Xin xác nhận chiều dày đúng."
+    }
+   ],
+   "listen": {
+    "t": "Small talk before a video meeting",
+    "txt": "Last month I had {{a}} meeting with {{an}} engineer from {{the}} Philippines. She works for {{a}} consultant in Manila. {{The}} meeting was about {{a}} data centre. {{The}} data centre is in Vietnam, but {{the}} design team is in {{the}} US. She told me that Christmas is {{the}} most important holiday in her country.",
+    "q": [
+     [
+      "Where is the data centre?",
+      [
+       "In Manila",
+       "In Vietnam",
+       "In the US"
+      ],
+      1
+     ],
+     [
+      "Who did the speaker meet?",
+      [
+       "An engineer",
+       "A client from Japan",
+       "A design manager in the US"
+      ],
+      0
+     ]
+    ]
+   },
+   "read": {
+    "t": "Travel and meeting note (dữ liệu giả lập)",
+    "s": [
+     [
+      "Our partner has an office in the Philippines.",
+      0,
+      ""
+     ],
+     [
+      "We have the meeting with a new client next week.",
+      "We have a meeting with a new client next week.",
+      "Lần đầu nhắc tới cuộc họp: a."
+     ],
+     [
+      "The client is Japanese company.",
+      "The client is a Japanese company.",
+      "Nghề, loại công ty, số ít: cần a."
+     ],
+     [
+      "The meeting will take place in Vietnam.",
+      0,
+      ""
+     ],
+     [
+      "Please send me agenda before Friday.",
+      "Please send me the agenda before Friday.",
+      "Cả hai biết agenda nào: the."
+     ],
+     [
+      "The office will be closed for the Christmas.",
+      "The office will be closed for Christmas.",
+      "Tên ngày lễ không có the."
+     ],
+     [
+      "The first item on the agenda is safety.",
+      0,
+      ""
+     ]
+    ],
+    "q": [
+     [
+      "What is the first agenda item?",
+      [
+       "Safety",
+       "Christmas",
+       "The budget"
+      ],
+      0
+     ],
+     [
+      "Where is the partner's office?",
+      [
+       "In Japan",
+       "In the Philippines",
+       "In Vietnam"
+      ],
+      1
+     ]
+    ]
+   },
+   "write": {
+    "tr": [
+     [
+      "Ở Philippines, Giáng sinh rất quan trọng.",
+      [
+       "In the Philippines, Christmas is very important",
+       "Christmas is very important in the Philippines"
+      ],
+      "in the philippines"
+     ],
+     [
+      "Tôi có một cuộc họp với một khách hàng Nhật.",
+      [
+       "I have a meeting with a Japanese client"
+      ],
+      "a meeting with a japanese (client|customer)"
+     ],
+     [
+      "Vui lòng gửi tôi bản báo cáo chúng ta đã thảo luận.",
+      [
+       "Please send me the report we discussed",
+       "Please send me the report that we discussed"
+      ],
+      "the report( that| which)? we discussed"
+     ],
+     [
+      "Anh ấy là một kỹ sư giỏi.",
+      [
+       "He is a good engineer",
+       "He's a good engineer"
+      ],
+      "(is|he's) a (good|great) engineer"
+     ]
+    ],
+    "task": {
+     "p": "Write a short note (40–70 words) to introduce a new project to your team: what type of project it is, where it is, who the client is (no real names), and what the first task is. Check every noun: a, the, or nothing?",
+     "m": "Team, we have received an invitation for a new project. The project is a two-storey factory in the north of Vietnam. The client is a Korean electronics company, and the consultant is based in the US. The first task is a site visit on Wednesday. After the visit, we will prepare a list of questions for the client.",
+     "min": 40,
+     "max": 70
+    }
+   },
+   "speak": [
+    {
+     "q": "Compare a big holiday in Vietnam with one in the Philippines.",
+     "m": "In Vietnam, Tet is the biggest holiday, and families spend the first day together. In the Philippines, Christmas is the most important one, and the celebrations start in September. In both countries, food is a big part of the holiday."
+    },
+    {
+     "q": "Describe a place near your home that you like.",
+     "m": "There's a small park near my house. The park has a playground and a lake. I take my son there on Sunday mornings, and we usually have breakfast at a noodle shop on the corner."
+    },
+    {
+     "q": "Describe one project your team is working on. Do not say real names.",
+     "m": "We are preparing a bid for a data centre. The client is an international company, and the site is in an industrial park. The main challenge is the schedule, because the client wants the first building in twelve months."
+    }
+   ]
+  },
+  {
+   "id": "E05",
+   "cats": [
+    "s3"
+   ],
+   "t": "He works, she has, it depends",
+   "vi": "Ngôi 3 số ít: -s / has / doesn't",
+   "rule": "Chủ ngữ là một người, một công ty, chính phủ, everyone, một vật: động từ thêm -s, have → has, don't → doesn't. Sau doesn't / does động từ trở về nguyên mẫu. Nhớ phát âm rõ âm cuối /s/, /z/.",
+   "f": "He / The client / Everyone + V-s · has · doesn't + V",
+   "old": [
+    [
+     38,
+     "The US have the habit / everyone have",
+     "The US has a habit / everyone has"
+    ],
+    [
+     37,
+     "he don't have many questions",
+     "he doesn't have many questions"
+    ],
+    [
+     36,
+     "the content relate to the violence",
+     "the content relates to violence"
+    ],
+    [
+     34,
+     "the government want to keep",
+     "the government wants to keep"
+    ]
+   ],
+   "daily": [
+    {
+     "u": "Kể thói quen của người thân",
+     "s": "Cô hỏi về con trai anh",
+     "en": "My son goes to bed at nine, but he always wants one more story.",
+     "vi": "Con mình đi ngủ lúc chín giờ nhưng lúc nào cũng đòi thêm một truyện."
+    },
+    {
+     "u": "It depends / It takes / It costs",
+     "s": "Bạn hỏi đi làm mất bao lâu",
+     "en": "It depends on the traffic. It usually takes thirty minutes, but it doesn't matter to me.",
+     "vi": "Còn tuỳ giao thông. Thường mất ba mươi phút, nhưng mình không thấy phiền."
+    }
+   ],
+   "work": [
+    {
+     "s": "Trình bày cơ cấu tổ chức nhà thầu",
+     "b2": "Our project director manages the site and reports to the client every week.",
+     "c1": "Our project director oversees all site activities and reports directly to the client on a weekly basis.",
+     "vi": "Giám đốc dự án của chúng tôi quản lý công trường và báo cáo chủ đầu tư hằng tuần."
+    },
+    {
+     "s": "Giải thích điều kiện của đề xuất",
+     "b2": "This price includes testing, but it doesn't include the import tax.",
+     "c1": "The price covers testing and commissioning but excludes import duties.",
+     "vi": "Giá này gồm thử nghiệm nhưng không gồm thuế nhập khẩu."
+    }
+   ],
+   "listen": {
+    "t": "How the client reviews a bid",
+    "txt": "The client {{has}} a clear process. First, the procurement team {{checks}} the documents. If a bidder {{doesn't}} submit everything, the team {{sends}} one reminder. Then the technical panel {{reads}} each proposal and {{gives}} a score. The panel {{meets}} the best three bidders. Finally, the director {{makes}} the decision. The whole process {{takes}} about six weeks.",
+    "q": [
+     [
+      "What happens if a document is missing?",
+      [
+       "The bidder loses at once",
+       "The team sends a reminder",
+       "The director calls"
+      ],
+      1
+     ],
+     [
+      "How long does the process take?",
+      [
+       "Three weeks",
+       "Six weeks",
+       "Six months"
+      ],
+      1
+     ]
+    ]
+   },
+   "read": {
+    "t": "Roles on the project (dữ liệu giả lập)",
+    "s": [
+     [
+      "The site manager checks the work every morning.",
+      0,
+      ""
+     ],
+     [
+      "The safety officer have the right to stop work.",
+      "The safety officer has the right to stop work.",
+      "Một người → has."
+     ],
+     [
+      "The design team works in Singapore.",
+      0,
+      ""
+     ],
+     [
+      "The client don't allow night work.",
+      "The client doesn't allow night work.",
+      "The client (số ít) → doesn't."
+     ],
+     [
+      "Everyone on site wears a helmet.",
+      0,
+      ""
+     ],
+     [
+      "The weekly report include photos and a risk list.",
+      "The weekly report includes photos and a risk list.",
+      "The report → includes."
+     ],
+     [
+      "It depend on the weather.",
+      "It depends on the weather.",
+      "It → depends."
+     ]
+    ],
+    "q": [
+     [
+      "Who can stop the work?",
+      [
+       "The safety officer",
+       "The design team",
+       "The site manager only"
+      ],
+      0
+     ],
+     [
+      "When does the site manager check the work?",
+      [
+       "Every evening",
+       "Every morning",
+       "Once a week"
+      ],
+      1
+     ]
+    ]
+   },
+   "write": {
+    "tr": [
+     [
+      "Vợ tôi có nhiều thời gian hơn.",
+      [
+       "My wife has more time",
+       "My wife has more free time"
+      ],
+      "my wife has"
+     ],
+     [
+      "Chủ đầu tư muốn giá thấp hơn.",
+      [
+       "The client wants a lower price"
+      ],
+      "the client wants"
+     ],
+     [
+      "Còn tuỳ vào thời tiết.",
+      [
+       "It depends on the weather"
+      ],
+      "it depends on"
+     ],
+     [
+      "Ai cũng cần nghỉ ngơi.",
+      [
+       "Everyone needs a rest",
+       "Everyone needs to rest",
+       "Everyone needs a break",
+       "Everybody needs to rest"
+      ],
+      "every(one|body) needs"
+     ]
+    ],
+    "task": {
+     "p": "Describe one person in your team (40–70 words): what he or she does every day, what he or she has, and what he or she doesn't do. Do not use a real name.",
+     "m": "My deputy manages the tender documents. She checks every drawing list, speaks to suppliers and prepares the clarification log. She has ten years of experience, so she knows most of the common mistakes. She doesn't work on pricing, but she always reads the final summary. Our team depends on her in the last week.",
+     "min": 40,
+     "max": 70
+    }
+   },
+   "speak": [
+    {
+     "q": "Describe a normal day for your wife or your son.",
+     "m": "My son gets up at six thirty and has breakfast with me. He goes to school at seven, and he finishes at four. In the evening, he plays football, does his homework and watches a cartoon. He doesn't like going to bed early."
+    },
+    {
+     "q": "What does a good friend do?",
+     "m": "A good friend listens and tells you the truth. He doesn't disappear when life gets hard. For example, one of my friends calls me every month, and he always asks about my family."
+    },
+    {
+     "q": "The client asks: How does your company control quality?",
+     "m": "Our quality manager checks each stage before the next one starts. She has a checklist for every type of work. If something doesn't meet the specification, the team stops, fixes it and records the lesson. The client receives a report every Friday."
+    }
+   ]
+  },
+  {
+   "id": "E06",
+   "cats": [
+    "past"
+   ],
+   "t": "Telling a story in the past",
+   "vi": "Quá khứ đơn khi kể chuyện",
+   "rule": "Chuyện đã xong thì mọi động từ trong câu chuyện đều ở quá khứ, không chỉ động từ đầu: went, saw, had, said, got. Phủ định và câu hỏi: did / didn't + V nguyên mẫu. Last Friday, yesterday: không có the.",
+   "f": "S + V-ed / V2 · didn't + V · Last Friday / yesterday / two weeks ago",
+   "old": [
+    [
+     38,
+     "we rush to the airport / I come home at 11 p.m.",
+     "we rushed to the airport / I got home at 11 p.m."
+    ],
+    [
+     34,
+     "Yeah, I tell you.",
+     "Yes, I told you."
+    ],
+    [
+     33,
+     "Yesterday we want to take my son",
+     "Yesterday we wanted to take my son"
+    ],
+    [
+     31,
+     "we don't pass the technical round",
+     "we didn't pass the technical round"
+    ]
+   ],
+   "daily": [
+    {
+     "u": "Kể một chuỗi việc: First… then… after that",
+     "s": "Kể chuyến bay trễ cho bạn nghe",
+     "en": "Our flight was delayed, so we had dinner at the airport and got home at midnight.",
+     "vi": "Chuyến bay trễ nên tụi mình ăn tối ở sân bay, về tới nhà lúc nửa đêm."
+    },
+    {
+     "u": "Kể kỷ niệm: used to / when I was…",
+     "s": "Cô hỏi về tuổi thơ",
+     "en": "When I was a child, I used to swim in the river. My mother didn't like it.",
+     "vi": "Hồi nhỏ mình hay bơi ở sông. Mẹ mình không thích chuyện đó."
+    }
+   ],
+   "work": [
+    {
+     "s": "Kể bài học từ một gói thầu đã trượt",
+     "b2": "Last year we lost a tender because we didn't answer two technical questions clearly.",
+     "c1": "Last year we lost a tender because our responses to two technical queries lacked clarity.",
+     "vi": "Năm ngoái chúng tôi trượt một gói thầu vì không trả lời rõ hai câu hỏi kỹ thuật."
+    },
+    {
+     "s": "Kể cách xử lý sự cố khi phỏng vấn thầu",
+     "b2": "The delivery arrived two weeks late, so we changed the sequence and finished on time.",
+     "c1": "When a key delivery slipped by two weeks, we resequenced the works and still completed on time.",
+     "vi": "Hàng về trễ hai tuần, nên chúng tôi đổi trình tự và vẫn hoàn thành đúng hạn."
+    }
+   ],
+   "listen": {
+    "t": "Lessons learned from a difficult pour",
+    "txt": "In March we {{had}} a problem on a factory project. The concrete trucks {{arrived}} two hours late because a road {{was}} closed. We {{didn't}} stop the work. Our site manager {{called}} a second supplier, and they {{sent}} four trucks. The team {{worked}} until midnight. The next morning, we {{told}} the client what happened, and we {{gave}} them the test results.",
+    "q": [
+     [
+      "Why were the trucks late?",
+      [
+       "A road was closed",
+       "The driver was sick",
+       "It rained"
+      ],
+      0
+     ],
+     [
+      "What did the site manager do?",
+      [
+       "Stopped the work",
+       "Called a second supplier",
+       "Called the police"
+      ],
+      1
+     ]
+    ]
+   },
+   "read": {
+    "t": "Meeting minutes: last week (dữ liệu giả lập)",
+    "s": [
+     [
+      "The team visited the site last Tuesday.",
+      0,
+      ""
+     ],
+     [
+      "The client explain the new fire safety rules.",
+      "The client explained the new fire safety rules.",
+      "Chuyện đã xảy ra: explained."
+     ],
+     [
+      "We didn't received the revised drawings.",
+      "We didn't receive the revised drawings.",
+      "didn't + V nguyên mẫu."
+     ],
+     [
+      "Two bidders asked for more time.",
+      0,
+      ""
+     ],
+     [
+      "The consultant say no to the first request.",
+      "The consultant said no to the first request.",
+      "say → said."
+     ],
+     [
+      "After the meeting, we sent a list of questions.",
+      0,
+      ""
+     ],
+     [
+      "The last Friday, the client answered all of them.",
+      "Last Friday, the client answered all of them.",
+      "Last Friday không có the."
+     ]
+    ],
+    "q": [
+     [
+      "What did two bidders want?",
+      [
+       "More time",
+       "A lower price",
+       "New drawings"
+      ],
+      0
+     ],
+     [
+      "When did the client answer the questions?",
+      [
+       "Last Tuesday",
+       "Last Friday",
+       "Yesterday"
+      ],
+      1
+     ]
+    ]
+   },
+   "write": {
+    "tr": [
+     [
+      "Hôm qua tôi về nhà lúc 11 giờ.",
+      [
+       "Yesterday I got home at 11",
+       "I got home at 11 yesterday",
+       "Yesterday I came home at 11 p.m.",
+       "I got home at 11 p.m. yesterday"
+      ],
+      "\\b(got|came|arrived|returned|went)( back)? home"
+     ],
+     [
+      "Tuần trước chúng tôi đã nộp hồ sơ thầu.",
+      [
+       "We submitted the bid last week",
+       "Last week we submitted the bid",
+       "We submitted the tender last week"
+      ],
+      "we submitted"
+     ],
+     [
+      "Chúng tôi đã không qua vòng kỹ thuật.",
+      [
+       "We didn't pass the technical round",
+       "We did not pass the technical round"
+      ],
+      "(didn't|did not) pass"
+     ],
+     [
+      "Họ nói chuyến bay bị trễ.",
+      [
+       "They said the flight was delayed",
+       "They said that the flight was delayed",
+       "They told us the flight was delayed"
+      ],
+      "(said|told us)( that)? (the|our) flight was delayed"
+     ]
+    ],
+    "task": {
+     "p": "Write a short story (50–80 words) about a problem at work last year: what happened, what you did, and what the result was. Every main verb must be in the past.",
+     "m": "Last year, we had only ten days to prepare a large bid. On the third day, a key supplier withdrew. I called two other suppliers and asked them for a price in 48 hours. One of them agreed. My team checked the numbers on Sunday, and we submitted the bid two hours before the deadline. We won the project.",
+     "min": 50,
+     "max": 80
+    }
+   },
+   "speak": [
+    {
+     "q": "Tell the story of your last trip: where did you go and what went wrong?",
+     "m": "Last week I flew to another city for a meeting. The flight was delayed for several hours, so I waited in the lounge and read my slides again. I got to the hotel very late and only slept for three hours, but the meeting went well."
+    },
+    {
+     "q": "What did you do last weekend with your family?",
+     "m": "On Sunday morning, we went to a café near our house. My son had a hot chocolate and drew a picture. In the afternoon, it rained, so we stayed at home and watched a film. We didn't do much, but we enjoyed it."
+    },
+    {
+     "q": "The panel asks: Tell us about a project that went wrong and how you fixed it.",
+     "m": "On one factory project, the steel arrived three weeks late. We informed the client on the same day, moved the team to the external works and added a night shift later. In the end, we finished only two days behind the original date, and the client accepted our recovery plan."
+    }
+   ]
+  },
+  {
+   "id": "E07",
+   "cats": [
+    "structure",
+    "very"
+   ],
+   "t": "Because, so, focus on, really like",
+   "vi": "Cấu trúc câu, giới từ và very + động từ",
+   "rule": "Tiếng Anh chỉ dùng một từ nối: Because A, B (không so) · Although A, B (không but). Giới từ đi theo cụm: focus on, busy with, depend on; affect và discuss không có giới từ. very không đứng trước động từ: really like.",
+   "f": "Because A, B · Although A, B · focus on / busy with / depend on · affect + N · really + V",
+   "old": [
+    [
+     38,
+     "focus to technical",
+     "focus on the technical part"
+    ],
+    [
+     37,
+     "I'm very busy for some projects",
+     "I'm very busy with some projects"
+    ],
+    [
+     34,
+     "because we are influenced by Chinese, so many food…",
+     "Because we're influenced by China, a lot of our food…"
+    ],
+    [
+     29,
+     "I very like play football",
+     "I really like playing football"
+    ]
+   ],
+   "daily": [
+    {
+     "u": "Nói lý do bằng một từ nối",
+     "s": "Từ chối lời rủ đi chơi",
+     "en": "Because my son has a cold, we're staying at home this weekend.",
+     "vi": "Vì con mình bị cảm nên cuối tuần này nhà mình ở nhà."
+    },
+    {
+     "u": "Nói điều mình thích: really + V",
+     "s": "Nói về sở thích",
+     "en": "I really like playing football, and I really enjoy watching it with friends.",
+     "vi": "Mình rất thích đá bóng, và rất thích xem cùng bạn bè."
+    }
+   ],
+   "work": [
+    {
+     "s": "Giải thích ảnh hưởng của thay đổi thiết kế",
+     "b2": "This change will affect the schedule, so we need to discuss the new dates with you.",
+     "c1": "This change will have a knock-on effect on the programme, so we would like to agree revised dates with you.",
+     "vi": "Thay đổi này sẽ ảnh hưởng tiến độ, nên chúng tôi cần trao đổi ngày mới với quý vị."
+    },
+    {
+     "s": "Nhượng bộ có điều kiện khi đàm phán",
+     "b2": "Although our price is slightly higher, we can finish one month earlier.",
+     "c1": "Although our price is marginally higher, it secures handover a full month earlier.",
+     "vi": "Dù giá của chúng tôi cao hơn một chút, chúng tôi hoàn thành sớm hơn một tháng."
+    }
+   ],
+   "listen": {
+    "t": "A bidder explains the priorities",
+    "txt": "Today I would like to focus {{on}} three points. First, the schedule depends {{on}} the steel delivery. {{Because}} the steel comes from overseas, we ordered it early. Second, the new design does not {{affect}} the cost, but it affects the foundation work. Third, our team is busy {{with}} two other projects until March. {{Although}} this is a challenge, we have a second team ready. We {{really}} believe in this plan, and we are happy to {{discuss}} it.",
+    "q": [
+     [
+      "Why was the steel ordered early?",
+      [
+       "It is cheap",
+       "It comes from overseas",
+       "The client asked for it"
+      ],
+      1
+     ],
+     [
+      "What does the new design affect?",
+      [
+       "The cost",
+       "The foundation work",
+       "The steel price"
+      ],
+      1
+     ]
+    ]
+   },
+   "read": {
+    "t": "Draft reply to the client (dữ liệu giả lập)",
+    "s": [
+     [
+      "Thank you for your comments on our proposal.",
+      0,
+      ""
+     ],
+     [
+      "We would like to discuss about the payment terms.",
+      "We would like to discuss the payment terms.",
+      "discuss + N, không có about."
+     ],
+     [
+      "Because the site is small, so we need a night delivery plan.",
+      "Because the site is small, we need a night delivery plan.",
+      "Đã có because thì bỏ so."
+     ],
+     [
+      "The rainy season can affect to the excavation.",
+      "The rainy season can affect the excavation.",
+      "affect + N, không có to."
+     ],
+     [
+      "Our team will focus on safety in the first month.",
+      0,
+      ""
+     ],
+     [
+      "Although the design is complex, but we have done similar work.",
+      "Although the design is complex, we have done similar work.",
+      "Đã có although thì bỏ but."
+     ],
+     [
+      "We look forward to hearing from you.",
+      0,
+      ""
+     ]
+    ],
+    "q": [
+     [
+      "Why is a night delivery plan needed?",
+      [
+       "The site is small",
+       "The design is complex",
+       "It is raining"
+      ],
+      0
+     ],
+     [
+      "What will the team focus on in the first month?",
+      [
+       "Payment",
+       "Safety",
+       "Design"
+      ],
+      1
+     ]
+    ]
+   },
+   "write": {
+    "tr": [
+     [
+      "Tôi rất thích món này.",
+      [
+       "I really like this dish",
+       "I like this dish very much",
+       "I really like this food"
+      ],
+      "really (like|love)|like .* very much|like .* a lot"
+     ],
+     [
+      "Chúng ta cần tập trung vào phần kỹ thuật.",
+      [
+       "We need to focus on the technical part"
+      ],
+      "focus on"
+     ],
+     [
+      "Vì trời mưa nên chúng tôi dừng thi công.",
+      [
+       "Because it rained, we stopped work",
+       "Because it was raining, we stopped work",
+       "We stopped work because it was raining",
+       "It rained, so we stopped work"
+      ],
+      "^because (?!.*, so ).*|^(?!.*because).*\\bso\\b.*|^(?!.*\\bso\\b).*because.*"
+     ],
+     [
+      "Thời tiết có thể ảnh hưởng đến tiến độ.",
+      [
+       "The weather can affect the schedule",
+       "The weather may affect the schedule",
+       "The weather could affect the schedule"
+      ],
+      "affect the"
+     ]
+    ],
+    "task": {
+     "p": "Write a short email (50–80 words) to a client: explain one problem with because, one positive point with although, and one thing your team will focus on.",
+     "m": "Dear Ms Weber, we have reviewed the new drawings. Because the foundation level has changed, the excavation will take five more days. Although this affects the first milestone, it does not affect the handover date. Next week, our team will focus on the drainage work. We would like to discuss the revised schedule with you on Tuesday.",
+     "min": 50,
+     "max": 80
+    }
+   },
+   "speak": [
+    {
+     "q": "What do you really enjoy doing in your free time, and why?",
+     "m": "I really enjoy playing football because it helps me forget about work. Although I'm not very fast now, I still play every week. It depends on my schedule, but I usually play on Saturday afternoons."
+    },
+    {
+     "q": "Would you like to live in a smaller city? Why or why not?",
+     "m": "It depends on my job. I like small cities because life is quieter there. Although the schools are better in a big city, I think children need more space to play."
+    },
+    {
+     "q": "The client says: Your price is higher than the others. What do you say?",
+     "m": "Although our price is slightly higher, it includes items that other bidders may leave out, such as temporary drainage and testing. Because these items are in our scope, you have fewer variations later. We're happy to discuss any part of the price with you."
+    }
+   ]
+  },
+  {
+   "id": "E08",
+   "cats": [
+    "wordform"
+   ],
+   "t": "Careful, carefully, care",
+   "vi": "Từ loại: tính từ, trạng từ, danh từ",
+   "rule": "Sau be và trước danh từ: tính từ (careful, close). Bổ nghĩa động từ: trạng từ (check carefully). Sau a / the / of hoặc làm chủ ngữ: danh từ (preparation, investment). Người cảm thấy: -ed (bored); vật gây ra: -ing (boring).",
+   "f": "be + adj · V + adv · a / the / of + noun · người -ed, vật -ing",
+   "old": [
+    [
+     38,
+     "he's very carefully / a closely relationship",
+     "he's very careful / a close relationship"
+    ],
+    [
+     36,
+     "it's a good prepare for the future",
+     "it's good preparation for the future"
+    ],
+    [
+     35,
+     "they're intelligent, but not wisdom",
+     "they're intelligent, but not wise"
+    ],
+    [
+     30,
+     "they investment to factory",
+     "they invest in factories"
+    ]
+   ],
+   "daily": [
+    {
+     "u": "Tả người và hành động: adj / adv",
+     "s": "Khen tài xế với người nhà",
+     "en": "He's a careful driver. He drives slowly when it rains.",
+     "vi": "Anh ấy lái xe cẩn thận. Trời mưa anh ấy chạy chậm."
+    },
+    {
+     "u": "Cảm xúc: -ed / -ing",
+     "s": "Nói về bộ phim vừa xem",
+     "en": "The film was boring, so my son got bored after ten minutes.",
+     "vi": "Phim chán nên con mình chán sau mười phút."
+    }
+   ],
+   "work": [
+    {
+     "s": "Nói về an toàn trong phỏng vấn thầu",
+     "b2": "Safety is our first priority. We plan every lift carefully and check the equipment regularly.",
+     "c1": "Safety is our foremost priority: every lift is meticulously planned and all equipment is regularly inspected.",
+     "vi": "An toàn là ưu tiên số một. Chúng tôi lên kế hoạch kỹ từng lần cẩu và kiểm tra thiết bị thường xuyên."
+    },
+    {
+     "s": "Nói về quan hệ với nhà cung cấp",
+     "b2": "We have a close relationship with local suppliers, so we can respond quickly.",
+     "c1": "Our close relationships with local suppliers enable us to respond swiftly.",
+     "vi": "Chúng tôi có quan hệ chặt chẽ với nhà cung cấp trong nước nên phản ứng nhanh."
+    }
+   ],
+   "listen": {
+    "t": "A consultant's advice before the bid",
+    "txt": "Good {{preparation}} is the key to a strong bid. Read the documents {{carefully}} and write {{clear}} questions. Do not answer {{quickly}} if you are not sure. The client is very {{strict}} about safety, and they want a {{detailed}} plan. Foreign {{investment}} in this area is growing, so the {{competition}} is strong. In the interview, speak {{slowly}} and stay {{calm}}.",
+    "q": [
+     [
+      "What is the client strict about?",
+      [
+       "Price",
+       "Safety",
+       "Time"
+      ],
+      1
+     ],
+     [
+      "How should the bidder speak in the interview?",
+      [
+       "Quickly",
+       "Loudly",
+       "Slowly"
+      ],
+      2
+     ]
+    ]
+   },
+   "read": {
+    "t": "Pre-qualification feedback (dữ liệu giả lập)",
+    "s": [
+     [
+      "Your company has a strong safety record.",
+      0,
+      ""
+     ],
+     [
+      "The method statement is very clearly.",
+      "The method statement is very clear.",
+      "Sau be dùng tính từ: clear."
+     ],
+     [
+      "The project team responded quickly to our questions.",
+      0,
+      ""
+     ],
+     [
+      "We need a more detail schedule.",
+      "We need a more detailed schedule.",
+      "Trước danh từ dùng tính từ: detailed."
+     ],
+     [
+      "Please check the attached list careful.",
+      "Please check the attached list carefully.",
+      "Bổ nghĩa check: carefully."
+     ],
+     [
+      "Our decision depends on your financial strong.",
+      "Our decision depends on your financial strength.",
+      "Sau your + adj cần danh từ: strength."
+     ],
+     [
+      "The final decision will be made next month.",
+      0,
+      ""
+     ]
+    ],
+    "q": [
+     [
+      "What did the team do well?",
+      [
+       "They responded quickly",
+       "They sent a detailed schedule",
+       "They reduced the price"
+      ],
+      0
+     ],
+     [
+      "When will the decision be made?",
+      [
+       "Next week",
+       "Next month",
+       "Next year"
+      ],
+      1
+     ]
+    ]
+   },
+   "write": {
+    "tr": [
+     [
+      "Anh ấy rất cẩn thận.",
+      [
+       "He is very careful",
+       "He's very careful"
+      ],
+      "very careful$"
+     ],
+     [
+      "Vui lòng kiểm tra bản vẽ thật kỹ.",
+      [
+       "Please check the drawings carefully",
+       "Please check the drawing carefully",
+       "Please check the drawings very carefully"
+      ],
+      "carefully"
+     ],
+     [
+      "Chúng tôi có quan hệ chặt chẽ với chủ đầu tư.",
+      [
+       "We have a close relationship with the client"
+      ],
+      "a close relationship with"
+     ],
+     [
+      "Họ đầu tư vào nhà máy.",
+      [
+       "They invest in factories",
+       "They are investing in factories",
+       "They invested in factories",
+       "They invest in a factory"
+      ],
+      "invest(ed|ing)? in"
+     ]
+    ],
+    "task": {
+     "p": "Write a short paragraph (40–70 words) about why a client should trust your company. Use at least two adjectives, two adverbs and two nouns from this list: careful / carefully, safe / safely / safety, strong / strength, prepare / preparation, invest / investment.",
+     "m": "Our greatest strength is careful preparation. Before we start on site, we check the design carefully and plan every lift safely. Safety is never an extra cost for us; it is an investment. Last year, we invested in new training for our supervisors. As a result, our teams work more safely and solve problems quickly.",
+     "min": 40,
+     "max": 70
+    }
+   },
+   "speak": [
+    {
+     "q": "Describe your son's or your friend's personality.",
+     "m": "He's cheerful and curious. He learns quickly, but he isn't very patient. When he plays, he sometimes runs too fast, so I tell him to be careful. He's really interested in animals."
+    },
+    {
+     "q": "Talk about a film, a match or a book: was it exciting or boring?",
+     "m": "Last week I watched a football match with my friends. The first half was a bit boring, but the second half was really exciting. We were surprised by the result, and my son was so excited that he couldn't sleep."
+    },
+    {
+     "q": "The client asks: How do you prepare for a complex project?",
+     "m": "Good preparation starts with a detailed risk review. We read the documents carefully, visit the site and talk openly with the designer. Then we make a realistic schedule. This careful approach helps us to work safely and respond quickly when something changes."
+    }
+   ]
+  },
+  {
+   "id": "E09",
+   "cats": [
+    "passive",
+    "term"
+   ],
+   "t": "It was delayed, it must be approved",
+   "vi": "Bị động và thuật ngữ thầu",
+   "rule": "Chủ ngữ không tự làm việc đó thì dùng be + V3: The flight was delayed. Mỗi thì chỉ đổi be: is / was / has been / will be / can be + V3. Tên thuật ngữ nói cho đúng: ceiling price, bear the risk, extension of time, method statement.",
+   "f": "S + be + V3 (+ by …) · can / must / will be + V3 · has been + V3",
+   "old": [
+    [
+     38,
+     "we delay to 6 p.m.",
+     "our flight was delayed until 6 p.m."
+    ],
+    [
+     36,
+     "they will check and apply by some experts",
+     "new films are checked by experts"
+    ],
+    [
+     35,
+     "construction can not replace soon",
+     "construction can't be replaced by AI any time soon"
+    ],
+    [
+     29,
+     "pay the risk / attention of time",
+     "bear the risk / extension of time"
+    ]
+   ],
+   "daily": [
+    {
+     "u": "Kể việc xảy ra với mình",
+     "s": "Gọi về nhà từ sân bay",
+     "en": "Our flight was delayed, and all the seats on the next one were fully booked.",
+     "vi": "Chuyến bay bị hoãn, còn chuyến sau thì đã hết chỗ."
+    },
+    {
+     "u": "Nói nguồn gốc, cách làm một món đồ",
+     "s": "Giới thiệu món ăn Việt cho cô Lorraine",
+     "en": "This dish is made with rice flour, and it's usually eaten for breakfast.",
+     "vi": "Món này làm từ bột gạo và thường ăn vào bữa sáng."
+    }
+   ],
+   "work": [
+    {
+     "s": "Xin gia hạn thời gian (EOT)",
+     "b2": "The access road was closed for ten days, so we are requesting an extension of time.",
+     "c1": "Access was restricted for ten days through no fault of our own, and we are therefore requesting an extension of time.",
+     "vi": "Đường vào bị đóng mười ngày, nên chúng tôi xin gia hạn thời gian."
+    },
+    {
+     "s": "Trao đổi phân bổ rủi ro khi thương thảo",
+     "b2": "The ground risk should be shared. It cannot be borne by the contractor alone.",
+     "c1": "We propose that the ground risk be shared rather than borne solely by the contractor.",
+     "vi": "Rủi ro địa chất nên được chia sẻ, không thể chỉ nhà thầu chịu."
+    }
+   ],
+   "listen": {
+    "t": "Document control rules on site",
+    "txt": "All method {{statements}} must be {{submitted}} fourteen days before the work starts. Each one is {{checked}} by the consultant. If it is {{approved}}, the work can start. If it is {{rejected}}, it must be {{revised}} within five days. Last month, two activities were {{delayed}} because the documents were {{sent}} late. No extension of {{time}} was {{given}}.",
+    "q": [
+     [
+      "When must method statements be submitted?",
+      [
+       "Five days before",
+       "Fourteen days before",
+       "After the work starts"
+      ],
+      1
+     ],
+     [
+      "Why were two activities delayed?",
+      [
+       "The documents were sent late",
+       "The consultant was away",
+       "It rained"
+      ],
+      0
+     ]
+    ]
+   },
+   "read": {
+    "t": "Tender conditions summary (dữ liệu giả lập)",
+    "s": [
+     [
+      "Bids must be submitted before 3 p.m. on the closing date.",
+      0,
+      ""
+     ],
+     [
+      "Late bids will not accept.",
+      "Late bids will not be accepted.",
+      "Hồ sơ không tự chấp nhận: will not BE accepted."
+     ],
+     [
+      "The ceiling price is stated in section two.",
+      0,
+      ""
+     ],
+     [
+      "The site visit was organise by the consultant.",
+      "The site visit was organised by the consultant.",
+      "be + V3: organised."
+     ],
+     [
+      "The ground risk bears by the contractor.",
+      "The ground risk is borne by the contractor.",
+      "bear → is borne by."
+     ],
+     [
+      "All questions must be sent in writing.",
+      0,
+      ""
+     ],
+     [
+      "The results will be announce in May.",
+      "The results will be announced in May.",
+      "will be + V3: announced."
+     ]
+    ],
+    "q": [
+     [
+      "What happens to late bids?",
+      [
+       "They are not accepted",
+       "They pay a fee",
+       "They are opened first"
+      ],
+      0
+     ],
+     [
+      "How must questions be sent?",
+      [
+       "By phone",
+       "In writing",
+       "At the site visit"
+      ],
+      1
+     ]
+    ]
+   },
+   "write": {
+    "tr": [
+     [
+      "Chuyến bay của chúng tôi bị hoãn.",
+      [
+       "Our flight was delayed",
+       "Our flight has been delayed"
+      ],
+      "our flight (was|has been|is) delayed"
+     ],
+     [
+      "Bản vẽ phải được tư vấn duyệt.",
+      [
+       "The drawings must be approved by the consultant",
+       "The drawing must be approved by the consultant",
+       "The drawings have to be approved by the consultant"
+      ],
+      "be approved by"
+     ],
+     [
+      "Dự án đang được cải tạo.",
+      [
+       "The project is being renovated",
+       "The building is being renovated"
+      ],
+      "is being renovated"
+     ],
+     [
+      "Nhà thầu chịu rủi ro này.",
+      [
+       "The contractor bears this risk",
+       "This risk is borne by the contractor"
+      ],
+      "bears (this|the) risk|is borne by"
+     ]
+    ],
+    "task": {
+     "p": "Write a short notice (40–70 words) to the consultant: one document was submitted, one activity was delayed, and one approval is needed. Use at least four passive verbs.",
+     "m": "Dear Sir, the revised method statement was submitted on Monday. The piling work was delayed for three days because the access road was closed by the local authority. The new sequence has been checked by our site team. To avoid further delay, the document needs to be approved by Friday. An extension of time will be requested separately.",
+     "min": 40,
+     "max": 70
+    }
+   },
+   "speak": [
+    {
+     "q": "Tell me about a time when something was delayed, cancelled or lost.",
+     "m": "Last month my flight was delayed for about six hours. We were given a meal voucher, but no hotel was offered. In the end, we were moved to another flight, and I got to my meeting just in time."
+    },
+    {
+     "q": "Describe a traditional Vietnamese dish: how is it made and when is it eaten?",
+     "m": "Banh chung is made with sticky rice, pork and green beans. It's wrapped in green leaves and cooked for many hours. It's usually eaten at Tet, and it's often made by the whole family together."
+    },
+    {
+     "q": "The client asks: How are design changes controlled in your projects?",
+     "m": "Every change is recorded in a register. The cost and time impact is checked by our team within five days, and then the change is sent to the client. No work is started until it has been approved in writing. In this way, disputes are avoided."
+    }
+   ]
+  },
+  {
+   "id": "E10",
+   "cats": [
+    "word",
+    "pron"
+   ],
+   "t": "Say it clearly: plane or plan?",
+   "vi": "Từ dễ nhầm và phát âm gây hiểu nhầm",
+   "rule": "Người nghe đoán nghĩa từ âm cuối và nguyên âm dài / ngắn. Nói chậm từ khoá, giữ âm cuối (-s, -k, -t, -d), rồi thêm một câu giải thích: 'lounge, the waiting room at the airport'.",
+   "f": "/pleɪn/ plane – /plæn/ plan · /niːdz/ needs – /niːz/ knees · /laʊndʒ/ lounge – /lɔːntʃ/ launch · /θɪŋk/ think – /θɪŋ/ thing",
+   "old": [
+    [
+     38,
+     "lounge → cô nghe 'launch'",
+     "lounge /laʊndʒ/, the waiting room"
+    ],
+    [
+     38,
+     "plane → cô nghe 'plan'",
+     "plane /pleɪn/"
+    ],
+    [
+     34,
+     "needs → cô nghe 'knees'",
+     "needs /niːdz/ (rõ âm d)"
+    ],
+    [
+     28,
+     "royalty / stuff",
+     "loyalty / staff"
+    ]
+   ],
+   "daily": [
+    {
+     "u": "Nói từ khoá + giải thích ngay",
+     "s": "Cô chưa nghe ra từ anh nói",
+     "en": "I was in the lounge, I mean, the waiting room at the airport.",
+     "vi": "Mình ở phòng chờ, ý mình là khu ngồi đợi ở sân bay."
+    },
+    {
+     "u": "Xin nhắc lại, kiểm tra mình nghe đúng",
+     "s": "Nghe chưa rõ con số hoặc tên",
+     "en": "Sorry, did you say thirteen or thirty? Could you say that again, please?",
+     "vi": "Xin lỗi, bạn nói mười ba hay ba mươi? Bạn nói lại giúp mình nhé?"
+    }
+   ],
+   "work": [
+    {
+     "s": "Đọc con số trong họp thầu, tránh nghe nhầm",
+     "b2": "The validity is ninety days, nine zero, not nineteen.",
+     "c1": "To avoid any doubt, the bid validity is ninety days: nine zero.",
+     "vi": "Hiệu lực hồ sơ là chín mươi ngày, chín không, không phải mười chín."
+    },
+    {
+     "s": "Xác nhận điều vừa nghe từ chủ đầu tư",
+     "b2": "Let me check that I understood. You need the plan by Thursday, not Tuesday. Is that right?",
+     "c1": "Let me confirm my understanding: you require the plan by Thursday rather than Tuesday. Is that correct?",
+     "vi": "Để tôi kiểm tra lại: quý vị cần kế hoạch trước thứ Năm, không phải thứ Ba, đúng không?"
+    }
+   ],
+   "listen": {
+    "t": "At the airport before a client meeting",
+    "txt": "Our {{plane}} was late, so we waited in the {{lounge}} and checked the {{plan}} for the meeting. The client {{needs}} three things. First, more {{staff}} on site. Second, a clear answer about the {{risk}} in the basement. Third, a {{report}} by Thursday. I {{think}} the most important {{thing}} is the answer about the basement. We have thirty minutes, not {{thirteen}}, so let us practise.",
+    "q": [
+     [
+      "How many minutes do they have?",
+      [
+       "Thirteen",
+       "Thirty",
+       "Three"
+      ],
+      1
+     ],
+     [
+      "When does the client need the report?",
+      [
+       "Tuesday",
+       "Thursday",
+       "Friday"
+      ],
+      1
+     ]
+    ]
+   },
+   "read": {
+    "t": "Voice note turned into text (dữ liệu giả lập)",
+    "s": [
+     [
+      "Our plane landed at six in the evening.",
+      0,
+      ""
+     ],
+     [
+      "The client is worried about the rich in the basement.",
+      "The client is worried about the risk in the basement.",
+      "rich (giàu) → risk (rủi ro)."
+     ],
+     [
+      "We need more stuff on the night shift.",
+      "We need more staff on the night shift.",
+      "stuff (đồ đạc) → staff (nhân viên)."
+     ],
+     [
+      "The staff canteen opens at seven.",
+      0,
+      ""
+     ],
+     [
+      "They have worked with us for ten years, so royalty is not a problem.",
+      "They have worked with us for ten years, so loyalty is not a problem.",
+      "royalty (hoàng gia / tiền bản quyền) → loyalty (sự trung thành)."
+     ],
+     [
+      "The document is valid for ninety days.",
+      0,
+      ""
+     ],
+     [
+      "Another big chance is the new tax rule, so please check the price again.",
+      "Another big change is the new tax rule, so please check the price again.",
+      "chance (cơ hội) → change (thay đổi)."
+     ]
+    ],
+    "q": [
+     [
+      "What is the client worried about?",
+      [
+       "The risk in the basement",
+       "The canteen",
+       "The plane"
+      ],
+      0
+     ],
+     [
+      "Why should the price be checked again?",
+      [
+       "There is a new tax rule",
+       "The document is old",
+       "The shift is long"
+      ],
+      0
+     ]
+    ]
+   },
+   "write": {
+    "tr": [
+     [
+      "Chúng tôi cần thêm nhân viên.",
+      [
+       "We need more staff"
+      ],
+      "more staff\\b"
+     ],
+     [
+      "Nhà thầu chịu rủi ro.",
+      [
+       "The contractor bears the risk",
+       "The contractor takes the risk"
+      ],
+      "\\brisk\\b"
+     ],
+     [
+      "Máy bay hạ cánh lúc sáu giờ.",
+      [
+       "The plane landed at six",
+       "The plane landed at 6",
+       "The plane landed at six o'clock"
+      ],
+      "plane landed"
+     ],
+     [
+      "Tôi nghĩ đó là một thay đổi lớn.",
+      [
+       "I think it's a big change",
+       "I think it is a big change",
+       "I think that is a big change",
+       "I think that's a big change"
+      ],
+      "i think .*big change"
+     ]
+    ],
+    "task": {
+     "p": "Write what you will say (40–70 words) to confirm three details after a noisy call: a number, a day and a name of a document. Use 'Did you say…?' or 'Let me check that I understood'.",
+     "m": "Thank you for the call. The line was not very clear, so let me check that I understood. Did you say thirty days or thirteen days for the review? I wrote thirty. You also need the method statement by Thursday, not Tuesday. Finally, the document you mentioned is the risk register. Is everything correct?",
+     "min": 40,
+     "max": 70
+    }
+   },
+   "speak": [
+    {
+     "q": "Read this aloud twice, slowly, then faster: 'The plane was late, so I sat in the lounge and checked my plan.'",
+     "m": "The plane was late, so I sat in the lounge and checked my plan."
+    },
+    {
+     "q": "A friend did not hear you. Explain these words in your own way: lounge, disease, youngest.",
+     "m": "A lounge is a waiting room, for example at the airport. A disease is an illness that makes people sick. The youngest is the child with the lowest age in the family."
+    },
+    {
+     "q": "On a call, confirm a number, a day and a price condition with the client.",
+     "m": "Let me check that I understood. The bid validity is ninety days, nine zero. You need the revised price by Thursday morning. And the price should include testing, but not the import tax. Is that right?"
+    }
+   ]
+  }
+ ]
+}
