@@ -7986,6 +7986,7 @@
     "Thuộc 3 câu hỏi: What does your family do on New Year's Eve? · What does it mean? · What do you do on the first day?",
     "Nghĩ sẵn một kỷ niệm Tết thật của gia đình mình để kể (2–3 câu).",
     "Tập lời chúc ở Phần 8 trước gương 3 lần, chỉ nhớ 4 ý: cảm ơn → sức khoẻ và gia đình → các buổi học 2027 → thế giới.",
+    "Tập câu tiếng Cebuano ở Phần 8, 5 lần: ma-li-PA-yong BAG-ong TU-ig, rồi DAG-hang sa-LA-mat.",
     "Đọc rõ 5 từ: ancestors, incense, midnight, health, year.",
     "Dán tin nhắn (note) vào chat Preply khi vào lớp; dán thiệp chúc ở Phần 8 vào cuối buổi."
    ],
@@ -8590,8 +8591,8 @@
      "talk": "6",
      "t": "Phần 8 · Our 2027 journey, and my wish for you",
      "aim": "Say thank you with a real example, propose topics for 2027, and give a sincere New Year wish without reading.",
-     "teacher": "Choose the two topics you like most and add one of your own. Then just enjoy the wish. No corrections here, please!",
-     "student": "Cảm ơn (có ví dụ thật) → đề xuất chủ đề 2027 → hỏi ý cô → lời chúc cho cô → lời chúc cho thế giới. Phần này nói chậm, nhìn camera, không đọc.",
+     "teacher": "Choose the two topics you like most and add one of your own. Then enjoy the wish, and help Hero say the Cebuano greeting the way people say it in Cebu.",
+     "student": "Cảm ơn (có ví dụ thật) → đề xuất chủ đề 2027 → hỏi ý cô → lời chúc cho cô → lời chúc cho thế giới → câu Cebuano. Phần này nói chậm, nhìn camera, không đọc.",
      "lines": [
       "Thanks (B2): Before we finish, I want to say thank you. On Monday you told me that my words were clearer. That made my day.",
       "Goal (B2): In 2027, I'd like to give a presentation in English at work. I hope to do it by June, and I need your help.",
@@ -8602,7 +8603,7 @@
       "Wish 2 (B2): I hope your students give you as much energy as you give them.",
       "World (B2): And I hope 2027 will be a better year for the world, with fewer conflicts, more kindness, and a safe home for every child.",
       "C1: You've taught me far more than grammar. You've given me the courage to speak, and I can't thank you enough.",
-      "Cebuano: Malipayong Bag-ong Tuig, Lorraine!"
+      "Lead-in (B2): I've been practising a sentence in your language. Please correct my pronunciation!"
      ],
      "models": [
       {
@@ -8619,7 +8620,6 @@
       }
      ],
      "facts": [
-      "Malipayong Bag-ong Tuig là 'Chúc mừng năm mới' tiếng Cebuano; tiếng Tagalog là Manigong Bagong Taon. Đọc gần như viết: ma-li-PA-yong bag-ong TU-ig. Em chưa có nguồn âm thanh để kiểm tra, nên nhờ cô sửa giúp cách đọc.",
       "Câu 'your words … have become clear' là lời cô nói thật ở cuối Buổi 38.",
       "Gợi ý chủ đề theo tháng: 1 Sinulog và mục tiêu năm mới · 2 Tết và gia đình · 3 phim, sách · 4 du lịch và ẩm thực · 5 tập thuyết trình · 6 bài thuyết trình thật · 7 World Cup nữ · 8 nhật thực và khoa học · 9 trường học của con · 10 AI và việc làm · 11 APEC Phú Quốc · 12 nhìn lại năm.",
       "Mục tiêu thuyết trình ở công ty trước tháng 6/2027 là mục tiêu anh đặt từ Buổi 32."
@@ -8677,7 +8677,39 @@
        "for + V-ing."
       ]
      ],
-     "cut50": "42:00–48:00. Thanks, Goal, Idea + Ask, Wish 1, World, câu Cebuano."
+     "cut50": "42:00–48:00. Thanks, Goal, Idea + Ask, Wish 1, World, câu Cebuano.",
+     "local": {
+      "t": "Lời chúc bằng tiếng Cebuano (Bisaya), tiếng mẹ đẻ ở Cebu",
+      "items": [
+       {
+        "s": "Malipayong Bag-ong Tuig, Lorraine!",
+        "vi": "Chúc mừng năm mới, Lorraine!",
+        "read": "ma-li-PA-yong · BAG-ong · TU-ig",
+        "ipa": "/maliˌpajoŋ ˌbaɡʔoŋ ˈtuʔiɡ/"
+       },
+       {
+        "s": "Daghang salamat!",
+        "vi": "Cảm ơn cô rất nhiều!",
+        "read": "DAG-hang · sa-LA-mat",
+        "ipa": "/ˌdaɡhaŋ saˈlamat/"
+       },
+       {
+        "s": "Manigong Bagong Taon!",
+        "vi": "Chúc mừng năm mới (tiếng Tagalog, dùng cả nước; chỉ để biết thêm)",
+        "read": "ma-NI-gong · BA-gong · ta-ON",
+        "ipa": "/maˌniɡoŋ ˌbaɡoŋ taˈʔon/"
+       }
+      ],
+      "tips": [
+       "Chữ viết hoa là âm tiết nhấn: đọc to và dài hơn một chút.",
+       "Bag-ong: có dấu gạch là phải ngắt. Đọc BAG, dừng hơi thật ngắn ở cổ họng, rồi ong. Đừng nối thành 'ba-gong': đó là cách đọc của Tagalog.",
+       "Tuig: hai âm tiết TU | ig, cũng ngắt nhẹ ở giữa. Đừng đọc liền thành 'tuýt'.",
+       "Âm /g/ cuối (bag, tuig) và /g/ trong daghang là /g/ rung như trong 'go', không đọc thành 'c'. Chữ h trong daghang có đọc.",
+       "Yong đọc y như trong 'yes', không đọc thành 'giong'.",
+       "Tập 3 bước: từng từ thật chậm 3 lần → cả câu chậm 3 lần → cả câu tốc độ thường kèm nụ cười."
+      ],
+      "note": "Câu chúc này có trên báo SunStar ở Cebu; IPA theo Wiktionary. Nguồn TalkBisaya nhấn 'dag-HANG' thay vì 'DAG-hang', nên nhờ cô nghe và chọn giúp. Cô cũng có thể nói 'Maayong Bag-ong Tuig', nghĩa như nhau. Nút Nghe dùng giọng máy Filipino hoặc Indonesia nên chỉ gần đúng: cô mới là chuẩn."
+     }
     },
     {
      "min": "3",
