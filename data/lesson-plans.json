@@ -8977,15 +8977,17 @@
       "Update 1 (B2): There's a small update about Cuba. The UN Security Council held an emergency meeting last night, but it took no action.",
       "Update 2 (B2): Many countries said the strike broke international law. The US said it was necessary because of attack drones, but Cuba denies this.",
       "Relief (B2): The US says nobody was killed, and there have been no new strikes so far.",
+      "Talks (B2): President Trump says he has sent his terms to Cuba, but Cuba says there have been no talks. Mexico has offered to help.",
       "Hope (B2): I hope they will talk instead of fighting, so ordinary people can have a peaceful New Year.",
       "C1: I just hope diplomacy wins out before things escalate any further."
      ],
      "facts": [
-      "Cập nhật sáng 30/12 giờ Việt Nam; tin còn thay đổi nhanh.",
+      "Cập nhật 19:00 ngày 30/12 giờ Việt Nam; tin còn thay đổi nhanh.",
       "Hội đồng Bảo an họp khẩn và kết thúc mà không có hành động nào; Mỹ là thành viên thường trực nên có quyền phủ quyết. Tổng Thư ký Guterres kêu gọi các bên lùi lại (PBS, ITV).",
       "Mỹ nói Cuba tích trữ drone đe doạ bang Florida nhưng chưa đưa ra bằng chứng; Cuba bác bỏ (ITV).",
       "Thương vong: đại sứ Mỹ ở Liên Hợp Quốc nói không có ai chết (PBS); Chủ tịch Cuba nói một người bị thương. Chưa thấy nguồn độc lập xác nhận.",
-      "Đến chiều 29/12 giờ Mỹ chưa có đợt không kích mới; Tổng thống Mỹ không loại trừ đánh tiếp (PBS). Cuba tuyên bố cắt quan hệ ngoại giao với Mỹ.",
+      "Đến tối 29/12 giờ Mỹ chưa thấy báo nào đưa tin có đợt không kích mới (ABC News); Tổng thống Mỹ không loại trừ đánh tiếp (PBS). Cuba tuyên bố cắt quan hệ ngoại giao với Mỹ.",
+      "Đàm phán: ông Trump nói Ngoại trưởng Rubio đã chuyển các điều khoản cho Cuba, nhưng ông Rubio không nói rõ là gì; đại sứ Cuba ở Liên Hợp Quốc nói chưa có đàm phán nào từ sau vụ tấn công (Al Jazeera, ABC News). Mexico và Panama đề nghị giúp hai bên đối thoại; ông Guterres nói vụ tấn công vi phạm luật quốc tế (The Defense Post).",
       "Việt Nam kêu gọi chấm dứt ngay hoạt động quân sự (Thanh Niên); Philippines kêu gọi kiềm chế tối đa (Inquirer, Manila Times)."
      ],
      "vocab": [
@@ -9008,6 +9010,10 @@
       [
        "escalate",
        "leo thang"
+      ],
+      [
+       "terms",
+       "điều khoản, điều kiện"
       ]
      ],
      "traps": [
