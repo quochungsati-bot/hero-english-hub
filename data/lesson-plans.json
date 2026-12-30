@@ -7983,7 +7983,7 @@
    ],
    "prep": [
     "Thuộc 3 khung câu hỏi: Does your family …? · What does it mean? · Should we keep it?",
-    "Đọc to 5 chuyện Việt Nam ở Phần 2 (số 1, 3, 4, 6, 8), mỗi chuyện 2 lần. Nhớ ý, không học thuộc.",
+    "Luyện 8 thẻ nói ở ngay dưới phần này: vòng 1 nhìn từ khoá, vòng 2 úp thẻ 1, 6, 8. Nhớ ý, không học thuộc.",
     "Đọc to bài mẫu 'Khép lại 2026' ở Phần 8 và bài B2 ở Phần 10, mỗi bài 1 lần. Thay điều khó và điều học được bằng chuyện thật của anh.",
     "Nghĩ sẵn ý của mình: phong tục nào nên giữ, nên đổi, nên bỏ.",
     "Tập lời chúc ở Phần 11 trước gương 3 lần, chỉ nhớ 4 ý: cảm ơn → sức khoẻ và gia đình → các buổi học 2027 → thế giới.",
@@ -8066,7 +8066,7 @@
      "t": "Phần 2 (chính) · Eight Filipino customs, and their Vietnamese cousins",
      "aim": "Ask Lorraine about each custom, then tell a short Vietnamese story that is similar or surprisingly different.",
      "teacher": "For each custom, tell Hero if your family does it and what it means. Then listen to his Vietnamese story and ask him one question about it. Correct every question that has no 'do' or 'does'.",
-     "student": "Mỗi phong tục đi 4 bước, khoảng 3 phút: hỏi cô → phản hồi và hỏi tiếp 1 câu → kể chuyện Việt Nam (ô bên dưới, 3–5 câu) → hỏi ngược lại cô bằng câu cuối của ô. Bản 50 phút làm 5 cái: 1, 3, 4, 6, 8. Số 5 rất vui, kể nhanh nếu còn giờ. Số 2 để dành cho Phần 3.",
+     "student": "Mỗi phong tục đi 4 bước, khoảng 3 phút: hỏi cô → phản hồi và hỏi tiếp 1 câu → kể chuyện Việt Nam (ô bên dưới, 3–5 câu) → hỏi ngược lại cô bằng câu cuối của ô. Bản 50 phút: chắc chắn làm 1, 4, 7 (thẻ luyện nói 2, 3, 4), còn giờ thì thêm 3, 6, 8. Số 5 rất vui, kể nhanh khi hợp chuyện. Số 2 để dành cho Phần 3.",
      "lines": [
       "Start (B2): I read about eight New Year customs in your country. Which ones are true for your family?",
       "Two New Years (B2): In Vietnam, January 1st is only a short holiday. Our real New Year is Tet. Next year it falls on February 6th.",
@@ -8312,7 +8312,7 @@
        "is + similar to; the Philippines."
       ]
      ],
-     "cut50": "03:00–19:00. Làm 5 phong tục: 1, 3, 4, 6, 8, mỗi cái khoảng 3 phút. Số 5 chỉ khi còn giờ."
+     "cut50": "03:00–19:00. Chắc chắn làm 1, 4, 7; còn giờ thì thêm 3, 6, 8. Mỗi cái khoảng 3 phút."
     },
     {
      "min": "4",
@@ -9755,6 +9755,182 @@
       }
      ]
     }
+   },
+   "cards": {
+    "how": [
+     "Đọc bài mẫu một lần rồi đóng lại.",
+     "Vòng 1: nhìn từ khoá, bấm giờ và kể mỗi thẻ khoảng 2 phút bằng câu của mình.",
+     "Vòng 2: úp thẻ, kể lại thẻ 1, 6 và 8.",
+     "Sai cũng cứ nói tiếp. Bí thì mở câu mở đầu, đừng mở bài mẫu."
+    ],
+    "r2": [
+     1,
+     6,
+     8
+    ],
+    "items": [
+     {
+      "id": 1,
+      "t": "Đổi giờ học",
+      "part": "Phần 1",
+      "kw": [
+       "office dinner",
+       "people busy",
+       "cancelled",
+       "thank you"
+      ],
+      "start": "I'm sorry I changed our lesson time and then changed it back. Let me explain!",
+      "txt": "I'm sorry I changed our lesson time and then changed it back. Let me explain! My office planned a dinner for tonight, so I asked you to move our lesson. Then a lot of people were too busy, so the dinner was cancelled. We're going to meet early next year instead. So here I am, back at our usual time! Thank you for being so flexible."
+     },
+     {
+      "id": 2,
+      "t": "Media Noche và bữa tất niên",
+      "part": "Phần 2 · số 1",
+      "kw": [
+       "midnight meal?",
+       "year-end dinner (tất niên)",
+       "whole family + ancestors",
+       "your table?"
+      ],
+      "start": "Does your whole family eat Media Noche together? Who cooks?",
+      "txt": "Does your whole family eat Media Noche together? Who cooks? We have almost the same thing. It's called the year-end dinner, and everybody tries to come home for it. But there's one big difference: we also invite our ancestors. We put food on the altar and light incense before we eat. So at our table, there are guests we can't see! Does your family remember grandparents who have passed away at New Year?"
+     },
+     {
+      "id": 3,
+      "t": "Tiếng ồn lúc nửa đêm",
+      "part": "Phần 2 · số 4",
+      "kw": [
+       "torotot",
+       "bad luck",
+       "firecrackers in Vietnam: before → now",
+       "your street?"
+      ],
+      "start": "How noisy is your street at midnight?",
+      "txt": "How noisy is your street at midnight? I read that people blow a torotot to drive away bad luck. We had the same idea, but we had to change it. In the past, Vietnamese people lit firecrackers at Tet to scare bad spirits away. Too many people got hurt, so firecrackers have been banned since 1995. Tet is still Tet, just quieter. We also have a story about a tall bamboo pole: the Buddha used it to protect people's land from demons. Do you think the Philippines could ban firecrackers too?"
+     },
+     {
+      "id": 4,
+      "t": "Món gà: trái ngược nhau",
+      "part": "Phần 2 · số 7",
+      "kw": [
+       "no chicken?",
+       "we offer chicken",
+       "opposite!",
+       "why?"
+      ],
+      "start": "I read that many Filipino families don't eat chicken at New Year. Is that true?",
+      "txt": "I read that many Filipino families don't eat chicken at New Year. Is that true? Why? In Vietnam, it's the opposite! We often put a whole boiled chicken on the altar at midnight, for our ancestors. But we have something in common too. You eat sticky rice, and we eat sticky rice cakes. Which dish in your family has a special meaning?"
+     },
+     {
+      "id": 5,
+      "t": "Giữ hay bỏ phong tục?",
+      "part": "Phần 5",
+      "kw": [
+       "keep: family meal",
+       "change: firecrackers",
+       "drop: waste money",
+       "you?"
+      ],
+      "start": "I think modern families should keep most of these customs.",
+      "txt": "I think modern families should keep most of these customs. The family meal is the most important part, because everybody is busy during the year. But we should change the dangerous parts. A torotot is much safer than a firecracker. And if a custom makes people waste money, maybe we can let it go. What do you think? Which customs do you want your children to keep?"
+     },
+     {
+      "id": 6,
+      "t": "Khép lại năm 2026",
+      "part": "Phần 8",
+      "kw": [
+       "a year of learning",
+       "hard: time",
+       "lesson: stay calm",
+       "your best moment?"
+      ],
+      "start": "Before we talk about 2027, let's say a proper goodbye to 2026.",
+      "txt": "Before we welcome 2027, I'd like to say goodbye to 2026. It was a difficult year for the world, because a war started in February and prices rose. But for me, it was a year of learning. I started my lessons with you in August. At first, I was nervous, but now I can tell a long story, and you can understand me. The hardest part was finding time for work, study and my son. The biggest thing I learned is to stay calm when plans change. I'm thankful for my family, and for our 39 lessons. How about you? What was your best moment this year?"
+     },
+     {
+      "id": 7,
+      "t": "Ngày nghỉ và hai mũi tên",
+      "part": "Phần 10",
+      "kw": [
+       "wedding tomorrow",
+       "my son",
+       "lion dance",
+       "two arrows"
+      ],
+      "start": "I have three days off, from Friday to Sunday.",
+      "txt": "I have three days off, from Friday to Sunday. Tomorrow evening I'm going to a wedding, and then I'm going to welcome the New Year at home. My son will probably be asleep by midnight! On the 2nd and 3rd, I'm going to take him to a lion dance festival. There's a Buddhist story about two arrows. The first arrow is the bad thing that happens. The second arrow is our own reaction, and we don't have to shoot it. Is there a similar idea in your faith?"
+     },
+     {
+      "id": 8,
+      "t": "Lời chúc cho cô Lorraine",
+      "part": "Phần 11",
+      "kw": [
+       "thank you",
+       "health, family",
+       "2027 lessons",
+       "better world",
+       "Malipayong Bag-ong Tuig!"
+      ],
+      "start": "Lorraine, before we say goodbye to 2026, I want to thank you.",
+      "txt": "Lorraine, before we say goodbye to 2026, I want to thank you. When we started in August, I was nervous, and I made a lot of mistakes. You always listened to me and never made me feel bad. Now I can tell you long stories about my work and my family. In 2027, I wish you and your family good health, happiness and peace. I hope our lessons will be full of interesting topics. And I hope the world will be a kinder and safer place for all our children. Happy New Year!"
+     },
+     {
+      "id": 9,
+      "t": "Đồng xu may mắn",
+      "part": "Phần 2 · số 3",
+      "kw": [
+       "polka dots, coins?",
+       "bad spirit, sleeping child",
+       "coins under the pillow",
+       "lucky money"
+      ],
+      "start": "Do the children put coins in their pockets?",
+      "txt": "Do the children put coins in their pockets? We have a story about coins too. Long ago, people believed a bad spirit came to hurt sleeping children on New Year's Eve. So the gods turned into coins and hid under the child's pillow. The spirit saw the light and ran away. That's one story about why we give children lucky money in red envelopes. Is there a story behind the coins in your country?",
+      "x": 1
+     },
+     {
+      "id": 10,
+      "t": "Mở cửa đón may mắn",
+      "part": "Phần 2 · số 6",
+      "kw": [
+       "open doors, lights?",
+       "bad out, good in",
+       "first visitor",
+       "my first visitor?"
+      ],
+      "start": "Why do people open the doors and turn on all the lights?",
+      "txt": "Why do people open the doors and turn on all the lights? This one is very similar. Many families open all the doors and windows at midnight, so the bad things go out and the good things come in. But then we wait for one special person: the first visitor of the year. We believe this person brings luck for the whole year, so some families even choose who comes first! Would you like to be my first visitor?",
+      "x": 1
+     },
+     {
+      "id": 11,
+      "t": "Đi lễ và đi chùa đầu năm",
+      "part": "Phần 2 · số 8",
+      "kw": [
+       "Mass on January 1st?",
+       "pagoda",
+       "same wish: peace, health",
+       "don't sweep!"
+      ],
+      "start": "Do you go to church together on January 1st?",
+      "txt": "Do you go to church together on January 1st? I think this is the most beautiful similarity. You go to Mass, and many Vietnamese people go to a pagoda after midnight or on the first day. They pray for peace and good health for their family. Different religions, but the same wish. Then we visit our grandparents, and nobody sweeps the floor, because we might sweep our luck away. What do you pray for on the first day?",
+      "x": 1
+     },
+     {
+      "id": 12,
+      "t": "Mười hai loại quả và Cebu",
+      "part": "Phần 3 và 4",
+      "kw": [
+       "which twelve?",
+       "five fruits in Vietnam",
+       "just enough to spend",
+       "special in Cebu?"
+      ],
+      "start": "Which twelve fruits do you usually buy? Is there a fixed list?",
+      "txt": "Which twelve fruits do you usually buy? Is there a fixed list? We do this too, but with five kinds of fruit, not twelve. In the south, we choose them by their names. Custard apple, coconut, papaya and mango together sound like a prayer: 'Please give us just enough to spend.' We don't ask to be rich, just enough! Do any of your fruits have a funny meaning like that? And what is special about New Year in Cebu?",
+      "x": 1
+     }
+    ]
    }
   }
  ],
