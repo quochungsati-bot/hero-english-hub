@@ -7968,45 +7968,44 @@
    "time": "22:00",
    "duration": 60,
    "teacher": "Ms. Lorraine",
-   "title": "Buổi 39 · How we welcome the New Year: the Philippines and Vietnam",
-   "vi": "Buổi thứ Tư 30/12, 22:00, buổi cuối cùng của năm. Trọng tâm là văn hoá đón năm mới của hai nước (Phần 2, 3, 4: hơn nửa buổi): hỏi cô đêm giao thừa và ngày đầu năm cả nhà làm gì, kể giao thừa và mùng 1 của mình, rồi so sánh ý nghĩa. Sau đó mới tới điểm tin 2026, dự báo 2027 và Cuba, đều nói ngắn. Nếu cô kể hay và bị trễ giờ, cứ để cô kể: bỏ Phần 7, rồi Phần 6. Luôn giữ 6–7 phút cho lời chúc ở Phần 8.",
+   "title": "Buổi 39 · Filipino New Year: the customs, the meaning, and should we keep them?",
+   "vi": "Buổi thứ Tư 30/12, 22:00, buổi cuối cùng của năm. Nội dung chính là Tết dương theo truyền thống Philippines (Phần 2–5: 28/60 phút): hỏi cô ý nghĩa 8 phong tục, 12 loại quả là loại nào, dấu ấn riêng của Cebu và món ăn ngày Tết, rồi ngày nay nên giữ hay không. Sau đó anh kể Tết Việt Nam, so sánh ngắn, và điểm nhanh 2026, 2027. Cô kể hay thì cứ để cô kể: bỏ Phần 10, 9, 8 theo thứ tự đó. Luôn giữ 6 phút cho lời chúc ở Phần 11.",
    "skills": null,
    "basedOn": [
     "L38"
    ],
    "aims": [
-    "Ask correct present simple questions about Lorraine's New Year's Eve and New Year's Day.",
-    "Describe Tet in time order and explain what each custom means.",
-    "Compare two cultures with both, while and whereas.",
-    "Report the year's news briefly in the past simple, and make predictions with is expected to.",
-    "Thank Lorraine and give a sincere New Year wish without reading."
+    "Ask clear questions with do and does about eight Filipino New Year customs.",
+    "Explain what a custom means: stand for, mean, drive away, let in.",
+    "Name twelve fruits with clear final -s, and talk about local food in Cebu.",
+    "Give an opinion on keeping traditions, and agree or disagree politely.",
+    "Describe Tet briefly, and give a sincere New Year wish without reading."
    ],
    "prep": [
-    "Đọc to bài mẫu B2 ở Phần 3 và Phần 4, mỗi bài 2 lần.",
-    "Thuộc 3 câu hỏi: What does your family do on New Year's Eve? · What does it mean? · What do you do on the first day?",
-    "Nghĩ sẵn một kỷ niệm Tết thật của gia đình mình để kể (2–3 câu).",
-    "Tập lời chúc ở Phần 8 trước gương 3 lần, chỉ nhớ 4 ý: cảm ơn → sức khoẻ và gia đình → các buổi học 2027 → thế giới.",
-    "Tập câu tiếng Cebuano ở Phần 8, 5 lần: ma-li-PA-yong BAG-ong TU-ig, rồi DAG-hang sa-LA-mat.",
-    "Đọc rõ 5 từ: ancestors, incense, midnight, health, year.",
-    "Dán tin nhắn (note) vào chat Preply khi vào lớp; dán thiệp chúc ở Phần 8 vào cuối buổi."
+    "Thuộc 3 khung câu hỏi: Does your family …? · What does it mean? · Should we keep it?",
+    "Đọc to 8 câu phong tục ở Phần 2 và 12 loại quả ở Phần 3, mỗi phần 2 lần.",
+    "Đọc to bài mẫu B2 ở Phần 5 và Phần 6, mỗi bài 1 lần.",
+    "Nghĩ sẵn ý của mình: phong tục nào nên giữ, nên đổi, nên bỏ.",
+    "Tập lời chúc ở Phần 11 trước gương 3 lần, chỉ nhớ 4 ý: cảm ơn → sức khoẻ và gia đình → các buổi học 2027 → thế giới.",
+    "Tập câu tiếng Cebuano ở Phần 11, 5 lần: ma-li-PA-yong BAG-ong TU-ig, rồi DAG-hang sa-LA-mat.",
+    "Dán tin nhắn (note) vào chat Preply khi vào lớp; dán thiệp chúc ở Phần 11 vào cuối buổi."
    ],
    "stages": [
     {
-     "min": "4",
-     "min50": "3",
+     "min": "3",
+     "min50": "2",
      "part": "New",
      "talk": "2",
      "t": "Phần 1 · The last lesson of 2026",
-     "aim": "Open warmly, ask one correct question, and tell Lorraine tonight's topic.",
-     "teacher": "Give your one word for 2026. Then get ready to tell Hero about New Year's Eve in your family.",
-     "student": "Chào → hỏi thăm 1 câu → nhắc đây là buổi thứ 39, buổi cuối năm → dẫn vào chủ đề chính: đêm giao thừa.",
+     "aim": "Open warmly and invite Lorraine to be the expert on Filipino New Year.",
+     "teacher": "Say hello, then get ready to be interviewed! Tonight you are the expert on Filipino New Year.",
+     "student": "Chào → nhắc đây là buổi thứ 39, buổi cuối năm → mời cô kể: tối nay cô là chuyên gia.",
      "lines": [
       "Opening (B2): Good evening, Lorraine! How has your week been?",
       "Milestone (B2): Do you know that tonight is our 39th lesson, and our last one this year?",
-      "Ask (B2): If you had to describe 2026 in one word, what would it be?",
-      "Me (B2): My word is 'unpredictable', because so many things changed so fast.",
       "Topic (B2): Tomorrow is New Year's Eve, so tonight I'd really like to learn about your culture, and tell you about mine.",
-      "Topic (C1): Since it's our last lesson of the year, I'd love to hear how your family sees the old year out."
+      "Topic (C1): Since it's our last lesson of the year, I'd love to hear how your family sees the old year out.",
+      "Invite (B2): Tonight you're the expert, and I'm the student. I have a lot of questions!"
      ],
      "vocab": [
       [
@@ -8014,12 +8013,12 @@
        "tiễn năm cũ"
       ],
       [
-       "unpredictable",
-       "khó đoán trước"
-      ],
-      [
        "New Year's Eve",
        "đêm 31/12"
+      ],
+      [
+       "expert",
+       "chuyên gia"
       ]
      ],
      "traps": [
@@ -8027,44 +8026,142 @@
        "And how your week?",
        "How has your week been?",
        "Buổi 38 anh nói 'how your holiday': thiếu động từ."
-      ],
-      [
-       "the lesson last of year",
-       "the last lesson of the year",
-       "last đứng trước danh từ; of the year."
       ]
      ],
-     "cut50": "00:00–03:00. Chào, câu 'one word', dẫn thẳng vào đêm giao thừa."
+     "cut50": "00:00–02:00. Chào, câu 39 buổi, dẫn thẳng vào đêm giao thừa."
     },
     {
      "min": "12",
-     "min50": "10",
+     "min50": "11",
      "part": "New",
-     "talk": "5",
-     "t": "Phần 2 (chính) · New Year's Eve and New Year's Day in your family",
-     "aim": "Interview Lorraine with correct present simple questions, react naturally, and always ask what a custom means.",
-     "teacher": "Tell Hero what your family really does: before midnight, at midnight, and on the first day. Correct every question that has no 'do' or 'does'.",
-     "student": "Phỏng vấn cô theo 3 mốc: trước nửa đêm → đúng nửa đêm → ngày 1/1. Mỗi mốc hỏi 2 câu, phản hồi 1 câu rồi hỏi ý nghĩa: What does it mean?",
+     "talk": "6",
+     "t": "Phần 2 (chính) · Eight New Year customs in the Philippines: what do they mean?",
+     "aim": "Say what I know about each custom, then ask Lorraine what her family really does and what it means to her.",
+     "teacher": "For each custom, tell Hero three things: does your family do it, what does it mean, and do you have a funny story about it? Correct every question that has no 'do' or 'does'.",
+     "student": "Với mỗi phong tục: nói 1 câu mình biết (dòng 1–8) → hỏi cô 1 câu → phản hồi → hỏi ý nghĩa. Không cần đủ 8: chọn 5 cái cô hào hứng nhất và hỏi sâu.",
      "lines": [
-      "Eve 1 (B2): What does your family usually do on New Year's Eve?",
-      "Eve 2 (B2): Who cooks for Media Noche, and what do you always have on the table?",
-      "Eve 3 (B2): Do you go to church before midnight, or do you stay at home?",
-      "Midnight 1 (B2): What happens at midnight? Do your children jump to grow taller?",
-      "Midnight 2 (B2): Do you really prepare twelve round fruits? What do they mean?",
-      "Meaning (B2): Why do people make so much noise? Is it to scare away bad luck?",
-      "React (B2): That's so interesting! In Vietnam, it's almost the opposite.",
-      "Day 1 (B2): What does the whole family do on the first day of the year?",
-      "Day 2 (B2): Do you visit your parents or grandparents? Do the children get presents?",
-      "Day 3 (B2): Is there anything you must not do on New Year's Day?",
-      "Deep question (B2): Which custom means the most to you, and why?",
-      "Deep question (C1): Which of these traditions would you most like your children to pass on?"
+      "Start (B2): I read about eight New Year customs in your country. Can you tell me which ones are true for your family?",
+      "1 Media Noche (B2): The whole family shares a midnight meal.",
+      "2 Round fruits (B2): Twelve round fruits stand for twelve lucky months.",
+      "3 Polka dots (B2): People wear polka dots and keep coins in their pockets, because round things look like money.",
+      "4 Noise (B2): Loud noise drives away bad luck. People blow a torotot, bang pots or light firecrackers.",
+      "5 Jumping (B2): Children jump at midnight to grow taller.",
+      "6 Doors and lights (B2): Open doors let good luck in, and bright lights mean a bright year.",
+      "7 Food (B2): Long noodles mean a long life, and sticky rice keeps the family together. Many families avoid chicken.",
+      "8 January 1st (B2): Many Catholics go to Mass on the first day of the year.",
+      "Meaning (B2): What does this custom mean to you personally?",
+      "Deep question (C1): Which of these would you be sad to lose, and why?"
+     ],
+     "dl": {
+      "title": "Hỏi cô về từng phong tục",
+      "follow": "Hỏi tiếp",
+      "cmp": "Nối với Việt Nam"
+     },
+     "flow": [
+      "Nói 1 câu mình biết → hỏi cô → phản hồi → hỏi 'What does it mean?' → nối 1 câu với Việt Nam."
+     ],
+     "dialogue": [
+      {
+       "q": "Does your whole family eat Media Noche together? Who cooks?",
+       "react": [
+        "That sounds like a lot of work!",
+        "It must be a noisy table!"
+       ],
+       "follow": [
+        "What do you always have on the table?",
+        "What time do you start eating?",
+        "How is it different from Noche Buena at Christmas?"
+       ],
+       "vn": "We have a big family dinner on New Year's Eve too, but we usually eat it before midnight."
+      },
+      {
+       "q": "Do you prepare twelve round fruits every year?",
+       "react": [
+        "Twelve different kinds? Wow!"
+       ],
+       "follow": [
+        "Why twelve, and why round?",
+        "Do you eat them at midnight or only display them?"
+       ],
+       "vn": "We put a tray of five fruits on the family altar."
+      },
+      {
+       "q": "Does your family wear polka dots on New Year's Eve?",
+       "react": [
+        "I'd love to see a photo!"
+       ],
+       "follow": [
+        "Do the men wear them too?",
+        "Do the children put coins in their pockets?"
+       ],
+       "vn": "We like to wear red at Tet, because red means good luck."
+      },
+      {
+       "q": "How noisy is your street at midnight?",
+       "react": [
+        "That must be fun, but it's hard to sleep!"
+       ],
+       "follow": [
+        "Do your children have a torotot?",
+        "Are firecrackers allowed where you live?"
+       ],
+       "vn": "Firecrackers have been banned in Vietnam since 1995, so we watch the city fireworks."
+      },
+      {
+       "q": "Did you jump at midnight when you were a child? Did it work?",
+       "react": [
+        "Ha ha! Maybe I should try it."
+       ],
+       "follow": [
+        "Do your children still jump?",
+        "Who told you to do it?"
+       ],
+       "vn": "We don't have this one, but Vietnamese parents would love it!"
+      },
+      {
+       "q": "Why do people open the doors and turn on all the lights?",
+       "react": [
+        "That's a beautiful idea."
+       ],
+       "follow": [
+        "Do you open the windows too?",
+        "How long do you leave them open?"
+       ],
+       "vn": "We care about the first person who walks through the door."
+      },
+      {
+       "q": "Which lucky dishes does your family cook, and what do they mean?",
+       "react": [
+        "Now I'm hungry!"
+       ],
+       "follow": [
+        "Do you avoid chicken? Why?",
+        "Do you cook pancit or spaghetti?"
+       ],
+       "vn": "We eat sticky rice cakes at Tet, but we often offer a boiled chicken to our ancestors!"
+      },
+      {
+       "q": "What do you do on January 1st, from morning to night?",
+       "react": [
+        "That sounds peaceful."
+       ],
+       "follow": [
+        "Do you go to church together?",
+        "Do you visit relatives, or do you rest at home?",
+        "Is there anything you must not do that day?"
+       ],
+       "vn": "On the first morning of Tet, we visit our grandparents and give the children lucky money."
+      }
      ],
      "facts": [
-      "Đêm giao thừa: Media Noche là bữa ăn lúc nửa đêm của cả nhà, thường có pancit (mì, sống lâu), món nếp dẻo (gia đình gắn kết), lechon, lumpia (Inquirer.net, Western Union).",
-      "12 quả tròn: mỗi quả một tháng, tròn như đồng xu nên tượng trưng tiền bạc. Nhiều nhà tránh quả có gai như sầu riêng, dứa vì tượng trưng trở ngại (Inquirer.net).",
-      "Lúc nửa đêm: làm ồn để xua xui, mở hết cửa đón điều lành, bật hết đèn cho năm mới sáng sủa, trẻ con nhảy để cao thêm, xu trong túi để có tiền (Inquirer.net, Primer).",
-      "Ngày 1/1: người Công giáo có lễ buộc, mừng Đức Maria Mẹ Thiên Chúa (GMA News). Nhiều người kiêng quét nhà ngày này vì sợ quét mất may mắn (Primer).",
-      "Đây là phong tục chung; mỗi nhà mỗi khác, nên hãy hỏi 'your family', đừng nói như thể nhà nào cũng làm."
+      "Media Noche: bữa ăn lúc nửa đêm của cả nhà, nói lên sự sum họp và lòng biết ơn (Cebu Daily News).",
+      "Quả tròn, chấm bi, đồng xu: hình tròn giống tiền xu nên tượng trưng tiền bạc (Inquirer.net, Primer).",
+      "Tiếng ồn: xua tà khí và vận xui. Cảnh sát Philippines đang khuyên dùng torotot (kèn giấy hoặc nhựa) thay cho pháo (Philstar 30/12/2026).",
+      "Mở cửa: cho năm cũ đi ra và điều lành đi vào; bật hết đèn: năm mới sáng sủa (Inquirer.net, Primer).",
+      "Mì: sống lâu, có thể do ảnh hưởng người Hoa; nhiều nhà nay nấu spaghetti thay pancit. Món nếp: gia đình gắn kết (Manila Bulletin).",
+      "Gà: Sugbo.ph (Cebu) gắn với câu 'isang kahig, isang tuka' (bới một cái, mổ một cái), tức là sống chạy ăn từng bữa. Báo khác nói gà bới ra phía sau, tượng trưng thụt lùi (Inquirer.net, Cebu Daily News).",
+      "Ngày 1/1 là lễ buộc của người Công giáo, mừng Đức Maria Mẹ Thiên Chúa (GMA News). Chuyện nghỉ ngơi, thăm họ hàng thì em chưa thấy nguồn nói rõ, nên để thành câu hỏi cho cô.",
+      "Nhiều người kiêng quét nhà ngày 1/1 vì sợ quét mất may mắn (Primer)."
      ],
      "vocab": [
       [
@@ -8072,79 +8169,365 @@
        "bữa ăn đêm giao thừa (Philippines)"
       ],
       [
-       "round fruits",
-       "các loại quả tròn"
+       "stand for",
+       "tượng trưng cho"
       ],
       [
        "polka dots",
        "hoạ tiết chấm bi"
       ],
       [
-       "at midnight",
-       "lúc nửa đêm"
+       "torotot",
+       "kèn giấy/nhựa thổi đêm giao thừa"
       ],
       [
-       "scare away bad luck",
+       "bang pots",
+       "gõ nồi"
+      ],
+      [
+       "firecracker",
+       "pháo nổ"
+      ],
+      [
+       "drive away bad luck",
        "xua đuổi vận xui"
       ],
       [
-       "stand for",
-       "tượng trưng cho"
+       "let good luck in",
+       "đón may mắn vào"
       ],
       [
-       "custom",
-       "phong tục"
-      ],
-      [
-       "mean the most to sb",
-       "có ý nghĩa nhất với ai"
+       "sticky rice",
+       "gạo nếp, món nếp"
       ],
       [
        "go to Mass",
        "đi lễ (Công giáo)"
+      ],
+      [
+       "personally",
+       "đối với riêng cô"
       ]
      ],
      "traps": [
       [
-       "What your family do in New Year's Eve?",
-       "What does your family do on New Year's Eve?",
-       "does + V; on + ngày. Đây là lỗi số 1 của Buổi 37."
+       "Your family eat Media Noche together?",
+       "Does your family eat Media Noche together?",
+       "does + V. Lỗi số 1 của Buổi 37."
       ],
       [
-       "In Philippines, the people often to eat fruit?",
-       "Do people in the Philippines often eat fruit?",
-       "Do + S + often + V; the Philippines (lỗi Buổi 38)."
+       "Why people open the door?",
+       "Why do people open the door?",
+       "Why + do + S + V."
       ],
       [
-       "What is meaning of it?",
+       "What is it mean?",
        "What does it mean?",
-       "does + mean."
+       "does + mean, không dùng is."
       ],
       [
-       "Can you explain meaning of twelve fruit?",
-       "Can you explain the meaning of the twelve fruits?",
-       "the meaning of; fruits."
+       "Children jumps for grow taller",
+       "Children jump to grow taller",
+       "children số nhiều; chỉ mục đích dùng to + V."
       ],
       [
-       "The first day, you go where?",
-       "Where do you go on the first day?",
-       "Từ hỏi đứng đầu; on the first day."
+       "In Philippines",
+       "in the Philippines",
+       "Luôn có the."
       ]
      ],
-     "cut50": "03:00–13:00. Eve 1–2, Midnight 1–2, Meaning, Day 1, Day 3, Deep question."
+     "cut50": "02:00–13:00. Chọn 5 phong tục: 1, 2, 4, 5, 8. Mỗi cái khoảng 2 phút."
     },
     {
-     "min": "12",
-     "min50": "10",
+     "min": "4",
+     "min50": "4",
      "part": "New",
-     "talk": "9",
-     "t": "Phần 3 (chính) · Giao thừa and the first day of Tet in Vietnam",
+     "talk": "3",
+     "t": "Phần 3 (chính) · The twelve round fruits: which ones, and why?",
+     "aim": "Name twelve fruits clearly with final -s, and ask how Lorraine's family chooses them.",
+     "teacher": "Tell Hero which twelve fruits your family buys. Check his final -s and his stress on each fruit.",
+     "student": "Đọc danh sách 12 loại quả hay gặp, rồi hỏi cô: nhà cô mua loại nào, có loại nào bắt buộc không.",
+     "lines": [
+      "Ask 1 (B2): Which twelve fruits do you usually buy? Is there a fixed list?",
+      "List 1 (B2): I found this list: apples, oranges, grapes, a watermelon, a melon and a pomelo.",
+      "List 2 (B2): Then there are pears, longans, lychees, mandarins, chicos and lanzones. Is that right?",
+      "Meaning 1 (B2): Grapes look like coins, so they stand for money.",
+      "Meaning 2 (B2): Oranges and mandarins are the colour of gold, and apples stand for peace.",
+      "Ask 2 (B2): Which one is the hardest to find, or the most expensive?",
+      "Ask 3 (B2): Do you avoid spiky fruits, such as durian or pineapple?",
+      "Ask 4 (B2): What happens to all that fruit after New Year's Day?",
+      "Vietnam (B2): In the south of Vietnam, we choose fruits because of their names. Together they sound like 'we pray for just enough to spend'."
+     ],
+     "facts": [
+      "Không có danh sách cố định: mỗi nhà chọn quả tròn mua được, thường là 12, có nhà 13; nhiều nhà gốc Hoa chọn 7 hoặc 9 (Sugbo.ph ở Cebu, Kayapala).",
+      "Ghép từ Sugbo.ph, Daily Tribune và Jon to the World: táo, cam, nho, dưa hấu, dưa lưới, bưởi, lê, nhãn, vải, quýt (ponkan), hồng xiêm (chico), bòn bon (lanzones). Cũng hay gặp: kiwi, hồng giòn, vú sữa (kaimito), tắc (calamansi).",
+      "Ý nghĩa: nho = đồng xu; cam, quýt = màu vàng, giàu có; táo = bình an, hoà thuận; bưởi = đầy đủ; nhãn, vải = lộc và phúc gia đình (Sugbo.ph).",
+      "Nguồn gốc: theo nhà nhân học Michael Tan, 'quả tròn' gắn với cộng đồng người Hoa ở Philippines. Số 12 có thể do ảnh hưởng Tây Ban Nha: ăn 12 quả nho lúc nửa đêm (Sugbo.ph, Kayapala).",
+      "Quả có gai: nhiều nhà tránh sầu riêng, dứa vì tượng trưng trở ngại (Inquirer.net). Nhưng một số nhà gốc Hoa lại chưng dứa để cầu lộc (Sugbo.ph)."
+     ],
+     "vocab": [
+      [
+       "pomelo",
+       "bưởi"
+      ],
+      [
+       "longan",
+       "nhãn"
+      ],
+      [
+       "lychee",
+       "vải"
+      ],
+      [
+       "mandarin",
+       "quýt"
+      ],
+      [
+       "chico",
+       "hồng xiêm (sa-pô-chê)"
+      ],
+      [
+       "lanzones",
+       "bòn bon"
+      ],
+      [
+       "pear",
+       "lê"
+      ],
+      [
+       "spiky",
+       "có gai"
+      ],
+      [
+       "a fixed list",
+       "danh sách cố định"
+      ]
+     ],
+     "traps": [
+      [
+       "twelve kind of fruit",
+       "twelve kinds of fruit",
+       "kinds có s."
+      ],
+      [
+       "pear đọc 'pia'",
+       "pear /peə/",
+       "Vần với 'hair', không vần với 'ear'."
+      ],
+      [
+       "orange đọc 'o-ran'",
+       "oranges /ˈɒrɪndʒɪz/",
+       "Nhấn âm đầu, giữ /dʒ/, thêm /ɪz/."
+      ],
+      [
+       "Which fruit you buy?",
+       "Which fruits do you buy?",
+       "Which + N + do + S + V."
+      ]
+     ],
+     "cut50": "13:00–17:00. Ask 1, List 1–2, Ask 3 và Vietnam."
+    },
+    {
+     "min": "4",
+     "min50": "3",
+     "part": "New",
+     "talk": "2",
+     "t": "Phần 4 (chính) · Cebu: what is special about your island?",
+     "aim": "Ask what is different in Cebu, and talk about local food and Sinulog with natural reactions.",
+     "teacher": "Tell Hero what people in Cebu do or eat that people in Manila don't. Teach him one Cebuano food word.",
+     "student": "Hỏi cô về dấu ấn riêng của Cebu, rồi gợi chuyện bằng 1–2 món mình đã tìm hiểu. Dùng 'I read that …, is that true?' vì chưa chắc nhà nào cũng vậy.",
+     "lines": [
+      "Ask 1 (B2): Is there anything special about New Year in Cebu? What do you do that people in Manila don't?",
+      "Ask 2 (B2): What food must be on a Cebuano table at New Year?",
+      "Lechon (B2): I read that Cebu lechon is famous all over the Philippines. Does your family order one for New Year's Eve?",
+      "Sweets (B2): Do you make sticky rice sweets, such as biko or budbud? They sound similar to our banh tet!",
+      "Bath (B2): I read about a family in Cebu who get up early and take a bath on January 1st, so they stay strong all year. Do you do that?",
+      "Sinulog (B2): After New Year, Cebu gets ready for Sinulog in January. How does your family celebrate it?",
+      "React (B2): Now I really want to visit Cebu one day!",
+      "C1: It sounds as if in Cebu, New Year is only the warm-up, and Sinulog is the main event."
+     ],
+     "facts": [
+      "Em chưa thấy nguồn nào nói có phong tục giao thừa chỉ riêng Cebu mới có; phần lớn giống cả nước. Nên đây là câu hỏi hay nhất để cô trả lời.",
+      "Cebu Daily News kể một gia đình ở Talisay City, Cebu: 12 quả tròn (táo, lanzones, có khi cả dứa), không ăn gà, và dậy sớm tắm ngày 1/1 vì tin rằng nếu không sẽ yếu cả năm.",
+      "Lechon Cebu (heo quay nguyên con): niềm tự hào ẩm thực của Cebu, nhồi sả, tỏi, lá nguyệt quế, chuối saba rồi quay than (Philstar Cebu Lifestyle). Công thức mỗi nơi mỗi khác (SunStar Cebu).",
+      "Món Cebu khác: puso (cơm gói lá dừa đan, hình trái tim), ngohiong (chả giò ngũ vị hương nhân củ hũ dừa) (Inquirer Lifestyle). Đây là món thường ngày, không phải món riêng của Tết.",
+      "Đồ nếp: biko, puto maya, budbud, bibingka, ăn cùng sikwate (sô-cô-la nóng bản địa); báo gắn với họp mặt gia đình mùa Sinulog (Philstar Cebu Lifestyle).",
+      "Sinulog 2027: Chủ nhật 17/1, tôn kính Santo Niño (Chúa Hài Đồng) (cebu.travel). 'Pit Senyor!' vốn là lời cầu xin Chúa Hài Đồng, nay cũng dùng như lời chào mùa lễ (Philstar). Để cô giải thích trước, đừng dùng như câu đùa."
+     ],
+     "vocab": [
+      [
+       "lechon",
+       "heo quay nguyên con"
+      ],
+      [
+       "biko",
+       "xôi ngọt nước cốt dừa"
+      ],
+      [
+       "budbud",
+       "bánh nếp gói lá (giống bánh tét nhỏ)"
+      ],
+      [
+       "puso",
+       "cơm gói lá dừa đan"
+      ],
+      [
+       "sikwate",
+       "sô-cô-la nóng của Cebu"
+      ],
+      [
+       "local speciality",
+       "đặc sản địa phương"
+      ],
+      [
+       "the main event",
+       "sự kiện chính"
+      ],
+      [
+       "warm-up",
+       "phần khởi động"
+      ]
+     ],
+     "traps": [
+      [
+       "What is special food in Cebu?",
+       "What is the special food in Cebu?",
+       "the special food; hoặc: What food is special in Cebu?"
+      ],
+      [
+       "Cebu have a famous lechon",
+       "Cebu has a famous lechon",
+       "Cebu số ít → has."
+      ],
+      [
+       "I want visit Cebu",
+       "I want to visit Cebu",
+       "want to + V."
+      ]
+     ],
+     "cut50": "17:00–20:00. Ask 1, Ask 2, Bath, Sinulog."
+    },
+    {
+     "min": "8",
+     "min50": "6",
+     "part": "New",
+     "talk": "5",
+     "t": "Phần 5 (chính) · Modern life: should we keep these customs?",
+     "aim": "Ask for Lorraine's opinion, give my own with reasons, and discuss politely what to keep, change or drop.",
+     "teacher": "Give your honest opinion. Then challenge Hero with one 'But what about…?' question and let him defend his view.",
+     "student": "Hỏi ý kiến cô trước, nghe hết, rồi mới nói ý mình theo khuôn: I think we should keep … because … / But we should change … Kết luận theo 3 nhóm: keep, change, drop.",
+     "lines": [
+      "Ask 1 (B2): In your opinion, should modern families keep these customs? Why, or why not?",
+      "Ask 2 (B2): Do young people in Cebu still believe in them, or do they just do them for fun?",
+      "Ask 3 (B2): Is it expensive to buy twelve kinds of fruit? What about families with little money?",
+      "Ask 4 (B2): What about firecrackers? Every year children get hurt. Should they be banned?",
+      "Ask 5 (B2): Many Filipinos work abroad. How do they celebrate when they can't come home?",
+      "Ask 6 (B2): Which customs do you want your children to keep when they grow up?",
+      "Keep (B2): I think we should keep the family meal and the prayers, because they bring people together.",
+      "Change (B2): We could change the dangerous parts. A torotot is much safer than a firecracker.",
+      "Drop (B2): If a custom makes people waste money or food, maybe we can let it go.",
+      "Agree (B2): That's a good point. I hadn't thought about it that way.",
+      "Disagree politely (B2): I see what you mean, but I'm not sure I agree.",
+      "C1: A custom survives when people remember the meaning, not just the ritual."
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "I think modern families should keep most of these customs. Not many people really believe that jumping makes you taller, but it's fun, and children remember it all their lives. The family meal is the most important part, because everybody is busy during the year. However, some things should change. Firecrackers are dangerous, and many children get hurt. A torotot is noisy too, but it's much safer. Also, a family doesn't need twelve kinds of fruit if they can't afford them. In my opinion, the meaning is more important than the number."
+      },
+      {
+       "lv": "C1",
+       "txt": "To my mind, the question isn't whether these customs are true, but what they do for us. Nobody seriously thinks a polka-dot shirt will make them rich. What it does is give a family something to laugh about together. So I'd keep the rituals that bring people closer, adapt the ones that put them at risk, and quietly drop whatever has become an expense or a burden. Traditions have always changed; the ones that last are those whose meaning is still understood."
+      }
+     ],
+     "facts": [
+      "Tai nạn pháo: Bộ Y tế Philippines ghi nhận 176 ca từ 21/12 đến rạng sáng 29/12/2026, tăng 43% so với cùng kỳ; 19 ca phải cắt cụt; khoảng 6/10 nạn nhân dưới 18 tuổi (Manila Bulletin 29/12).",
+      "Giá trái cây: một blog du lịch ở Philippines ghi giá tham khảo tháng 12/2026 khoảng 35 peso một quả cam, 149–160 peso một quả bưởi, chủ yếu ở Manila (Jon to the World).",
+      "Một blogger Philippines viết rằng mình không theo hết, nhưng vẫn giữ vài điều 'baka sakali' (lỡ đâu đúng), vì chúng nói về hy vọng và khởi đầu có chủ đích (The Peach Kitchen).",
+      "Việt Nam cấm pháo nổ từ năm 1995: một ví dụ phong tục đã thay đổi mà Tết vẫn vui."
+     ],
+     "vocab": [
+      [
+       "keep a custom alive",
+       "giữ cho phong tục sống tiếp"
+      ],
+      [
+       "for fun",
+       "cho vui"
+      ],
+      [
+       "just in case",
+       "phòng khi, lỡ đâu"
+      ],
+      [
+       "be banned",
+       "bị cấm"
+      ],
+      [
+       "get hurt",
+       "bị thương"
+      ],
+      [
+       "let it go",
+       "bỏ đi, buông bỏ"
+      ],
+      [
+       "can't afford",
+       "không đủ tiền mua"
+      ],
+      [
+       "a burden",
+       "gánh nặng"
+      ],
+      [
+       "ritual",
+       "nghi thức"
+      ],
+      [
+       "That's a good point",
+       "ý đó hay"
+      ]
+     ],
+     "traps": [
+      [
+       "How do you think about this custom?",
+       "What do you think about this custom?",
+       "think → What (lỗi lặp nhiều buổi)."
+      ],
+      [
+       "We should to keep it",
+       "We should keep it",
+       "should + V nguyên mẫu, không có to."
+      ],
+      [
+       "Children easy to get hurt",
+       "Children can easily get hurt",
+       "'sb easy to V' là lỗi nhiều nhất Buổi 36."
+      ],
+      [
+       "Although it is old, but it is meaningful",
+       "Although it is old, it is meaningful",
+       "Although không đi với but."
+      ],
+      [
+       "It is necessary keep tradition",
+       "It is important to keep traditions",
+       "It is + tính từ + to V; traditions."
+      ]
+     ],
+     "cut50": "20:00–26:00. Ask 1, 2, 4, 6; anh nói Keep và Change."
+    },
+    {
+     "min": "7",
+     "min50": "6",
+     "part": "New",
+     "talk": "5",
+     "t": "Phần 6 · My turn: giao thừa and the first day of Tet",
      "aim": "Describe Tet in time order in the present simple, and give the meaning of each custom.",
      "teacher": "Stop Hero after each custom and ask: Why do you do that? Then ask him what his own family will do this year.",
      "student": "Kể theo 3 mốc giống phần của cô: trước giao thừa → lúc giao thừa → mùng 1. Mỗi phong tục nói đủ 2 vế: We … because / It means …",
      "lines": [
       "Two New Years (B2): In Vietnam, we celebrate twice. January 1st is a short holiday, but our real New Year is Tet. Next year it falls on February 6th.",
-      "Before 1 (B2): A week before Tet, we say goodbye to the Kitchen Gods. They ride a carp to heaven and report on our family.",
       "Before 2 (B2): Then we clean the house and visit the family graves. It means we close the old year properly.",
       "Eve (B2): On New Year's Eve, the whole family has dinner together. My parents' generation says: wherever you are, come home for Tet.",
       "Giao thua 1 (B2): At midnight, we light incense and invite our ancestors to celebrate with us. We call this moment 'giao thua'.",
@@ -8153,8 +8536,7 @@
       "Day 1b (B2): Then the children get lucky money in red envelopes. The amount isn't important. It's a wish for a lucky year.",
       "Day 1c (B2): The first visitor is very important. We believe this person brings good or bad luck for the whole year.",
       "Day 1d (B2): And we never sweep the floor on the first day, because we might sweep our luck away.",
-      "My family (B2): In my family, the best moment is when my son wishes his grandparents a happy New Year.",
-      "Heart (C1): At its heart, Tet is about gratitude: we thank those who came before us, and we give the children a hopeful start."
+      "My family (B2): In my family, the best moment is when my son wishes his grandparents a happy New Year."
      ],
      "models": [
       {
@@ -8252,25 +8634,23 @@
        "Nhấn âm đầu: AN-ses-təz."
       ]
      ],
-     "cut50": "13:00–23:00. Two New Years, Before 2, Eve, Giao thua 1–2, Day 1a–1d."
+     "cut50": "26:00–32:00. Two New Years, Eve, Giao thua 1–2, Day 1a–1d."
     },
     {
-     "min": "7",
-     "min50": "6",
+     "min": "4",
+     "min50": "3",
      "part": "New",
-     "talk": "5",
-     "t": "Phần 4 (chính) · Two cultures, one meaning",
+     "talk": "3",
+     "t": "Phần 7 · Two cultures, one meaning",
      "aim": "Compare the two celebrations with both, while and whereas, and explain the deeper meaning.",
      "teacher": "Challenge Hero: find one more similarity and one more difference. Then tell him which Vietnamese custom you'd like to try.",
-     "student": "Nói 2 điểm giống, 2 điểm khác, rồi 1 câu về ý nghĩa chung. Kết bằng câu hỏi cho cô.",
+     "student": "Nói 2 điểm giống, 2 điểm khác, rồi 1 câu về ý nghĩa chung.",
      "lines": [
       "Same 1 (B2): Both countries put fruit on the table for good luck. You choose twelve round fruits, while we choose five kinds.",
       "Same 2 (B2): In both countries, many people don't sweep on the first day of the year. I was really surprised by that!",
       "Different 1 (B2): You make a lot of noise at midnight, while we light incense and pray quietly at home.",
       "Different 2 (B2): Many Filipinos avoid chicken at New Year, whereas in Vietnam we often offer a whole boiled chicken at midnight!",
-      "Faith (B2): You thank God at church, while we thank our ancestors at home.",
       "Meaning (B2): The customs are different, but the meaning is the same: say goodbye to bad luck, be thankful, and start again with your family.",
-      "Ask (B2): Which Vietnamese custom would you like to try?",
       "C1: Strip away the fruit and the fireworks, and both celebrations say the same thing: nobody should begin the year alone."
      ],
      "models": [
@@ -8336,25 +8716,23 @@
        "Trước danh từ dùng tính từ (Buổi 38: 'the deeply of meaning')."
       ]
      ],
-     "cut50": "23:00–29:00. Same 1–2, Different 1–2, Meaning, Ask."
+     "cut50": "32:00–35:00. Same 2, Different 2, Meaning."
     },
     {
-     "min": "8",
-     "min50": "7",
+     "min": "4",
+     "min50": "4",
      "part": "New",
-     "talk": "6",
-     "t": "Phần 5 · 2026 in three stories, and my own year",
+     "talk": "3",
+     "t": "Phần 8 · 2026 in short, and my own year",
      "aim": "Report the main events of 2026 in the past simple, then use the present perfect for my own progress this year.",
      "teacher": "Let Hero tell three short stories, then add one from the Philippines. Correct only past tense verbs and final sounds.",
-     "student": "Kể nhanh 3 tin, mỗi tin 1–2 câu, rồi hỏi cô 1 câu. Kết bằng chuyện của chính anh.",
+     "student": "Kể nhanh 3 tin, mỗi tin 1 câu. Kết bằng chuyện của chính anh.",
      "lines": [
       "Football (B2): In July, Spain won the World Cup. They beat Argentina 1–0 in extra time.",
       "Conflict (B2): At the end of February, the US and Israel attacked Iran. After that, energy prices rose around the world.",
       "Vietnam 1 (B2): In Vietnam, the economy grew very fast. The World Bank expects 9.2 per cent for the whole year, the fastest in three decades.",
-      "Ask 2 (B2): What was the biggest story in the Philippines this year, in your opinion?",
       "Me 1 (B2): For me, 2026 was a year of learning. I started my lessons with you in August, and I've had 38 lessons so far.",
-      "Me 2 (B2): At first, I was nervous when I spoke. Now I can tell a long story, and you can understand me.",
-      "Summary (C1): It was a year of extremes: remarkable progress on one side, and real instability on the other."
+      "Me 2 (B2): At first, I was nervous when I spoke. Now I can tell a long story, and you can understand me."
      ],
      "models": [
       {
@@ -8426,14 +8804,14 @@
        "Động từ chính là grew, không cần is."
       ]
      ],
-     "cut50": "29:00–36:00. Football, Vietnam 1, Ask 2, Me 1–2."
+     "cut50": "35:00–39:00. Football, Vietnam 1, Me 1–2."
     },
     {
-     "min": "4",
-     "min50": "4",
+     "min": "3",
+     "min50": "2",
      "part": "New",
-     "talk": "3",
-     "t": "Phần 6 · 2027: three quick predictions",
+     "talk": "2",
+     "t": "Phần 9 · 2027: two quick predictions",
      "aim": "Make predictions at three levels of certainty: will, is expected to, might.",
      "teacher": "After each prediction, ask Hero: How sure are you? Then give your own prediction for the Philippines.",
      "student": "Nói 3 dự báo: thời tiết, kinh tế Việt Nam, và tin vui về đội nữ Philippines.",
@@ -8512,14 +8890,14 @@
        "be + tính từ (lỗi Buổi 38)."
       ]
      ],
-     "cut50": "36:00–40:00. Weather, Good news, Ask 2."
+     "cut50": "39:00–41:00. Weather, Good news."
     },
     {
-     "min": "3",
-     "min50": "2",
+     "min": "2",
+     "min50": "0",
      "part": "New",
-     "talk": "2",
-     "t": "Phần 7 · The US and Cuba: a one-minute update",
+     "talk": "1",
+     "t": "Phần 10 · The US and Cuba: a one-minute update",
      "aim": "Update sensitive news in three careful sentences, then move on.",
      "teacher": "Share only what you're comfortable with. Help Hero use 'the US' and 'Cuba' correctly, and stop him if he uses the word 'war'.",
      "student": "Chỉ 3 câu rồi chuyển chủ đề: thứ Hai cô nói 'I don't like to think about it'. Nếu hết giờ thì bỏ hẳn phần này.",
@@ -8582,14 +8960,14 @@
        "Trước danh từ dùng tính từ (lỗi Buổi 38)."
       ]
      ],
-     "cut50": "40:00–42:00. Update 1, Relief, Hope."
+     "cut50": "Bỏ ở bản 50 phút."
     },
     {
-     "min": "7",
+     "min": "6",
      "min50": "6",
      "part": "New",
-     "talk": "6",
-     "t": "Phần 8 · Our 2027 journey, and my wish for you",
+     "talk": "5",
+     "t": "Phần 11 · Our 2027 journey, and my wish for you",
      "aim": "Say thank you with a real example, propose topics for 2027, and give a sincere New Year wish without reading.",
      "teacher": "Choose the two topics you like most and add one of your own. Then enjoy the wish, and help Hero say the Cebuano greeting the way people say it in Cebu.",
      "student": "Cảm ơn (có ví dụ thật) → đề xuất chủ đề 2027 → hỏi ý cô → lời chúc cho cô → lời chúc cho thế giới → câu Cebuano. Phần này nói chậm, nhìn camera, không đọc.",
@@ -8677,7 +9055,7 @@
        "for + V-ing."
       ]
      ],
-     "cut50": "42:00–48:00. Thanks, Goal, Idea + Ask, Wish 1, World, câu Cebuano.",
+     "cut50": "41:00–47:00. Thanks, Goal, Idea + Ask, Wish 1, World, câu Cebuano.",
      "local": {
       "t": "Lời chúc bằng tiếng Cebuano (Bisaya), tiếng mẹ đẻ ở Cebu",
       "items": [
@@ -8713,10 +9091,10 @@
     },
     {
      "min": "3",
-     "min50": "2",
+     "min50": "3",
      "part": "Wrap-up",
      "talk": "1",
-     "t": "Phần 9 · Three corrections and the first lesson of 2027",
+     "t": "Phần 12 · Three corrections and the first lesson of 2027",
      "aim": "Collect three corrections, confirm the next lesson, and say goodbye to 2026.",
      "teacher": "Give Hero one past tense correction, one plural or article correction, and one sound.",
      "student": "Xin 3 lỗi → chốt lịch thứ Hai 04/01 → chào.",
@@ -8744,7 +9122,7 @@
        "Bắt đầu bằng /j/: 'Happy New Year'."
       ]
      ],
-     "cut50": "48:00–50:00. 3 lỗi, chốt lịch, chào.",
+     "cut50": "47:00–50:00. 3 lỗi, chốt lịch, chào.",
      "facts": [
       "Lịch theo app (đồng bộ từ Preply sáng 29/12): thứ Hai 04/01, thứ Tư 06/01, thứ Sáu 08/01. Không có buổi thứ Sáu 01/01."
      ]
@@ -8754,8 +9132,8 @@
     {
      "k": "talk",
      "op": ">=",
-     "v": 60,
-     "vi": "Anh nói ≥ 60% thời lượng (giữ mức Buổi 38; buổi này cô kể nhiều hơn)"
+     "v": 55,
+     "vi": "Anh nói ≥ 55% thời lượng (buổi này chủ yếu phỏng vấn cô)"
     },
     {
      "k": "cat:past",
@@ -8779,7 +9157,7 @@
      "k": "cat:question",
      "op": "<=",
      "v": 2,
-     "vi": "Câu hỏi sai cấu trúc ≤ 2 (Buổi 38: 4)"
+     "vi": "Câu hỏi sai cấu trúc ≤ 2, dù hỏi rất nhiều (Buổi 38: 4)"
     },
     {
      "k": "cat:plural",
@@ -8800,7 +9178,7 @@
      "vi": "Điểm Nói Preply ≥ 47 (giữ mức Buổi 38)"
     }
    ],
-   "note": "Hi Lorraine,\n\nTonight is our 39th lesson and our last one in 2026! I'd like the main topic to be how our two countries welcome the New Year:\n\n1. Your family: what do you do on New Year's Eve, at midnight, and on the first day of the year? What does each custom mean to you?\n2. My country: I'll tell you about our New Year's Eve and the first day of Tet.\n3. Together: what is the same, and what is different?\n\nAfter that, we can talk briefly about the news of 2026 and what might happen in 2027. At the end, I have some ideas for our lessons next year and a New Year wish for you.\n\nIf you have a photo of your family's New Year table, I'd love to see it!\n\nPlease correct my questions (do / does), my plural -s and my final sounds.\n\nSee you soon!\nHung",
+   "note": "Hi Lorraine,\n\nTonight is our 39th lesson and our last one in 2026! You're the expert tonight, because I'd like to learn about New Year in the Philippines:\n\n1. The customs: Media Noche, twelve round fruits, polka dots, noise at midnight, jumping, open doors, lucky food, and January 1st. Which ones does your family do, and what do they mean to you?\n2. The twelve fruits: which ones do you buy?\n3. Cebu: is there anything special about New Year on your island, especially the food?\n4. Modern life: should families keep these customs today? I'd love to hear your honest opinion.\n\nThen I'll tell you about Tet in Vietnam, and we can look back at 2026 very quickly. At the end, I have some ideas for our lessons next year and a New Year wish for you.\n\nIf you have a photo of your family's New Year table, I'd love to see it!\n\nPlease correct my questions (do / does), my plural -s and my final sounds.\n\nSee you soon!\nHung",
    "ielts": {
     "topic": "Looking back, looking ahead: New Year traditions and a changing world",
     "vi": "Đề IELTS đồng bộ Buổi 39: kể lại năm cũ (quá khứ đơn, hiện tại hoàn thành), dự báo (will / is expected to / might) và so sánh phong tục. Bài nghe là tình huống hư cấu.",
@@ -9169,6 +9547,10 @@
       {
        "q": "Why do people like to look back at the end of the year?",
        "m": "I think it helps us learn from our mistakes and feel thankful. If we don't stop and think, one year just follows another."
+      },
+      {
+       "q": "Should families keep old customs that nobody really believes in?",
+       "m": "I think so, if they are safe and not too expensive. Jumping at midnight doesn't make children taller, but it gives them happy memories."
       },
       {
        "q": "Are traditional festivals becoming less important?",
