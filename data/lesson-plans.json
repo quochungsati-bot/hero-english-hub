@@ -7969,7 +7969,7 @@
    "duration": 60,
    "teacher": "Ms. Lorraine",
    "title": "Buổi 39 · Filipino New Year: the customs, the meaning, and should we keep them?",
-   "vi": "Buổi thứ Tư 30/12, 22:00, buổi cuối cùng của năm. Nội dung chính là Tết dương theo truyền thống Philippines (Phần 2–5: 28/60 phút): hỏi cô ý nghĩa 8 phong tục, 12 loại quả là loại nào, dấu ấn riêng của Cebu và món ăn ngày Tết, rồi ngày nay nên giữ hay không. Sau đó anh kể Tết Việt Nam, so sánh ngắn, và điểm nhanh 2026, 2027. Cô kể hay thì cứ để cô kể: bỏ Phần 10, 9, 8 theo thứ tự đó. Luôn giữ 6 phút cho lời chúc ở Phần 11.",
+   "vi": "Buổi thứ Tư 30/12, 22:00, buổi cuối cùng của năm. Mở đầu bằng chuyện đổi giờ học. Nội dung chính là Tết dương theo truyền thống Philippines (Phần 2–5: 28/60 phút): 8 phong tục, 12 loại quả, Cebu, nên giữ hay không. Sau đó là Tết Việt Nam, điểm nhanh 2026–2027, rồi kế hoạch nghỉ 1–3/1 và triết lý của anh (Phần 10). Nếu cô hỏi 'What are your plans?' sớm hơn, nhảy tới Phần 10 luôn. Trễ giờ thì bỏ Phần 9, rồi Phần 8. Luôn giữ 6 phút cho lời chúc ở Phần 11.",
    "skills": null,
    "basedOn": [
     "L38"
@@ -7979,12 +7979,12 @@
     "Explain what a custom means: stand for, mean, drive away, let in.",
     "Name twelve fruits with clear final -s, and talk about local food in Cebu.",
     "Give an opinion on keeping traditions, and agree or disagree politely.",
-    "Describe Tet briefly, and give a sincere New Year wish without reading."
+    "Talk about holiday plans and one Buddhist idea, and give a sincere New Year wish without reading."
    ],
    "prep": [
     "Thuộc 3 khung câu hỏi: Does your family …? · What does it mean? · Should we keep it?",
     "Đọc to 8 câu phong tục ở Phần 2 và 12 loại quả ở Phần 3, mỗi phần 2 lần.",
-    "Đọc to bài mẫu B2 ở Phần 5 và Phần 6, mỗi bài 1 lần.",
+    "Đọc to bài mẫu B2 ở Phần 5, Phần 6 và Phần 10, mỗi bài 1 lần.",
     "Nghĩ sẵn ý của mình: phong tục nào nên giữ, nên đổi, nên bỏ.",
     "Tập lời chúc ở Phần 11 trước gương 3 lần, chỉ nhớ 4 ý: cảm ơn → sức khoẻ và gia đình → các buổi học 2027 → thế giới.",
     "Tập câu tiếng Cebuano ở Phần 11, 5 lần: ma-li-PA-yong BAG-ong TU-ig, rồi DAG-hang sa-LA-mat.",
@@ -7992,43 +7992,71 @@
    ],
    "stages": [
     {
-     "min": "3",
-     "min50": "2",
+     "min": "4",
+     "min50": "3",
      "part": "New",
-     "talk": "2",
-     "t": "Phần 1 · The last lesson of 2026",
-     "aim": "Open warmly and invite Lorraine to be the expert on Filipino New Year.",
+     "talk": "3",
+     "t": "Phần 1 · The last lesson of 2026, and why I changed the time twice",
+     "aim": "Open warmly, explain the change of time in four past simple sentences, and invite Lorraine to be the expert.",
      "teacher": "Say hello, then get ready to be interviewed! Tonight you are the expert on Filipino New Year.",
-     "student": "Chào → nhắc đây là buổi thứ 39, buổi cuối năm → mời cô kể: tối nay cô là chuyên gia.",
+     "student": "Chào → kể vì sao đổi giờ rồi đổi lại (4 câu, quá khứ đơn) → cảm ơn cô đã linh hoạt → mời cô làm chuyên gia tối nay.",
      "lines": [
       "Opening (B2): Good evening, Lorraine! How has your week been?",
-      "Milestone (B2): Do you know that tonight is our 39th lesson, and our last one this year?",
-      "Topic (B2): Tomorrow is New Year's Eve, so tonight I'd really like to learn about your culture, and tell you about mine.",
-      "Topic (C1): Since it's our last lesson of the year, I'd love to hear how your family sees the old year out.",
-      "Invite (B2): Tonight you're the expert, and I'm the student. I have a lot of questions!"
+      "Story 1 (B2): I'm sorry I changed our lesson time and then changed it back. Let me explain!",
+      "Story 2 (B2): Our lesson was at 10 p.m. in Vietnam, 11 p.m. in the Philippines. But my office planned a dinner for tonight, so I asked you to move it.",
+      "Story 3 (B2): Then a lot of people were too busy, so the dinner was cancelled. We're going to meet early next year instead.",
+      "Story 4 (B2): So here I am, back at our usual time! Thank you for being so flexible.",
+      "Story (C1): The office dinner fell through because nobody could make it, so it's been pushed back to early January.",
+      "Milestone (B2): I'm glad, because tonight is our 39th lesson, and our last one this year.",
+      "Invite (B2): Tonight you're the expert on Filipino New Year, and I'm the student. I have a lot of questions!"
      ],
      "vocab": [
       [
-       "see the old year out",
-       "tiễn năm cũ"
+       "change it back",
+       "đổi lại như cũ"
       ],
       [
-       "New Year's Eve",
-       "đêm 31/12"
+       "be cancelled",
+       "bị huỷ"
       ],
       [
-       "expert",
-       "chuyên gia"
+       "be pushed back to",
+       "bị dời sang"
+      ],
+      [
+       "fall through",
+       "đổ bể, không thành (kế hoạch)"
+      ],
+      [
+       "flexible",
+       "linh hoạt"
+      ],
+      [
+       "our usual time",
+       "giờ học quen thuộc"
       ]
      ],
      "traps": [
       [
-       "And how your week?",
-       "How has your week been?",
-       "Buổi 38 anh nói 'how your holiday': thiếu động từ."
+       "The dinner cancel because many people busy",
+       "The dinner was cancelled because many people were busy",
+       "Bị động was cancelled; busy cần were (hai lỗi của Buổi 38)."
+      ],
+      [
+       "My office plan a dinner, so I change the time",
+       "My office planned a dinner, so I changed the time",
+       "Kể chuyện → quá khứ đơn."
+      ],
+      [
+       "Sorry for change the time",
+       "Sorry for changing the time",
+       "for + V-ing."
       ]
      ],
-     "cut50": "00:00–02:00. Chào, câu 39 buổi, dẫn thẳng vào đêm giao thừa."
+     "cut50": "00:00–03:00. Opening, Story 1–4, Invite.",
+     "facts": [
+      "Giờ gốc: 22:00 Việt Nam = 23:00 Philippines. Giờ đã dời sang thì em không có thông tin, anh tự thêm nếu cô hỏi."
+     ]
     },
     {
      "min": "12",
@@ -8236,11 +8264,11 @@
        "Luôn có the."
       ]
      ],
-     "cut50": "02:00–13:00. Chọn 5 phong tục: 1, 2, 4, 5, 8. Mỗi cái khoảng 2 phút."
+     "cut50": "03:00–14:00. Chọn 5 phong tục: 1, 2, 4, 5, 8. Mỗi cái khoảng 2 phút."
     },
     {
      "min": "4",
-     "min50": "4",
+     "min50": "3",
      "part": "New",
      "talk": "3",
      "t": "Phần 3 (chính) · The twelve round fruits: which ones, and why?",
@@ -8325,7 +8353,7 @@
        "Which + N + do + S + V."
       ]
      ],
-     "cut50": "13:00–17:00. Ask 1, List 1–2, Ask 3 và Vietnam."
+     "cut50": "14:00–17:00. Ask 1, List 1–2, Ask 3."
     },
     {
      "min": "4",
@@ -8409,7 +8437,7 @@
     },
     {
      "min": "8",
-     "min50": "6",
+     "min50": "7",
      "part": "New",
      "talk": "5",
      "t": "Phần 5 (chính) · Modern life: should we keep these customs?",
@@ -8515,11 +8543,11 @@
        "It is + tính từ + to V; traditions."
       ]
      ],
-     "cut50": "20:00–26:00. Ask 1, 2, 4, 6; anh nói Keep và Change."
+     "cut50": "20:00–27:00. Ask 1, 2, 4, 6; anh nói Keep và Change."
     },
     {
-     "min": "7",
-     "min50": "6",
+     "min": "6",
+     "min50": "5",
      "part": "New",
      "talk": "5",
      "t": "Phần 6 · My turn: giao thừa and the first day of Tet",
@@ -8634,13 +8662,13 @@
        "Nhấn âm đầu: AN-ses-təz."
       ]
      ],
-     "cut50": "26:00–32:00. Two New Years, Eve, Giao thua 1–2, Day 1a–1d."
+     "cut50": "27:00–32:00. Two New Years, Eve, Giao thua 1–2, Day 1a–1d."
     },
     {
-     "min": "4",
-     "min50": "3",
+     "min": "3",
+     "min50": "2",
      "part": "New",
-     "talk": "3",
+     "talk": "2",
      "t": "Phần 7 · Two cultures, one meaning",
      "aim": "Compare the two celebrations with both, while and whereas, and explain the deeper meaning.",
      "teacher": "Challenge Hero: find one more similarity and one more difference. Then tell him which Vietnamese custom you'd like to try.",
@@ -8716,23 +8744,24 @@
        "Trước danh từ dùng tính từ (Buổi 38: 'the deeply of meaning')."
       ]
      ],
-     "cut50": "32:00–35:00. Same 2, Different 2, Meaning."
+     "cut50": "32:00–34:00. Same 2, Different 2, Meaning."
     },
     {
      "min": "4",
-     "min50": "4",
+     "min50": "3",
      "part": "New",
      "talk": "3",
-     "t": "Phần 8 · 2026 in short, and my own year",
-     "aim": "Report the main events of 2026 in the past simple, then use the present perfect for my own progress this year.",
+     "t": "Phần 8 · 2026 and 2027 in five sentences",
+     "aim": "Look back in the past simple, then look ahead with is expected to.",
      "teacher": "Let Hero tell three short stories, then add one from the Philippines. Correct only past tense verbs and final sounds.",
-     "student": "Kể nhanh 3 tin, mỗi tin 1 câu. Kết bằng chuyện của chính anh.",
+     "student": "Nói nhanh: 2 tin của 2026, chuyện học của anh, 2 dự báo 2027 (có tin vui cho cô).",
      "lines": [
       "Football (B2): In July, Spain won the World Cup. They beat Argentina 1–0 in extra time.",
-      "Conflict (B2): At the end of February, the US and Israel attacked Iran. After that, energy prices rose around the world.",
       "Vietnam 1 (B2): In Vietnam, the economy grew very fast. The World Bank expects 9.2 per cent for the whole year, the fastest in three decades.",
       "Me 1 (B2): For me, 2026 was a year of learning. I started my lessons with you in August, and I've had 38 lessons so far.",
-      "Me 2 (B2): At first, I was nervous when I spoke. Now I can tell a long story, and you can understand me."
+      "Me 2 (B2): At first, I was nervous when I spoke. Now I can tell a long story, and you can understand me.",
+      "Weather (B2): 2027 is expected to be the hottest year on record, partly because of El Niño.",
+      "Good news (B2): I have some good news for you! The Philippine women's team has qualified for the World Cup in Brazil next year. Sadly, Vietnam didn't qualify."
      ],
      "models": [
       {
@@ -8742,6 +8771,14 @@
       {
        "lv": "C1",
        "txt": "If I had to sum up 2026, I'd call it a year of extremes. Conflict in the Middle East pushed up energy prices everywhere, while Vietnam still managed its fastest growth in decades. On a personal note, I've gone from surviving conversations in English to actually enjoying them, and I have you to thank for that."
+      },
+      {
+       "lv": "B2 · 2027",
+       "txt": "I think 2027 will be a difficult year, but also an interesting one. It is expected to be the hottest year on record. The world economy will probably keep growing, but another energy shock could slow it down. In Vietnam, the government wants growth of at least 10 per cent. That's a very high target. I'm not sure about everything, but I'm hopeful."
+      },
+      {
+       "lv": "C1 · 2027",
+       "txt": "I'm cautiously optimistic about 2027. The climate outlook worries me, since it's almost certain to be the hottest year ever recorded. Economically, the picture is mixed: global growth should hold up at just over three per cent, provided there isn't another energy shock. Vietnam has set itself an ambitious target of ten per cent, whereas the World Bank expects something closer to eight and a half. Either way, those who prepare early will be in the best position."
       }
      ],
      "facts": [
@@ -8750,7 +8787,11 @@
       "Kinh tế Việt Nam: quý 1 tăng 8,15%, quý 2 8,81%, quý 3 9,95% (Cục Thống kê, VietnamPlus 21/12). Ngân hàng Thế giới dự báo cả năm 9,2%. Số chính thức cả năm em chưa thấy công bố, nên nói 'expects', đừng nói 'grew 9.2 per cent'.",
       "Khách quốc tế đến Việt Nam: khoảng 21,55 triệu lượt trong 11 tháng (VietnamPlus).",
       "Philippines 2026: động đất 7,8 độ ngoài khơi Mindanao ngày 8/6, hơn 100 người chết (Philippine News Agency); chủ nhà ASEAN; ngày 17/12 Thượng viện kết tội và phế truất Phó Tổng thống Sara Duterte (Al Jazeera). Chuyện chính trị này nhạy cảm: để cô tự nhắc, anh đừng hỏi thẳng cô ủng hộ ai.",
-      "Tiến bộ của anh theo Preply: điểm Nói 38 (23/11) → 47 (28/12); Từ vựng 38 → 41; Ngữ pháp 22 → 23."
+      "Tiến bộ của anh theo Preply: điểm Nói 38 (23/11) → 47 (28/12); Từ vựng 38 → 41; Ngữ pháp 22 → 23.",
+      "Khí hậu: Met Office (Anh) dự báo 2027 cao hơn thời tiền công nghiệp 1,58–1,82°C, trung bình 1,70°C; kỷ lục hiện tại là 2024 với 1,55°C.",
+      "Kinh tế thế giới: OECD (4/12) dự báo tăng 3,2% năm 2026 và 3,3% năm 2027. Rủi ro chính: cú sốc năng lượng và đầu tư AI không sinh lời như kỳ vọng.",
+      "Việt Nam 2027: Chính phủ đặt mục tiêu ít nhất 10% (VietnamPlus 21/12); Ngân hàng Thế giới dự báo 8,6%.",
+      "World Cup nữ 2027 ở Brazil, chung kết ngày 25/7 (AFP). Châu Á có Úc, Trung Quốc, Nhật, Triều Tiên, Hàn Quốc và Philippines; Việt Nam không qua được vòng loại (Al Jazeera 6/12)."
      ],
      "vocab": [
       [
@@ -8780,65 +8821,7 @@
       [
        "on a personal note",
        "về phần cá nhân tôi"
-      ]
-     ],
-     "traps": [
-      [
-       "Spain win the World Cup",
-       "Spain won the World Cup",
-       "win → won. Buổi 38 anh trượt về hiện tại 6 lần khi kể chuyện."
       ],
-      [
-       "Energy prices rise after that",
-       "Energy prices rose after that",
-       "rise → rose /rəʊz/."
-      ],
-      [
-       "I learn with you from August",
-       "I've been learning with you since August",
-       "Bắt đầu trong quá khứ, còn tiếp tục → present perfect + since."
-      ],
-      [
-       "the economy of Vietnam is grow fast",
-       "Vietnam's economy grew fast",
-       "Động từ chính là grew, không cần is."
-      ]
-     ],
-     "cut50": "35:00–39:00. Football, Vietnam 1, Me 1–2."
-    },
-    {
-     "min": "3",
-     "min50": "2",
-     "part": "New",
-     "talk": "2",
-     "t": "Phần 9 · 2027: two quick predictions",
-     "aim": "Make predictions at three levels of certainty: will, is expected to, might.",
-     "teacher": "After each prediction, ask Hero: How sure are you? Then give your own prediction for the Philippines.",
-     "student": "Nói 3 dự báo: thời tiết, kinh tế Việt Nam, và tin vui về đội nữ Philippines.",
-     "lines": [
-      "Weather (B2): 2027 is expected to be the hottest year on record, partly because of El Niño.",
-      "Vietnam (B2): Our government wants growth of at least 10 per cent. The World Bank is more careful: it forecasts 8.6 per cent.",
-      "Good news (B2): I have some good news for you! The Philippine women's team has qualified for the World Cup in Brazil next year. Sadly, Vietnam didn't qualify.",
-      "Ask 2 (B2): What do you think will change most in your life in 2027?",
-      "C1: I'm cautiously optimistic: the outlook is uncertain, but there are real opportunities if we prepare well."
-     ],
-     "models": [
-      {
-       "lv": "B2",
-       "txt": "I think 2027 will be a difficult year, but also an interesting one. It is expected to be the hottest year on record. The world economy will probably keep growing, but another energy shock could slow it down. In Vietnam, the government wants growth of at least 10 per cent. That's a very high target. I'm not sure about everything, but I'm hopeful."
-      },
-      {
-       "lv": "C1",
-       "txt": "I'm cautiously optimistic about 2027. The climate outlook worries me, since it's almost certain to be the hottest year ever recorded. Economically, the picture is mixed: global growth should hold up at just over three per cent, provided there isn't another energy shock. Vietnam has set itself an ambitious target of ten per cent, whereas the World Bank expects something closer to eight and a half. Either way, those who prepare early will be in the best position."
-      }
-     ],
-     "facts": [
-      "Khí hậu: Met Office (Anh) dự báo 2027 cao hơn thời tiền công nghiệp 1,58–1,82°C, trung bình 1,70°C; kỷ lục hiện tại là 2024 với 1,55°C.",
-      "Kinh tế thế giới: OECD (4/12) dự báo tăng 3,2% năm 2026 và 3,3% năm 2027. Rủi ro chính: cú sốc năng lượng và đầu tư AI không sinh lời như kỳ vọng.",
-      "Việt Nam 2027: Chính phủ đặt mục tiêu ít nhất 10% (VietnamPlus 21/12); Ngân hàng Thế giới dự báo 8,6%.",
-      "World Cup nữ 2027 ở Brazil, chung kết ngày 25/7 (AFP). Châu Á có Úc, Trung Quốc, Nhật, Triều Tiên, Hàn Quốc và Philippines; Việt Nam không qua được vòng loại (Al Jazeera 6/12)."
-     ],
-     "vocab": [
       [
        "forecast",
        "dự báo (danh từ và động từ)"
@@ -8870,6 +8853,21 @@
      ],
      "traps": [
       [
+       "Spain win the World Cup",
+       "Spain won the World Cup",
+       "win → won. Buổi 38 anh trượt về hiện tại 6 lần khi kể chuyện."
+      ],
+      [
+       "Energy prices rise after that",
+       "Energy prices rose after that",
+       "rise → rose /rəʊz/."
+      ],
+      [
+       "I learn with you from August",
+       "I've been learning with you since August",
+       "Bắt đầu trong quá khứ, còn tiếp tục → present perfect + since."
+      ],
+      [
        "The economy will go to down",
        "The economy will slow down / will drop",
        "Buổi 38 anh nói 'go to down', cô phải hỏi lại."
@@ -8883,21 +8881,16 @@
        "forecast đọc 'phô-cát'",
        "forecast /ˈfɔːkɑːst/",
        "Preply đánh dấu từ này ở Buổi 38: nhấn âm đầu, giữ /st/."
-      ],
-      [
-       "The world is uncertainly",
-       "The future is uncertain",
-       "be + tính từ (lỗi Buổi 38)."
       ]
      ],
-     "cut50": "39:00–41:00. Weather, Good news."
+     "cut50": "34:00–37:00. Football, Vietnam 1, Me 1–2, Weather, Good news."
     },
     {
-     "min": "2",
+     "min": "1",
      "min50": "0",
      "part": "New",
      "talk": "1",
-     "t": "Phần 10 · The US and Cuba: a one-minute update",
+     "t": "Phần 9 · The US and Cuba: one minute, only if she asks",
      "aim": "Update sensitive news in three careful sentences, then move on.",
      "teacher": "Share only what you're comfortable with. Help Hero use 'the US' and 'Cuba' correctly, and stop him if he uses the word 'war'.",
      "student": "Chỉ 3 câu rồi chuyển chủ đề: thứ Hai cô nói 'I don't like to think about it'. Nếu hết giờ thì bỏ hẳn phần này.",
@@ -8961,6 +8954,119 @@
       ]
      ],
      "cut50": "Bỏ ở bản 50 phút."
+    },
+    {
+     "min": "6",
+     "min50": "5",
+     "part": "New",
+     "talk": "5",
+     "t": "Phần 10 (chuyện của anh) · My three days off, and how I prepare for 2027",
+     "aim": "Describe holiday plans with going to, might and it depends on, then explain one Buddhist idea simply.",
+     "teacher": "Ask Hero: What are you doing for New Year? Then ask what he will do if his plans change. Tell him if your faith has a similar idea.",
+     "student": "Trả lời khi cô hỏi 'What are your plans?'. Đi theo ngày: 31/12 → 1/1 → 2 và 3/1 → vì sao cần nghỉ → triết lý. Nếu cô hỏi sớm hơn, kể luôn lúc đó rồi bỏ phần này.",
+     "lines": [
+      "Days off (B2): I have three days off, from Friday to Sunday. My company gave us Saturday off too, so we can have a long break.",
+      "Eve 1 (B2): Tomorrow evening I'm going to a wedding. After that, I'm going to welcome the New Year at home with my family.",
+      "Eve 2 (B2): There will be fireworks at eight places in the city, but most of them are far from our home. My son will probably be asleep by midnight!",
+      "Day 1 (B2): On January 1st, I'm going to take my family out for a meal. If the restaurants are too crowded, we'll order food and eat at home.",
+      "Days 2 and 3 (B2): On the 2nd and 3rd, I'm going to take my son to a lion dance festival. We might also go to a shopping centre, a park or the zoo. It depends on him!",
+      "Rest (B2): I also want to rest, read some books and recharge my batteries.",
+      "2027 (B2): I think 2027 will bring many changes that we can't predict. But that's life.",
+      "Belief 1 (B2): In my religion, Buddhism, we learn that we can't always change what happens to us. We can only change how we respond.",
+      "Belief 2 (B2): There's a story about two arrows. The first arrow is the bad thing that happens. The second arrow is our own reaction, and we don't have to shoot it.",
+      "Ask (B2): Is there a similar idea in your faith?",
+      "C1: I can't control what 2027 throws at us, but I can choose the state of mind I meet it with."
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "I have three days off, from Friday to Sunday. Tomorrow evening I'm going to a wedding, and then I'm going to welcome the New Year at home. My son will probably be asleep by midnight! On January 1st, we're going to have a nice meal together. After that, I'm going to take my son to a lion dance festival, and we might go to the park or the zoo. It depends on him. I also want to rest and read, because I think 2027 will bring many changes. In Buddhism, we learn that we can't always change what happens to us, but we can change how we respond. So I want to start the year with a calm mind."
+      },
+      {
+       "lv": "C1",
+       "txt": "It'll be a quiet one, and that's exactly what I need. There's a wedding tomorrow evening, then midnight at home, although I doubt my son will make it that far. The rest of the long weekend is his: lion dancing, perhaps the zoo, whatever takes his fancy on the day. In between, I plan to read and recharge, because I suspect 2027 will be full of things none of us can see coming. Buddhism has a simple answer to that. You can't control the first arrow, the event itself, but the second one, your reaction, is up to you. That's the mindset I'd like to carry into the new year."
+      }
+     ],
+     "facts": [
+      "Hai mũi tên: kinh Sallatha (Tương Ưng Bộ 36.6). Người chưa tu tập bị trúng tên thứ nhất là nỗi đau thân, rồi thêm tên thứ hai là nỗi khổ trong tâm; người có tu tập chỉ chịu mũi tên thứ nhất.",
+      "Điểm gặp gỡ với đạo của cô: Serenity Prayer của nhà thần học Tin Lành Reinhold Niebuhr xin ơn bình thản để chấp nhận điều không thể thay đổi, và can đảm để thay đổi điều có thể (Wikipedia). Anh có thể hỏi: Do you know the Serenity Prayer?",
+      "Pháo hoa TP.HCM: 8 điểm, từ 0:00 đến 0:15 ngày 1/1 (Tuổi Trẻ).",
+      "Web là công khai nên giáo án ghi 'my son'. Lúc nói với cô, anh gọi tên con thoải mái."
+     ],
+     "vocab": [
+      [
+       "have three days off",
+       "được nghỉ ba ngày"
+      ],
+      [
+       "be asleep by midnight",
+       "ngủ trước nửa đêm"
+      ],
+      [
+       "crowded",
+       "đông đúc"
+      ],
+      [
+       "order food",
+       "đặt đồ ăn"
+      ],
+      [
+       "lion dance festival",
+       "liên hoan múa lân"
+      ],
+      [
+       "It depends on him",
+       "tuỳ ý con"
+      ],
+      [
+       "recharge my batteries",
+       "tái tạo năng lượng"
+      ],
+      [
+       "unpredictable",
+       "khó lường"
+      ],
+      [
+       "respond to",
+       "đón nhận và phản ứng với"
+      ],
+      [
+       "a calm mind",
+       "tâm bình an, vững vàng"
+      ],
+      [
+       "state of mind",
+       "tâm thế"
+      ]
+     ],
+     "traps": [
+      [
+       "I off three days",
+       "I have three days off / I'm off for three days",
+       "Lỗi thật của Buổi 38."
+      ],
+      [
+       "I will go to the wedding party at last night",
+       "I'm going to a wedding tomorrow evening",
+       "Câu Buổi 38 của anh; kế hoạch đã chốt → am going to."
+      ],
+      [
+       "If my son still awake, we will…",
+       "If my son is still awake, we'll…",
+       "Thiếu is trước awake."
+      ],
+      [
+       "It depend on my son",
+       "It depends on my son",
+       "It + V-s; depend on."
+      ],
+      [
+       "We cannot change outside, only change way we react",
+       "We can't change what happens; we can only change how we respond",
+       "what happens / how we respond: mệnh đề danh từ, không dịch từng chữ."
+      ]
+     ],
+     "cut50": "37:00–42:00. Days off, Eve 1, Days 2 and 3, 2027, Belief 1, Ask."
     },
     {
      "min": "6",
@@ -9055,7 +9161,7 @@
        "for + V-ing."
       ]
      ],
-     "cut50": "41:00–47:00. Thanks, Goal, Idea + Ask, Wish 1, World, câu Cebuano.",
+     "cut50": "42:00–48:00. Thanks, Goal, Idea + Ask, Wish 1, World, câu Cebuano.",
      "local": {
       "t": "Lời chúc bằng tiếng Cebuano (Bisaya), tiếng mẹ đẻ ở Cebu",
       "items": [
@@ -9090,8 +9196,8 @@
      }
     },
     {
-     "min": "3",
-     "min50": "3",
+     "min": "2",
+     "min50": "2",
      "part": "Wrap-up",
      "talk": "1",
      "t": "Phần 12 · Three corrections and the first lesson of 2027",
@@ -9122,7 +9228,7 @@
        "Bắt đầu bằng /j/: 'Happy New Year'."
       ]
      ],
-     "cut50": "47:00–50:00. 3 lỗi, chốt lịch, chào.",
+     "cut50": "48:00–50:00. 3 lỗi, chốt lịch, chào.",
      "facts": [
       "Lịch theo app (đồng bộ từ Preply sáng 29/12): thứ Hai 04/01, thứ Tư 06/01, thứ Sáu 08/01. Không có buổi thứ Sáu 01/01."
      ]
@@ -9178,7 +9284,7 @@
      "vi": "Điểm Nói Preply ≥ 47 (giữ mức Buổi 38)"
     }
    ],
-   "note": "Hi Lorraine,\n\nTonight is our 39th lesson and our last one in 2026! You're the expert tonight, because I'd like to learn about New Year in the Philippines:\n\n1. The customs: Media Noche, twelve round fruits, polka dots, noise at midnight, jumping, open doors, lucky food, and January 1st. Which ones does your family do, and what do they mean to you?\n2. The twelve fruits: which ones do you buy?\n3. Cebu: is there anything special about New Year on your island, especially the food?\n4. Modern life: should families keep these customs today? I'd love to hear your honest opinion.\n\nThen I'll tell you about Tet in Vietnam, and we can look back at 2026 very quickly. At the end, I have some ideas for our lessons next year and a New Year wish for you.\n\nIf you have a photo of your family's New Year table, I'd love to see it!\n\nPlease correct my questions (do / does), my plural -s and my final sounds.\n\nSee you soon!\nHung",
+   "note": "Hi Lorraine,\n\nTonight is our 39th lesson and our last one in 2026! You're the expert tonight, because I'd like to learn about New Year in the Philippines:\n\n1. The customs: Media Noche, twelve round fruits, polka dots, noise at midnight, jumping, open doors, lucky food, and January 1st. Which ones does your family do, and what do they mean to you?\n2. The twelve fruits: which ones do you buy?\n3. Cebu: is there anything special about New Year on your island, especially the food?\n4. Modern life: should families keep these customs today? I'd love to hear your honest opinion.\n\nThen I'll tell you about Tet in Vietnam, my plans for the holiday, and an idea from Buddhism that helps me prepare for 2027. At the end, I have some ideas for our lessons next year and a New Year wish for you.\n\nIf you have a photo of your family's New Year table, I'd love to see it!\n\nPlease correct my questions (do / does), my plural -s and my final sounds.\n\nSee you soon!\nHung",
    "ielts": {
     "topic": "Looking back, looking ahead: New Year traditions and a changing world",
     "vi": "Đề IELTS đồng bộ Buổi 39: kể lại năm cũ (quá khứ đơn, hiện tại hoàn thành), dự báo (will / is expected to / might) và so sánh phong tục. Bài nghe là tình huống hư cấu.",
@@ -9563,6 +9669,10 @@
       {
        "q": "How can ordinary people make the world more peaceful?",
        "m": "We can start small: listen to people who are different from us, and teach our children to be kind."
+      },
+      {
+       "q": "How can people prepare for an uncertain future?",
+       "m": "We can't control everything, but we can control how we respond. I try to rest, save some money and keep a calm mind."
       }
      ]
     }
