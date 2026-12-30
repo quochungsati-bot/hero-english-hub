@@ -7968,61 +7968,57 @@
    "time": "22:00",
    "duration": 60,
    "teacher": "Ms. Lorraine",
-   "title": "Buổi 39 · Goodbye 2026, hello 2027: the news, the forecasts and two New Years",
-   "vi": "Buổi thứ Tư 30/12, 22:00, buổi cuối cùng của năm. Theo dàn ý của anh: điểm tin 2026 → dự báo 2027 → cập nhật Mỹ và Cuba → đón năm mới ở Philippines và Việt Nam → lộ trình 2027 và lời chúc cho cô. Hai phần chính là Phần 2 và Phần 5. Nếu trễ giờ, rút Phần 4 còn 3 câu và Phần 3 còn 2 dự báo; luôn giữ đủ 7 phút cho lời chúc ở Phần 6.",
+   "title": "Buổi 39 · How we welcome the New Year: the Philippines and Vietnam",
+   "vi": "Buổi thứ Tư 30/12, 22:00, buổi cuối cùng của năm. Trọng tâm là văn hoá đón năm mới của hai nước (Phần 2, 3, 4: hơn nửa buổi): hỏi cô đêm giao thừa và ngày đầu năm cả nhà làm gì, kể giao thừa và mùng 1 của mình, rồi so sánh ý nghĩa. Sau đó mới tới điểm tin 2026, dự báo 2027 và Cuba, đều nói ngắn. Nếu cô kể hay và bị trễ giờ, cứ để cô kể: bỏ Phần 7, rồi Phần 6. Luôn giữ 6–7 phút cho lời chúc ở Phần 8.",
    "skills": null,
    "basedOn": [
     "L38"
    ],
    "aims": [
-    "Report the main events of 2026 in the past simple, without sliding into the present.",
-    "Make predictions with will, is expected to and might.",
-    "Talk about sensitive news briefly and carefully.",
-    "Compare New Year customs in two cultures with both and while.",
+    "Ask correct present simple questions about Lorraine's New Year's Eve and New Year's Day.",
+    "Describe Tet in time order and explain what each custom means.",
+    "Compare two cultures with both, while and whereas.",
+    "Report the year's news briefly in the past simple, and make predictions with is expected to.",
     "Thank Lorraine and give a sincere New Year wish without reading."
    ],
    "prep": [
-    "Đọc to bài mẫu B2 ở Phần 2 và Phần 5, mỗi bài 2 lần.",
-    "Thuộc 5 động từ quá khứ: won, beat, flew, rose, grew.",
-    "Tập lời chúc ở Phần 6 trước gương 3 lần, chỉ nhớ 4 ý: cảm ơn → sức khoẻ và gia đình → các buổi học 2027 → thế giới.",
-    "Xem lại tin Mỹ và Cuba trước giờ học, vì Hội đồng Bảo an họp tối 29/12.",
-    "Đọc rõ 5 từ: world, health, peace, forecast, year.",
-    "Dán tin nhắn (note) vào chat Preply khi vào lớp; dán thiệp chúc ở Phần 6 vào cuối buổi."
+    "Đọc to bài mẫu B2 ở Phần 3 và Phần 4, mỗi bài 2 lần.",
+    "Thuộc 3 câu hỏi: What does your family do on New Year's Eve? · What does it mean? · What do you do on the first day?",
+    "Nghĩ sẵn một kỷ niệm Tết thật của gia đình mình để kể (2–3 câu).",
+    "Tập lời chúc ở Phần 8 trước gương 3 lần, chỉ nhớ 4 ý: cảm ơn → sức khoẻ và gia đình → các buổi học 2027 → thế giới.",
+    "Đọc rõ 5 từ: ancestors, incense, midnight, health, year.",
+    "Dán tin nhắn (note) vào chat Preply khi vào lớp; dán thiệp chúc ở Phần 8 vào cuối buổi."
    ],
    "stages": [
     {
      "min": "4",
-     "min50": "4",
+     "min50": "3",
      "part": "New",
      "talk": "2",
      "t": "Phần 1 · The last lesson of 2026",
      "aim": "Open warmly, ask one correct question, and tell Lorraine tonight's topic.",
-     "teacher": "Tell Hero one thing you are looking forward to this week. Then let him introduce tonight's topic.",
-     "student": "Chào → hỏi thăm 1 câu → nhắc đây là buổi thứ 39 và là buổi cuối năm → giới thiệu chủ đề.",
+     "teacher": "Give your one word for 2026. Then get ready to tell Hero about New Year's Eve in your family.",
+     "student": "Chào → hỏi thăm 1 câu → nhắc đây là buổi thứ 39, buổi cuối năm → dẫn vào chủ đề chính: đêm giao thừa.",
      "lines": [
       "Opening (B2): Good evening, Lorraine! How has your week been?",
       "Milestone (B2): Do you know that tonight is our 39th lesson, and our last one this year?",
-      "Topic (B2): So I'd like to look back at 2026, talk about 2027, and then compare New Year in our two countries.",
-      "Topic (C1): Since it's our last lesson of the year, I thought we could look back, look ahead, and finish with something cheerful.",
       "Ask (B2): If you had to describe 2026 in one word, what would it be?",
-      "Me (B2): My word is 'unpredictable', because so many things changed so fast."
+      "Me (B2): My word is 'unpredictable', because so many things changed so fast.",
+      "Topic (B2): Tomorrow is New Year's Eve, so tonight I'd really like to learn about your culture, and tell you about mine.",
+      "Topic (C1): Since it's our last lesson of the year, I'd love to hear how your family sees the old year out."
      ],
      "vocab": [
       [
-       "look back at",
-       "nhìn lại"
-      ],
-      [
-       "look ahead to",
-       "nhìn về phía trước"
+       "see the old year out",
+       "tiễn năm cũ"
       ],
       [
        "unpredictable",
        "khó đoán trước"
       ],
       [
-       "cheerful",
-       "vui tươi"
+       "New Year's Eve",
+       "đêm 31/12"
       ]
      ],
      "traps": [
@@ -8037,25 +8033,323 @@
        "last đứng trước danh từ; of the year."
       ]
      ],
-     "cut50": "00:00–04:00. Chào, câu 'one word' và câu của anh."
+     "cut50": "00:00–03:00. Chào, câu 'one word', dẫn thẳng vào đêm giao thừa."
     },
     {
-     "min": "13",
-     "min50": "11",
+     "min": "12",
+     "min50": "10",
+     "part": "New",
+     "talk": "5",
+     "t": "Phần 2 (chính) · New Year's Eve and New Year's Day in your family",
+     "aim": "Interview Lorraine with correct present simple questions, react naturally, and always ask what a custom means.",
+     "teacher": "Tell Hero what your family really does: before midnight, at midnight, and on the first day. Correct every question that has no 'do' or 'does'.",
+     "student": "Phỏng vấn cô theo 3 mốc: trước nửa đêm → đúng nửa đêm → ngày 1/1. Mỗi mốc hỏi 2 câu, phản hồi 1 câu rồi hỏi ý nghĩa: What does it mean?",
+     "lines": [
+      "Eve 1 (B2): What does your family usually do on New Year's Eve?",
+      "Eve 2 (B2): Who cooks for Media Noche, and what do you always have on the table?",
+      "Eve 3 (B2): Do you go to church before midnight, or do you stay at home?",
+      "Midnight 1 (B2): What happens at midnight? Do your children jump to grow taller?",
+      "Midnight 2 (B2): Do you really prepare twelve round fruits? What do they mean?",
+      "Meaning (B2): Why do people make so much noise? Is it to scare away bad luck?",
+      "React (B2): That's so interesting! In Vietnam, it's almost the opposite.",
+      "Day 1 (B2): What does the whole family do on the first day of the year?",
+      "Day 2 (B2): Do you visit your parents or grandparents? Do the children get presents?",
+      "Day 3 (B2): Is there anything you must not do on New Year's Day?",
+      "Deep question (B2): Which custom means the most to you, and why?",
+      "Deep question (C1): Which of these traditions would you most like your children to pass on?"
+     ],
+     "facts": [
+      "Đêm giao thừa: Media Noche là bữa ăn lúc nửa đêm của cả nhà, thường có pancit (mì, sống lâu), món nếp dẻo (gia đình gắn kết), lechon, lumpia (Inquirer.net, Western Union).",
+      "12 quả tròn: mỗi quả một tháng, tròn như đồng xu nên tượng trưng tiền bạc. Nhiều nhà tránh quả có gai như sầu riêng, dứa vì tượng trưng trở ngại (Inquirer.net).",
+      "Lúc nửa đêm: làm ồn để xua xui, mở hết cửa đón điều lành, bật hết đèn cho năm mới sáng sủa, trẻ con nhảy để cao thêm, xu trong túi để có tiền (Inquirer.net, Primer).",
+      "Ngày 1/1: người Công giáo có lễ buộc, mừng Đức Maria Mẹ Thiên Chúa (GMA News). Nhiều người kiêng quét nhà ngày này vì sợ quét mất may mắn (Primer).",
+      "Đây là phong tục chung; mỗi nhà mỗi khác, nên hãy hỏi 'your family', đừng nói như thể nhà nào cũng làm."
+     ],
+     "vocab": [
+      [
+       "Media Noche",
+       "bữa ăn đêm giao thừa (Philippines)"
+      ],
+      [
+       "round fruits",
+       "các loại quả tròn"
+      ],
+      [
+       "polka dots",
+       "hoạ tiết chấm bi"
+      ],
+      [
+       "at midnight",
+       "lúc nửa đêm"
+      ],
+      [
+       "scare away bad luck",
+       "xua đuổi vận xui"
+      ],
+      [
+       "stand for",
+       "tượng trưng cho"
+      ],
+      [
+       "custom",
+       "phong tục"
+      ],
+      [
+       "mean the most to sb",
+       "có ý nghĩa nhất với ai"
+      ],
+      [
+       "go to Mass",
+       "đi lễ (Công giáo)"
+      ]
+     ],
+     "traps": [
+      [
+       "What your family do in New Year's Eve?",
+       "What does your family do on New Year's Eve?",
+       "does + V; on + ngày. Đây là lỗi số 1 của Buổi 37."
+      ],
+      [
+       "In Philippines, the people often to eat fruit?",
+       "Do people in the Philippines often eat fruit?",
+       "Do + S + often + V; the Philippines (lỗi Buổi 38)."
+      ],
+      [
+       "What is meaning of it?",
+       "What does it mean?",
+       "does + mean."
+      ],
+      [
+       "Can you explain meaning of twelve fruit?",
+       "Can you explain the meaning of the twelve fruits?",
+       "the meaning of; fruits."
+      ],
+      [
+       "The first day, you go where?",
+       "Where do you go on the first day?",
+       "Từ hỏi đứng đầu; on the first day."
+      ]
+     ],
+     "cut50": "03:00–13:00. Eve 1–2, Midnight 1–2, Meaning, Day 1, Day 3, Deep question."
+    },
+    {
+     "min": "12",
+     "min50": "10",
      "part": "New",
      "talk": "9",
-     "t": "Phần 2 (chính) · 2026 in review: the world, Vietnam and me",
+     "t": "Phần 3 (chính) · Giao thừa and the first day of Tet in Vietnam",
+     "aim": "Describe Tet in time order in the present simple, and give the meaning of each custom.",
+     "teacher": "Stop Hero after each custom and ask: Why do you do that? Then ask him what his own family will do this year.",
+     "student": "Kể theo 3 mốc giống phần của cô: trước giao thừa → lúc giao thừa → mùng 1. Mỗi phong tục nói đủ 2 vế: We … because / It means …",
+     "lines": [
+      "Two New Years (B2): In Vietnam, we celebrate twice. January 1st is a short holiday, but our real New Year is Tet. Next year it falls on February 6th.",
+      "Before 1 (B2): A week before Tet, we say goodbye to the Kitchen Gods. They ride a carp to heaven and report on our family.",
+      "Before 2 (B2): Then we clean the house and visit the family graves. It means we close the old year properly.",
+      "Eve (B2): On New Year's Eve, the whole family has dinner together. My parents' generation says: wherever you are, come home for Tet.",
+      "Giao thua 1 (B2): At midnight, we light incense and invite our ancestors to celebrate with us. We call this moment 'giao thua'.",
+      "Giao thua 2 (B2): It means the old year hands over to the new year.",
+      "Day 1a (B2): On the first morning, we wear new clothes and wish our grandparents good health and a long life.",
+      "Day 1b (B2): Then the children get lucky money in red envelopes. The amount isn't important. It's a wish for a lucky year.",
+      "Day 1c (B2): The first visitor is very important. We believe this person brings good or bad luck for the whole year.",
+      "Day 1d (B2): And we never sweep the floor on the first day, because we might sweep our luck away.",
+      "My family (B2): In my family, the best moment is when my son wishes his grandparents a happy New Year.",
+      "Heart (C1): At its heart, Tet is about gratitude: we thank those who came before us, and we give the children a hopeful start."
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "In Vietnam, our real New Year is Tet. Next year it falls on February 6th. Before Tet, we clean the house and visit the family graves, because we want to close the old year properly. On New Year's Eve, the whole family has dinner together. At midnight, we light incense and invite our ancestors to celebrate with us. On the first morning, we wear new clothes and wish our grandparents good health. Then the children get lucky money in red envelopes. We don't sweep the floor that day, because we might sweep our luck away. For me, Tet means coming home and saying thank you."
+      },
+      {
+       "lv": "C1",
+       "txt": "To understand Tet, you have to understand how we think about family. It isn't only the people around the table; it's also the generations who came before us. That's why, at the stroke of midnight, we light incense and invite our ancestors home. The next morning, everything we do sets the tone for the year: the first person through the door, the first words we say, even the broom we leave in the cupboard. Some people call these superstitions. I see them as a gentle way of teaching children gratitude."
+      }
+     ],
+     "facts": [
+      "Ông Táo: cúng ngày 23 tháng Chạp, cá chép đưa ông về trời báo cáo việc trong nhà. Giao thừa: 'cũ giao lại, mới tiếp lấy' (Vietcetera dẫn Đào Duy Anh).",
+      "Mùng 1: thắp hương, dâng mâm ngũ quả lên bàn thờ tổ tiên, theo đạo lý 'uống nước nhớ nguồn': When you drink water, remember the source (VOH).",
+      "Xông đất: người đầu tiên bước vào nhà sau giao thừa mang vận may cho cả năm; gia chủ hay chọn người hợp tuổi, vui vẻ (VOH).",
+      "Tết 2027: giao thừa là tối thứ Sáu 5/2, mùng 1 là thứ Bảy 6/2, năm Đinh Mùi (the Year of the Goat). Công chức nghỉ 4/2–10/2 (VTC News).",
+      "Miền Nam chưng hoa mai vàng và ăn bánh tét; miền Bắc chưng hoa đào và ăn bánh chưng. Mâm ngũ quả miền Nam hay đọc lái 'cầu vừa đủ xài': We pray for just enough to spend.",
+      "Câu 'My family' là câu gợi ý: anh sửa cho đúng với nhà mình."
+     ],
+     "vocab": [
+      [
+       "the Kitchen Gods",
+       "ông Công ông Táo"
+      ],
+      [
+       "carp",
+       "cá chép"
+      ],
+      [
+       "light incense",
+       "thắp hương"
+      ],
+      [
+       "ancestors",
+       "tổ tiên"
+      ],
+      [
+       "visit the family graves",
+       "đi tảo mộ"
+      ],
+      [
+       "hand over to",
+       "bàn giao cho"
+      ],
+      [
+       "lucky money",
+       "tiền lì xì"
+      ],
+      [
+       "the first visitor of the year",
+       "người xông đất"
+      ],
+      [
+       "sweep our luck away",
+       "quét mất vận may"
+      ],
+      [
+       "fall on",
+       "rơi vào (ngày)"
+      ],
+      [
+       "gratitude",
+       "lòng biết ơn"
+      ]
+     ],
+     "traps": [
+      [
+       "In Tet, we off seven days",
+       "We have seven days off at Tet",
+       "have … off; at Tet (Buổi 38: 'I off three days')."
+      ],
+      [
+       "Everybody come back home",
+       "Everybody comes home",
+       "everybody + V-s."
+      ],
+      [
+       "We wish our grandparents have a good health",
+       "We wish our grandparents good health",
+       "wish + sb + danh từ; không có a."
+      ],
+      [
+       "The first person come to house is important",
+       "The first person who comes to the house is important",
+       "who + V-s; the house."
+      ],
+      [
+       "We believe on lucky",
+       "We believe in luck",
+       "believe in; luck là danh từ."
+      ],
+      [
+       "ancestor đọc 'an-xét-tơ'",
+       "ancestors /ˈænsestəz/",
+       "Nhấn âm đầu: AN-ses-təz."
+      ]
+     ],
+     "cut50": "13:00–23:00. Two New Years, Before 2, Eve, Giao thua 1–2, Day 1a–1d."
+    },
+    {
+     "min": "7",
+     "min50": "6",
+     "part": "New",
+     "talk": "5",
+     "t": "Phần 4 (chính) · Two cultures, one meaning",
+     "aim": "Compare the two celebrations with both, while and whereas, and explain the deeper meaning.",
+     "teacher": "Challenge Hero: find one more similarity and one more difference. Then tell him which Vietnamese custom you'd like to try.",
+     "student": "Nói 2 điểm giống, 2 điểm khác, rồi 1 câu về ý nghĩa chung. Kết bằng câu hỏi cho cô.",
+     "lines": [
+      "Same 1 (B2): Both countries put fruit on the table for good luck. You choose twelve round fruits, while we choose five kinds.",
+      "Same 2 (B2): In both countries, many people don't sweep on the first day of the year. I was really surprised by that!",
+      "Different 1 (B2): You make a lot of noise at midnight, while we light incense and pray quietly at home.",
+      "Different 2 (B2): Many Filipinos avoid chicken at New Year, whereas in Vietnam we often offer a whole boiled chicken at midnight!",
+      "Faith (B2): You thank God at church, while we thank our ancestors at home.",
+      "Meaning (B2): The customs are different, but the meaning is the same: say goodbye to bad luck, be thankful, and start again with your family.",
+      "Ask (B2): Which Vietnamese custom would you like to try?",
+      "C1: Strip away the fruit and the fireworks, and both celebrations say the same thing: nobody should begin the year alone."
+     ],
+     "models": [
+      {
+       "lv": "B2",
+       "txt": "Our cultures have a lot in common. Both countries put fruit on the table for good luck, and in both countries many people don't sweep on the first day. But there are some differences too. At midnight, Filipinos make a lot of noise, while we light incense and pray quietly. Many Filipino families thank God at church, while we thank our ancestors at home. I think the meaning is the same. We say goodbye to bad luck, we are thankful, and we start again with the people we love."
+      },
+      {
+       "lv": "C1",
+       "txt": "What strikes me is how much our two cultures share beneath the surface. You lay out twelve round fruits, one for each month; we arrange five, each with its own meaning. You drive bad luck away with noise, whereas we welcome the year almost in silence. You give thanks at Mass, and we give thanks at the family altar. The rituals could hardly look more different, yet they express the same wish: to close the old year with gratitude, and to begin the new one together."
+      }
+     ],
+     "facts": [
+      "Gà: nhiều gia đình Philippines tránh ăn gà dịp năm mới vì gà bới đất kiếm ăn, tượng trưng thiếu thốn (Inquirer.net, Primer); mâm cúng giao thừa ngoài trời ở Việt Nam thường có gà luộc (Vietcetera).",
+      "Kiêng quét nhà ngày đầu năm có ở cả hai nước (Primer; Wikipedia: Tết).",
+      "Lễ hội tiếp theo ở Cebu là Sinulog, Chủ nhật 17/1/2027 (cebu.travel)."
+     ],
+     "vocab": [
+      [
+       "have a lot in common",
+       "có nhiều điểm chung"
+      ],
+      [
+       "while / whereas",
+       "trong khi (đối chiếu)"
+      ],
+      [
+       "avoid",
+       "tránh, kiêng"
+      ],
+      [
+       "be thankful",
+       "biết ơn"
+      ],
+      [
+       "the family altar",
+       "bàn thờ gia đình"
+      ],
+      [
+       "beneath the surface",
+       "ẩn bên dưới"
+      ]
+     ],
+     "traps": [
+      [
+       "Vietnam and Philippines are same",
+       "Vietnam and the Philippines are similar",
+       "similar = giống nhau; muốn dùng same: 'have the same idea'."
+      ],
+      [
+       "Both country eat fruit",
+       "Both countries eat fruit",
+       "both + danh từ số nhiều."
+      ],
+      [
+       "different with Vietnam",
+       "different from Vietnam",
+       "different from."
+      ],
+      [
+       "The meaning deeply is family",
+       "The deeper meaning is family",
+       "Trước danh từ dùng tính từ (Buổi 38: 'the deeply of meaning')."
+      ]
+     ],
+     "cut50": "23:00–29:00. Same 1–2, Different 1–2, Meaning, Ask."
+    },
+    {
+     "min": "8",
+     "min50": "7",
+     "part": "New",
+     "talk": "6",
+     "t": "Phần 5 · 2026 in three stories, and my own year",
      "aim": "Report the main events of 2026 in the past simple, then use the present perfect for my own progress this year.",
-     "teacher": "Let Hero finish each story, then ask one follow-up question. Correct only past tense verbs and final sounds. Please add one event from the Philippines.",
-     "student": "Kể 5 tin, mỗi tin 2 câu: chuyện gì xảy ra + mình nghĩ gì. Sau mỗi 2 tin, hỏi cô 1 câu. Kết bằng chuyện của chính anh.",
+     "teacher": "Let Hero tell three short stories, then add one from the Philippines. Correct only past tense verbs and final sounds.",
+     "student": "Kể nhanh 3 tin, mỗi tin 1–2 câu, rồi hỏi cô 1 câu. Kết bằng chuyện của chính anh.",
      "lines": [
       "Football (B2): In July, Spain won the World Cup. They beat Argentina 1–0 in extra time.",
-      "Space (B2): In April, four astronauts flew around the Moon and came home safely. It was called Artemis II.",
       "Conflict (B2): At the end of February, the US and Israel attacked Iran. After that, energy prices rose around the world.",
-      "Ask 1 (B2): Did fuel and electricity become more expensive in the Philippines too?",
-      "AI (B2): AI became much more powerful this year, but people also started to worry about it more.",
       "Vietnam 1 (B2): In Vietnam, the economy grew very fast. The World Bank expects 9.2 per cent for the whole year, the fastest in three decades.",
-      "Vietnam 2 (B2): More than 21 million foreign visitors came to Vietnam in the first eleven months.",
       "Ask 2 (B2): What was the biggest story in the Philippines this year, in your opinion?",
       "Me 1 (B2): For me, 2026 was a year of learning. I started my lessons with you in August, and I've had 38 lessons so far.",
       "Me 2 (B2): At first, I was nervous when I spoke. Now I can tell a long story, and you can understand me.",
@@ -8064,16 +8358,15 @@
      "models": [
       {
        "lv": "B2",
-       "txt": "I think 2026 was an unpredictable year. There was some good news. Four astronauts flew around the Moon in April, and Spain won the World Cup in July. But there was bad news too. A war started in the Middle East at the end of February, and energy prices rose around the world. In Vietnam, the economy grew very fast, and millions of tourists visited our country. For me, it was a year of learning. I started my lessons with you in August, and I've become more confident since then."
+       "txt": "I think 2026 was an unpredictable year. In sport, Spain won the World Cup in July. In the Middle East, a war started at the end of February, and energy prices rose around the world. In Vietnam, the economy grew very fast. For me, it was a year of learning. I started my lessons with you in August, and I've become more confident since then."
       },
       {
        "lv": "C1",
-       "txt": "If I had to sum up 2026, I'd call it a year of extremes. We sent people around the Moon for the first time in over fifty years, and yet we couldn't keep the peace on Earth. Conflict in the Middle East pushed up energy prices everywhere, while Vietnam still managed its fastest growth in decades. On a personal note, I've gone from surviving conversations in English to actually enjoying them, and I have you to thank for that."
+       "txt": "If I had to sum up 2026, I'd call it a year of extremes. Conflict in the Middle East pushed up energy prices everywhere, while Vietnam still managed its fastest growth in decades. On a personal note, I've gone from surviving conversations in English to actually enjoying them, and I have you to thank for that."
       }
      ],
      "facts": [
       "World Cup: Tây Ban Nha thắng Argentina 1–0 sau hiệp phụ, Ferran Torres ghi bàn, chung kết ngày 19/7 (ABC7).",
-      "Artemis II: bốn phi hành gia bay vòng quanh Mặt Trăng khoảng 10 ngày, về Trái Đất ngày 10/4 (Space.com, Al Jazeera).",
       "Iran: Mỹ và Israel tấn công ngày 28/2, gây xáo trộn kinh tế toàn cầu vì giá năng lượng (UPI, 23/12). Philippines tuyên bố tình trạng khẩn cấp năng lượng quốc gia ngày 24/3 (Philippine News Agency).",
       "Kinh tế Việt Nam: quý 1 tăng 8,15%, quý 2 8,81%, quý 3 9,95% (Cục Thống kê, VietnamPlus 21/12). Ngân hàng Thế giới dự báo cả năm 9,2%. Số chính thức cả năm em chưa thấy công bố, nên nói 'expects', đừng nói 'grew 9.2 per cent'.",
       "Khách quốc tế đến Việt Nam: khoảng 21,55 triệu lượt trong 11 tháng (VietnamPlus).",
@@ -8088,10 +8381,6 @@
       [
        "extra time",
        "hiệp phụ"
-      ],
-      [
-       "astronaut",
-       "phi hành gia"
       ],
       [
        "rise – rose – risen",
@@ -8134,39 +8423,30 @@
        "the economy of Vietnam is grow fast",
        "Vietnam's economy grew fast",
        "Động từ chính là grew, không cần is."
-      ],
-      [
-       "21 millions visitor",
-       "21 million visitors",
-       "Số + million (không s) + danh từ số nhiều."
       ]
      ],
-     "cut50": "04:00–15:00. Bóng đá, Iran + Ask 1, Vietnam 1, Ask 2, Me 1–2. Bỏ Space, AI và Vietnam 2 nếu trễ."
+     "cut50": "29:00–36:00. Football, Vietnam 1, Ask 2, Me 1–2."
     },
     {
-     "min": "10",
-     "min50": "8",
+     "min": "4",
+     "min50": "4",
      "part": "New",
-     "talk": "7",
-     "t": "Phần 3 · 2027: what will happen?",
+     "talk": "3",
+     "t": "Phần 6 · 2027: three quick predictions",
      "aim": "Make predictions at three levels of certainty: will, is expected to, might.",
      "teacher": "After each prediction, ask Hero: How sure are you? Then give your own prediction for the Philippines.",
-     "student": "Nói 4 dự báo, mỗi câu dùng đúng mức chắc chắn. Có tin vui cho cô: đội nữ Philippines được dự World Cup nữ 2027.",
+     "student": "Nói 3 dự báo: thời tiết, kinh tế Việt Nam, và tin vui về đội nữ Philippines.",
      "lines": [
       "Weather (B2): 2027 is expected to be the hottest year on record, partly because of El Niño.",
-      "Economy (B2): The world economy is expected to grow by about 3.3 per cent, but another energy shock could slow it down.",
       "Vietnam (B2): Our government wants growth of at least 10 per cent. The World Bank is more careful: it forecasts 8.6 per cent.",
-      "APEC (B2): In November, Vietnam will host the APEC leaders in Phu Quoc.",
       "Good news (B2): I have some good news for you! The Philippine women's team has qualified for the World Cup in Brazil next year. Sadly, Vietnam didn't qualify.",
-      "Ask 1 (B2): Will you watch the matches? Is football popular where you live?",
-      "AI (B2): I think AI will change many jobs, but it won't replace people who can communicate well.",
       "Ask 2 (B2): What do you think will change most in your life in 2027?",
       "C1: I'm cautiously optimistic: the outlook is uncertain, but there are real opportunities if we prepare well."
      ],
      "models": [
       {
        "lv": "B2",
-       "txt": "I think 2027 will be a difficult year, but also an interesting one. It is expected to be the hottest year on record, so we should save water and energy. The world economy will probably keep growing, but another energy shock could slow it down. In Vietnam, the government wants growth of at least 10 per cent. That's a very high target. We will also host the APEC leaders in November. I'm not sure about everything, but I'm hopeful."
+       "txt": "I think 2027 will be a difficult year, but also an interesting one. It is expected to be the hottest year on record. The world economy will probably keep growing, but another energy shock could slow it down. In Vietnam, the government wants growth of at least 10 per cent. That's a very high target. I'm not sure about everything, but I'm hopeful."
       },
       {
        "lv": "C1",
@@ -8177,9 +8457,7 @@
       "Khí hậu: Met Office (Anh) dự báo 2027 cao hơn thời tiền công nghiệp 1,58–1,82°C, trung bình 1,70°C; kỷ lục hiện tại là 2024 với 1,55°C.",
       "Kinh tế thế giới: OECD (4/12) dự báo tăng 3,2% năm 2026 và 3,3% năm 2027. Rủi ro chính: cú sốc năng lượng và đầu tư AI không sinh lời như kỳ vọng.",
       "Việt Nam 2027: Chính phủ đặt mục tiêu ít nhất 10% (VietnamPlus 21/12); Ngân hàng Thế giới dự báo 8,6%.",
-      "APEC 2027: Tuần lễ Cấp cao tháng 11 tại Phú Quốc, hơn 10.000 đại biểu (VietnamNet).",
-      "World Cup nữ 2027 ở Brazil, chung kết ngày 25/7 (AFP). Châu Á có Úc, Trung Quốc, Nhật, Triều Tiên, Hàn Quốc và Philippines; Việt Nam không qua được vòng loại (Al Jazeera 6/12).",
-      "Nếu cô thích thiên văn: ngày 2/8/2027 có nhật thực toàn phần, thấy rõ nhất ở Bắc Phi và Trung Đông, tối hơn 6 phút (AFP)."
+      "World Cup nữ 2027 ở Brazil, chung kết ngày 25/7 (AFP). Châu Á có Úc, Trung Quốc, Nhật, Triều Tiên, Hàn Quốc và Philippines; Việt Nam không qua được vòng loại (Al Jazeera 6/12)."
      ],
      "vocab": [
       [
@@ -8197,10 +8475,6 @@
       [
        "qualify for",
        "giành quyền tham dự"
-      ],
-      [
-       "host",
-       "đăng cai, làm chủ nhà"
       ],
       [
        "energy shock",
@@ -8232,72 +8506,53 @@
        "Preply đánh dấu từ này ở Buổi 38: nhấn âm đầu, giữ /st/."
       ],
       [
-       "AI will replaces many job",
-       "AI will replace many jobs",
-       "will + V nguyên mẫu; many + số nhiều."
-      ],
-      [
        "The world is uncertainly",
        "The future is uncertain",
        "be + tính từ (lỗi Buổi 38)."
       ]
      ],
-     "cut50": "15:00–23:00. Weather, Vietnam, Good news + Ask 1, AI + Ask 2."
+     "cut50": "36:00–40:00. Weather, Good news, Ask 2."
     },
     {
-     "min": "7",
-     "min50": "6",
+     "min": "3",
+     "min50": "2",
      "part": "New",
-     "talk": "4",
-     "t": "Phần 4 · The US and Cuba: a short, careful update",
-     "aim": "Update sensitive news in four or five careful sentences, using 'reportedly' and 'according to', and end with hope.",
+     "talk": "2",
+     "t": "Phần 7 · The US and Cuba: a one-minute update",
+     "aim": "Update sensitive news in three careful sentences, then move on.",
      "teacher": "Share only what you're comfortable with. Help Hero use 'the US' and 'Cuba' correctly, and stop him if he uses the word 'war'.",
-     "student": "Thứ Hai cô nói 'I don't like to think about it', nên nói ngắn, nhẹ, không tranh luận. Trả lời câu cô đã hỏi: Cuba có gì mà Mỹ muốn? Rồi chuyển sang năm mới.",
+     "student": "Chỉ 3 câu rồi chuyển chủ đề: thứ Hai cô nói 'I don't like to think about it'. Nếu hết giờ thì bỏ hẳn phần này.",
      "lines": [
-      "Link (B2): On Monday you asked me a good question: what does Cuba have that the US wants? I read more about it.",
-      "Reason (B2): According to the US, the problem isn't oil or minerals. It says Cuba was building attack drones near its coast. Cuba says this is completely false.",
-      "Update 1 (B2): Cuba has cut diplomatic ties with the US, and the UN Security Council called an emergency meeting.",
-      "Update 2 (B2): The UN Secretary-General said the strike violated international law.",
-      "Our countries (B2): Vietnam called for an immediate end to the military action, and the Philippines urged both sides to show restraint.",
-      "People (B2): Reportedly, one person was injured. But life was already very hard there, with blackouts and not enough fuel.",
+      "Update 1 (B2): There's a small update about Cuba. The UN Security Council held an emergency meeting last night, but it took no action.",
+      "Update 2 (B2): Many countries said the strike broke international law. The US said it was necessary because of attack drones, but Cuba denies this.",
+      "Relief (B2): The US says nobody was killed, and there have been no new strikes so far.",
       "Hope (B2): I hope they will talk instead of fighting, so ordinary people can have a peaceful New Year.",
-      "Soft question (B2): We don't have to talk about it for long. Is there anything you'd like to add?",
-      "Move on (B2): Let's talk about something happier: New Year's Eve!",
       "C1: I just hope diplomacy wins out before things escalate any further."
      ],
      "facts": [
-      "Tin cập nhật đến trưa 29/12 giờ Việt Nam, còn thay đổi nhanh. Hội đồng Bảo an họp khẩn lúc 22:00 tối 29/12 (VOH), nên kết quả chưa có khi em soạn bài. Xem lại tin trước giờ học.",
-      "Mỹ dùng bốn máy bay F-35 đánh xưởng đóng tàu quân sự ở Havana ngày 28/12; Tổng thống Mỹ nói có thể có thêm hành động quân sự (ABC News Úc, Al Jazeera).",
-      "Cuba tuyên bố cắt quan hệ ngoại giao với Mỹ; Chủ tịch Díaz-Canel bác bỏ cáo buộc và nói sẽ đáp trả bằng vũ lực nếu bị tấn công tiếp (PBS).",
-      "Một số chuyên gia được PBS phỏng vấn cho rằng hình ảnh không cho thấy mối đe doạ sắp xảy ra.",
-      "Thương vong: Chủ tịch Cuba nói một người bị thương (PBS). Em chưa thấy nguồn nào xác nhận có người chết.",
-      "Việt Nam ủng hộ độc lập, chủ quyền của Cuba, kêu gọi chấm dứt ngay hoạt động quân sự; chưa ghi nhận công dân Việt Nam bị ảnh hưởng (Thanh Niên). Philippines kêu gọi kiềm chế tối đa và đang giữ liên lạc với người Philippines ở Cuba (Inquirer, Manila Times).",
-      "Cuba mất điện toàn đảo nhiều lần trong năm 2026 vì thiếu nhiên liệu (Wikipedia: 2026 in Cuba)."
+      "Cập nhật sáng 30/12 giờ Việt Nam; tin còn thay đổi nhanh.",
+      "Hội đồng Bảo an họp khẩn và kết thúc mà không có hành động nào; Mỹ là thành viên thường trực nên có quyền phủ quyết. Tổng Thư ký Guterres kêu gọi các bên lùi lại (PBS, ITV).",
+      "Mỹ nói Cuba tích trữ drone đe doạ bang Florida nhưng chưa đưa ra bằng chứng; Cuba bác bỏ (ITV).",
+      "Thương vong: đại sứ Mỹ ở Liên Hợp Quốc nói không có ai chết (PBS); Chủ tịch Cuba nói một người bị thương. Chưa thấy nguồn độc lập xác nhận.",
+      "Đến chiều 29/12 giờ Mỹ chưa có đợt không kích mới; Tổng thống Mỹ không loại trừ đánh tiếp (PBS). Cuba tuyên bố cắt quan hệ ngoại giao với Mỹ.",
+      "Việt Nam kêu gọi chấm dứt ngay hoạt động quân sự (Thanh Niên); Philippines kêu gọi kiềm chế tối đa (Inquirer, Manila Times)."
      ],
      "vocab": [
       [
-       "according to",
-       "theo (nguồn)"
+       "take no action",
+       "không có hành động nào"
       ],
       [
-       "reportedly",
-       "theo tin đưa"
-      ],
-      [
-       "cut diplomatic ties",
-       "cắt quan hệ ngoại giao"
-      ],
-      [
-       "violate international law",
+       "break international law",
        "vi phạm luật quốc tế"
       ],
       [
-       "show restraint",
-       "kiềm chế"
+       "deny",
+       "bác bỏ, phủ nhận"
       ],
       [
-       "blackout",
-       "mất điện diện rộng"
+       "so far",
+       "cho đến nay"
       ],
       [
        "escalate",
@@ -8326,134 +8581,14 @@
        "Trước danh từ dùng tính từ (lỗi Buổi 38)."
       ]
      ],
-     "cut50": "23:00–29:00. Link, Reason, Update 1, Our countries, Hope, Move on."
+     "cut50": "40:00–42:00. Update 1, Relief, Hope."
     },
     {
-     "min": "13",
-     "min50": "11",
-     "part": "New",
-     "talk": "8",
-     "t": "Phần 5 (chính) · New Year in two cultures: the Philippines and Vietnam",
-     "aim": "Describe customs in the present simple, compare them with 'both', 'while' and 'instead of', and ask real questions.",
-     "teacher": "Tell Hero which customs your family really follows and which ones are only on the internet. Ask him 'Why?' after each Vietnamese custom.",
-     "student": "Hỏi cô trước 3 phong tục, rồi kể Tết của mình. Mỗi phong tục nói theo khuôn: What we do → Why we do it. Kết bằng 1 điểm giống và 1 điểm khác.",
-     "lines": [
-      "Ask 1 (B2): Does your family put twelve round fruits on the table on New Year's Eve?",
-      "Ask 2 (B2): Is it true that children jump at midnight because they want to grow taller?",
-      "Ask 3 (B2): Do people still wear polka dots and make a lot of noise at midnight?",
-      "Two New Years (B2): In Vietnam, we celebrate twice. January 1st is a short holiday with fireworks, but our real New Year is Tet.",
-      "Date (B2): Next year, Tet falls on February 6th, and it's the Year of the Goat.",
-      "Custom 1 (B2): Before Tet, we clean the whole house. But we don't sweep on the first day, because we might sweep our luck away.",
-      "Custom 2 (B2): The first visitor of the year is very important. We believe this person brings good or bad luck to the family.",
-      "Custom 3 (B2): Children wish their grandparents good health, and then they get lucky money in red envelopes.",
-      "Custom 4 (B2): In the south, we have yellow flowers and square or round sticky rice cakes. In the north, people prefer pink peach blossoms.",
-      "Same (B2): Both countries put fruit on the table for good luck. You choose twelve round fruits, while we choose five kinds.",
-      "Different (B2): You make noise to scare away bad luck, while many Vietnamese families go to the pagoda and pray quietly.",
-      "C1: The details differ, but the idea is the same: you leave the bad luck behind and start again with the people you love."
-     ],
-     "models": [
-      {
-       "lv": "B2",
-       "txt": "In Vietnam, we celebrate the New Year twice. On January 1st, we have a short holiday, and many people watch the fireworks. But our real New Year is Tet. Next year it falls on February 6th. Before Tet, we clean the house, buy flowers and cook special food. On the first day, we don't sweep the floor, because we might sweep our luck away. Children wish their grandparents good health, and they get lucky money in red envelopes. The most important thing is that everybody comes home. I think that is the same in the Philippines."
-      },
-      {
-       "lv": "C1",
-       "txt": "What strikes me is how much our two cultures have in common. Filipino families lay out twelve round fruits, one for each month; we arrange five, each with its own meaning. You drive bad luck away with noise, whereas we're careful about who steps through the door first. On the surface these are superstitions, but underneath they express the same wish: to close the old year properly, and to begin the new one surrounded by family."
-      }
-     ],
-     "facts": [
-      "Philippines (Inquirer.net): Media Noche là bữa ăn đêm giao thừa; 12 quả tròn cho 12 tháng, tròn giống đồng xu; mặc chấm bi; trẻ con nhảy lúc nửa đêm để cao thêm; mở hết cửa, bật đèn; rải đồng xu; làm ồn xua xui; đổ đầy hũ gạo. Món dẻo tượng trưng gia đình gắn kết, mì pancit tượng trưng sống lâu; nhiều nhà tránh ăn gà.",
-      "Cebu: 30/12, 31/12 và 1/1 là ba ngày nghỉ liền; bắn pháo hoa lúc nửa đêm. Lễ hội Sinulog lớn nhất của Cebu rơi vào Chủ nhật 17/1/2027 (cebu.travel).",
-      "TP.HCM bắn pháo hoa từ 0:00 đến 0:15 ngày 1/1/2027 ở 8 điểm (Tuổi Trẻ).",
-      "Tết 2027: mùng 1 là thứ Bảy 6/2, năm Đinh Mùi. Công chức nghỉ 7 ngày, từ 4/2 đến 10/2 (VTC News).",
-      "Năm Mùi: nói 'the Year of the Goat'.",
-      "Mâm ngũ quả miền Nam hay có mãng cầu, dừa, đu đủ, xoài, đọc lái thành 'cầu vừa đủ xài': We pray for just enough to spend."
-     ],
-     "vocab": [
-      [
-       "Media Noche",
-       "bữa ăn đêm giao thừa (Philippines)"
-      ],
-      [
-       "polka dots",
-       "hoạ tiết chấm bi"
-      ],
-      [
-       "fall on",
-       "rơi vào (ngày)"
-      ],
-      [
-       "sweep our luck away",
-       "quét mất vận may"
-      ],
-      [
-       "the first visitor of the year",
-       "người xông đất"
-      ],
-      [
-       "lucky money",
-       "tiền lì xì"
-      ],
-      [
-       "a five-fruit tray",
-       "mâm ngũ quả"
-      ],
-      [
-       "sticky rice cake",
-       "bánh chưng, bánh tét"
-      ],
-      [
-       "ancestors",
-       "tổ tiên"
-      ],
-      [
-       "scare away bad luck",
-       "xua đuổi vận xui"
-      ],
-      [
-       "superstition",
-       "điều kiêng kỵ, mê tín"
-      ],
-      [
-       "have a lot in common",
-       "có nhiều điểm chung"
-      ]
-     ],
-     "traps": [
-      [
-       "In Philippines, have the people eat 12 fruit?",
-       "Do people in the Philippines eat twelve round fruits?",
-       "Do + S + V; the Philippines; fruits (12 loại)."
-      ],
-      [
-       "In Tet holiday, we off seven days",
-       "We have seven days off at Tet",
-       "have … off; at Tet."
-      ],
-      [
-       "The children is receive lucky money",
-       "Children get lucky money",
-       "children số nhiều; một động từ là đủ."
-      ],
-      [
-       "Everybody come back home",
-       "Everybody comes home",
-       "everybody + V-s."
-      ],
-      [
-       "Vietnam and Philippines are same",
-       "Vietnam and the Philippines are similar",
-       "similar = giống nhau; muốn dùng same: 'have the same idea'."
-      ]
-     ],
-     "cut50": "29:00–40:00. Ask 1–2, Two New Years, Date, Custom 1–3, Same, Different."
-    },
-    {
-     "min": "9",
-     "min50": "7",
+     "min": "7",
+     "min50": "6",
      "part": "New",
      "talk": "6",
-     "t": "Phần 6 · Our 2027 journey, and my wish for you",
+     "t": "Phần 8 · Our 2027 journey, and my wish for you",
      "aim": "Say thank you with a real example, propose topics for 2027, and give a sincere New Year wish without reading.",
      "teacher": "Choose the two topics you like most and add one of your own. Then just enjoy the wish. No corrections here, please!",
      "student": "Cảm ơn (có ví dụ thật) → đề xuất chủ đề 2027 → hỏi ý cô → lời chúc cho cô → lời chúc cho thế giới. Phần này nói chậm, nhìn camera, không đọc.",
@@ -8542,14 +8677,14 @@
        "for + V-ing."
       ]
      ],
-     "cut50": "40:00–47:00. Thanks, Goal, Idea + Ask, Wish 1, World, câu Cebuano."
+     "cut50": "42:00–48:00. Thanks, Goal, Idea + Ask, Wish 1, World, câu Cebuano."
     },
     {
-     "min": "4",
-     "min50": "3",
+     "min": "3",
+     "min50": "2",
      "part": "Wrap-up",
-     "talk": "2",
-     "t": "Phần 7 · Three corrections and the first lesson of 2027",
+     "talk": "1",
+     "t": "Phần 9 · Three corrections and the first lesson of 2027",
      "aim": "Collect three corrections, confirm the next lesson, and say goodbye to 2026.",
      "teacher": "Give Hero one past tense correction, one plural or article correction, and one sound.",
      "student": "Xin 3 lỗi → chốt lịch thứ Hai 04/01 → chào.",
@@ -8577,7 +8712,7 @@
        "Bắt đầu bằng /j/: 'Happy New Year'."
       ]
      ],
-     "cut50": "47:00–50:00. 3 lỗi, chốt lịch, chào.",
+     "cut50": "48:00–50:00. 3 lỗi, chốt lịch, chào.",
      "facts": [
       "Lịch theo app (đồng bộ từ Preply sáng 29/12): thứ Hai 04/01, thứ Tư 06/01, thứ Sáu 08/01. Không có buổi thứ Sáu 01/01."
      ]
@@ -8587,8 +8722,8 @@
     {
      "k": "talk",
      "op": ">=",
-     "v": 65,
-     "vi": "Anh nói ≥ 65% thời lượng (Buổi 38: 60%, cao nhất từ trước đến nay)"
+     "v": 60,
+     "vi": "Anh nói ≥ 60% thời lượng (giữ mức Buổi 38; buổi này cô kể nhiều hơn)"
     },
     {
      "k": "cat:past",
@@ -8633,7 +8768,7 @@
      "vi": "Điểm Nói Preply ≥ 47 (giữ mức Buổi 38)"
     }
    ],
-   "note": "Hi Lorraine,\n\nTonight is our 39th lesson and our last one in 2026! I'd like to make it a special one:\n\n1. A quick look back at 2026: the big news in the world, in Vietnam and in the Philippines, and what I've learned this year.\n2. Looking ahead: what might happen in 2027. I also have some good news for Filipino football fans!\n3. A very short update about the US and Cuba. We can skip it if you prefer.\n4. The fun part: how people welcome the New Year in the Philippines and in Vietnam. Please tell me what your family really does.\n5. Some ideas for our lessons in 2027, and a New Year wish for you.\n\nPlease let me finish each story first, then correct my past tense, my plural -s and my final sounds. I'd like to speak for about 70% of the time.\n\nSee you soon!\nHung",
+   "note": "Hi Lorraine,\n\nTonight is our 39th lesson and our last one in 2026! I'd like the main topic to be how our two countries welcome the New Year:\n\n1. Your family: what do you do on New Year's Eve, at midnight, and on the first day of the year? What does each custom mean to you?\n2. My country: I'll tell you about our New Year's Eve and the first day of Tet.\n3. Together: what is the same, and what is different?\n\nAfter that, we can talk briefly about the news of 2026 and what might happen in 2027. At the end, I have some ideas for our lessons next year and a New Year wish for you.\n\nIf you have a photo of your family's New Year table, I'd love to see it!\n\nPlease correct my questions (do / does), my plural -s and my final sounds.\n\nSee you soon!\nHung",
    "ielts": {
     "topic": "Looking back, looking ahead: New Year traditions and a changing world",
     "vi": "Đề IELTS đồng bộ Buổi 39: kể lại năm cũ (quá khứ đơn, hiện tại hoàn thành), dự báo (will / is expected to / might) và so sánh phong tục. Bài nghe là tình huống hư cấu.",
@@ -8959,6 +9094,11 @@
        "q": "How do you usually celebrate the New Year?",
        "m": "We celebrate twice. On January 1st, we relax at home. At Tet, the whole family gets together.",
        "c1": "Twice, in fact: quietly on January 1st, and properly at Tet, when the whole family gathers."
+      },
+      {
+       "q": "What does your family do on the first day of the year?",
+       "m": "At Tet, we wear new clothes and visit my parents. My son wishes them good health, and they give him lucky money.",
+       "c1": "The first morning belongs to the grandparents: new clothes, good wishes, and red envelopes for the children."
       },
       {
        "q": "Do you like fireworks?",
