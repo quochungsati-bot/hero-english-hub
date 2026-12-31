@@ -1,5 +1,916 @@
 [
  {
+  "id": "L39",
+  "no": 39,
+  "date": "2026-12-30",
+  "duration": 56,
+  "title": "Buổi 39 · Twelve fruits, Media Noche, and the first day of the year",
+  "topic": "Phong tục năm mới Philippines: 12 loại quả, chấm bi, Media Noche, lechon, tiếng ồn lúc nửa đêm; mâm ngũ quả và ngày mùng một ở Việt Nam; Lenten season; ngày đầu năm để suy ngẫm; AI và 'the human touch'; ảnh hưởng văn hoá",
+  "summary": "Buổi học thứ Tư 30/12, 22:00 (Preply: \"New Year traditions\"), buổi cuối cùng của năm 2026, audio khoảng 56 phút. Anh mở đầu bằng việc gấp hồ sơ cuối năm và bữa tối văn phòng bị hoãn. Khoảng 27 phút giữa buổi là phỏng vấn cô về năm mới Philippines: 12 loại quả, chấm bi, bữa ăn nửa đêm, không ăn gà, tiếng ồn, nhảy cho cao, Lenten season. Anh giải thích được hai phong tục Việt Nam: mâm ngũ quả (tên quả ghép thành câu) và ngày mùng một giữ hoà khí. Con trai vào chào cô. Cuối buổi hai bên nói về ngày đầu năm để suy ngẫm, AI, và nước nào ảnh hưởng tới văn hoá mỗi nước. Cô chữa bài theo Lesson Insights và khen anh phát âm 'combination' rất tự nhiên.",
+  "review": {
+   "vi": "So với giáo án: phần chính về phong tục Philippines và 12 loại quả làm tốt, vì anh dẫn được cả buổi theo hướng mình muốn dù cô đã chuẩn bị tài liệu khác. Chưa làm: Cebu có gì đặc biệt, nên giữ hay bỏ phong tục, khép lại 2026, kế hoạch bài học 2027, lời chúc tiếng Cebuano. Lời chúc cuối buổi chỉ kịp 1–2 câu. Điểm Nói 49 (+2) là cao nhất từ trước đến nay và là lần tăng thứ tư liên tiếp (41, 42, 45, 47, 49). Nhưng chỉ đạt 1/8 mục tiêu. Mẫu lỗi rõ nhất là câu hỏi: những câu anh đã tập trước thì đúng (What does it mean?, Why do they prepare 12 fruits?, What do you do?), còn câu nghĩ ra tại chỗ thì rơi mất do/does (Why they jump?, How they can buy food?). Tức là anh biết quy tắc, chỉ thiếu phản xạ. Số lỗi do em đếm từ bản chép máy nên có thể lệch 1–2."
+  },
+  "strengths": [
+   "Điểm Nói 49 (+2), cao nhất từ trước đến nay; Ngữ pháp giữ 23, Từ vựng giữ 41.",
+   "Lorraine khen 'combination': 'it just sounds really natural… more on the native way of pronouncing'. Đây lại là từ Preply gạch vàng, nên tin tai cô hơn máy.",
+   "Chủ động lái buổi học: cô mở tài liệu có sẵn, anh đề nghị nói về văn hoá năm mới Philippines và giữ được chủ đề đó.",
+   "Ba câu hỏi chuẩn ngữ pháp: What does it mean? · Why do they prepare 12 fruits? · What do you do?",
+   "Giải thích được mâm ngũ quả cho người nước ngoài: khó, nhưng cô hiểu và tóm lại đúng ý."
+  ],
+  "focus": [
+   "Câu hỏi nghĩ ra tại chỗ: bật do/does/did trước chủ ngữ (Why do they jump? · How do they buy food?)",
+   "Động từ quá khứ khi kể: told, cancelled, rescheduled, didn't see",
+   "Số nhiều và lượng từ: many families, these files, a lot of food",
+   "be + tính từ: The culture is the same, but the time is different · AI will be faster",
+   "Từ cô phải hỏi lại: noun /naʊn/, yell /jel/, research /rɪˈsɜːtʃ/, conscience /ˈkɒn.ʃəns/"
+  ],
+  "errors": [
+   {
+    "group": "Câu hỏi sai cấu trúc",
+    "n": 7,
+    "repeat": true,
+    "cat": "question",
+    "ex": "how many days the Filipino allow off? / which fruit you often use? / Why they jump? / your son is jump like that? / how they can buy food? / Your family use the lechon? / how many days the people can get?",
+    "fix": "How many days do Filipinos get off? / Which fruits do you usually buy? / Why do they jump? / Does your son jump like that? / How do they buy food? / Does your family have lechon? / How many days off do people get?"
+   },
+   {
+    "group": "Quá khứ đơn khi kể chuyện",
+    "n": 5,
+    "repeat": true,
+    "cat": "past",
+    "ex": "the project I tell you before / many people are busy so we cancel / I reschedule my lesson / he tell me the story / he don't see the mother reindeer",
+    "fix": "the project I told you about / many people were busy, so we cancelled / I rescheduled my lesson / he told me a story / he didn't see the mother reindeer"
+   },
+   {
+    "group": "Câu thiếu to be / động từ",
+    "n": 5,
+    "repeat": true,
+    "cat": "core",
+    "ex": "Maybe same the culture, but different the time (Preply) / AI will faster / you just enough five months / Stand for the months, right? / not have the creative",
+    "fix": "The culture is the same, but the time is different / AI will be faster / five months are enough / They stand for the months, right? / it isn't creative"
+   },
+   {
+    "group": "Số nhiều và lượng từ",
+    "n": 4,
+    "repeat": true,
+    "cat": "plural",
+    "ex": "they will eat many food (Preply) / many family prepare / these file / two days important holiday",
+    "fix": "they eat a lot of food / many families prepare / these files / two important holidays"
+   },
+   {
+    "group": "Hoà hợp chủ ngữ – động từ",
+    "n": 4,
+    "repeat": true,
+    "cat": "s3",
+    "ex": "your family travel / each family have a party / the children is very funny / AI have the step development",
+    "fix": "your family travels / each family has a party / the children have a lot of fun / AI has developed"
+   },
+   {
+    "group": "Mạo từ a/the",
+    "n": 4,
+    "repeat": true,
+    "cat": "article",
+    "ex": "In Philippines / the main holiday in the year of Philippine (Preply) / a good health / the culture of Philippines",
+    "fix": "In the Philippines / the main holiday of the year in the Philippines / good health / the culture of the Philippines"
+   },
+   {
+    "group": "Từ loại",
+    "n": 4,
+    "repeat": true,
+    "cat": "wordform",
+    "ex": "when you combination these fruits / Vietnamese traditional / renew yourself in silent / some Asia countries like Japanese",
+    "fix": "when you combine these fruits / the traditional Vietnamese New Year / renew yourself in silence / some Asian countries like Japan"
+   },
+   {
+    "group": "Cấu trúc câu và giới từ",
+    "n": 4,
+    "repeat": true,
+    "cat": "structure",
+    "ex": "try to keep the calm, not anger (Preply) / pancit symbolised for longevity / I have a habit to choose the book / everything have to complete in this year",
+    "fix": "try to stay calm, not get angry / pancit symbolises longevity / I always choose a new book / everything needs to be completed this year"
+   },
+   {
+    "group": "Bị động",
+    "n": 2,
+    "repeat": true,
+    "cat": "passive",
+    "ex": "The Philippines is influence most of US / we are influence Chinese",
+    "fix": "The Philippines is most influenced by the US / we are influenced by China"
+   },
+   {
+    "group": "Chọn từ",
+    "n": 2,
+    "repeat": false,
+    "cat": "word",
+    "ex": "the children is very funny / you remind the AI era",
+    "fix": "the children have a lot of fun / you mentioned the AI era"
+   },
+   {
+    "group": "Phát âm làm người nghe hiểu nhầm",
+    "n": 4,
+    "repeat": true,
+    "cat": "pron",
+    "ex": "noun (cô: With the what? Sorry?) / yell (cô: what's the word again?) / research (cô: Research?) / conscience (cô nghe thành 'constant', trả lời 'Change is constant')",
+    "fix": "noun /naʊn/ · yell /jel/ · research /rɪˈsɜːtʃ/ · conscience /ˈkɒn.ʃəns/"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Câu hỏi tại chỗ: do / does / did đứng trước người",
+    "formula": "(Why / How / Which + N) + do / does / did + S + V?",
+    "rule": "Buổi 39 anh hỏi đúng những câu đã tập, nhưng 7 câu nghĩ ra tại chỗ bị thiếu do/does. Mẹo: sau từ để hỏi, nói luôn 'do they' hoặc 'does he' như một cụm, rồi mới nghĩ động từ.",
+    "right": [
+     "Why do they jump at midnight?",
+     "Does your son jump like that?",
+     "How do they buy food on that day?",
+     "How many days off do people get?"
+    ],
+    "wrong": [
+     "Why they jump?",
+     "your son is jump like that?",
+     "how they can buy food?"
+    ]
+   },
+   {
+    "title": "So sánh hai văn hoá: the same, different + to be",
+    "formula": "A is the same as B · A and B are different · The … is the same, but the … is different",
+    "rule": "same và different là tính từ, nên cần is/are. Cô nói trong hội thoại thân mật 'Yeah, same' vẫn tự nhiên, nhưng trong họp hoặc email anh nên nói đủ câu.",
+    "right": [
+     "The meaning is the same, but the date is different.",
+     "Our custom is similar to yours.",
+     "Many families prepare five fruits, the same as you.",
+     "The scope is the same, but the schedule is different."
+    ],
+    "wrong": [
+     "Maybe same the culture, but different the time",
+     "same you"
+    ]
+   },
+   {
+    "title": "Lễ hội có ý nghĩa gì: symbolise, stand for, be influenced by",
+    "formula": "S + symbolises / stands for + N · S + is influenced by + N",
+    "rule": "symbolise đi thẳng với danh từ, không có for. influence khi nói 'chịu ảnh hưởng' phải là be influenced by.",
+    "right": [
+     "Pancit symbolises longevity.",
+     "The twelve fruits stand for the twelve months.",
+     "Vietnamese culture is influenced by China.",
+     "The price is influenced by the exchange rate."
+    ],
+    "wrong": [
+     "pancit symbolised for longevity",
+     "we are influence Chinese"
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "id": "s1",
+    "title": "Bài 1 · Câu hỏi có do / does / did",
+    "items": [
+     {
+      "type": "choice",
+      "q": "Why ___ at midnight?",
+      "options": [
+       "they jump",
+       "do they jump",
+       "are they jump"
+      ],
+      "answer": [
+       "do they jump"
+      ],
+      "explain": "Why + do + S + V."
+     },
+     {
+      "type": "choice",
+      "q": "___ your son jump like that?",
+      "options": [
+       "Is",
+       "Do",
+       "Does"
+      ],
+      "answer": [
+       "Does"
+      ],
+      "explain": "your son = he → Does."
+     },
+     {
+      "type": "choice",
+      "q": "How ___ food if the shops are closed?",
+      "options": [
+       "do they buy",
+       "they can buy",
+       "they buy"
+      ],
+      "answer": [
+       "do they buy"
+      ],
+      "explain": "How + do + S + V."
+     },
+     {
+      "type": "choice",
+      "q": "Which fruits ___ for New Year?",
+      "options": [
+       "you often use",
+       "do you usually buy",
+       "you usually buy"
+      ],
+      "answer": [
+       "do you usually buy"
+      ],
+      "explain": "Which + N + do + S + V."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'How many days the Filipino allow off?' (bắt đầu: How many days off…)",
+      "answer": [
+       "how many days off do filipinos get?",
+       "how many days off do people get?",
+       "how many days off do filipino people get?",
+       "how many days off do they get?"
+      ],
+      "explain": "do + S + get; get … days off."
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Bài 2 · Kể ở quá khứ",
+    "items": [
+     {
+      "type": "choice",
+      "q": "Many people were busy, so we ___ the dinner.",
+      "options": [
+       "cancel",
+       "cancelled",
+       "are cancelling"
+      ],
+      "answer": [
+       "cancelled"
+      ],
+      "explain": "Việc đã xong → V2."
+     },
+     {
+      "type": "choice",
+      "q": "My son ___ me a story about a reindeer.",
+      "options": [
+       "tell",
+       "said",
+       "told"
+      ],
+      "answer": [
+       "told"
+      ],
+      "explain": "tell → told; told + người nghe."
+     },
+     {
+      "type": "choice",
+      "q": "He ___ the mother reindeer.",
+      "options": [
+       "didn't see",
+       "don't see",
+       "didn't saw"
+      ],
+      "answer": [
+       "didn't see"
+      ],
+      "explain": "didn't + V nguyên mẫu."
+     },
+     {
+      "type": "choice",
+      "q": "This is the contract I ___ you about last week.",
+      "options": [
+       "tell",
+       "told",
+       "said"
+      ],
+      "answer": [
+       "told"
+      ],
+      "explain": "last week → told."
+     },
+     {
+      "type": "text",
+      "q": "Viết ở quá khứ: 'I reschedule my lesson because we have a dinner.'",
+      "answer": [
+       "i rescheduled my lesson because we had a dinner.",
+       "i rescheduled my lesson because we had dinner."
+      ],
+      "explain": "rescheduled, had."
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Bài 3 · Số nhiều, lượng từ, mạo từ",
+    "items": [
+     {
+      "type": "choice",
+      "q": "Children eat ___ food on that day.",
+      "options": [
+       "many",
+       "a lot of",
+       "a lot"
+      ],
+      "answer": [
+       "a lot of"
+      ],
+      "explain": "food không đếm được (Preply + cô chữa)."
+     },
+     {
+      "type": "choice",
+      "q": "Many ___ prepare five fruits.",
+      "options": [
+       "family",
+       "families",
+       "familys"
+      ],
+      "answer": [
+       "families"
+      ],
+      "explain": "many + số nhiều."
+     },
+     {
+      "type": "choice",
+      "q": "It's the main holiday ___ the year in the Philippines.",
+      "options": [
+       "in",
+       "of",
+       "on"
+      ],
+      "answer": [
+       "of"
+      ],
+      "explain": "the main holiday of the year (Preply + cô chữa)."
+     },
+     {
+      "type": "choice",
+      "q": "I wish you and your family ___.",
+      "options": [
+       "a good health",
+       "good health",
+       "the good health"
+      ],
+      "answer": [
+       "good health"
+      ],
+      "explain": "health không đếm được."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'Some guys will bring these file to the client.'",
+      "answer": [
+       "some guys will bring these files to the client.",
+       "some of my colleagues will bring these files to the client.",
+       "some colleagues will bring these files to the client."
+      ],
+      "explain": "these + files."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Bài 4 · So sánh, ý nghĩa, ảnh hưởng",
+    "items": [
+     {
+      "type": "choice",
+      "q": "The meaning ___, but the date is different.",
+      "options": [
+       "is the same",
+       "same",
+       "is same"
+      ],
+      "answer": [
+       "is the same"
+      ],
+      "explain": "be + the same."
+     },
+     {
+      "type": "choice",
+      "q": "Pancit ___ longevity.",
+      "options": [
+       "symbolises for",
+       "symbolises",
+       "is symbolise"
+      ],
+      "answer": [
+       "symbolises"
+      ],
+      "explain": "symbolise + N, không có for."
+     },
+     {
+      "type": "choice",
+      "q": "Vietnamese culture is ___ China.",
+      "options": [
+       "influence",
+       "influenced by",
+       "influenced in"
+      ],
+      "answer": [
+       "influenced by"
+      ],
+      "explain": "be influenced by."
+     },
+     {
+      "type": "choice",
+      "q": "AI will ___ next year.",
+      "options": [
+       "faster",
+       "be faster",
+       "more faster"
+      ],
+      "answer": [
+       "be faster"
+      ],
+      "explain": "will be + tính từ so sánh hơn."
+     },
+     {
+      "type": "text",
+      "q": "Viết đúng: 'The parents try to keep the calm, not anger.'",
+      "answer": [
+       "the parents try to stay calm, not get angry.",
+       "the parents try to stay calm and not get angry.",
+       "the parents try to keep calm and not get angry.",
+       "the parents try to keep calm, not get angry.",
+       "parents try to stay calm and not get angry.",
+       "parents try to keep calm and not get angry."
+      ],
+      "explain": "stay/keep calm; get angry (Preply + cô chữa)."
+     }
+    ]
+   }
+  ],
+  "rewrites": [
+   {
+    "orig": "Because when we spell five fruits, and they make the sentence, and that sentence will give you the meaning. The meaning is to pray everything enough to you, not too much.",
+    "err": "when you say; make a sentence; pray for just enough",
+    "b2": "When you say the names of the five fruits together, they sound like a sentence. It's a prayer for just enough: not too much, not too little.",
+    "c1": "Put together, the names of the five fruits sound like a short prayer: may we have just enough to live on.",
+    "work": "Put together, these three points make one message: we can finish on time without extra cost."
+   },
+   {
+    "orig": "Basically, on the first day of New Year, people will not yell each other. The parents try to keep the calm, not anger.",
+    "err": "yell at; stay calm; get angry",
+    "b2": "On the first day of the year, people try not to yell at each other. Parents try to stay calm and not get angry.",
+    "c1": "On the first day of the year, everyone makes a point of keeping the peace, even when the children misbehave.",
+    "work": "In a tough negotiation, I try to stay calm and not get angry."
+   },
+   {
+    "orig": "Maybe same the culture in Vietnam, but different the time.",
+    "err": "is the same; is different",
+    "b2": "The culture is similar in Vietnam, but the time is different.",
+    "c1": "We have a very similar custom in Vietnam; it just falls at a different time of year.",
+    "work": "The scope is the same, but the completion date is different."
+   },
+   {
+    "orig": "In my schedule, the first I have the plan to have dinner with my office staff, but many people are busy, so we cancel.",
+    "err": "At first; planned; were; cancelled",
+    "b2": "At first, I planned to have dinner with my office staff, but many people were busy, so we cancelled it.",
+    "c1": "We'd planned an office dinner, but with so many people tied up, we pushed it back to the new year.",
+    "work": "We'd planned a site visit this week, but with so many people tied up, we pushed it back to January."
+   }
+  ],
+  "pron": [
+   {
+    "word": "noun",
+    "ipa": "/naʊn/",
+    "tip": "Giữ /n/ cuối; thiếu nó thành 'now'. Cô phải hỏi 'With the what? Sorry?'. Có thể nói dễ hơn: 'the name' hoặc 'the word'.",
+    "example": "The noun has two meanings."
+   },
+   {
+    "word": "yell",
+    "ipa": "/jel/",
+    "tip": "Bắt đầu bằng /j/ như 'yes', không phải 'gel' /dʒel/. Đi với at: yell at sb.",
+    "example": "People try not to yell at each other."
+   },
+   {
+    "word": "research",
+    "ipa": "/rɪˈsɜːtʃ/",
+    "tip": "Kết thúc bằng /tʃ/, không phải /t/; bản chép nghe thành 'reset'.",
+    "example": "Have you ever researched this topic?"
+   },
+   {
+    "word": "conscience",
+    "ipa": "/ˈkɒn.ʃəns/",
+    "tip": "CON-shəns, 2 âm tiết. Cô nghe thành 'constant' và trả lời 'Change is constant'. Khác consciousness /ˈkɒn.ʃəs.nəs/ (Buổi 33).",
+    "example": "A machine doesn't have a conscience."
+   },
+   {
+    "word": "prepare",
+    "ipa": "/prɪˈpeər/",
+    "tip": "Lỗi cũ Buổi 38: giữ cụm /pr/; máy vẫn nghe thành 'repair'.",
+    "example": "Why do they prepare twelve fruits?"
+   },
+   {
+    "word": "the fourth",
+    "ipa": "/fɔːθ/",
+    "tip": "Lưỡi chạm răng cho /θ/ cuối. Preply nghe 'on the fourth' thành 'on a phone'.",
+    "example": "I'll be back at work on the fourth of January."
+   }
+  ],
+  "prep": {
+   "upgrades": [
+    {
+     "b1": "everything have to complete in this year",
+     "c1": "everything has to be wrapped up by the end of the year"
+    },
+    {
+     "b1": "same the culture, but different the time",
+     "c1": "a very similar custom at a different time of year"
+    },
+    {
+     "b1": "not have the creative, not have the conscience",
+     "c1": "it lacks creativity, a conscience and the human touch"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "polka dot",
+     "ipa": "/ˈpɒl.kə dɒt/",
+     "vi": "chấm bi",
+     "example": "Many Filipinos wear polka dots because they look like coins."
+    },
+    {
+     "term": "longevity",
+     "ipa": "/lɒnˈdʒev.ə.ti/",
+     "vi": "sự trường thọ, bền lâu",
+     "example": "Long noodles symbolise longevity."
+    },
+    {
+     "term": "abundance",
+     "ipa": "/əˈbʌn.dəns/",
+     "vi": "sự dồi dào, sung túc",
+     "example": "Round fruits stand for abundance."
+    },
+    {
+     "term": "prosperity",
+     "ipa": "/prɒsˈper.ə.ti/",
+     "vi": "sự thịnh vượng",
+     "example": "I wish you health and prosperity."
+    },
+    {
+     "term": "tolerate",
+     "ipa": "/ˈtɒl.ər.eɪt/",
+     "vi": "chấp nhận, dung thứ",
+     "example": "We don't tolerate unsafe work on site."
+    },
+    {
+     "term": "back to normal",
+     "ipa": "/bæk tə ˈnɔː.məl/",
+     "vi": "trở lại bình thường",
+     "example": "On the second day, everything goes back to normal."
+    },
+    {
+     "term": "the human touch",
+     "ipa": "/ðə ˈhjuː.mən tʌtʃ/",
+     "vi": "sự tinh tế của con người",
+     "example": "AI is fast, but it will never have the human touch."
+    },
+    {
+     "term": "embrace change",
+     "ipa": "/ɪmˈbreɪs tʃeɪndʒ/",
+     "vi": "đón nhận thay đổi",
+     "example": "Change is constant, so we have to embrace it."
+    }
+   ],
+   "compareTitle": "Giáo án Buổi 39 và thực tế",
+   "compareHead": [
+    "Phần",
+    "Bản 50 phút",
+    "Thực tế (56')"
+   ],
+   "compare": [
+    [
+     "Phần 1 · Buổi cuối năm, chuyện đổi giờ",
+     "3'",
+     "≈ 6': hợp đồng cuối năm, bữa tối bị hoãn, lịch nghỉ"
+    ],
+    [
+     "Phần 2 (chính) · Tám phong tục Philippines",
+     "16'",
+     "≈ 9' + 2' chọn chủ đề: chấm bi, Media Noche, lechon, không ăn gà, tiếng ồn, nhảy"
+    ],
+    [
+     "Phần 3 (chính) · Mười hai loại quả",
+     "3'",
+     "≈ 4,5'"
+    ],
+    [
+     "Phần 4 (chính) · Cebu có gì đặc biệt",
+     "3'",
+     "Không làm"
+    ],
+    [
+     "Phần 5 (chính) · Giữ hay bỏ phong tục",
+     "6'",
+     "Không làm"
+    ],
+    [
+     "Phần 6, 7 · Tết Việt Nam, so sánh (dự phòng)",
+     "0'",
+     "≈ 7,5': mâm ngũ quả, ngày mùng một, lì xì"
+    ],
+    [
+     "Phần 8 (chính) · Khép lại 2026",
+     "7'",
+     "Không làm"
+    ],
+    [
+     "Phần 10 · Ngày nghỉ và triết lý",
+     "5'",
+     "≈ 4,5': chọn sách đầu năm, ngày suy ngẫm"
+    ],
+    [
+     "Phần 11 · 2027 và lời chúc",
+     "5'",
+     "≈ 0,5': chỉ kịp 'good health' và 'peace in 2027'"
+    ],
+    [
+     "Ngoài giáo án: Lenten season, kỳ nghỉ, con trai chào cô",
+     "—",
+     "≈ 14'"
+    ],
+    [
+     "Ngoài giáo án: AI, ảnh hưởng văn hoá",
+     "—",
+     "≈ 4,5'"
+    ],
+    [
+     "Phần 12 · Nhận xét",
+     "2'",
+     "≈ 5': cô chữa theo Lesson Insights"
+    ]
+   ]
+  },
+  "speaking": {
+   "task": "Nói 2 phút về ngày mùng một Tết cho một khách nước ngoài: mâm ngũ quả, việc nên tránh, lì xì. Sau đó tự hỏi và trả lời 5 câu có do/does. Ghi âm, đếm số câu hỏi thiếu do/does (mục tiêu 0).",
+   "starter": "On the first day of our Lunar New Year, families try to keep everything peaceful."
+  },
+  "transcriptTab": "06_Lesson_Library",
+  "preplyLogId": "PLB39X2026130",
+  "newWords": [
+   {
+    "term": "commemorate",
+    "vi": "tưởng niệm",
+    "ipa": "/kəˈmem.ə.reɪt/"
+   },
+   {
+    "term": "holiday rush",
+    "vi": "cảnh tất bật dịp lễ",
+    "ipa": "/ˈhɒl.ə.deɪ rʌʃ/"
+   },
+   {
+    "term": "midnight meal",
+    "vi": "bữa ăn nửa đêm",
+    "ipa": "/ˈmɪd.naɪt mɪəl/"
+   },
+   {
+    "term": "colonised",
+    "vi": "bị đô hộ",
+    "ipa": "/ˈkɒl.ə.naɪzd/"
+   },
+   {
+    "term": "toss",
+    "vi": "tung, ném nhẹ",
+    "ipa": "/tɒs/"
+   },
+   {
+    "term": "honk",
+    "vi": "bấm còi",
+    "ipa": "/hɒŋk/"
+   },
+   {
+    "term": "handed down",
+    "vi": "truyền lại",
+    "ipa": "/ˈhæn.dɪd daʊn/"
+   },
+   {
+    "term": "Lenten season",
+    "vi": "Mùa Chay",
+    "ipa": "/ˈlen.tən ˈsiː.zən/"
+   },
+   {
+    "term": "lavishly",
+    "vi": "hoang phí, xa hoa",
+    "ipa": "/ˈlæv.ɪʃ.li/"
+   },
+   {
+    "term": "reflection",
+    "vi": "sự suy ngẫm",
+    "ipa": "/rɪˈflek.ʃən/"
+   },
+   {
+    "term": "cut down",
+    "vi": "cắt giảm",
+    "ipa": "/kʌt daʊn/"
+   },
+   {
+    "term": "predominantly",
+    "vi": "chủ yếu",
+    "ipa": "/prɪˈdɒm.ɪ.nənt.li/"
+   },
+   {
+    "term": "inevitable",
+    "vi": "không tránh khỏi",
+    "ipa": "/ɪˈnev.ɪ.tə.bəl/"
+   }
+  ],
+  "audio": {
+   "name": "HeroHub_L39.m4a",
+   "duration": 3346.1,
+   "mb": 21,
+   "start": 0
+  },
+  "insights": {
+   "source": "Preply Lesson Insights 192133564 (AI tự tạo, có thể sai) + Claude nghe audio.",
+   "scores": [
+    [
+     "Ngữ pháp",
+     23,
+     "Ổn định"
+    ],
+    [
+     "Từ vựng",
+     41,
+     "Ổn định"
+    ],
+    [
+     "Nói",
+     49,
+     "+2 điểm"
+    ]
+   ],
+   "talk": {
+    "you": 27,
+    "teacher": 24,
+    "youPct": 53,
+    "target": 65
+   },
+   "topics": [
+    {
+     "t": "Công việc, lịch học và kế hoạch nghỉ lễ",
+     "b": [
+      "Hạn ký hợp đồng cuối năm; sửa cách nói hoàn thành hồ sơ",
+      "Bữa tối bị huỷ, dời lịch học, ngày đi làm lại",
+      "Ngày nghỉ: New Year's Eve, New Year's Day, 4/1"
+     ]
+    },
+    {
+     "t": "Phong tục năm mới Philippines",
+     "b": [
+      "12 loại quả và ý nghĩa: thịnh vượng, sức khoẻ, hạnh phúc",
+      "Chấm bi, Media Noche, Noche Buena, lechon, biko, pháo hoa",
+      "Từ gốc Tây Ban Nha phản ánh lịch sử thuộc địa"
+     ]
+    },
+    {
+     "t": "So sánh phong tục Việt Nam và Philippines",
+     "b": [
+      "Ý nghĩa các loại quả, lì xì, hoà khí gia đình, điều nên tránh",
+      "Vì sao ngày mùng một giữ bình tĩnh, không nói lời khó nghe",
+      "Việc làm ngày đầu năm được tin là ảnh hưởng cả năm"
+     ]
+    }
+   ],
+   "keyLearning": [],
+   "well": [
+    {
+     "said": "I see your schedule.",
+     "type": "Từ hạn định",
+     "vi": "Preply khen: dùng your tự nhiên và đúng."
+    }
+   ],
+   "fixes": [
+    {
+     "type": "Mẫu động từ",
+     "recurring": false,
+     "said": "The parent tries to keep the calm, not anger.",
+     "fix": "The parent tries to stay calm, not get angry.",
+     "c1": "Parents make a point of keeping their cool.",
+     "vi": "stay/keep calm; get angry (tính từ), không dùng danh từ anger."
+    },
+    {
+     "type": "Giới từ",
+     "recurring": true,
+     "said": "I see it's the main holiday in the year of Philippine.",
+     "fix": "I see it's the main holiday of the year in the Philippines.",
+     "c1": "So it's the biggest holiday of the year in the Philippines.",
+     "vi": "of the year; luôn có the trước Philippines."
+    },
+    {
+     "type": "Tính từ và trật tự từ",
+     "recurring": true,
+     "said": "Maybe same, the culture in Vietnam, but different the time.",
+     "fix": "Maybe the culture in Vietnam is the same, but the time is different.",
+     "c1": "We have a similar custom in Vietnam, just at a different time.",
+     "vi": "be + the same / different. Cô Lorraine: nói chuyện thân mật 'yeah, same' vẫn tự nhiên."
+    },
+    {
+     "type": "Lượng từ",
+     "recurring": true,
+     "said": "They will eat many food.",
+     "fix": "They will eat a lot of food.",
+     "c1": "They eat to their heart's content.",
+     "vi": "food không đếm được → a lot of."
+    },
+    {
+     "type": "Mạo từ (Preply nghe nhầm)",
+     "recurring": false,
+     "said": "We'll be back on a phone.",
+     "fix": "I'll be back at work on the fourth.",
+     "c1": "I'm back in the office on the fourth.",
+     "vi": "Bỏ qua lỗi này: anh nói 'on the fourth', cô cũng nói 'AI made a mistake'. Bài học thật là âm /θ/ cuối của fourth."
+    }
+   ],
+   "vocab": [
+    [
+     "polka dot",
+     "B1",
+     "danh từ",
+     "chấm bi"
+    ],
+    [
+     "longevity",
+     "B2",
+     "danh từ",
+     "sự trường thọ"
+    ],
+    [
+     "back to normal",
+     "B1",
+     "cụm từ",
+     "trở lại bình thường"
+    ],
+    [
+     "curse",
+     "B1",
+     "danh từ",
+     "lời chửi, lời nguyền"
+    ],
+    [
+     "contract",
+     "B1",
+     "danh từ",
+     "hợp đồng"
+    ],
+    [
+     "reschedule",
+     "B1",
+     "động từ",
+     "dời lịch"
+    ],
+    [
+     "combination",
+     "B1",
+     "danh từ",
+     "sự kết hợp"
+    ],
+    [
+     "tolerate",
+     "B2",
+     "động từ",
+     "chấp nhận, dung thứ"
+    ],
+    [
+     "unpleasant",
+     "B2",
+     "tính từ",
+     "khó chịu, khó nghe"
+    ]
+   ],
+   "synonyms": [],
+   "pron": [
+    {
+     "word": "combination",
+     "ctx": "... combination this ...",
+     "ipa": "/ˌkɒm.bɪˈneɪ.ʃən/",
+     "tip": "Preply gạch vàng nhưng cô Lorraine khen rất tự nhiên. Không cần sửa."
+    },
+    {
+     "word": "tomorrow",
+     "ctx": "Tomorrow morning.",
+     "ipa": "/təˈmɒr.əʊ/",
+     "tip": "Nhấn âm giữa: tə-MO-rəʊ. Cô nghe và cho là ổn."
+    },
+    {
+     "word": "allow",
+     "ctx": "... will allow when ...",
+     "ipa": "/əˈlaʊ/",
+     "tip": "Nhấn âm sau: ə-LAU. Cô nghe và cho là ổn."
+    }
+   ],
+   "pronNote": "Cô Lorraine khen cả ba từ Preply gạch vàng. Những từ cô thật sự phải hỏi lại: noun, yell, research, conscience.",
+   "homework": [
+    "Từ vựng: From your saved words (3 phút, Preply tự tạo)"
+   ],
+   "plan": [
+    {
+     "when": "Buổi 40 (thứ Hai 04/01/2027, 22:00)",
+     "what": "Khởi động bằng 5 câu hỏi do/does nghĩ tại chỗ về kỳ nghỉ của cô; kể ngày nghỉ của anh bằng quá khứ đơn; rồi hai phần còn nợ: khép lại 2026 và chọn chủ đề học 2027."
+    }
+   ]
+  }
+ },
+ {
   "id": "L38",
   "no": 38,
   "date": "2026-12-28",
